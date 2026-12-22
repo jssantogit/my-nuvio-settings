@@ -105,8 +105,8 @@ def select_assets(api, folder):
             chosen.append(api.art(path));seen.add(path)
             provenance.append({"type":"person","id":person["id"],"name":person["name"],"path":path})
     for item in items:
-        # Prefer wide artwork for large single panel and posters for tall triptych.
-        path = (item.get("poster_path") or item.get("backdrop_path")) if style=="triptych" else (item.get("backdrop_path") or item.get("poster_path"))
+        # Prefer backdrops; they tolerate editorial crops better than posters.
+        path = item.get("backdrop_path") or item.get("poster_path")
         if path in seen: continue
         seen.add(path)
         chosen.append(api.art(path))
@@ -172,7 +172,13 @@ def compose(folder, images):
     elif sty=="actor":
         panel(base,a,(560,0,720,720),fade=True)
     elif sty=="triptych":
-        for i,image in enumerate(images[:3]): panel(base,image,(600+i*220,82,205,556))
+        for i,image in enumerate(images[:3]):
+            x=600+i*220
+            if image.width < image.height:
+                fit=ImageOps.contain(image,(205,556),Image.Resampling.LANCZOS)
+                base.paste(fit,(x+(205-fit.width)//2,82+(556-fit.height)//2))
+            else:
+                panel(base,image,(x,82,205,556))
     elif sty=="collage":
         panel(base,a,(540,62,560,468),True)
         if b:panel(base,b,(730,260,550,405))
