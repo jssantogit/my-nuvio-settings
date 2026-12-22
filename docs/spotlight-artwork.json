@@ -1,0 +1,194 @@
+{
+  "spotlight-em-destaque": {
+    "list_id": 8687275,
+    "list_name": "Nuvio Spotlight: The Headliner",
+    "assets": [
+      {
+        "type": "movie",
+        "id": 509,
+        "name": "Um Lugar Chamado Notting Hill",
+        "path": "/gznkDTmyJflVCImfC36dr0EDy5W.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 508,
+        "name": "Simplesmente Amor",
+        "path": "/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 447061,
+        "name": "Dia do Nariz Vermelho",
+        "path": "/7I018IzawoCkgh27KQVi9IOxm8z.jpg"
+      }
+    ]
+  },
+  "spotlight-diretor-em-destaque": {
+    "list_id": 8687276,
+    "list_name": "Nuvio Spotlight: The Visionary",
+    "assets": [
+      {
+        "type": "person",
+        "id": 17698,
+        "name": "Nancy Meyers",
+        "path": "/oguBZ1ubDnY1FTrUXxjULulbXKV.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 746358,
+        "name": "Father of the Bride Part 3 (ish)",
+        "path": "/3X54gFYaa8lw5ARRCWtbrm6I9EN.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 257211,
+        "name": "Um Senhor Estagiário",
+        "path": "/i8Q2Ei2dPliMLgPWYhRTxIDzh7r.jpg"
+      }
+    ]
+  },
+  "spotlight-artista-em-destaque": {
+    "list_id": 8687277,
+    "list_name": "Nuvio Spotlight: The Powerhouse",
+    "assets": [
+      {
+        "type": "movie",
+        "id": 4348,
+        "name": "Orgulho e Preconceito",
+        "path": "/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 122906,
+        "name": "Questão de Tempo",
+        "path": "/fUmbOLgASynNe4nSoLCciMyC17t.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 115,
+        "name": "O Grande Lebowski",
+        "path": "/lpTXHNKCozJgfUQZZJ1Xn3LKpIS.jpg"
+      }
+    ]
+  },
+  "spotlight-saga-em-destaque": {
+    "list_id": 8687278,
+    "list_name": "Nuvio Spotlight: The Saga",
+    "assets": [
+      {
+        "type": "movie",
+        "id": 634,
+        "name": "O Diário de Bridget Jones",
+        "path": "/acjZNtv1H6wVadXnleSmYFjZk5k.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 95610,
+        "name": "O Bebê de Bridget Jones",
+        "path": "/rWNGMyqaJsu0noN1rSl03xotpcw.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 1272149,
+        "name": "Bridget Jones: Louca Pelo Garoto",
+        "path": "/dLU787VtoNJSr5SbiuNSB2pd4NZ.jpg"
+      }
+    ]
+  },
+  "spotlight-pulso-cultural": {
+    "list_id": 8687279,
+    "list_name": "Nuvio Spotlight: The Cultural Pulse",
+    "assets": [
+      {
+        "type": "movie",
+        "id": 2609,
+        "name": "Antes Só do que Mal Acompanhado",
+        "path": "/4f8JBqvWyPObKTrjvJnp9BeOUyY.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 353577,
+        "name": "Amor à Primeira Vista",
+        "path": "/gz1Lr0WcKJ1eg7mfN0AfAPXbI7h.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 427045,
+        "name": "De Repente Noiva",
+        "path": "/5hixKGbFtB9nG7TvYis9mHnxA0l.jpg"
+      }
+    ]
+  },
+  "spotlight-cinema-de-prestigio": {
+    "list_id": 8687280,
+    "list_name": "Nuvio Spotlight: The Prestige Darling",
+    "assets": [
+      {
+        "type": "movie",
+        "id": 331482,
+        "name": "Adoráveis Mulheres",
+        "path": "/A8EzeMnCrQfnNZVpULItCbYlK7C.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 17474,
+        "name": "No Mundo da Lua",
+        "path": "/8odZHjwMWWUg2gntUjndLIb8sT0.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 167073,
+        "name": "Brooklin: Um Amor Sem Fronteiras",
+        "path": "/2T4bqHgYfzXNQoALJsvhW40kDTg.jpg"
+      }
+    ]
+  },
+  "spotlight-lendas-do-cinema": {
+    "list_id": 8687281,
+    "list_name": "Nuvio Spotlight: The Living Legend",
+    "assets": [
+      {
+        "type": "person",
+        "id": 204,
+        "name": "Kate Winslet",
+        "path": "/cPRq7uH3PIFcHilP15BrMKunink.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 38,
+        "name": "Brilho Eterno de uma Mente sem Lembranças",
+        "path": "/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 526702,
+        "name": "Beleza Negra: Uma Amizade Verdadeira",
+        "path": "/6wiz1IqKpmMteGIX77hUFvjsd5L.jpg"
+      }
+    ]
+  },
+  "spotlight-sessao-nostalgia": {
+    "list_id": 8687282,
+    "list_name": "Nuvio Spotlight: Retro Rewind",
+    "assets": [
+      {
+        "type": "movie",
+        "id": 284,
+        "name": "Se Meu Apartamento Falasse",
+        "path": "/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 200727,
+        "name": "Simplesmente Acontece",
+        "path": "/rpsHpJj7FgnNBXhaO2KFthPwqH6.jpg"
+      },
+      {
+        "type": "movie",
+        "id": 907,
+        "name": "Doutor Jivago",
+        "path": "/wUaDgHfW7fViru7IubWa6Nronq9.jpg"
+      }
+    ]
+  }
+}
