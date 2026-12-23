@@ -133,6 +133,16 @@ def backdrop(color):
             r=1+1.6*a
             d.ellipse((x-r,y-r,x+r,y+r),fill=c)
     return base.convert("RGBA")
+def soft_ramp(width, feather):
+    # Quintic smoothstep: zero slope at both ends, without a visible seam.
+    ramp=Image.new("L",(width,1))
+    vals=[]
+    for x in range(width):
+        t=min(1.,x/max(1,feather))
+        vals.append(round(255*t*t*t*(t*(t*6-15)+10)))
+    ramp.putdata(vals)
+    return ramp
+
 def compose(folder, spec, im, session):
     col=tuple(int(spec["accent"][i:i+2],16) for i in (1,3,5))
     base=backdrop(col)
@@ -147,23 +157,23 @@ def compose(folder, spec, im, session):
         # Feather only that edge; true isolated silhouettes remain crisp.
         alpha=cut.getchannel("A")
         edge=ImageStat.Stat(alpha.crop((0,0,max(1,min(8,cut.width)),cut.height))).mean[0]
-        if edge>35:
-            width=min(150,max(30,round(cut.width*.28)))
-            ramp=Image.new("L",(cut.width,1))
-            ramp.putdata([round(255*min(1,j/width)**.85) for j in range(cut.width)])
+        if edge>12:
+            # A broad, curved blend integrates the source background without
+            # introducing an abrupt boundary or softening the character's face.
+            width=min(round(cut.width*.72),max(265,round(cut.width*.58)))
+            ramp=soft_ramp(cut.width,width)
             cut.putalpha(ImageChops.multiply(alpha,ramp.resize(cut.size)))
-            mode="cutout-soft-edge"
+            mode="cutout-soft-edge-v1.1"
         else:
             mode="cutout"
         base.alpha_composite(cut,(x,y))
     else:
         # Still real art; smooth side-to-side transition, no blocked portrait edge.
-        art=ImageOps.fit(im,(690,H),Image.Resampling.LANCZOS,centering=(.5,.30))
-        mask=Image.new("L",(690,1))
-        mask.putdata([round(255*(min(1,j/245)**.8)) for j in range(690)])
-        art.putalpha(mask.resize((690,H)))
-        base.alpha_composite(art,(590,0))
-        mode="faded-art"
+        art=ImageOps.fit(im,(710,H),Image.Resampling.LANCZOS,centering=(.5,.30))
+        mask=soft_ramp(710,390)
+        art.putalpha(mask.resize((710,H)))
+        base.alpha_composite(art,(570,0))
+        mode="faded-art-v1.1"
     # Text stays on the left, with layout independent of the artwork.
     dr=ImageDraw.Draw(base)
     title=folder["title"];words=title.split()
@@ -189,13 +199,21 @@ def main():
     assert len(folders)==23 and set(specs)=={f["id"] for f in folders}
     # CPU anime segmentation, no synthetic character artwork.
     session=new_session("isnet-anime",providers=["CPUExecutionProvider"])
-    chars=anilist_lookup(folders,specs)
+    # Reuse the verified original character artwork for a style-only revision.
+    old=ROOT/"docs/anime-artwork.json"
+    prior=json.loads(old.read_text()) if old.exists() else {}
+    if set(prior)=={f["id"] for f in folders} and all(p.get("character_verified") and p.get("image_url") for p in prior.values()):
+        chars={}
+    else:
+        prior={};chars=anilist_lookup(folders,specs)
     OUT.mkdir(parents=True,exist_ok=True)
     docs=ROOT/"docs";docs.mkdir(exist_ok=True)
     provenance={}
     for folder in folders:
         id=folder["id"];spec=specs[id];item=chars.get(id)
-        if item:
+        if id in prior:
+            proof=dict(prior[id]); im=load_image(proof["image_url"])
+        elif item:
             url=item["image"]["large"]
             try:
                 im=load_image(url)
@@ -205,7 +223,7 @@ def main():
         else:
             im,proof=tmdb_art(spec)
         cover,mode=compose(folder,spec,im,session)
-        path=OUT/(id+"-v1.webp")
+        path=OUT/(id+"-v1.1.webp")
         cover.save(path,"WEBP",quality=91,method=5)
         with Image.open(path) as ck:
             assert ck.size==(W,H) and ck.format=="WEBP"
@@ -219,7 +237,7 @@ def main():
         rows=math.ceil(len(batch)/3)
         sheet=Image.new("RGB",(1000,rows*180+(rows+1)*8),(5,5,5))
         for j,folder in enumerate(batch):
-            with Image.open(OUT/(folder["id"]+"-v1.webp")) as im:
+            with Image.open(OUT/(folder["id"]+"-v1.1.webp")) as im:
                 sheet.paste(im.resize((320,180),Image.Resampling.LANCZOS),(8+j%3*328,8+j//3*188))
         sheet.save(docs/f"anime-contact-{start//12+1}.jpg",quality=90)
     print(f"23 capas verificadas; {sum(p['character_verified'] for p in provenance.values())} personagens AniList identificados.")
