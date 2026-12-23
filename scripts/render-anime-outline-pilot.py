@@ -8,7 +8,7 @@ spec=importlib.util.spec_from_file_location("anime_existing",ROOT/"scripts/rende
 anime=importlib.util.module_from_spec(spec);spec.loader.exec_module(anime)
 W,H=1280,720
 SOURCE={
- "anime-current-season":"https://frieren-anime.jp/assets/img/character/chara1_full1.png",
+ "anime-current-season":"https://frieren-anime.jp/wp-content/uploads/2023/08/chara01_full1.png",
  "anime-classics":"https://images.microcms-assets.io/assets/79a305090571443fb06a9260d669fe02/2e68e024717c4eeeb471a0c287131c27/chara_goku.png",
  "anime-vida-cotidiana":"https://spy-family.net/assets/img/top/fv_2visual_c.png",
 }
@@ -16,7 +16,19 @@ def outline(im, color):
     # Alpha matte, not a fade. An opaque character remains intact.
     alpha=im.getchannel("A")
     if alpha.getextrema()[0]>10:
-        raise ValueError("Official art is not transparent; choose a different asset")
+        # Official flat white backdrop: remove only white pixels connected to
+        # the outer frame. Preserve interior whites (eyes, costume, highlights).
+        rgb=im.convert("RGB")
+        mask=Image.new("L",im.size)
+        mask.putdata([255 if min(p)>237 and max(p)-min(p)<20 else 0 for p in rgb.getdata()])
+        for x in range(im.width):
+            for y in (0,im.height-1):
+                if mask.getpixel((x,y))==255:ImageDraw.floodfill(mask,(x,y),128)
+        for y in range(im.height):
+            for x in (0,im.width-1):
+                if mask.getpixel((x,y))==255:ImageDraw.floodfill(mask,(x,y),128)
+        alpha=mask.point(lambda v:0 if v==128 else 255).filter(ImageFilter.GaussianBlur(.6))
+        im.putalpha(alpha)
     coverage=ImageStat.Stat(alpha).mean[0]/255
     if coverage<.02 or coverage>.98:raise ValueError("Invalid alpha matte")
     box=alpha.getbbox()
