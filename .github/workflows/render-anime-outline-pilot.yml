@@ -1,0 +1,30 @@
+name: Anime outline pilot
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - scripts/render-anime-outline-pilot.py
+      - .github/workflows/render-anime-outline-pilot.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    if: github.ref == 'refs/heads/collections-v2-spotlight-covers'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'Pillow==11.3.0'
+      - run: python scripts/render-anime-outline-pilot.py
+      - name: Publish pilot only
+        run: |
+          git add docs/anime-outline-pilot/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Render three outline-only anime pilot covers"
+          git push origin HEAD
