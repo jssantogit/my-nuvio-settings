@@ -1,0 +1,587 @@
+{
+  "mood-romance": {
+    "title": "Romance",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 14424,
+    "work": "Malhação",
+    "backdrop_path": "/7Vpk75SxS86Ai7o2iilJUz5rx4x.jpg",
+    "palette": "#81575e"
+  },
+  "mood-school-romance": {
+    "title": "Romance escolar",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 45950,
+    "work": "High School DxD",
+    "backdrop_path": "/oF8PNdntjZ7DUrAvnhNPPNRi0q6.jpg",
+    "palette": "#826d78"
+  },
+  "mood-apocalypse": {
+    "title": "Apocalipse e fim do mundo",
+    "source": "Filmes",
+    "media_type": "movie",
+    "tmdb_id": 617126,
+    "work": "Quarteto Fantástico: Primeiros Passos",
+    "backdrop_path": "/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+    "palette": "#77634c"
+  },
+  "mood-post-apocalypse": {
+    "title": "Pós-apocalipse",
+    "source": "Filmes",
+    "media_type": "movie",
+    "tmdb_id": 1300968,
+    "work": "Jogos Vorazes: Amanhecer na Colheita",
+    "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "palette": "#60694b"
+  },
+  "mood-zombies": {
+    "title": "Zumbis e infectados",
+    "source": "Filmes",
+    "media_type": "movie",
+    "tmdb_id": 950387,
+    "work": "Um Filme Minecraft",
+    "backdrop_path": "/2Nti3gYAX513wvhp8IiLL6ZDyOm.jpg",
+    "palette": "#58664e"
+  },
+  "mood-survival": {
+    "title": "Sobrevivência",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 1402,
+    "work": "The Walking Dead",
+    "backdrop_path": "/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
+    "palette": "#697255"
+  },
+  "mood-disasters": {
+    "title": "Desastres",
+    "source": "Filmes",
+    "media_type": "movie",
+    "tmdb_id": 14161,
+    "work": "2012",
+    "backdrop_path": "/4P71rDf6roxVskbvdcbNayVMpXd.jpg",
+    "palette": "#786342"
+  },
+  "mood-space": {
+    "title": "Espaço",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 121,
+    "work": "Doctor Who",
+    "backdrop_path": "/8VWgyQjExeMgeg6Qzv6agduMU1A.jpg",
+    "palette": "#39475f"
+  },
+  "mood-aliens": {
+    "title": "Alienígenas",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 57243,
+    "work": "Doctor Who",
+    "backdrop_path": "/vcFW09U4834DyFOeRZpsx9x1D3S.jpg",
+    "palette": "#446058"
+  },
+  "mood-monsters": {
+    "title": "Monstros e criaturas",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 2661,
+    "work": "Kamen Rider",
+    "backdrop_path": "/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
+    "palette": "#526658"
+  },
+  "mood-magic-witchcraft": {
+    "title": "Magia e bruxaria",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 42680,
+    "work": "Sítio do Picapau Amarelo",
+    "backdrop_path": "/ht9yOz8t4fjqMfruYxwv9mOV0F2.jpg",
+    "palette": "#6d557b"
+  },
+  "mood-gods-mythology": {
+    "title": "Deuses e mitologia",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 902,
+    "work": "Yu-Gi-Oh!",
+    "backdrop_path": "/gJYZBM200Flldo6im3EEdXslR1j.jpg",
+    "palette": "#84724d"
+  },
+  "mood-demons-occult": {
+    "title": "Demônios e ocultismo",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 95479,
+    "work": "Jujutsu Kaisen",
+    "backdrop_path": "/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
+    "palette": "#704a54"
+  },
+  "mood-vampires": {
+    "title": "Vampiros",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 45790,
+    "work": "JoJo's Bizarre Adventure",
+    "backdrop_path": "/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
+    "palette": "#78464c"
+  },
+  "mood-fantasy": {
+    "title": "Fantasia",
+    "source": "Filmes",
+    "media_type": "movie",
+    "tmdb_id": 1368337,
+    "work": "A Odisseia",
+    "backdrop_path": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+    "palette": "#655677"
+  },
+  "mood-time-travel": {
+    "title": "Viagem no tempo",
+    "source": "Filmes",
+    "media_type": "movie",
+    "tmdb_id": 299534,
+    "work": "Vingadores: Ultimato",
+    "backdrop_path": "/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+    "palette": "#4e6878"
+  },
+  "mood-revenge": {
+    "title": "Vingança",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 13945,
+    "work": "Gute Zeiten, schlechte Zeiten",
+    "backdrop_path": "/ottT2Yt0OfHiHp3PHJTLNVV8JPE.jpg",
+    "palette": "#77534a"
+  },
+  "mood-organized-crime": {
+    "title": "Máfia e crime organizado",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 1396,
+    "work": "Breaking Bad",
+    "backdrop_path": "/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
+    "palette": "#73604c"
+  },
+  "mood-vigilantes-antiheroes": {
+    "title": "Anti-heróis e vigilantes",
+    "source": "Filmes",
+    "media_type": "movie",
+    "tmdb_id": 155,
+    "work": "Batman: O Cavaleiro das Trevas",
+    "backdrop_path": "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+    "palette": "#555b72"
+  },
+  "mood-teens-school": {
+    "title": "Adolescentes e escola",
+    "source": "Filmes",
+    "media_type": "movie",
+    "tmdb_id": 315635,
+    "work": "Homem-Aranha: De Volta ao Lar",
+    "backdrop_path": "/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+    "palette": "#79696d"
+  },
+  "mood-war": {
+    "title": "Guerra",
+    "source": "Filmes",
+    "media_type": "movie",
+    "tmdb_id": 872585,
+    "work": "Oppenheimer",
+    "backdrop_path": "/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+    "palette": "#62654f"
+  },
+  "mood-mystery-investigation": {
+    "title": "Mistério e investigação",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 5920,
+    "work": "O Mentalista",
+    "backdrop_path": "/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
+    "palette": "#52686f"
+  },
+  "mood-supernatural-horror": {
+    "title": "Terror sobrenatural",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 1413,
+    "work": "American Horror Story",
+    "backdrop_path": "/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
+    "palette": "#66536d"
+  },
+  "mood-comedy": {
+    "title": "Comédia",
+    "source": "Séries",
+    "media_type": "tv",
+    "tmdb_id": 33238,
+    "work": "Running Man",
+    "backdrop_path": "/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
+    "palette": "#86734c"
+  },
+  "moods-themes-cyberpunk-e-distopias": {
+    "title": "Cyberpunk e distopias",
+    "source": "Séries · Populares",
+    "media_type": "tv",
+    "tmdb_id": 42009,
+    "work": "Black Mirror",
+    "backdrop_path": "/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
+    "palette": "#386b78"
+  },
+  "moods-themes-inteligencia-artificial-e-robos": {
+    "title": "Inteligência artificial e robôs",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 157336,
+    "work": "Interestelar",
+    "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+    "palette": "#526f82"
+  },
+  "moods-themes-multiverso-e-mundos-paralelos": {
+    "title": "Multiverso e mundos paralelos",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 1003596,
+    "work": "Vingadores: Doutor Destino",
+    "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "palette": "#605580"
+  },
+  "moods-themes-assaltos-e-golpes": {
+    "title": "Assaltos e golpes",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 27205,
+    "work": "A Origem",
+    "backdrop_path": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+    "palette": "#5f6c69"
+  },
+  "moods-themes-quem-e-o-culpado": {
+    "title": "Quem é o culpado?",
+    "source": "Séries · Populares",
+    "media_type": "tv",
+    "tmdb_id": 107113,
+    "work": "Only Murders in the Building",
+    "backdrop_path": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+    "palette": "#776351"
+  },
+  "moods-themes-espionagem-e-agentes-secretos": {
+    "title": "Espionagem e agentes secretos",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 1384528,
+    "work": "ஓ.ம்: ஆபரேஷன் மோல்",
+    "backdrop_path": "/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+    "palette": "#4e6472"
+  },
+  "moods-themes-assassinos-profissionais-ficcao": {
+    "title": "Assassinos profissionais (ficção)",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 101,
+    "work": "O Profissional",
+    "backdrop_path": "/fj0hwDJEOOHllRim2BMt5L7tbjf.jpg",
+    "palette": "#635451"
+  },
+  "moods-themes-intrigas-politicas-e-conspiracoes": {
+    "title": "Intrigas políticas e conspirações",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 822119,
+    "work": "Capitão América: Admirável Mundo Novo",
+    "backdrop_path": "/ce3prrjh9ZehEl5JinNqr4jIeaB.jpg",
+    "palette": "#6c655a"
+  },
+  "moods-themes-tribunais-e-dramas-juridicos": {
+    "title": "Tribunais e dramas jurídicos",
+    "source": "Séries · Populares",
+    "media_type": "tv",
+    "tmdb_id": 37680,
+    "work": "Homens de Terno",
+    "backdrop_path": "/cwKuMNndfjSl8iQIcAISL0C1tDZ.jpg",
+    "palette": "#777065"
+  },
+  "moods-themes-amadurecimento": {
+    "title": "Amadurecimento",
+    "source": "Séries · Populares",
+    "media_type": "tv",
+    "tmdb_id": 71728,
+    "work": "Jovem Sheldon",
+    "backdrop_path": "/nlDBlCtorM7nx130wYnfR5ZmyLX.jpg",
+    "palette": "#876c62"
+  },
+  "moods-themes-viagens-de-estrada": {
+    "title": "Viagens de estrada",
+    "source": "Séries · Populares",
+    "media_type": "tv",
+    "tmdb_id": 2181,
+    "work": "Rota 66",
+    "backdrop_path": "/y1YdPfMLlQxU9GTnk6tFqiokRgS.jpg",
+    "palette": "#86745c"
+  },
+  "moods-themes-terror-slasher": {
+    "title": "Terror slasher",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 760104,
+    "work": "X: A Marca da Morte",
+    "backdrop_path": "/o375tDNib7tihlkWdtLW1fQhNL1.jpg",
+    "palette": "#6e4647"
+  },
+  "moods-themes-terror-folclorico-e-seitas": {
+    "title": "Terror folclórico e seitas",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 466272,
+    "work": "Era Uma Vez em… Hollywood",
+    "backdrop_path": "/er1S5nJyDSkmy7i2KkPMBjbwK8x.jpg",
+    "palette": "#695b4c"
+  },
+  "moods-themes-found-footage": {
+    "title": "Found footage",
+    "source": "Filmes · Melhores",
+    "media_type": "movie",
+    "tmdb_id": 17654,
+    "work": "Distrito 9",
+    "backdrop_path": "/jhM3wgWUrrOkz9r4xwV5cV5RhI4.jpg",
+    "palette": "#5a6656"
+  },
+  "moods-themes-oceanos-e-profundezas": {
+    "title": "Oceanos e profundezas",
+    "source": "Séries · Populares",
+    "media_type": "tv",
+    "tmdb_id": 37854,
+    "work": "One Piece",
+    "backdrop_path": "/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
+    "palette": "#386775"
+  },
+  "moods-themes-neve-e-regioes-geladas": {
+    "title": "Neve e regiões geladas",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 771,
+    "work": "Esqueceram de Mim",
+    "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+    "palette": "#667e8b"
+  },
+  "moods-themes-desertos-e-terras-aridas": {
+    "title": "Desertos e terras áridas",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 1170608,
+    "work": "Duna: Parte Três",
+    "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "palette": "#8a7052"
+  },
+  "moods-themes-selvas-e-ilhas": {
+    "title": "Selvas e ilhas",
+    "source": "Séries · Populares",
+    "media_type": "tv",
+    "tmdb_id": 1921,
+    "work": "Ilha dos Birutas",
+    "backdrop_path": "/4Y2XnGhGnir8nx9pf7WGAAcho7K.jpg",
+    "palette": "#597355"
+  },
+  "moods-themes-prisoes-e-confinamento": {
+    "title": "Prisões e confinamento",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 278,
+    "work": "Um Sonho de Liberdade",
+    "backdrop_path": "/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+    "palette": "#5c6068"
+  },
+  "moods-themes-trens-e-avioes": {
+    "title": "Trens e aviões",
+    "source": "Séries · Populares",
+    "media_type": "tv",
+    "tmdb_id": 1516,
+    "work": "Esquadrão Classe A",
+    "backdrop_path": "/t0RbyVHtPMkDGkQ7EAQpAf9syMp.jpg",
+    "palette": "#4d687a"
+  },
+  "moods-themes-reinos-medievais": {
+    "title": "Reinos medievais",
+    "source": "Séries · Populares",
+    "media_type": "tv",
+    "tmdb_id": 209867,
+    "work": "Frieren e a Jornada para o Além",
+    "backdrop_path": "/rBOnrVlck7BIlGeWVlzYiZeg4l2.jpg",
+    "palette": "#746744"
+  },
+  "moods-themes-civilizacoes-antigas": {
+    "title": "Civilizações antigas",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 652,
+    "work": "Tróia",
+    "backdrop_path": "/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
+    "palette": "#896e4e"
+  },
+  "moods-themes-pequenas-cidades": {
+    "title": "Pequenas cidades",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 508965,
+    "work": "Klaus",
+    "backdrop_path": "/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+    "palette": "#726b53"
+  },
+  "moods-themes-leves-e-aconchegantes": {
+    "title": "Leves e aconchegantes",
+    "source": "Séries · Populares",
+    "media_type": "tv",
+    "tmdb_id": 153312,
+    "work": "Tulsa King",
+    "backdrop_path": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+    "palette": "#927960"
+  },
+  "moods-themes-quebra-cabecas-mentais": {
+    "title": "Quebra-cabeças mentais",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 755898,
+    "work": "A Guerra dos Mundos",
+    "backdrop_path": "/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
+    "palette": "#5b6485"
+  },
+  "moods-themes-suspense-de-ritmo-lento": {
+    "title": "Suspense de ritmo lento",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 329865,
+    "work": "A Chegada",
+    "backdrop_path": "/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+    "palette": "#536571"
+  },
+  "moods-themes-para-se-emocionar": {
+    "title": "Para se emocionar",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 508,
+    "work": "Simplesmente Amor",
+    "backdrop_path": "/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+    "palette": "#866c70"
+  },
+  "moods-themes-sombrios-e-intensos": {
+    "title": "Sombrios e intensos",
+    "source": "Séries · Populares",
+    "media_type": "tv",
+    "tmdb_id": 549,
+    "work": "Lei & Ordem",
+    "backdrop_path": "/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+    "palette": "#555866"
+  },
+  "moods-themes-epicos-e-grandiosos": {
+    "title": "Épicos e grandiosos",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 424,
+    "work": "A Lista de Schindler",
+    "backdrop_path": "/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+    "palette": "#7e704b"
+  },
+  "moods-themes-baseados-em-historias-reais": {
+    "title": "Baseados em histórias reais",
+    "source": "Séries · Recentes",
+    "media_type": "tv",
+    "tmdb_id": 1424,
+    "work": "Orange Is the New Black",
+    "backdrop_path": "/zJiWhsEYCy5BkFCBONoMnUunyZQ.jpg",
+    "palette": "#796a60"
+  },
+  "moods-themes-adaptacoes-de-jogos": {
+    "title": "Adaptações de jogos",
+    "source": "Séries · Recentes",
+    "media_type": "tv",
+    "tmdb_id": 105248,
+    "work": "Cyberpunk: Mercenários",
+    "backdrop_path": "/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
+    "palette": "#536e7e"
+  },
+  "moods-themes-adaptacoes-literarias": {
+    "title": "Adaptações literárias",
+    "source": "Filmes · Recentes",
+    "media_type": "movie",
+    "tmdb_id": 693134,
+    "work": "Duna: Parte Dois",
+    "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+    "palette": "#776459"
+  },
+  "moods-themes-adaptacoes-de-quadrinhos": {
+    "title": "Adaptações de quadrinhos",
+    "source": "Séries · Recentes",
+    "media_type": "tv",
+    "tmdb_id": 45140,
+    "work": "Os Jovens Titãs em Ação!",
+    "backdrop_path": "/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg",
+    "palette": "#646083"
+  },
+  "moods-themes-contos-de-fadas": {
+    "title": "Contos de fadas",
+    "source": "Séries · Recentes",
+    "media_type": "tv",
+    "tmdb_id": 62328,
+    "work": "Cachinhos Dourados e Ursinho",
+    "backdrop_path": "/6A9SJRErrbJh8IC25dT8gXrHRPH.jpg",
+    "palette": "#88748b"
+  },
+  "moods-themes-adaptacoes-de-anime-e-manga": {
+    "title": "Adaptações de anime e mangá",
+    "source": "Filmes · Recentes",
+    "media_type": "movie",
+    "tmdb_id": 399579,
+    "work": "Alita: Anjo de Combate",
+    "backdrop_path": "/jXDselREPq8TOVGM4dzBBUM7xVk.jpg",
+    "palette": "#705e81"
+  },
+  "moods-themes-terror-psicologico": {
+    "title": "Terror psicológico",
+    "source": "Séries · Populares",
+    "media_type": "tv",
+    "tmdb_id": 1407,
+    "work": "Homeland - Segurança Nacional",
+    "backdrop_path": "/391ixi0wVbFtFLQnOy8ZncWv2io.jpg",
+    "palette": "#754f4b"
+  },
+  "moods-themes-terror-corporal": {
+    "title": "Terror corporal",
+    "source": "Filmes · Melhores",
+    "media_type": "movie",
+    "tmdb_id": 933260,
+    "work": "A Substância",
+    "backdrop_path": "/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
+    "palette": "#734b55"
+  },
+  "moods-themes-terror-cosmico-e-ficcao-cientifica": {
+    "title": "Terror cósmico e ficção científica",
+    "source": "Filmes · Melhores",
+    "media_type": "movie",
+    "tmdb_id": 940721,
+    "work": "Godzilla Minus One",
+    "backdrop_path": "/vlmiJOeDMbiyaJCAjFPtlkDcOEv.jpg",
+    "palette": "#465778"
+  },
+  "moods-themes-comedia-de-terror": {
+    "title": "Comédia de terror",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 1885310,
+    "work": "Gremlins: The Rough Cut",
+    "backdrop_path": "/c71AMvhLiHUPPjr8oljMaZJovdn.jpg",
+    "palette": "#765b56"
+  },
+  "moods-themes-terror-gotico-e-de-epoca": {
+    "title": "Terror gótico e de época",
+    "source": "Filmes · Melhores",
+    "media_type": "movie",
+    "tmdb_id": 917496,
+    "work": "Os Fantasmas Ainda se Divertem: Beetlejuice Beetlejuice",
+    "backdrop_path": "/A1dZ6faTjg0e6HYftBmEKujuXGQ.jpg",
+    "palette": "#70596e"
+  },
+  "moods-themes-terror-asiatico": {
+    "title": "Terror asiático",
+    "source": "Filmes · Populares",
+    "media_type": "movie",
+    "tmdb_id": 1311031,
+    "work": "Demon Slayer: Kimetsu no Yaiba Castelo Infinito",
+    "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+    "palette": "#5e716a"
+  }
+}
