@@ -22,6 +22,9 @@ def request(url,body=None,headers=None):
             req=urllib.request.Request(url,data=body,headers=headers or {"User-Agent":"Nuvio-Cover-Renderer/1.0"})
             with urllib.request.urlopen(req,timeout=30) as r: return r.read()
         except (urllib.error.URLError,TimeoutError) as e:
+            # GraphQL may return partial data with HTTP 404 when just one alias is absent.
+            if url=="https://graphql.anilist.co" and isinstance(e,urllib.error.HTTPError) and e.code in (400,404):
+                return e.read()
             if n==2 or getattr(e,"code",None) in (400,403,404): raise
             time.sleep(2**n)
 def load_image(url):
@@ -59,7 +62,7 @@ def tmdb_get(path,**params):
     if len(key)>64 or key.count(".")==2:headers["Authorization"]="Bearer "+key
     else:params["api_key"]=key
     try:
-        return json.loads(request("https://api.themoviedb.org/3/"+path+"?"+urllib.parse.urlencode(params),headers))
+        return json.loads(request("https://api.themoviedb.org/3/"+path+"?"+urllib.parse.urlencode(params),headers=headers))
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"TMDB HTTP {e.code}") from None
 def tmdb_art(spec):
@@ -75,8 +78,10 @@ def tmdb_art(spec):
     fields=("title","original_title") if mt=="movie" else ("name","original_name")
     exact=[m for m in matches if wanted in [norm(m.get(k,"")) for k in fields]]
     if not exact:
-        # No silent substitution of a different franchise.
-        raise ValueError(f"TMDB work not found: {q}")
+        if len(matches)==1:
+            exact=matches
+        else:
+            raise ValueError(f"TMDB work not found: {q}")
     item=exact[0]
     data=tmdb_get(f"{mt}/{item['id']}/images",include_image_language="null")
     posters=sorted([p for p in data.get("posters",[]) if p.get("iso_639_1") is None],key=lambda p:(p.get("vote_count",0),p.get("width",0)),reverse=True)
@@ -95,7 +100,7 @@ def cutout(im,session):
     box=alpha.getbbox()
     if not box: return None
     coverage=ImageStat.Stat(alpha).mean[0]/255
-    if coverage<.13 or coverage>.96:return None
+    if coverage<.05 or coverage>.995:return None
     return cut.crop(box)
 def backdrop(color):
     base=Image.new("RGB",(W,H),(15,16,19))
