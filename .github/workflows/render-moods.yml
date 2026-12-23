@@ -6,6 +6,7 @@ on:
       - scripts/render-moods-tmdb.py
       - config/moods-preview.json
       - config/moods-palettes.json
+      - config/moods-representative-works.json
       - .github/workflows/render-moods.yml
   workflow_dispatch:
 permissions:

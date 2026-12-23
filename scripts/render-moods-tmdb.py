@@ -1,7 +1,6 @@
 """Climas e Temas V3. Real TMDB backdrop, dark center, restrained atmospheric edges."""
 import concurrent.futures
 import io
-import itertools
 import json
 import math
 import os
@@ -20,7 +19,7 @@ W, H = 1280, 720
 OUT = ROOT / "covers/v2/climas-e-temas"
 DARK = (15, 16, 19)
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-KEYS = __import__("re").compile(r"(?<!^)(?=[A-Z])")
+KEYS = re.compile(r"(?<!^)(?=[A-Z])")
 
 def download(url, headers=None):
     for attempt in range(3):
@@ -38,6 +37,24 @@ class TMDB:
         if not key:
             raise RuntimeError("TMDB_API_KEY missing")
         self.key = key.strip()
+    def get(self, path, **params):
+        headers={"Accept":"application/json"}
+        if len(self.key)>64 or self.key.count(".")==2:
+            headers["Authorization"]="Bearer "+self.key
+        else:
+            params["api_key"]=self.key
+        return json.loads(download("https://api.themoviedb.org/3/"+path+"?"+urllib.parse.urlencode(params),headers))
+    def representative(self, spec):
+        matches=self.get("search/movie",query=spec["query"],year=spec["year"],language="en-US",include_adult="false").get("results",[])
+        def normal(s):
+            return "".join(c for c in s.casefold() if c.isalnum())
+        exact=[m for m in matches if normal(spec["query"]) in (normal(m.get("title","")),normal(m.get("original_title",""))) and str(m.get("release_date",""))[:4]==str(spec["year"])]
+        if not exact:
+            return []
+        item=dict(exact[0],media_type="movie")
+        backdrops=self.get(f"movie/{item['id']}/images",include_image_language="null").get("backdrops",[])
+        return [dict(item,backdrop_path=b["file_path"]) for b in sorted(backdrops,key=lambda b:(b.get("vote_count",0),b.get("width",0)),reverse=True) if b.get("width",0)>=1280 and b.get("iso_639_1") is None][:8]
+
     def discover(self, source):
         assert source["provider"] == "tmdb" and source["tmdbSourceType"] == "DISCOVER"
         mt = source["mediaType"].lower()
@@ -91,11 +108,25 @@ def score(image, palette):
     color=tuple(v-sum(avg)/3 for v in avg)
     target=tuple(v-sum(palette)/3 for v in palette)
     affinity=sum(a*b for a,b in zip(color,target))/max(1,math.sqrt(sum(x*x for x in target)))
-    return detail*.65 + min(edge,120)*.19 - max(0,center.mean[0]-edge)*.48 - max(0,edge-150)*.4 + affinity*.12
+    return min(detail,52)*.40 + min(edge,105)*.15 - max(0,center.mean[0]-edge)*.65 - max(0,edge-115)*.65 + affinity*.18
 
-def candidates(api, folder, palette):
+def candidates(api, folder, palette, spec):
     # Dedup query filters (sort variants produce the same candidate pool).
     seen_queries=set(); seen_paths=set(); items=[]
+    # Use a recognizable, intentionally selected film for each theme. Select among
+    # its textless, alternative backdrops instead of default marketing key art.
+    for item in api.representative(spec):
+        path=item["backdrop_path"]
+        if not path or path in seen_paths: continue
+        seen_paths.add(path)
+        try: im=api.art(path)
+        except RuntimeError as exc:
+            if "HTTP 404" in str(exc): continue
+            raise
+        items.append((score(im,palette),item,im,"Obra representativa (curadoria)"))
+    if items:
+        return sorted(items,key=lambda x:(-x[0],x[1]["id"]))
+    # If the film does not resolve, preserve the original catalog query fallback.
     sources=folder["sources"]
     # Round-robin movie and TV sources; keep original catalog criteria.
     ordered=[]
@@ -141,9 +172,9 @@ def compose(title, image, palette):
     image=crop(image)
     # Organic near-monochrome grade; genuine photo remains recognizable on edges.
     image=ImageEnhance.Color(image).enhance(.57)
-    image=ImageEnhance.Brightness(image).enhance(.70)
+    image=ImageEnhance.Brightness(image).enhance(.62)
     tint=ImageOps.colorize(ImageOps.grayscale(image),DARK,tuple(min(255,int(c*1.75+42)) for c in palette))
-    image=Image.blend(image,tint,.31)
+    image=Image.blend(image,tint,.29)
     font,lines=title_layout(title)
     # A smooth elliptical well, not a rectangular scrim. Keep the center matte and
     # leave detail near edges as well as the top/bottom corners.
@@ -153,9 +184,10 @@ def compose(title, image, palette):
         yy=abs((y-89.5)/89.5)
         for x in range(320):
             xx=abs((x-159.5)/159.5)
-            radial=math.sqrt((xx/.97)**2+(yy/1.35)**2)
-            weight=.035+.84*smooth((radial-.27)/.80)
-            weight*=1-.16*yy**3
+            # Wide horizontal matte center and gentle corner lift, no black oval.
+            radial=math.sqrt((xx/.95)**2+(yy/2.8)**2)
+            weight=.025+.76*smooth((radial-.26)/.85)
+            weight*=1-.09*yy**3
             values.append(round(255*weight))
     mask.putdata(values)
     mask=mask.resize((W,H),Image.Resampling.BICUBIC)
@@ -179,6 +211,7 @@ def compose(title, image, palette):
 def main():
     folders=json.loads((ROOT/"config/moods-preview.json").read_text())[0]["folders"]
     palettes=json.loads((ROOT/"config/moods-palettes.json").read_text())
+    specs=json.loads((ROOT/"config/moods-representative-works.json").read_text())
     assert len(folders)==65 and set(palettes)=={f["id"] for f in folders}
     def color(folder):
         p=palettes[folder["id"]].lstrip("#")
@@ -190,7 +223,7 @@ def main():
         # Limit in-flight image memory and allow earlier files to be released.
         for offset in range(0,len(folders),5):
             batch=folders[offset:offset+5]
-            futures=[pool.submit(candidates,api,f,color(f)) for f in batch]
+            futures=[pool.submit(candidates,api,f,color(f),specs[f["id"]]) for f in batch]
             for f,future in zip(batch,futures):
                 ranked=future.result()
                 choice=next((v for v in ranked if v[1]["backdrop_path"] not in used_paths and (v[1]["media_type"],v[1]["id"]) not in used_ids),None)
