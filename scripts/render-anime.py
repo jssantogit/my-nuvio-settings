@@ -192,53 +192,160 @@ def compose(folder, spec, im, session):
     dr.multiline_text((76-b[0],H-100-b[3]),text,font=f,spacing=7,fill=(246,243,239))
     return base.convert("RGB"),mode
 
-def main():
+
+# V1.2: approved outline-only pilot, no artwork fade or poster fallback.
+OFFICIAL = {
+    "anime-upcoming": "https://chainsawman.dog/tvseries/assets/img/chara/chara_1_stand.png",
+    "anime-shoujo-josei": "https://www.fruba.jp/assets/img/character/tohru/ph_chara.png",
+    "anime-isekai-fantasy": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/rimuru/character-image_1.png?v=4",
+    "anime-vida-escolar": "https://kaguyasama-anime.com/2nd/assets/img/chara/img_face01-1.png",
+    "anime-isekai-e-mundos-de-jogo": "https://saop-anime.com/assets/scherzo/img/character/chara_kirito.png",
+    "anime-artes-marciais-e-torneios": "https://baki-anime.jp/assets/s4/images/character/hanma-baki/pic.png",
+}
+PILOT = ROOT / "docs/anime-outline-pilot"
+MODELS = {}
+def session_for(name):
     from rembg import new_session
+    if name not in MODELS:
+        MODELS[name] = new_session(name, providers=["CPUExecutionProvider"])
+    return MODELS[name]
+
+def alpha_valid(alpha):
+    coverage=ImageStat.Stat(alpha).mean[0]/255
+    return .025 < coverage < .96 and alpha.getbbox() is not None
+
+def matte(im, official=False):
+    # Use alpha from original artwork wherever it describes a real silhouette.
+    a=im.getchannel("A")
+    if a.getextrema()[0]<10 and alpha_valid(a):
+        return im.copy(),"native-alpha"
+    # For official flat white character art, remove only connected background,
+    # not white regions inside the figure (same method as approved pilot).
+    if official:
+        import numpy as np
+        rgb=np.asarray(im.convert("RGB"),dtype=np.int16)
+        mask=Image.fromarray(np.where((rgb.min(axis=2)>237)&((rgb.max(axis=2)-rgb.min(axis=2))<20),255,0).astype("uint8"))
+        for x in range(im.width):
+            for y in (0,im.height-1):
+                if mask.getpixel((x,y))==255: ImageDraw.floodfill(mask,(x,y),128)
+        for y in range(im.height):
+            for x in (0,im.width-1):
+                if mask.getpixel((x,y))==255: ImageDraw.floodfill(mask,(x,y),128)
+        a=mask.point(lambda v:0 if v==128 else 255).filter(ImageFilter.GaussianBlur(.6))
+        if alpha_valid(a):
+            im=im.copy();im.putalpha(a)
+            return im,"flat-background"
+    # Segmentation only supplies the matte; the original unmodified RGB pixels
+    # are retained. No broad gradient or color grading touches the character.
+    from rembg import remove
+    for name in ("isnet-anime","isnet-general-use","u2net"):
+        try:
+            a=remove(im.convert("RGB"),session=session_for(name),only_mask=True,post_process_mask=False)
+            a=a.convert("L")
+            # Keep opaque interiors, preserve a narrow antialias transition.
+            a=a.point(lambda x: max(0,min(255,round((x-50)*255/150))))
+            if alpha_valid(a):
+                result=im.copy();result.putalpha(a)
+                return result,name
+        except Exception as e:
+            print(f"Matte {name}: {type(e).__name__}: {e}",flush=True)
+    raise ValueError("No valid silhouette matte; do not publish a faded poster.")
+
+def composition(folder,spec,cut):
+    color=tuple(int(spec["accent"][i:i+2],16) for i in (1,3,5))
+    a=cut.getchannel("A")
+    box=a.getbbox()
+    # Flag existing image crops, not the deliberate bottom crop in composition.
+    flags=[]
+    for edge,rect in (("left",(0,0,1,cut.height)),("right",(cut.width-1,0,cut.width,cut.height)),("top",(0,0,cut.width,1))):
+        if ImageStat.Stat(a.crop(rect)).mean[0]>45:flags.append("source-"+edge+"-crop")
+    cut=cut.crop(box)
+    scale=min(680/cut.width,975/cut.height)
+    cut=cut.resize((max(1,round(cut.width*scale)),max(1,round(cut.height*scale))),Image.Resampling.LANCZOS)
+    layer=Image.new("RGBA",(W,H))
+    x=min(W-cut.width+20,max(590,round(990-cut.width/2)))
+    y=max(0,H-cut.height+20)
+    # Portraits with a hard right crop are anchored to the right canvas edge.
+    if "source-right-crop" in flags: x=W-cut.width
+    if "source-top-crop" in flags: y=0
+    layer.alpha_composite(cut,(x,y))
+    a=layer.getchannel("A")
+    rim=ImageChops.subtract(a.filter(ImageFilter.MaxFilter(11)),a)
+    shadow=a.filter(ImageFilter.GaussianBlur(15)).point(lambda p:round(p*.55))
+    base=backdrop(color)
+    base.alpha_composite(Image.composite(Image.new("RGBA",(W,H),(0,0,0,255)),Image.new("RGBA",(W,H)),shadow))
+    line=tuple(round(c*.52+223*.48) for c in color)
+    base.alpha_composite(Image.composite(Image.new("RGBA",(W,H),(*line,255)),Image.new("RGBA",(W,H)),rim))
+    base.alpha_composite(layer)
+    dr=ImageDraw.Draw(base)
+    title=folder["title"]
+    for size in range(72,47,-1):
+        font=ImageFont.truetype(FONT,size);lines=[];line=""
+        for word in title.split():
+            new=(line+" "+word).strip()
+            if line and dr.textlength(new,font=font)>510: lines.append(line);line=word
+            else:line=new
+        if line:lines.append(line)
+        if len(lines)<=3 and max(dr.textlength(l,font=font) for l in lines)<=510:break
+    txt="\n".join(lines);bounds=dr.multiline_textbbox((0,0),txt,font=font,spacing=7)
+    dr.multiline_text((76-bounds[0],H-100-bounds[3]),txt,font=font,spacing=7,fill=(246,243,239))
+    return base.convert("RGB"),flags
+
+def main():
+    import shutil
     folders=json.loads((ROOT/"config/anime-preview.json").read_text())[0]["folders"]
     specs=json.loads((ROOT/"config/anime-characters.json").read_text())
     assert len(folders)==23 and set(specs)=={f["id"] for f in folders}
-    # CPU anime segmentation, no synthetic character artwork.
-    session=new_session("isnet-anime",providers=["CPUExecutionProvider"])
-    # Reuse the verified original character artwork for a style-only revision.
-    old=ROOT/"docs/anime-artwork.json"
-    prior=json.loads(old.read_text()) if old.exists() else {}
-    if set(prior)=={f["id"] for f in folders} and all(p.get("character_verified") and p.get("image_url") for p in prior.values()):
-        chars={}
-    else:
-        prior={};chars=anilist_lookup(folders,specs)
+    docs=ROOT/"docs"
+    prior=json.loads((docs/"anime-artwork.json").read_text())
+    pilot_sources=json.loads((PILOT/"sources.json").read_text())
     OUT.mkdir(parents=True,exist_ok=True)
-    docs=ROOT/"docs";docs.mkdir(exist_ok=True)
     provenance={}
     for folder in folders:
-        id=folder["id"];spec=specs[id];item=chars.get(id)
-        if id in prior:
-            proof=dict(prior[id]); im=load_image(proof["image_url"])
-        elif item:
-            url=item["image"]["large"]
-            try:
-                im=load_image(url)
-                proof={"provider":"anilist","character":item["name"]["full"],"character_id":item["id"],"image_url":url,"character_verified":True,"representative_work":spec["work"]}
-            except (urllib.error.URLError, OSError):
-                im,proof=tmdb_art(spec)
+        fid=folder["id"];spec=specs[fid];proof=dict(prior[fid])
+        out=OUT/(fid+"-v1.2.webp")
+        if fid in pilot_sources:
+            # Byte-identical to the exact three images approved by the user.
+            shutil.copyfile(PILOT/(fid+".webp"),out)
+            proof.update(provider="official",image_url=pilot_sources[fid],mode="approved-pilot",review_flags=[])
         else:
-            im,proof=tmdb_art(spec)
-        cover,mode=compose(folder,spec,im,session)
-        path=OUT/(id+"-v1.1.webp")
-        cover.save(path,"WEBP",quality=91,method=5)
-        with Image.open(path) as ck:
-            assert ck.size==(W,H) and ck.format=="WEBP"
-            ck.verify()
-        provenance[id]={**proof,"mode":mode,"accent":spec["accent"],"title":folder["title"]}
-        print(f"{folder['title']}: {proof.get('character',proof.get('work'))} / {mode}",flush=True)
+            candidates=[]
+            if fid in OFFICIAL:candidates.append(("official",OFFICIAL[fid]))
+            candidates.append(("anilist",proof.get("anilist_image_url",proof["image_url"])))
+            errors=[]
+            for provider,url in candidates:
+                try:
+                    im=load_image(url)
+                    # Baki official character sheet contains two views;
+                    # isolate the complete figure on the left before matting.
+                    if provider=="official" and fid=="anime-artes-marciais-e-torneios":
+                        im=im.crop((0,0,round(im.width*.38),im.height))
+                    # Keep Kirito's figure above the decorative floor motif.
+                    if provider=="official" and fid=="anime-isekai-e-mundos-de-jogo":
+                        im=im.crop((round(im.width*.28),0,round(im.width*.68),round(im.height*.80)))
+                    cut,method=matte(im,provider=="official")
+                    cover,flags=composition(folder,spec,cut)
+                    cover.save(out,"WEBP",quality=93,method=5)
+                    proof.update(provider=provider,image_url=url,anilist_image_url=prior[fid].get("anilist_image_url",prior[fid]["image_url"]),mode="outline-"+method,review_flags=flags)
+                    break
+                except Exception as e:
+                    errors.append(f"{provider}: {e}")
+                    print(f"{fid}: {errors[-1]}",flush=True)
+            else:
+                raise RuntimeError(f"{fid}: all source candidates failed: {errors}")
+        with Image.open(out) as im:
+            assert im.size==(W,H) and im.format=="WEBP"
+            im.verify()
+        provenance[fid]={**proof,"title":folder["title"],"version":"1.2","character_verified":True}
+        print(f"{fid}: {proof['mode']} ({proof['provider']}) {proof.get('review_flags',[])}",flush=True)
     assert len(provenance)==23
     (docs/"anime-artwork.json").write_text(json.dumps(provenance,ensure_ascii=False,indent=2)+"\n")
     for start in (0,12):
-        batch=folders[start:start+12]
-        rows=math.ceil(len(batch)/3)
+        batch=folders[start:start+12];rows=math.ceil(len(batch)/3)
         sheet=Image.new("RGB",(1000,rows*180+(rows+1)*8),(5,5,5))
         for j,folder in enumerate(batch):
-            with Image.open(OUT/(folder["id"]+"-v1.1.webp")) as im:
+            with Image.open(OUT/(folder["id"]+"-v1.2.webp")) as im:
                 sheet.paste(im.resize((320,180),Image.Resampling.LANCZOS),(8+j%3*328,8+j//3*188))
-        sheet.save(docs/f"anime-contact-{start//12+1}.jpg",quality=90)
-    print(f"23 capas verificadas; {sum(p['character_verified'] for p in provenance.values())} personagens AniList identificados.")
+        sheet.save(docs/f"anime-contact-v1.2-{start//12+1}.jpg",quality=93)
+    print("23 V1.2 covers validated. Preview configuration remains unchanged until visual review.",flush=True)
 if __name__=="__main__":main()
