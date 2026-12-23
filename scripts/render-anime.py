@@ -193,7 +193,7 @@ def compose(folder, spec, im, session):
     return base.convert("RGB"),mode
 
 
-# V1.3: approved outline-only pilot, no artwork fade or poster fallback.
+# V1.4: approved outline-only pilot, no artwork fade or poster fallback.
 OFFICIAL = {
     "anime-upcoming": "https://chainsawman.dog/tvseries/assets/img/chara/chara_1_stand.png",
     "anime-shoujo-josei": "https://www.fruba.jp/assets/img/character/tohru/ph_chara.png",
@@ -308,7 +308,8 @@ def composition(folder,spec,cut):
     return base.convert("RGB"),flags
 
 def main():
-    import shutil
+    import shutil, base64
+    recovery=json.loads((ROOT/"config/anime-outline-recovery.json").read_text())
     folders=json.loads((ROOT/"config/anime-preview.json").read_text())[0]["folders"]
     specs=json.loads((ROOT/"config/anime-characters.json").read_text())
     assert len(folders)==23 and set(specs)=={f["id"] for f in folders}
@@ -319,8 +320,35 @@ def main():
     provenance={}
     for folder in folders:
         fid=folder["id"];spec=specs[fid];proof=dict(prior[fid])
-        out=OUT/(fid+"-v1.3.webp")
-        if fid in pilot_sources:
+        out=OUT/(fid+"-v1.4.webp")
+        if fid not in recovery:
+            shutil.copyfile(OUT/(fid+"-v1.3.webp"),out)
+        elif fid in recovery:
+            entry=recovery[fid]
+            with Image.open(io.BytesIO(base64.b64decode(entry["base64"]))) as raw:
+                im=raw.convert("RGBA")
+            if fid=="anime-animacao-coreana":
+                # The exact cached still has the character sitting on a rock.
+                # Limit the model matte to the character region, including her tails.
+                # Coordinates refer to the reviewed square preview.
+                pts=[(199,55),(225,29),(253,29),(280,31),(297,49),(324,44),(351,45),(380,48),
+                     (374,76),(352,110),(315,140),(289,152),(295,174),(340,202),(366,178),
+                     (394,208),(420,193),(448,238),(455,280),(450,323),(424,338),(389,328),
+                     (365,317),(340,329),(303,329),(265,324),(249,336),(244,357),(241,411),
+                     (217,416),(210,392),(203,372),(166,360),(166,335),(184,325),(195,306),
+                     (191,280),(192,263),(211,251),(234,254),(243,232),(245,204),(241,180),
+                     (244,160),(228,152),(203,137),(194,110),(194,79)]
+                mask=Image.new("L",im.size)
+                ImageDraw.Draw(mask).polygon([(round(x*im.width/512),round(y*im.height/512)) for x,y in pts],fill=255)
+                cut,method=matte(im,False)
+                cut.putalpha(ImageChops.multiply(cut.getchannel("A"),mask.filter(ImageFilter.GaussianBlur(.7))))
+                if not alpha_valid(cut.getchannel("A")): raise ValueError("Yobi recovery matte invalid")
+            else:
+                cut,method=matte(im,True)
+            cover,flags=composition(folder,spec,cut)
+            cover.save(out,"WEBP",quality=93,method=5)
+            proof.update(provider="curated-real-art-cached",image_url=entry["image_url"],mode="outline-"+method,review_flags=flags)
+        elif fid in pilot_sources:
             # Byte-identical to the exact three images approved by the user.
             shutil.copyfile(PILOT/(fid+".webp"),out)
             proof.update(provider="official",image_url=pilot_sources[fid],mode="approved-pilot",review_flags=[])
@@ -357,7 +385,7 @@ def main():
         with Image.open(out) as im:
             assert im.size==(W,H) and im.format=="WEBP"
             im.verify()
-        provenance[fid]={**proof,"title":folder["title"],"version":"1.3","character_verified":True}
+        provenance[fid]={**proof,"title":folder["title"],"version":"1.4","character_verified":True}
         print(f"{fid}: {proof['mode']} ({proof['provider']}) {proof.get('review_flags',[])}",flush=True)
     assert len(provenance)==23
     (docs/"anime-artwork.json").write_text(json.dumps(provenance,ensure_ascii=False,indent=2)+"\n")
@@ -365,8 +393,8 @@ def main():
         batch=folders[start:start+12];rows=math.ceil(len(batch)/3)
         sheet=Image.new("RGB",(1000,rows*180+(rows+1)*8),(5,5,5))
         for j,folder in enumerate(batch):
-            with Image.open(OUT/(folder["id"]+"-v1.3.webp")) as im:
+            with Image.open(OUT/(folder["id"]+"-v1.4.webp")) as im:
                 sheet.paste(im.resize((320,180),Image.Resampling.LANCZOS),(8+j%3*328,8+j//3*188))
-        sheet.save(docs/f"anime-contact-v1.3-{start//12+1}.jpg",quality=93)
-    print("23 V1.3 covers validated. Preview configuration remains unchanged until visual review.",flush=True)
+        sheet.save(docs/f"anime-contact-v1.4-{start//12+1}.jpg",quality=93)
+    print("23 V1.4 covers validated. Preview configuration remains unchanged until visual review.",flush=True)
 if __name__=="__main__":main()
