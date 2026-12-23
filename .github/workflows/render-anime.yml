@@ -1,0 +1,40 @@
+name: Render Anime character artwork
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - scripts/render-anime.py
+      - config/anime-preview.json
+      - config/anime-characters.json
+      - .github/workflows/render-anime.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: anime-artwork-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/collections-v2-spotlight-covers'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'Pillow==11.3.0' 'rembg[cpu]'
+      - run: python scripts/render-anime.py
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - name: Commit generated character covers
+        run: |
+          git add covers/v2/anime/ docs/anime-artwork.json docs/anime-contact-*.jpg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Render 23 Anime V1 character covers"
+          git push origin HEAD
