@@ -193,7 +193,7 @@ def compose(folder, spec, im, session):
     return base.convert("RGB"),mode
 
 
-# V1.2: approved outline-only pilot, no artwork fade or poster fallback.
+# V1.3: approved outline-only pilot, no artwork fade or poster fallback.
 OFFICIAL = {
     "anime-upcoming": "https://chainsawman.dog/tvseries/assets/img/chara/chara_1_stand.png",
     "anime-shoujo-josei": "https://www.fruba.jp/assets/img/character/tohru/ph_chara.png",
@@ -201,6 +201,22 @@ OFFICIAL = {
     "anime-vida-escolar": "https://kaguyasama-anime.com/2nd/assets/img/chara/img_face01-1.png",
     "anime-isekai-e-mundos-de-jogo": "https://saop-anime.com/assets/scherzo/img/character/chara_kirito.png",
     "anime-artes-marciais-e-torneios": "https://baki-anime.jp/assets/s4/images/character/hanma-baki/pic.png",
+}
+CURATED = {
+    "anime-popular": "https://toppng.com/uploads/preview/naruto-standing-11549477149iuvonhhawf.png",
+    "anime-top-rated": "https://i.pinimg.com/1200x/8b/26/35/8b263506ac8a519318d9b5a39512e59f.jpg",
+    "anime-shounen": "https://i.pinimg.com/736x/e5/0b/91/e50b9122683354b88a8c08994be495b4.jpg",
+    "anime-seinen": "https://www.vhv.rs/dpng/d/493-4930637_render-death-note-l-death-note-png-transparent.png",
+    "anime-romance-slice": "https://cdn.neoapo.com/images/character/35740/b05bc45d96bbcc013092baf7394d648e.webp",
+    "anime-action-adventure": "https://toppng.com/uploads/preview/levi-levi-ackerma-11562900107fisnquvuir.png",
+    "anime-horror-psychological": "https://anibase.net/files/623d3a3dc0b2a37dc147adf83b7f27c4",
+    "anime-films": "https://www.poketon.shop/cdn/shop/products/7_5782afb2-9e23-445d-a367-33d2b02ab496.jpg?v=1669653123&width=1445",
+    "anime-studios": "https://zakkajoy.com/cdn/shop/collections/totoro.png?v=1741375039",
+    "anime-mecha-e-cyberpunk": "https://www.citypng.com/public/uploads/preview/hd-shinji-ikari-full-body-transparent-png-11695958493qxocfhg7vd.png",
+    "anime-esportes-e-competicao": "https://i.pinimg.com/736x/6f/c9/bd/6fc9bd49564da042f799b082da25a6d1.jpg",
+    "anime-amadurecimento-e-juventude": "https://m.media-amazon.com/images/G/09/2023/MVD/Aniplex/Bocchitherock/btr_gotoh._CR0%2C300%2C4050%2C4050_.jpg",
+    "anime-donghua": "https://p1.itc.cn/images01/20231015/d78331f49f2642258f3723522e5309a2.jpeg",
+    "anime-animacao-coreana": "https://cdn.esquireindia.co.in/editor-images/2025-07-03T13%3A12%3A54.007Z-MV5BNWJlYmUzODAtYTZlNS00NjY0LTk1NzctOTQzZGM1ZmEzZmUxXkEyXkFqcGc%40._V1_.jpg"
 }
 PILOT = ROOT / "docs/anime-outline-pilot"
 MODELS = {}
@@ -303,7 +319,7 @@ def main():
     provenance={}
     for folder in folders:
         fid=folder["id"];spec=specs[fid];proof=dict(prior[fid])
-        out=OUT/(fid+"-v1.2.webp")
+        out=OUT/(fid+"-v1.3.webp")
         if fid in pilot_sources:
             # Byte-identical to the exact three images approved by the user.
             shutil.copyfile(PILOT/(fid+".webp"),out)
@@ -311,6 +327,7 @@ def main():
         else:
             candidates=[]
             if fid in OFFICIAL:candidates.append(("official",OFFICIAL[fid]))
+            if fid in CURATED:candidates.append(("curated-real-art",CURATED[fid]))
             candidates.append(("anilist",proof.get("anilist_image_url",proof["image_url"])))
             errors=[]
             for provider,url in candidates:
@@ -323,7 +340,11 @@ def main():
                     # Keep Kirito's figure above the decorative floor motif.
                     if provider=="official" and fid=="anime-isekai-e-mundos-de-jogo":
                         im=im.crop((round(im.width*.28),0,round(im.width*.68),round(im.height*.80)))
-                    cut,method=matte(im,provider=="official")
+                    # Most replacement artwork is isolated against white or transparent ground.
+                    # Yobi is a movie still; crop around the figure before model segmentation.
+                    if fid=="anime-animacao-coreana" and provider=="curated-real-art":
+                        im=im.crop((round(im.width*.26),0,round(im.width*.88),round(im.height*.86)))
+                    cut,method=matte(im,provider=="official" or (provider=="curated-real-art" and fid!="anime-animacao-coreana"))
                     cover,flags=composition(folder,spec,cut)
                     cover.save(out,"WEBP",quality=93,method=5)
                     proof.update(provider=provider,image_url=url,anilist_image_url=prior[fid].get("anilist_image_url",prior[fid]["image_url"]),mode="outline-"+method,review_flags=flags)
@@ -336,7 +357,7 @@ def main():
         with Image.open(out) as im:
             assert im.size==(W,H) and im.format=="WEBP"
             im.verify()
-        provenance[fid]={**proof,"title":folder["title"],"version":"1.2","character_verified":True}
+        provenance[fid]={**proof,"title":folder["title"],"version":"1.3","character_verified":True}
         print(f"{fid}: {proof['mode']} ({proof['provider']}) {proof.get('review_flags',[])}",flush=True)
     assert len(provenance)==23
     (docs/"anime-artwork.json").write_text(json.dumps(provenance,ensure_ascii=False,indent=2)+"\n")
@@ -344,8 +365,8 @@ def main():
         batch=folders[start:start+12];rows=math.ceil(len(batch)/3)
         sheet=Image.new("RGB",(1000,rows*180+(rows+1)*8),(5,5,5))
         for j,folder in enumerate(batch):
-            with Image.open(OUT/(folder["id"]+"-v1.2.webp")) as im:
+            with Image.open(OUT/(folder["id"]+"-v1.3.webp")) as im:
                 sheet.paste(im.resize((320,180),Image.Resampling.LANCZOS),(8+j%3*328,8+j//3*188))
-        sheet.save(docs/f"anime-contact-v1.2-{start//12+1}.jpg",quality=93)
-    print("23 V1.2 covers validated. Preview configuration remains unchanged until visual review.",flush=True)
+        sheet.save(docs/f"anime-contact-v1.3-{start//12+1}.jpg",quality=93)
+    print("23 V1.3 covers validated. Preview configuration remains unchanged until visual review.",flush=True)
 if __name__=="__main__":main()
