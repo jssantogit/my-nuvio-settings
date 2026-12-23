@@ -1,25 +1,30 @@
 {
   "anime-current-season": {
-    "provider": "anilist",
+    "provider": "official",
     "character": "Frieren",
     "character_id": 176754,
-    "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b176754-PCnpqIOkjhFk.png",
+    "image_url": "https://frieren-anime.jp/wp-content/uploads/2023/08/chara01_full1.png",
     "character_verified": true,
     "representative_work": "Frieren: Beyond Journey’s End",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "approved-pilot",
     "accent": "#318c9a",
-    "title": "Animes recentes"
+    "title": "Animes recentes",
+    "review_flags": [],
+    "version": "1.2"
   },
   "anime-upcoming": {
-    "provider": "anilist",
+    "provider": "official",
     "character": "Denji",
     "character_id": 130102,
-    "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b130102-FO1VHNnEnLlB.png",
+    "image_url": "https://chainsawman.dog/tvseries/assets/img/chara/chara_1_stand.png",
     "character_verified": true,
     "representative_work": "Chainsaw Man",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-native-alpha",
     "accent": "#c56c34",
-    "title": "Anime · lançamentos em evidência"
+    "title": "Anime · lançamentos em evidência",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b130102-FO1VHNnEnLlB.png",
+    "review_flags": [],
+    "version": "1.2"
   },
   "anime-popular": {
     "provider": "anilist",
@@ -28,9 +33,16 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b17-phjcWCkRuIhu.png",
     "character_verified": true,
     "representative_work": "Naruto",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-isnet-anime",
     "accent": "#b77732",
-    "title": "Mais populares"
+    "title": "Mais populares",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b17-phjcWCkRuIhu.png",
+    "review_flags": [
+      "source-left-crop",
+      "source-right-crop",
+      "source-top-crop"
+    ],
+    "version": "1.2"
   },
   "anime-top-rated": {
     "provider": "anilist",
@@ -39,9 +51,14 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b11-TA5Nuk7EDUZG.jpg",
     "character_verified": true,
     "representative_work": "Fullmetal Alchemist: Brotherhood",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-isnet-general-use",
     "accent": "#a54743",
-    "title": "Melhores avaliados"
+    "title": "Melhores avaliados",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b11-TA5Nuk7EDUZG.jpg",
+    "review_flags": [
+      "source-top-crop"
+    ],
+    "version": "1.2"
   },
   "anime-shounen": {
     "provider": "anilist",
@@ -50,9 +67,12 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png",
     "character_verified": true,
     "representative_work": "Demon Slayer: Kimetsu no Yaiba",
-    "mode": "faded-art-v1.1",
+    "mode": "outline-isnet-general-use",
     "accent": "#a74445",
-    "title": "Animes de batalha e aventura"
+    "title": "Animes de batalha e aventura",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png",
+    "review_flags": [],
+    "version": "1.2"
   },
   "anime-seinen": {
     "provider": "anilist",
@@ -61,31 +81,43 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b71-1W4panC53vfs.png",
     "character_verified": true,
     "representative_work": "Death Note",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-isnet-anime",
     "accent": "#456d92",
-    "title": "Drama e mistério em anime"
+    "title": "Drama e mistério em anime",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b71-1W4panC53vfs.png",
+    "review_flags": [
+      "source-left-crop",
+      "source-right-crop"
+    ],
+    "version": "1.2"
   },
   "anime-shoujo-josei": {
-    "provider": "anilist",
+    "provider": "official",
     "character": "Tooru Honda",
     "character_id": 207,
-    "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b207-RQ4EUdTD0K62.png",
+    "image_url": "https://www.fruba.jp/assets/img/character/tohru/ph_chara.png",
     "character_verified": true,
     "representative_work": "Fruits Basket",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-native-alpha",
     "accent": "#af647d",
-    "title": "Romance e drama em anime"
+    "title": "Romance e drama em anime",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b207-RQ4EUdTD0K62.png",
+    "review_flags": [],
+    "version": "1.2"
   },
   "anime-isekai-fantasy": {
-    "provider": "anilist",
+    "provider": "official",
     "character": "Rimuru Tempest",
     "character_id": 123962,
-    "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b123962-eL9yGV0NLMF7.png",
+    "image_url": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/rimuru/character-image_1.png?v=4",
     "character_verified": true,
     "representative_work": "That Time I Got Reincarnated as a Slime",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-native-alpha",
     "accent": "#657cc9",
-    "title": "Isekai e fantasia"
+    "title": "Isekai e fantasia",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b123962-eL9yGV0NLMF7.png",
+    "review_flags": [],
+    "version": "1.2"
   },
   "anime-romance-slice": {
     "provider": "anilist",
@@ -94,9 +126,12 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b133676-kV2czE3C8Qls.png",
     "character_verified": true,
     "representative_work": "My Dress-Up Darling",
-    "mode": "faded-art-v1.1",
+    "mode": "outline-isnet-general-use",
     "accent": "#ac5081",
-    "title": "Romance e slice of life"
+    "title": "Romance e slice of life",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b133676-kV2czE3C8Qls.png",
+    "review_flags": [],
+    "version": "1.2"
   },
   "anime-action-adventure": {
     "provider": "anilist",
@@ -105,9 +140,15 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png",
     "character_verified": true,
     "representative_work": "Attack on Titan",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-isnet-anime",
     "accent": "#667e4d",
-    "title": "Ação e aventura"
+    "title": "Ação e aventura",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png",
+    "review_flags": [
+      "source-left-crop",
+      "source-right-crop"
+    ],
+    "version": "1.2"
   },
   "anime-horror-psychological": {
     "provider": "anilist",
@@ -116,9 +157,16 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b87275-mb13EWZBdbh3.png",
     "character_verified": true,
     "representative_work": "Tokyo Ghoul",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-isnet-anime",
     "accent": "#a23e58",
-    "title": "Terror e psicológico"
+    "title": "Terror e psicológico",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b87275-mb13EWZBdbh3.png",
+    "review_flags": [
+      "source-left-crop",
+      "source-right-crop",
+      "source-top-crop"
+    ],
+    "version": "1.2"
   },
   "anime-films": {
     "provider": "anilist",
@@ -127,9 +175,14 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b384-AoWCsQyG0WI7.png",
     "character_verified": true,
     "representative_work": "Spirited Away",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-isnet-anime",
     "accent": "#a46d52",
-    "title": "Filmes de anime"
+    "title": "Filmes de anime",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b384-AoWCsQyG0WI7.png",
+    "review_flags": [
+      "source-right-crop"
+    ],
+    "version": "1.2"
   },
   "anime-studios": {
     "provider": "anilist",
@@ -138,20 +191,27 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b269-sbPL4w1ygjSe.jpg",
     "character_verified": true,
     "representative_work": "My Neighbor Totoro",
-    "mode": "faded-art-v1.1",
+    "mode": "outline-isnet-general-use",
     "accent": "#5e976b",
-    "title": "Estúdios de anime"
+    "title": "Estúdios de anime",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b269-sbPL4w1ygjSe.jpg",
+    "review_flags": [
+      "source-right-crop"
+    ],
+    "version": "1.2"
   },
   "anime-classics": {
-    "provider": "anilist",
+    "provider": "official",
     "character": "Gokuu Son",
     "character_id": 246,
-    "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/246-wsRRr6z1kii8.png",
+    "image_url": "https://images.microcms-assets.io/assets/79a305090571443fb06a9260d669fe02/2e68e024717c4eeeb471a0c287131c27/chara_goku.png",
     "character_verified": true,
     "representative_work": "Dragon Ball Z",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "approved-pilot",
     "accent": "#c77a39",
-    "title": "Clássicos de anime"
+    "title": "Clássicos de anime",
+    "review_flags": [],
+    "version": "1.2"
   },
   "anime-mecha-e-cyberpunk": {
     "provider": "anilist",
@@ -160,9 +220,14 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b89-ZtZhXkh1rITn.png",
     "character_verified": true,
     "representative_work": "Neon Genesis Evangelion",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-isnet-anime",
     "accent": "#4e90a4",
-    "title": "Mecha e cyberpunk"
+    "title": "Mecha e cyberpunk",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b89-ZtZhXkh1rITn.png",
+    "review_flags": [
+      "source-left-crop"
+    ],
+    "version": "1.2"
   },
   "anime-esportes-e-competicao": {
     "provider": "anilist",
@@ -171,42 +236,57 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b64769-WoWlCMLLgJ14.png",
     "character_verified": true,
     "representative_work": "Haikyu!!",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-isnet-anime",
     "accent": "#ca7930",
-    "title": "Esportes e competição"
+    "title": "Esportes e competição",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b64769-WoWlCMLLgJ14.png",
+    "review_flags": [
+      "source-left-crop",
+      "source-right-crop",
+      "source-top-crop"
+    ],
+    "version": "1.2"
   },
   "anime-vida-cotidiana": {
-    "provider": "anilist",
+    "provider": "official",
     "character": "Anya Forger",
     "character_id": 138100,
-    "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b138100-4Li0tWRCa5bQ.png",
+    "image_url": "https://spy-family.net/assets/img/top/fv_2visual_c.png",
     "character_verified": true,
     "representative_work": "SPY x FAMILY",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "approved-pilot",
     "accent": "#ac6789",
-    "title": "Vida cotidiana"
+    "title": "Vida cotidiana",
+    "review_flags": [],
+    "version": "1.2"
   },
   "anime-isekai-e-mundos-de-jogo": {
-    "provider": "anilist",
+    "provider": "official",
     "character": "Kazuto Kirigaya",
     "character_id": 36765,
-    "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b36765-BnLbXg0Tzzh9.png",
+    "image_url": "https://saop-anime.com/assets/scherzo/img/character/chara_kirito.png",
     "character_verified": true,
     "representative_work": "Sword Art Online",
-    "mode": "faded-art-v1.1",
+    "mode": "outline-native-alpha",
     "accent": "#5e68b2",
-    "title": "Isekai e mundos de jogo"
+    "title": "Isekai e mundos de jogo",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b36765-BnLbXg0Tzzh9.png",
+    "review_flags": [],
+    "version": "1.2"
   },
   "anime-artes-marciais-e-torneios": {
-    "provider": "anilist",
+    "provider": "official",
     "character": "Baki Hanma",
     "character_id": 10498,
-    "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b10498-Ep1aY2liGmIA.png",
+    "image_url": "https://baki-anime.jp/assets/s4/images/character/hanma-baki/pic.png",
     "character_verified": true,
     "representative_work": "Baki",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-native-alpha",
     "accent": "#ad5546",
-    "title": "Artes marciais e torneios"
+    "title": "Artes marciais e torneios",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b10498-Ep1aY2liGmIA.png",
+    "review_flags": [],
+    "version": "1.2"
   },
   "anime-amadurecimento-e-juventude": {
     "provider": "anilist",
@@ -215,20 +295,26 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b257562-Ru35NYPfsqhY.png",
     "character_verified": true,
     "representative_work": "Bocchi the Rock!",
-    "mode": "faded-art-v1.1",
+    "mode": "outline-isnet-general-use",
     "accent": "#b36b98",
-    "title": "Amadurecimento e juventude"
+    "title": "Amadurecimento e juventude",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b257562-Ru35NYPfsqhY.png",
+    "review_flags": [],
+    "version": "1.2"
   },
   "anime-vida-escolar": {
-    "provider": "anilist",
+    "provider": "official",
     "character": "Kaguya Shinomiya",
     "character_id": 120649,
-    "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b120649-NPaWaIpWy60E.png",
+    "image_url": "https://kaguyasama-anime.com/2nd/assets/img/chara/img_face01-1.png",
     "character_verified": true,
     "representative_work": "Kaguya-sama: Love Is War",
-    "mode": "faded-art-v1.1",
+    "mode": "outline-native-alpha",
     "accent": "#ab4d68",
-    "title": "Vida escolar"
+    "title": "Vida escolar",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b120649-NPaWaIpWy60E.png",
+    "review_flags": [],
+    "version": "1.2"
   },
   "anime-donghua": {
     "provider": "anilist",
@@ -237,9 +323,16 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b127465-vxaYSRgh7Rjf.png",
     "character_verified": true,
     "representative_work": "The Founder of Diabolism",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-isnet-anime",
     "accent": "#875b9c",
-    "title": "Donghua"
+    "title": "Donghua",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b127465-vxaYSRgh7Rjf.png",
+    "review_flags": [
+      "source-left-crop",
+      "source-right-crop",
+      "source-top-crop"
+    ],
+    "version": "1.2"
   },
   "anime-animacao-coreana": {
     "provider": "anilist",
@@ -248,8 +341,15 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/10002.jpg",
     "character_verified": true,
     "representative_work": "Yobi, The Five-Tailed Fox",
-    "mode": "cutout-soft-edge-v1.1",
+    "mode": "outline-isnet-anime",
     "accent": "#5b9c86",
-    "title": "Animação coreana"
+    "title": "Animação coreana",
+    "anilist_image_url": "https://s4.anilist.co/file/anilistcdn/character/large/10002.jpg",
+    "review_flags": [
+      "source-left-crop",
+      "source-right-crop",
+      "source-top-crop"
+    ],
+    "version": "1.2"
   }
 }
