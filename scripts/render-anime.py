@@ -10,7 +10,7 @@ import urllib.request
 import urllib.parse
 import urllib.error
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps, ImageStat
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps, ImageStat, ImageChops
 ROOT=Path(__file__).resolve().parents[1]
 W,H=1280,720
 OUT=ROOT/"covers/v2/anime"
@@ -53,6 +53,22 @@ def anilist_lookup(folders,specs):
             item=(payload.get("data") or {}).get(f"c{i}")
             if item and character_match(specs[f["id"]]["character"],item["name"]) and item.get("image",{}).get("large"):
                 result[f["id"]]=item
+    # Some GraphQL errors invalidate a whole alias group. Retry individually
+    # missing characters and allow a curated alias for unusual romanizations.
+    aliases={"Tooru Honda":["Tohru Honda"],"Levi Ackerman":["Levi"],"Wuxian Wei":["Wei Wuxian"],"Yobi":["Yobi"]}
+    for f in folders:
+        fid=f["id"]
+        if fid in result: continue
+        target=specs[fid]["character"]
+        for q in [target,*aliases.get(target,[])]:
+            query="query { Character(search: "+json.dumps(q)+") { id name { full alternative } image { large } } }"
+            try:
+                payload=json.loads(request("https://graphql.anilist.co",json.dumps({"query":query}).encode(),{"Content-Type":"application/json","Accept":"application/json","User-Agent":"Nuvio-Cover-Renderer/1.0"}))
+            except (urllib.error.URLError,TimeoutError): continue
+            item=(payload.get("data") or {}).get("Character")
+            if item and character_match(q,item["name"]) and item.get("image",{}).get("large"):
+                result[fid]=item
+                break
     return result
 
 def tmdb_get(path,**params):
@@ -105,7 +121,7 @@ def cutout(im,session):
 def backdrop(color):
     base=Image.new("RGB",(W,H),(15,16,19))
     glow=Image.new("L",(320,180))
-    glow.putdata([round(158*math.exp(-(((x-275)/94)**2+((y-60)/96)**2))) for y in range(180) for x in range(320)])
+    glow.putdata([round(178*math.exp(-(((x-275)/111)**2+((y-60)/102)**2))) for y in range(180) for x in range(320)])
     base=Image.composite(Image.new("RGB",(W,H),color),base,glow.resize((W,H),Image.Resampling.BICUBIC))
     # Tone-on-tone manga screentone restricted to the last third.
     d=ImageDraw.Draw(base)
@@ -122,20 +138,31 @@ def compose(folder, spec, im, session):
     base=backdrop(col)
     cut=cutout(im,session)
     if cut is not None:
-        # Scale to right-hand column. Permit bottom crop only; preserve face.
-        scale=min(720/cut.width, 825/cut.height)
+        # Scale to right-hand column. Permit lower crop, preserve character face.
+        scale=min(690/cut.width, 810/cut.height)
         cut=cut.resize((max(1,round(cut.width*scale)),max(1,round(cut.height*scale))),Image.Resampling.LANCZOS)
-        x=max(540, W-cut.width+20)
-        y=max(-5,H-cut.height+18)
+        x=max(535,W-cut.width+20)
+        y=max(0,H-cut.height+10)
+        # Cropped portraits often retain a long straight opaque left border.
+        # Feather only that edge; true isolated silhouettes remain crisp.
+        alpha=cut.getchannel("A")
+        edge=ImageStat.Stat(alpha.crop((0,0,max(1,min(8,cut.width)),cut.height))).mean[0]
+        if edge>35:
+            width=min(150,max(30,round(cut.width*.28)))
+            ramp=Image.new("L",(cut.width,1))
+            ramp.putdata([round(255*min(1,j/width)**.85) for j in range(cut.width)])
+            cut.putalpha(ImageChops.multiply(alpha,ramp.resize(cut.size)))
+            mode="cutout-soft-edge"
+        else:
+            mode="cutout"
         base.alpha_composite(cut,(x,y))
-        mode="cutout"
     else:
-        # Still real art: restrained left transition if the cutout is unreliable.
-        art=ImageOps.fit(im,(700,H),Image.Resampling.LANCZOS,centering=(.5,.35))
-        mask=Image.new("L",(700,1))
-        mask.putdata([round(255*min(1,x/180)) for x in range(700)])
-        art.putalpha(mask.resize((700,H)))
-        base.alpha_composite(art,(580,0))
+        # Still real art; smooth side-to-side transition, no blocked portrait edge.
+        art=ImageOps.fit(im,(690,H),Image.Resampling.LANCZOS,centering=(.5,.30))
+        mask=Image.new("L",(690,1))
+        mask.putdata([round(255*(min(1,j/245)**.8)) for j in range(690)])
+        art.putalpha(mask.resize((690,H)))
+        base.alpha_composite(art,(590,0))
         mode="faded-art"
     # Text stays on the left, with layout independent of the artwork.
     dr=ImageDraw.Draw(base)
