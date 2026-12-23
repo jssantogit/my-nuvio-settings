@@ -1,4 +1,4 @@
-"""Climas e Temas V3. Real TMDB backdrop, dark center, restrained atmospheric edges."""
+"""Climas e Temas V3.1. Real TMDB backdrop, continuous fade and thematic color grade."""
 import concurrent.futures
 import io
 import json
@@ -12,7 +12,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps, ImageStat
+from PIL import Image, ImageDraw, ImageEnhance, ImageFont, ImageOps, ImageStat
 
 ROOT = Path(__file__).resolve().parents[1]
 W, H = 1280, 720
@@ -168,43 +168,46 @@ def title_layout(title):
                 return f,list(lines)
     raise ValueError(f"Title cannot fit: {title}")
 
-def compose(title, image, palette):
+def background(image, palette):
     image=crop(image)
-    # Organic near-monochrome grade; genuine photo remains recognizable on edges.
-    image=ImageEnhance.Color(image).enhance(.57)
-    image=ImageEnhance.Brightness(image).enhance(.62)
-    tint=ImageOps.colorize(ImageOps.grayscale(image),DARK,tuple(min(255,int(c*1.75+42)) for c in palette))
-    image=Image.blend(image,tint,.29)
+    # A continuous grade applies to the whole image, not locally around the
+    # title. Keep the original detail with a genuinely chromatic tonal ramp.
+    photo=ImageEnhance.Color(image).enhance(.90)
+    photo=ImageEnhance.Brightness(photo).enhance(.52)
+    black=tuple(round(7+c*.055) for c in palette)
+    mid=tuple(round(13+c*.53) for c in palette)
+    white=tuple(min(178,round(25+c*.93)) for c in palette)
+    grade=ImageOps.colorize(ImageOps.grayscale(image),black,white,mid=mid,midpoint=128)
+    graded=Image.blend(photo,grade,.67)
+    # Limit exposure globally for white typography. Never paint a spot behind it.
+    gray=graded.convert("L")
+    cap=92
+    # A smooth exposure rolloff via luminance-preserving RGB scale.
+    # This is independent of coordinates and text.
+    channels=graded.split()
+    scale=gray.point([round(255*min(1,cap/max(1,v))) for v in range(256)])
+    from PIL import ImageChops
+    graded=Image.merge("RGB",tuple(ImageChops.multiply(ch,scale) for ch in channels))
+    # Monotonic side-to-side fade towards a themed dark matte, not a center valley.
+    small=gray.resize((160,90))
+    left=ImageStat.Stat(small.crop((0,0,42,90))).stddev[0]
+    right=ImageStat.Stat(small.crop((118,0,160,90))).stddev[0]
+    flip=left>right
+    matte=Image.new("RGB",(W,H),tuple(round(10+c*.14) for c in palette))
+    profile=[round(255*(.26+.69*smooth(x/(W-1)))) for x in range(W)]
+    if flip: profile.reverse()
+    mask=Image.new("L",(W,1));mask.putdata(profile)
+    return Image.composite(graded,matte,mask.resize((W,H)))
+
+def compose(title, image, palette):
+    base=background(image,palette)
     font,lines=title_layout(title)
-    # A smooth elliptical well, not a rectangular scrim. Keep the center matte and
-    # leave detail near edges as well as the top/bottom corners.
-    mask=Image.new("L",(320,180))
-    values=[]
-    for y in range(180):
-        yy=abs((y-89.5)/89.5)
-        for x in range(320):
-            xx=abs((x-159.5)/159.5)
-            # Wide horizontal matte center and gentle corner lift, no black oval.
-            radial=math.sqrt((xx/.95)**2+(yy/2.8)**2)
-            weight=.025+.76*smooth((radial-.26)/.85)
-            weight*=1-.09*yy**3
-            values.append(round(255*weight))
-    mask.putdata(values)
-    mask=mask.resize((W,H),Image.Resampling.BICUBIC)
-    base=Image.composite(image,Image.new("RGB",(W,H),DARK),mask)
     d=ImageDraw.Draw(base)
     # Center the actual visible text bounding box, including accents.
     text="\n".join(lines)
     spacing=round(font.size*.12)
     b=d.multiline_textbbox((0,0),text,font=font,spacing=spacing,align="center")
     x=(W-(b[2]-b[0]))/2-b[0]; y=(H-(b[3]-b[1]))/2-b[1]
-    # Additional soft-local attenuation only around the actual text region;
-    # prevents bright backdrops near long titles from lowering contrast.
-    guard=Image.new("L",(W,H))
-    gd=ImageDraw.Draw(guard)
-    gd.ellipse((max(-100,x-100),y-25,min(W+100,x+(b[2]-b[0])+100),y+(b[3]-b[1])+65),fill=112)
-    guard=guard.filter(ImageFilter.GaussianBlur(80))
-    base=Image.composite(Image.new("RGB",(W,H),DARK),base,guard)
     ImageDraw.Draw(base).multiline_text((x,y),text,font=font,fill=(246,243,239),spacing=spacing,align="center")
     return base
 
@@ -218,12 +221,20 @@ def main():
         return tuple(int(p[i:i+2],16) for i in (0,2,4))
     api=TMDB(os.environ.get("TMDB_API_KEY",""))
     report={}; used_paths=set(); used_ids=set()
+    provenance=ROOT/"docs/moods-artwork.json"
+    previous=json.loads(provenance.read_text()) if provenance.exists() else {}
+    def choose(folder):
+        prior=previous.get(folder["id"])
+        if prior and prior.get("backdrop_path"):
+            item={"backdrop_path":prior["backdrop_path"],"media_type":prior["media_type"],"id":prior["tmdb_id"],"title":prior["work"]}
+            return [(0,item,api.art(item["backdrop_path"]),prior["source"])]
+        return candidates(api,folder,color(folder),specs[folder["id"]])
     with tempfile.TemporaryDirectory() as tmp, concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
         temp=Path(tmp)
         # Limit in-flight image memory and allow earlier files to be released.
         for offset in range(0,len(folders),5):
             batch=folders[offset:offset+5]
-            futures=[pool.submit(candidates,api,f,color(f),specs[f["id"]]) for f in batch]
+            futures=[pool.submit(choose,f) for f in batch]
             for f,future in zip(batch,futures):
                 ranked=future.result()
                 choice=next((v for v in ranked if v[1]["backdrop_path"] not in used_paths and (v[1]["media_type"],v[1]["id"]) not in used_ids),None)
