@@ -6,7 +6,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b176754-PCnpqIOkjhFk.png",
     "character_verified": true,
     "representative_work": "Frieren: Beyond Journey’s End",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#318c9a",
     "title": "Animes recentes"
   },
@@ -17,7 +17,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b130102-FO1VHNnEnLlB.png",
     "character_verified": true,
     "representative_work": "Chainsaw Man",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#c56c34",
     "title": "Anime · lançamentos em evidência"
   },
@@ -28,7 +28,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b17-phjcWCkRuIhu.png",
     "character_verified": true,
     "representative_work": "Naruto",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#b77732",
     "title": "Mais populares"
   },
@@ -39,7 +39,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b11-TA5Nuk7EDUZG.jpg",
     "character_verified": true,
     "representative_work": "Fullmetal Alchemist: Brotherhood",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#a54743",
     "title": "Melhores avaliados"
   },
@@ -50,7 +50,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png",
     "character_verified": true,
     "representative_work": "Demon Slayer: Kimetsu no Yaiba",
-    "mode": "faded-art",
+    "mode": "faded-art-v1.1",
     "accent": "#a74445",
     "title": "Animes de batalha e aventura"
   },
@@ -61,7 +61,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b71-1W4panC53vfs.png",
     "character_verified": true,
     "representative_work": "Death Note",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#456d92",
     "title": "Drama e mistério em anime"
   },
@@ -72,7 +72,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b207-RQ4EUdTD0K62.png",
     "character_verified": true,
     "representative_work": "Fruits Basket",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#af647d",
     "title": "Romance e drama em anime"
   },
@@ -83,7 +83,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b123962-eL9yGV0NLMF7.png",
     "character_verified": true,
     "representative_work": "That Time I Got Reincarnated as a Slime",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#657cc9",
     "title": "Isekai e fantasia"
   },
@@ -94,7 +94,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b133676-kV2czE3C8Qls.png",
     "character_verified": true,
     "representative_work": "My Dress-Up Darling",
-    "mode": "faded-art",
+    "mode": "faded-art-v1.1",
     "accent": "#ac5081",
     "title": "Romance e slice of life"
   },
@@ -105,7 +105,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png",
     "character_verified": true,
     "representative_work": "Attack on Titan",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#667e4d",
     "title": "Ação e aventura"
   },
@@ -116,7 +116,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b87275-mb13EWZBdbh3.png",
     "character_verified": true,
     "representative_work": "Tokyo Ghoul",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#a23e58",
     "title": "Terror e psicológico"
   },
@@ -127,7 +127,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b384-AoWCsQyG0WI7.png",
     "character_verified": true,
     "representative_work": "Spirited Away",
-    "mode": "cutout",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#a46d52",
     "title": "Filmes de anime"
   },
@@ -138,7 +138,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b269-sbPL4w1ygjSe.jpg",
     "character_verified": true,
     "representative_work": "My Neighbor Totoro",
-    "mode": "faded-art",
+    "mode": "faded-art-v1.1",
     "accent": "#5e976b",
     "title": "Estúdios de anime"
   },
@@ -149,7 +149,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/246-wsRRr6z1kii8.png",
     "character_verified": true,
     "representative_work": "Dragon Ball Z",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#c77a39",
     "title": "Clássicos de anime"
   },
@@ -160,7 +160,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b89-ZtZhXkh1rITn.png",
     "character_verified": true,
     "representative_work": "Neon Genesis Evangelion",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#4e90a4",
     "title": "Mecha e cyberpunk"
   },
@@ -171,7 +171,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b64769-WoWlCMLLgJ14.png",
     "character_verified": true,
     "representative_work": "Haikyu!!",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#ca7930",
     "title": "Esportes e competição"
   },
@@ -182,7 +182,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b138100-4Li0tWRCa5bQ.png",
     "character_verified": true,
     "representative_work": "SPY x FAMILY",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#ac6789",
     "title": "Vida cotidiana"
   },
@@ -193,7 +193,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b36765-BnLbXg0Tzzh9.png",
     "character_verified": true,
     "representative_work": "Sword Art Online",
-    "mode": "faded-art",
+    "mode": "faded-art-v1.1",
     "accent": "#5e68b2",
     "title": "Isekai e mundos de jogo"
   },
@@ -204,7 +204,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b10498-Ep1aY2liGmIA.png",
     "character_verified": true,
     "representative_work": "Baki",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#ad5546",
     "title": "Artes marciais e torneios"
   },
@@ -215,7 +215,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b257562-Ru35NYPfsqhY.png",
     "character_verified": true,
     "representative_work": "Bocchi the Rock!",
-    "mode": "faded-art",
+    "mode": "faded-art-v1.1",
     "accent": "#b36b98",
     "title": "Amadurecimento e juventude"
   },
@@ -226,7 +226,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b120649-NPaWaIpWy60E.png",
     "character_verified": true,
     "representative_work": "Kaguya-sama: Love Is War",
-    "mode": "faded-art",
+    "mode": "faded-art-v1.1",
     "accent": "#ab4d68",
     "title": "Vida escolar"
   },
@@ -237,7 +237,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/b127465-vxaYSRgh7Rjf.png",
     "character_verified": true,
     "representative_work": "The Founder of Diabolism",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#875b9c",
     "title": "Donghua"
   },
@@ -248,7 +248,7 @@
     "image_url": "https://s4.anilist.co/file/anilistcdn/character/large/10002.jpg",
     "character_verified": true,
     "representative_work": "Yobi, The Five-Tailed Fox",
-    "mode": "cutout-soft-edge",
+    "mode": "cutout-soft-edge-v1.1",
     "accent": "#5b9c86",
     "title": "Animação coreana"
   }
