@@ -10,6 +10,8 @@ on:
       - docs/cover-backfill/artwork.json
       - docs/nostalgia-production/artwork.json
       - docs/brand-animation-production/artwork.json
+      - docs/centered-brand-logos/artwork.json
+      - scripts/render-centered-brand-logos.py
       - scripts/render-brand-animation-production.py
       - scripts/render-nostalgia-v2.py
       - docs/collections-v2-consolidation/**

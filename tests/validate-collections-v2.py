@@ -70,6 +70,17 @@ if brand_path.exists():
  assert all(r['kind']=='logo' and r['screen_size']==[432,243] and r['title_to_tv_horizontal_gap_px']>=72 for r in brand.values() if r['id'].startswith('cartoons-'))
  assert all(r['title_to_art_horizontal_gap_px']>=74 for r in brand.values() if not r['id'].startswith('cartoons-'))
  CM.update(brand)
+centered_path=ROOT/'docs/centered-brand-logos/artwork.json'
+if centered_path.exists():
+ centered={r['id']:r for r in read('docs/centered-brand-logos/artwork.json')}
+ assert len(centered)==19 and set(centered)=={i for i,r in brand.items() if r['kind']=='logo'}
+ for r in centered.values():
+  assert r['layout']=='centered-logo-only' and r['title_rendered'] is False and r['font_px'] is None
+  x,y,x2,y2=r['logo_box']
+  assert abs((x+x2)/2-640)<=1 and abs((y+y2)/2-360)<=1
+  assert 0<x<x2<1280 and 0<y<y2<720
+  assert 1<=len(r['palette'])<=2 and all(re.fullmatch('#[0-9a-f]{6}',v) for v in r['palette'])
+ CM.update(centered)
 
 prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
 for c in covers:
@@ -78,7 +89,9 @@ for c in covers:
  if c['status']=='approved':
   r=CM[f['id']];assert r['title']==f['title'] and c['url']==prefix+r['path'] and f['hideTitle']
   assert (ROOT/r['path']).is_file(),r['path']
-  if 'sha256' in r:assert hashlib.sha256((ROOT/r['path']).read_bytes()).hexdigest()==r['sha256'] and r['font_px']==68
+  if 'sha256' in r:
+   assert hashlib.sha256((ROOT/r['path']).read_bytes()).hexdigest()==r['sha256']
+   assert r['font_px']==68 or (r.get('layout')=='centered-logo-only' and r['font_px'] is None)
  elif c['status']=='pending':assert not f['coverImageUrl'] and not f['hideTitle']
  else:assert c['status']=='legacy' and f['coverImageUrl']
 current_cover_summary=read('config/collections-v2-cover-summary.json') if (ROOT/'config/collections-v2-cover-summary.json').exists() else {'counts':summary['covers'],'total':len(F)}
