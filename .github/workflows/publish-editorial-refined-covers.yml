@@ -1,0 +1,29 @@
+name: Publish reviewed editorial covers
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths: [docs/collections-v2-editorial/selected-refinements.json, scripts/publish-editorial-refined-covers.py, .github/workflows/publish-editorial-refined-covers.yml]
+permissions:
+  contents: write
+concurrency:
+  group: v2-live-refresh
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: collections-v2-spotlight-covers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - run: python scripts/publish-editorial-refined-covers.py
+      - run: python tests/validate-collections-v2.py
+      - run: |
+          git add covers/v2/ docs/collections-v2-editorial/artwork.json docs/collections-v2-editorial/hub-*.jpg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish manually reviewed final editorial cover recrops"
+          git push origin HEAD
