@@ -1,0 +1,186 @@
+[
+  {
+    "sample": "star-wars",
+    "index": 1,
+    "path": "/vswPivs3yuUsk5aW6DbnyeNQ4GX.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 2,
+    "path": "/dFNzaTlK2kv8UkWjP5tVPd6YwMU.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 3,
+    "path": "/fIOam6FgJ10j0XRQbau7P6kabuy.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 4,
+    "path": "/uuYGkf8rGl7nJ92jaXt7f9plL4p.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 5,
+    "path": "/a9snrFoKRQjebd8fbHgV9SefmoO.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 6,
+    "path": "/1v1BY0uxRF72xArriWBWyCQFjMM.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 7,
+    "path": "/i5rgisc3ZfygkrJaFXmv7ABLY10.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 8,
+    "path": "/fQsoKwRujrXTfVFUIlK6DjPfZqq.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 9,
+    "path": "/pEMCoPHPJpQ7PzNhZ4gXPLXk7nG.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 10,
+    "path": "/oYOxiEqll5mQuhTJNiyHjCP9EVl.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 11,
+    "path": "/nvN8zDBlOfmJMMg7ThWObsXVV6Z.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 12,
+    "path": "/gbvtRwT0k1tzdFRJHX4g0Dy7BsI.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 13,
+    "path": "/f7R6S2CkV8BXNGQjJSSLP4tYpoS.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 14,
+    "path": "/juAfWqV9kBJQxqBX1x2cciLbGtR.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 15,
+    "path": "/aNDfQ6KSQQrPGovQNxjm5ulmFHX.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "star-wars",
+    "index": 16,
+    "path": "/xsZ5jcLhUPHc7R0KM5rZmQIShqu.png",
+    "language": "en",
+    "tmdb_id": 11,
+    "media_type": "movie"
+  },
+  {
+    "sample": "dragon-ball",
+    "index": 1,
+    "path": "/oRdxfe2epnaN7JFezMNLhOrUw1K.png",
+    "language": "en",
+    "tmdb_id": 12609,
+    "media_type": "tv"
+  },
+  {
+    "sample": "dragon-ball",
+    "index": 2,
+    "path": "/bfGb8uMRWCglNSukoCC43rJHAYw.png",
+    "language": "en",
+    "tmdb_id": 12609,
+    "media_type": "tv"
+  },
+  {
+    "sample": "dragon-ball",
+    "index": 3,
+    "path": "/hjTOkgpiprPGod6vpVfIek8uE5W.png",
+    "language": "en",
+    "tmdb_id": 12609,
+    "media_type": "tv"
+  },
+  {
+    "sample": "dragon-ball",
+    "index": 4,
+    "path": "/rJUfPW8a5kaFYkxD5kMHi1KC2c.png",
+    "language": "pt",
+    "tmdb_id": 12609,
+    "media_type": "tv"
+  },
+  {
+    "sample": "dragon-ball",
+    "index": 5,
+    "path": "/3gvOVOXelfgoCwB7cpvqTak7n19.png",
+    "language": "en",
+    "tmdb_id": 12609,
+    "media_type": "tv"
+  },
+  {
+    "sample": "dragon-ball",
+    "index": 6,
+    "path": "/rTb1DxwKvbBlN13K7q46dBgalE6.png",
+    "language": "en",
+    "tmdb_id": 12609,
+    "media_type": "tv"
+  },
+  {
+    "sample": "dragon-ball",
+    "index": 7,
+    "path": "/vo9zAmZrb7LdHMVWOGXdJVMPnZs.png",
+    "language": "en",
+    "tmdb_id": 12609,
+    "media_type": "tv"
+  }
+]
