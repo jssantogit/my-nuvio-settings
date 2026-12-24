@@ -1,0 +1,596 @@
+[
+  {
+    "id": "streaming-netflix",
+    "title": "Netflix",
+    "kind": "provider",
+    "ids": [
+      8,
+      1796
+    ]
+  },
+  {
+    "id": "streaming-prime",
+    "title": "Prime Video",
+    "kind": "provider",
+    "ids": [
+      9,
+      119
+    ]
+  },
+  {
+    "id": "streaming-disney",
+    "title": "Disney+",
+    "kind": "provider",
+    "ids": [
+      337
+    ]
+  },
+  {
+    "id": "streaming-max",
+    "title": "Max",
+    "kind": "provider",
+    "ids": [
+      384,
+      1825,
+      1899
+    ]
+  },
+  {
+    "id": "streaming-apple",
+    "title": "Apple TV+",
+    "kind": "provider",
+    "ids": [
+      350
+    ]
+  },
+  {
+    "id": "streaming-paramount",
+    "title": "Paramount+",
+    "kind": "provider",
+    "ids": [
+      531,
+      2303,
+      2616
+    ]
+  },
+  {
+    "id": "streaming-globoplay",
+    "title": "Globoplay",
+    "kind": "provider",
+    "ids": [
+      307
+    ]
+  },
+  {
+    "id": "streaming-crunchyroll",
+    "title": "Crunchyroll",
+    "kind": "provider",
+    "ids": [
+      283
+    ]
+  },
+  {
+    "id": "streaming-hulu-fx",
+    "title": "FX · rede",
+    "kind": "network",
+    "ids": [
+      88
+    ]
+  },
+  {
+    "id": "streaming-peacock-nbc",
+    "title": "NBC · rede",
+    "kind": "network",
+    "ids": [
+      6
+    ]
+  },
+  {
+    "id": "streaming-amc",
+    "title": "AMC · rede",
+    "kind": "network",
+    "ids": [
+      174
+    ]
+  },
+  {
+    "id": "streaming-bbc",
+    "title": "BBC One · rede",
+    "kind": "network",
+    "ids": [
+      4
+    ]
+  },
+  {
+    "id": "streaming-mubi",
+    "title": "MUBI",
+    "kind": "provider",
+    "ids": [
+      11
+    ]
+  },
+  {
+    "id": "streaming-telecine",
+    "title": "Telecine",
+    "kind": "provider",
+    "ids": [
+      227
+    ]
+  },
+  {
+    "id": "streaming-pluto-tv",
+    "title": "Pluto TV",
+    "kind": "provider",
+    "ids": [
+      300
+    ]
+  },
+  {
+    "id": "streaming-discovery",
+    "title": "Discovery+",
+    "kind": "provider",
+    "ids": [
+      520
+    ]
+  },
+  {
+    "id": "streaming-curiosity-stream",
+    "title": "Curiosity Stream",
+    "kind": "provider",
+    "ids": [
+      190
+    ]
+  },
+  {
+    "id": "streaming-hbo-rede",
+    "title": "HBO · rede",
+    "kind": "network",
+    "ids": [
+      49
+    ]
+  },
+  {
+    "id": "streaming-cbs",
+    "title": "CBS",
+    "kind": "network",
+    "ids": [
+      16
+    ]
+  },
+  {
+    "id": "streaming-abc",
+    "title": "ABC",
+    "kind": "network",
+    "ids": [
+      2
+    ]
+  },
+  {
+    "id": "streaming-the-cw",
+    "title": "The CW",
+    "kind": "network",
+    "ids": [
+      71
+    ]
+  },
+  {
+    "id": "streaming-showtime",
+    "title": "Showtime",
+    "kind": "network",
+    "ids": [
+      67
+    ]
+  },
+  {
+    "id": "streaming-syfy",
+    "title": "Syfy",
+    "kind": "network",
+    "ids": [
+      77
+    ]
+  },
+  {
+    "id": "streaming-tvn",
+    "title": "tvN",
+    "kind": "network",
+    "ids": [
+      866
+    ]
+  },
+  {
+    "id": "streaming-jtbc",
+    "title": "JTBC",
+    "kind": "network",
+    "ids": [
+      885
+    ]
+  },
+  {
+    "id": "streaming-tv-tokyo",
+    "title": "TV Tokyo",
+    "kind": "network",
+    "ids": [
+      98
+    ]
+  },
+  {
+    "id": "streaming-tokyo-mx",
+    "title": "Tokyo MX",
+    "kind": "network",
+    "ids": [
+      614
+    ]
+  },
+  {
+    "id": "tv-programs-a-e",
+    "title": "A&E",
+    "kind": "network",
+    "ids": [
+      129
+    ]
+  },
+  {
+    "id": "tv-programs-mtv",
+    "title": "MTV",
+    "kind": "network",
+    "ids": [
+      33
+    ]
+  },
+  {
+    "id": "tv-programs-bravo",
+    "title": "Bravo",
+    "kind": "network",
+    "ids": [
+      74
+    ]
+  },
+  {
+    "id": "tv-programs-travel-channel",
+    "title": "Travel Channel",
+    "kind": "network",
+    "ids": [
+      209
+    ]
+  },
+  {
+    "id": "tv-programs-science-channel",
+    "title": "Science Channel",
+    "kind": "network",
+    "ids": [
+      226
+    ]
+  },
+  {
+    "id": "tv-programs-motortrend",
+    "title": "MotorTrend",
+    "kind": "network",
+    "ids": [
+      2444
+    ]
+  },
+  {
+    "id": "tv-programs-smithsonian-channel",
+    "title": "Smithsonian Channel",
+    "kind": "network",
+    "ids": [
+      658
+    ]
+  },
+  {
+    "id": "tv-programs-oxygen",
+    "title": "Oxygen",
+    "kind": "network",
+    "ids": [
+      132
+    ]
+  },
+  {
+    "id": "tv-programs-cooking-channel",
+    "title": "Cooking Channel",
+    "kind": "network",
+    "ids": [
+      802
+    ]
+  },
+  {
+    "id": "tv-programs-game-show-network",
+    "title": "Game Show Network",
+    "kind": "network",
+    "ids": [
+      63
+    ]
+  },
+  {
+    "id": "tv-history-channel",
+    "title": "History Channel",
+    "kind": "network",
+    "ids": [
+      65
+    ]
+  },
+  {
+    "id": "tv-national-geographic",
+    "title": "National Geographic",
+    "kind": "network",
+    "ids": [
+      43
+    ]
+  },
+  {
+    "id": "streaming-food-network-rede",
+    "title": "Food Network · rede",
+    "kind": "network",
+    "ids": [
+      143
+    ]
+  },
+  {
+    "id": "streaming-tlc-rede",
+    "title": "TLC · rede",
+    "kind": "network",
+    "ids": [
+      84
+    ]
+  },
+  {
+    "id": "streaming-hgtv-rede",
+    "title": "HGTV · rede",
+    "kind": "network",
+    "ids": [
+      210
+    ]
+  },
+  {
+    "id": "streaming-discovery-rede",
+    "title": "Discovery Channel · rede",
+    "kind": "network",
+    "ids": [
+      64
+    ]
+  },
+  {
+    "id": "streaming-investigation-discovery",
+    "title": "Investigation Discovery · rede",
+    "kind": "network",
+    "ids": [
+      244
+    ]
+  },
+  {
+    "id": "brand-20th-century",
+    "title": "20th Century Studios",
+    "kind": "company",
+    "ids": [
+      127928
+    ]
+  },
+  {
+    "id": "brand-a24",
+    "title": "A24",
+    "kind": "company",
+    "ids": [
+      41077
+    ]
+  },
+  {
+    "id": "classic-cartoons-adult-swim",
+    "title": "Adult Swim",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/classic-cartoons-adult-swim-v2-logo-centered.webp"
+  },
+  {
+    "id": "brand-blumhouse",
+    "title": "Blumhouse Productions",
+    "kind": "company",
+    "ids": [
+      3172
+    ]
+  },
+  {
+    "id": "brand-bones",
+    "title": "Bones",
+    "kind": "company",
+    "ids": [
+      2849
+    ]
+  },
+  {
+    "id": "cartoons-cartoon-network",
+    "title": "Cartoon Network",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-cartoon-network-v2-logo-centered.webp"
+  },
+  {
+    "id": "brand-depatie-freleng",
+    "title": "DePatie-Freleng",
+    "kind": "cached-logo",
+    "key": "depatie",
+    "ids": [
+      8402
+    ]
+  },
+  {
+    "id": "animation-disney",
+    "title": "Disney",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-disney-v2-logo-centered.webp"
+  },
+  {
+    "id": "classic-cartoons-disney-junior",
+    "title": "Disney Junior",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/classic-cartoons-disney-junior-v2-logo-centered.webp"
+  },
+  {
+    "id": "cartoons-disney-tv",
+    "title": "Disney Television Animation",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-disney-tv-v2-logo-centered.webp"
+  },
+  {
+    "id": "animation-dreamworks",
+    "title": "DreamWorks",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-dreamworks-v2-logo-centered.webp"
+  },
+  {
+    "id": "brand-focus",
+    "title": "Focus Features",
+    "kind": "company",
+    "ids": [
+      10146
+    ]
+  },
+  {
+    "id": "cartoons-fox-kids-jetix",
+    "title": "Fox Kids e Jetix",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-fox-kids-jetix-v2-logo-centered.webp"
+  },
+  {
+    "id": "cartoons-hanna-barbera",
+    "title": "Hanna-Barbera",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-hanna-barbera-v2-logo-centered.webp"
+  },
+  {
+    "id": "animation-family-illumination",
+    "title": "Illumination",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-family-illumination-v2-logo-centered.webp"
+  },
+  {
+    "id": "brand-kyoto-animation",
+    "title": "Kyoto Animation",
+    "kind": "company",
+    "ids": [
+      5438
+    ]
+  },
+  {
+    "id": "brand-madhouse",
+    "title": "Madhouse",
+    "kind": "company",
+    "ids": [
+      3464
+    ]
+  },
+  {
+    "id": "brand-mappa",
+    "title": "MAPPA",
+    "kind": "company",
+    "ids": [
+      21444
+    ]
+  },
+  {
+    "id": "cartoons-mgm-tex-avery",
+    "title": "MGM",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-mgm-tex-avery-v2-logo-centered.webp"
+  },
+  {
+    "id": "cartoons-nickelodeon",
+    "title": "Nickelodeon",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-nickelodeon-v2-logo-centered.webp"
+  },
+  {
+    "id": "brand-paramount-pictures",
+    "title": "Paramount Pictures",
+    "kind": "company",
+    "ids": [
+      4
+    ]
+  },
+  {
+    "id": "classic-cartoons-pbs-animacoes",
+    "title": "PBS · animações",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/classic-cartoons-pbs-animacoes-v2-logo-centered.webp"
+  },
+  {
+    "id": "animation-pixar",
+    "title": "Pixar",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-pixar-v2-logo-centered.webp"
+  },
+  {
+    "id": "brand-production-ig",
+    "title": "Production I.G",
+    "kind": "company",
+    "ids": [
+      529
+    ]
+  },
+  {
+    "id": "brand-searchlight",
+    "title": "Searchlight Pictures",
+    "kind": "company",
+    "ids": [
+      43
+    ]
+  },
+  {
+    "id": "brand-sony-pictures",
+    "title": "Sony Pictures",
+    "kind": "company",
+    "ids": [
+      34
+    ]
+  },
+  {
+    "id": "animation-ghibli",
+    "title": "Studio Ghibli",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-ghibli-v2-logo-centered.webp"
+  },
+  {
+    "id": "brand-trigger",
+    "title": "Trigger",
+    "kind": "company",
+    "ids": [
+      50908
+    ]
+  },
+  {
+    "id": "brand-ufotable",
+    "title": "Ufotable",
+    "kind": "company",
+    "ids": [
+      5887
+    ]
+  },
+  {
+    "id": "brand-universal",
+    "title": "Universal Pictures",
+    "kind": "company",
+    "ids": [
+      33
+    ]
+  },
+  {
+    "id": "brand-walter-lantz",
+    "title": "Walter Lantz Productions",
+    "kind": "cached-logo",
+    "key": "lantz",
+    "ids": [
+      8520
+    ]
+  },
+  {
+    "id": "animation-family-warner-bros-animacoes",
+    "title": "Warner Bros.",
+    "kind": "reuse",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-family-warner-bros-animacoes-v2-logo-centered.webp"
+  },
+  {
+    "id": "brand-wit-studio",
+    "title": "WIT Studio",
+    "kind": "company",
+    "ids": [
+      31058
+    ]
+  }
+]
