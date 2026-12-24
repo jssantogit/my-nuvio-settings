@@ -1,0 +1,258 @@
+{
+  "logos": [
+    {
+      "key": "mgm",
+      "kind": "company",
+      "id": 21,
+      "name": "Metro-Goldwyn-Mayer",
+      "index": 1,
+      "file_path": "/usUnaYV6hQnlVAXP6r4HwrlLFPG.png"
+    },
+    {
+      "key": "mgm",
+      "kind": "company",
+      "id": 21,
+      "name": "Metro-Goldwyn-Mayer",
+      "index": 2,
+      "file_path": "/kcUxVjuwsu1Rmk3iPzcCiSqW4yg.png"
+    },
+    {
+      "key": "mgm",
+      "kind": "company",
+      "id": 21,
+      "name": "Metro-Goldwyn-Mayer",
+      "index": 3,
+      "file_path": "/aOWKh4gkNrfFZ3Ep7n0ckPhoGb5.png"
+    },
+    {
+      "key": "lantz",
+      "kind": "company",
+      "id": 8520,
+      "name": "Walter Lantz Productions",
+      "index": 1,
+      "file_path": "/x6HLTQILKcImVQ3GvVCwy35W5fz.png"
+    },
+    {
+      "key": "disney",
+      "kind": "company",
+      "id": 6125,
+      "name": "Walt Disney Animation Studios",
+      "index": 1,
+      "file_path": "/tzsMJBJZINu7GHzrpYzpReWhh66.png"
+    },
+    {
+      "key": "disney",
+      "kind": "company",
+      "id": 6125,
+      "name": "Walt Disney Animation Studios",
+      "index": 2,
+      "file_path": "/8bH86UPmMP8hlITzXV3XgV9eaAc.png"
+    },
+    {
+      "key": "disney",
+      "kind": "company",
+      "id": 6125,
+      "name": "Walt Disney Animation Studios",
+      "index": 3,
+      "file_path": "/7A3l4fLdI7WF8b4dtinLCWIsDaD.png"
+    },
+    {
+      "key": "pixar",
+      "kind": "company",
+      "id": 3,
+      "name": "Pixar",
+      "index": 1,
+      "file_path": "/1TjvGVDMYsj6JBxOAkUHpPEwLf7.png"
+    },
+    {
+      "key": "pixar",
+      "kind": "company",
+      "id": 3,
+      "name": "Pixar",
+      "index": 2,
+      "file_path": "/z65MpjahUMRimaSusbAYZ7XP3mc.png"
+    },
+    {
+      "key": "pixar",
+      "kind": "company",
+      "id": 3,
+      "name": "Pixar",
+      "index": 3,
+      "file_path": "/6eo6VIItCDKKQ2IZTygcDqc4QPL.png"
+    },
+    {
+      "key": "dreamworks",
+      "kind": "company",
+      "id": 7,
+      "name": "DreamWorks Pictures",
+      "index": 1,
+      "file_path": "/zcKhWbxFJ4CohZ9dLBMxmOArTVn.png"
+    },
+    {
+      "key": "dreamworks",
+      "kind": "company",
+      "id": 7,
+      "name": "DreamWorks Pictures",
+      "index": 2,
+      "file_path": "/vru2SssLX3FPhnKZGtYw00pVIS9.png"
+    },
+    {
+      "key": "dreamworks",
+      "kind": "company",
+      "id": 7,
+      "name": "DreamWorks Pictures",
+      "index": 3,
+      "file_path": "/jCwNupLautLSk6iB28VXrDPUqD8.png"
+    },
+    {
+      "key": "ghibli",
+      "kind": "company",
+      "id": 10342,
+      "name": "Studio Ghibli",
+      "index": 1,
+      "file_path": "/uFuxPEZRUcBTEiYIxjHJq62Vr77.png"
+    },
+    {
+      "key": "ghibli",
+      "kind": "company",
+      "id": 10342,
+      "name": "Studio Ghibli",
+      "index": 2,
+      "file_path": "/eS79pslnoKbWg7t3PMA9ayl0bGs.png"
+    },
+    {
+      "key": "ghibli",
+      "kind": "company",
+      "id": 10342,
+      "name": "Studio Ghibli",
+      "index": 3,
+      "file_path": "/dT3UbXjca6TClutHJtr7GhkRALP.png"
+    },
+    {
+      "key": "illumination",
+      "kind": "company",
+      "id": 6704,
+      "name": "Illumination",
+      "index": 1,
+      "file_path": "/fOG2oY4m1YuYTQh4bMqqZkmgOAI.png"
+    },
+    {
+      "key": "illumination",
+      "kind": "company",
+      "id": 6704,
+      "name": "Illumination",
+      "index": 2,
+      "file_path": "/xte4JnhtBJfHSR5jqtHQwvyLgk0.png"
+    },
+    {
+      "key": "illumination",
+      "kind": "company",
+      "id": 6704,
+      "name": "Illumination",
+      "index": 3,
+      "file_path": "/acf3yqGq8Bm9smHwkQGRDVO5CM5.png"
+    },
+    {
+      "key": "warner-animation",
+      "kind": "company",
+      "id": 174,
+      "name": "Warner Bros. Pictures",
+      "index": 1,
+      "file_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png"
+    },
+    {
+      "key": "warner-animation",
+      "kind": "company",
+      "id": 174,
+      "name": "Warner Bros. Pictures",
+      "index": 2,
+      "file_path": "/IuAlhI9eVC9Z8UQWOIDdWRKSEJ.png"
+    },
+    {
+      "key": "warner-animation",
+      "kind": "company",
+      "id": 174,
+      "name": "Warner Bros. Pictures",
+      "index": 3,
+      "file_path": "/2Jeytq7R4CBLGsHKtRGIjMtpiuv.png"
+    },
+    {
+      "key": "adult-swim",
+      "kind": "network",
+      "id": 80,
+      "name": "Adult Swim",
+      "index": 1,
+      "file_path": "/tHZPHOLc6iF27G34cAZGPsMtMSy.png"
+    },
+    {
+      "key": "adult-swim",
+      "kind": "network",
+      "id": 80,
+      "name": "Adult Swim",
+      "index": 2,
+      "file_path": "/9AKyspxVzywuaMuZ1Bvilu8sXly.png"
+    },
+    {
+      "key": "adult-swim",
+      "kind": "network",
+      "id": 80,
+      "name": "Adult Swim",
+      "index": 3,
+      "file_path": "/kQeyUlXpgm6gHEnSObbfXS9sJ3m.png"
+    },
+    {
+      "key": "disney-junior",
+      "kind": "network",
+      "id": 281,
+      "name": "Disney Junior",
+      "index": 1,
+      "file_path": "/wlkOIl5YUluIn1VjUF829jau4y4.png"
+    },
+    {
+      "key": "disney-junior",
+      "kind": "network",
+      "id": 281,
+      "name": "Disney Junior",
+      "index": 2,
+      "file_path": "/807dMWk49CvrwwelCZ30SLLF7Qi.png"
+    },
+    {
+      "key": "disney-junior",
+      "kind": "network",
+      "id": 281,
+      "name": "Disney Junior",
+      "index": 3,
+      "file_path": "/gcKywHY6hQ9ZO8x1R6rSUNQ8P8L.png"
+    },
+    {
+      "key": "pbs",
+      "kind": "network",
+      "id": 14,
+      "name": "PBS",
+      "index": 1,
+      "file_path": "/4Fn4eQmEmJZ9YWjiIhZ6cF1QHAi.png"
+    },
+    {
+      "key": "pbs",
+      "kind": "network",
+      "id": 14,
+      "name": "PBS",
+      "index": 2,
+      "file_path": "/hp2Fs7AIdsMlEjiDUC1V8Ows2jM.png"
+    },
+    {
+      "key": "pbs",
+      "kind": "network",
+      "id": 14,
+      "name": "PBS",
+      "index": 3,
+      "file_path": "/jUjwHMchBZRR8NNajTOGOevzJ98.png"
+    }
+  ],
+  "missing": [
+    {
+      "key": "depatie",
+      "name": "DePatie-Freleng Enterprises"
+    }
+  ]
+}

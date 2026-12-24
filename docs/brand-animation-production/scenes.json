@@ -1,0 +1,146 @@
+[
+  {
+    "id": "animation-recent",
+    "work": "Ray Gunn",
+    "media_type": "movie",
+    "tmdb_id": 940009,
+    "date": "2026-12-02",
+    "backdrop_path": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+    "index": 1
+  },
+  {
+    "id": "animation-recent",
+    "work": "O Gatola da Cartola",
+    "media_type": "movie",
+    "tmdb_id": 1117898,
+    "date": "2026-10-31",
+    "backdrop_path": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+    "index": 2
+  },
+  {
+    "id": "animation-recent",
+    "work": "O Bosque Selvagem",
+    "media_type": "movie",
+    "tmdb_id": 791523,
+    "date": "2026-10-22",
+    "backdrop_path": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+    "index": 3
+  },
+  {
+    "id": "animation-recent",
+    "work": "Batman: A Queda do Morcego - Parte 2",
+    "media_type": "movie",
+    "tmdb_id": 1389765,
+    "date": "2026-12-15",
+    "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+    "index": 4
+  },
+  {
+    "id": "animation-great",
+    "work": "Spider-Man: Into the Spider-Verse",
+    "media_type": "movie",
+    "tmdb_id": 324857,
+    "year": 2018,
+    "backdrop_path": "/7d6EY00g1c39SGZOoCJ5Py9nNth.jpg",
+    "index": 1
+  },
+  {
+    "id": "animation-great",
+    "work": "Spider-Man: Into the Spider-Verse",
+    "media_type": "movie",
+    "tmdb_id": 324857,
+    "year": 2018,
+    "backdrop_path": "/qGQf2OHIkoh89K8XeKQzhxczf96.jpg",
+    "index": 2
+  },
+  {
+    "id": "animation-great",
+    "work": "Spider-Man: Into the Spider-Verse",
+    "media_type": "movie",
+    "tmdb_id": 324857,
+    "year": 2018,
+    "backdrop_path": "/shROD2YqREzo4TuonTsTVnnjpPC.jpg",
+    "index": 3
+  },
+  {
+    "id": "animation-great",
+    "work": "Spider-Man: Into the Spider-Verse",
+    "media_type": "movie",
+    "tmdb_id": 324857,
+    "year": 2018,
+    "backdrop_path": "/aUVCJ0HkcJIBrTJYPnTXta8h9Co.jpg",
+    "index": 4
+  },
+  {
+    "id": "animation-kids",
+    "work": "Bluey",
+    "media_type": "tv",
+    "tmdb_id": 82728,
+    "year": 2018,
+    "backdrop_path": "/g88VMPtog8sl8riaIRtz4U80dMK.jpg",
+    "index": 1
+  },
+  {
+    "id": "animation-kids",
+    "work": "Bluey",
+    "media_type": "tv",
+    "tmdb_id": 82728,
+    "year": 2018,
+    "backdrop_path": "/7iTOLVTKoBLwDYcoOA1qTS6NY5y.jpg",
+    "index": 2
+  },
+  {
+    "id": "animation-kids",
+    "work": "Bluey",
+    "media_type": "tv",
+    "tmdb_id": 82728,
+    "year": 2018,
+    "backdrop_path": "/pCeDvEx7Fg5Lk5ufc6tILx13Lk6.jpg",
+    "index": 3
+  },
+  {
+    "id": "animation-kids",
+    "work": "Bluey",
+    "media_type": "tv",
+    "tmdb_id": 82728,
+    "year": 2018,
+    "backdrop_path": "/t3HjakBiOekNPxov8mrGVW3hRHw.jpg",
+    "index": 4
+  },
+  {
+    "id": "animation-family-animacao-musical",
+    "work": "Coco",
+    "media_type": "movie",
+    "tmdb_id": 354912,
+    "year": 2017,
+    "backdrop_path": "/askg3SMvhqEl4OL52YuvdtY40Yb.jpg",
+    "index": 1
+  },
+  {
+    "id": "animation-family-animacao-musical",
+    "work": "Coco",
+    "media_type": "movie",
+    "tmdb_id": 354912,
+    "year": 2017,
+    "backdrop_path": "/gKZAQ3b9yApxFunUBlS5Mp74QG4.jpg",
+    "index": 2
+  },
+  {
+    "id": "animation-family-animacao-musical",
+    "work": "Coco",
+    "media_type": "movie",
+    "tmdb_id": 354912,
+    "year": 2017,
+    "backdrop_path": "/bnkf3C2ZMF6i7MLOemWqEHDMqfh.jpg",
+    "index": 3
+  },
+  {
+    "id": "animation-family-animacao-musical",
+    "work": "Coco",
+    "media_type": "movie",
+    "tmdb_id": 354912,
+    "year": 2017,
+    "backdrop_path": "/pDUsu66LTidULuDQWlj3yOquNtL.jpg",
+    "index": 4
+  }
+]
