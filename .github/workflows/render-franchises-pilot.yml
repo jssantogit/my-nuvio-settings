@@ -1,0 +1,28 @@
+name: Render franchise and universe cover concepts
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - scripts/render-franchises-pilot.py
+      - .github/workflows/render-franchises-pilot.yml
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - run: python scripts/render-franchises-pilot.py
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - run: |
+          git add docs/franchises-pilot/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Render three real-art franchise cover concepts"
+          git push origin HEAD
