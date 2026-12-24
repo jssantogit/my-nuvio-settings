@@ -1,0 +1,17 @@
+{
+  "pre_sources": 1318,
+  "final_sources": 1328,
+  "final_folders": 337,
+  "sections": 19,
+  "original_source_origins_accounted": 1407,
+  "active_origin_count": 1401,
+  "retired_origin_count": 6,
+  "origins_with_retirement_record": 6,
+  "changed_origins": 156,
+  "added_sources": 24,
+  "retired_sources": 6,
+  "redirected_sources": 8,
+  "window_rules": 45,
+  "effective_duplicate_queries": 0,
+  "all_folders_and_cover_fields_unchanged": true
+}
