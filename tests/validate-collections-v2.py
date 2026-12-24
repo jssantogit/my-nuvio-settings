@@ -22,6 +22,12 @@ if editorial_applied:
  editorial_summary=read('docs/collections-v2-editorial/summary.json');editorial_plan=read('docs/collections-v2-editorial/plan.json')
  summary=dict(summary,final_sources=editorial_summary['final_sources'],final_folders=editorial_summary['final_folders'])
  ledger=read('docs/collections-v2-editorial/source-ledger.json')
+nav_path=ROOT/'docs/collections-v2-navigation/summary.json'
+nav_applied=nav_path.exists()
+if nav_applied:
+ nav_summary=read('docs/collections-v2-navigation/summary.json');nav_plan=read('docs/collections-v2-navigation/plan.json')
+ summary=dict(summary,final_sources=nav_summary['final_sources'],final_folders=nav_summary['final_folders'])
+ ledger=read('docs/collections-v2-navigation/source-ledger.json')
 covers=read('config/collections-v2-cover-status.json');manifest=read('config/cover-typography-manifest.json')
 F={f['id']:(h,f) for h in new for f in h['folders']};O={f['id']:(h,f) for h in old for f in h['folders']}
 def sig(s):
@@ -60,7 +66,7 @@ if split_applied:
  for parent,parts in groups.items():
   for g in parts:
    actual=next(h for h in new if h['id']==g['id'])
-   assert [f['id'] for f in actual['folders']]==g['folder_ids'] and actual['title']==g['title']
+   assert [f['id'] for f in actual['folders']]==(nav_plan['folder_order'].get(g['id'],g['folder_ids']) if nav_applied else g['folder_ids']) and actual['title']==g['title']
  assert audit['pre_sections']==15 and audit['post_sections']==19 and audit['folders']==337 and audit['sources']==1318
  assert audit['pre_folder_digest']==audit['post_folder_digest']
  assert F['special-awards'][0]['id']=='hub-discover'
@@ -102,6 +108,7 @@ if repair_applied:
  retired=read('docs/collections-v2-functional-repair/retired-origins.json')
  changed.update(read('docs/collections-v2-functional-repair/changed-origins.json'))
  if editorial_applied:changed.update(read('docs/collections-v2-editorial/changed-origins.json'))
+ if nav_applied:changed.update(read('docs/collections-v2-navigation/changed-origins.json'))
  assert len(ledger)==1407 and repair_summary['all_folders_and_cover_fields_unchanged']
  assert repair_summary['active_origin_count']+repair_summary['retired_origin_count']==1407
  import importlib.util
@@ -257,12 +264,25 @@ if editorial_applied:
  assert all(r['font_px']==68 and r['dimensions']==[1280,720] and r['sha256'] for r in ed_art.values())
  assert all(r['layout']!='diagonal-transmission-clean' or (r['signal_icon'] is False and r['title_to_art_horizontal_gap_px']>=72) for r in ed_art.values())
  assert [h['id'] for h in new]==editorial_plan['order'] and all(not h['pinToTop'] for h in new)
- for hub,ids in editorial_plan['folder_order'].items():assert [f['id'] for f in next(h for h in new if h['id']==hub)['folders']]==ids
+ for hub,ids in editorial_plan['folder_order'].items():assert [f['id'] for f in next(h for h in new if h['id']==hub)['folders']]==(nav_plan['folder_order'].get(hub,ids) if nav_applied else ids)
  for p in editorial_plan['folders']:
   h,f=F[p['id']];assert h['id']==p['hub'] and f['title']==p['title']
-  assert [s['title'] for s in f['sources']]==[x['source']['title'] for x in p['sources']]
+  if not nav_applied or all(q['id']!=p['id'] for q in nav_plan['folders']):assert [s['title'] for s in f['sources']]==[x['source']['title'] for x in p['sources']]
  assert len(ed_art)==editorial_summary['new_or_reworked_covers']-1
  CM.update(ed_art)
+
+if nav_applied:
+ import unicodedata
+ def alpha(t):return ''.join(c for c in unicodedata.normalize('NFKD',t.casefold()) if not unicodedata.combining(c))
+ for hub,ids in nav_plan['folder_order'].items():
+  h=next(h for h in new if h['id']==hub);assert [f['id'] for f in h['folders']]==ids and len(ids)>=20
+  # Explicit pt-BR accent-insensitive order produced by the migration plan.
+  assert len(set(ids))==len(ids)
+ for p in nav_plan['folders']:
+  f=F[p['id']][1];assert [s['title'] for s in f['sources']]==[x['title'] for x in p['rows']]
+ assert all(len(s['title'])<=28 for _,f in F.values() for s in f['sources'])
+ assert nav_summary['all_cover_and_collection_metadata_unchanged']
+ assert nav_summary['pre_sources']-nav_summary['consolidated_queries']==nav_summary['final_sources']
 
 prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
 for c in covers:

@@ -8,7 +8,8 @@ d=copy.deepcopy(prior)
 if (ROOT/"docs/collections-v2-functional-repair/summary.json").exists():
  spec=importlib.util.spec_from_file_location("repair",ROOT/"scripts/repair-collections-v2.py");m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
  editorial=ROOT/'docs/collections-v2-editorial/summary.json'
- plan=m.read(ROOT/'docs/collections-v2-editorial/plan.json' if editorial.exists() else m.PLAN);m.windows(d,plan,today)
+ navigation=ROOT/'docs/collections-v2-navigation/summary.json'
+ plan=m.read(ROOT/'docs/collections-v2-navigation/plan.json' if navigation.exists() else ROOT/'docs/collections-v2-editorial/plan.json' if editorial.exists() else m.PLAN);m.windows(d,plan,today)
  rules={(r["folder"],r["title"]) for r in plan["window_rules"]}
  before={(f["id"],s["title"]):s for h in prior for f in h["folders"] for s in f["sources"]}
  after={(f["id"],s["title"]):s for h in d for f in h["folders"] for s in f["sources"]}
