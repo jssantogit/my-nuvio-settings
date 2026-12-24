@@ -1,49 +1,28 @@
 {
-  "total": 337,
+  "total": 347,
   "counts": {
-    "approved": 337
+    "approved": 347
   },
   "sections": [
-    {
-      "id": "hub-spotlight",
-      "title": "Destaques",
-      "counts": {
-        "approved": 8
-      }
-    },
-    {
-      "id": "hub-discover",
-      "title": "Descobrir",
-      "counts": {
-        "approved": 10
-      }
-    },
-    {
-      "id": "hub-moods-themes",
-      "title": "Climas e Temas",
-      "counts": {
-        "approved": 73
-      }
-    },
     {
       "id": "hub-movies",
       "title": "Filmes",
       "counts": {
-        "approved": 3
+        "approved": 7
       }
     },
     {
       "id": "hub-series",
       "title": "Séries",
       "counts": {
-        "approved": 4
+        "approved": 8
       }
     },
     {
       "id": "hub-anime",
       "title": "Anime",
       "counts": {
-        "approved": 14
+        "approved": 15
       }
     },
     {
@@ -54,6 +33,13 @@
       }
     },
     {
+      "id": "hub-animation-family",
+      "title": "Animação e Família",
+      "counts": {
+        "approved": 7
+      }
+    },
+    {
       "id": "hub-classic-cartoons",
       "title": "Desenhos e Nostalgia",
       "counts": {
@@ -61,10 +47,10 @@
       }
     },
     {
-      "id": "hub-animation-family",
-      "title": "Animação e Família",
+      "id": "hub-documentaries",
+      "title": "Documentários",
       "counts": {
-        "approved": 6
+        "approved": 17
       }
     },
     {
@@ -75,10 +61,38 @@
       }
     },
     {
-      "id": "hub-documentaries",
-      "title": "Documentários",
+      "id": "hub-moods-themes",
+      "title": "Climas e Temas",
       "counts": {
-        "approved": 16
+        "approved": 75
+      }
+    },
+    {
+      "id": "hub-discover",
+      "title": "Descobrir",
+      "counts": {
+        "approved": 7
+      }
+    },
+    {
+      "id": "hub-spotlight",
+      "title": "Destaques",
+      "counts": {
+        "approved": 8
+      }
+    },
+    {
+      "id": "hub-franchises",
+      "title": "Franquias e Universos",
+      "counts": {
+        "approved": 51
+      }
+    },
+    {
+      "id": "hub-brazil",
+      "title": "Cinema Brasileiro",
+      "counts": {
+        "approved": 12
       }
     },
     {
@@ -100,20 +114,6 @@
       "title": "Estúdios e Canais de Animação",
       "counts": {
         "approved": 23
-      }
-    },
-    {
-      "id": "hub-franchises",
-      "title": "Franquias e Universos",
-      "counts": {
-        "approved": 51
-      }
-    },
-    {
-      "id": "hub-brazil",
-      "title": "Cinema Brasileiro",
-      "counts": {
-        "approved": 12
       }
     },
     {

@@ -1,0 +1,5933 @@
+[
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-airing",
+    "folder": "Estreias recentes",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Estreias dos últimos 120 dias",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "first_air_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "first_air_date.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 5,
+      "first_air_date.gte": "2026-08-26",
+      "first_air_date.lte": "2026-12-24"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 258,
+    "page_items": 20,
+    "pages": 13,
+    "sample": [
+      {
+        "id": 296244,
+        "title": "Frisco King",
+        "type": "tv",
+        "date": "2026-12-18",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          35
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 23,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 320759,
+        "title": "Além do que os Olhos Veem",
+        "type": "tv",
+        "date": "2026-12-17",
+        "language": "tr",
+        "genres": [
+          18,
+          9648,
+          80
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 7,
+        "vote_average": 6.1,
+        "job": null
+      },
+      {
+        "id": 289729,
+        "title": "Terra Descansada",
+        "type": "tv",
+        "date": "2026-12-17",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 9,
+        "vote_average": 6.6,
+        "job": null
+      },
+      {
+        "id": 283220,
+        "title": "Quiztopia",
+        "type": "tv",
+        "date": "2026-12-17",
+        "language": "ja",
+        "genres": [
+          18
+        ],
+        "country": [
+          "JP"
+        ],
+        "vote_count": 11,
+        "vote_average": 5.3,
+        "job": null
+      },
+      {
+        "id": 345386,
+        "title": "La isla misteriosa",
+        "type": "tv",
+        "date": "2026-12-16",
+        "language": "es",
+        "genres": [
+          10759,
+          10765
+        ],
+        "country": [
+          "ES"
+        ],
+        "vote_count": 5,
+        "vote_average": 6.6,
+        "job": null
+      },
+      {
+        "id": 284200,
+        "title": "Liao Zhai",
+        "type": "tv",
+        "date": "2026-12-16",
+        "language": "zh",
+        "genres": [
+          18,
+          10765
+        ],
+        "country": [
+          "CN"
+        ],
+        "vote_count": 6,
+        "vote_average": 7.8,
+        "job": null
+      },
+      {
+        "id": 337372,
+        "title": "Eşref Tek",
+        "type": "tv",
+        "date": "2026-12-15",
+        "language": "tr",
+        "genres": [
+          18
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 50,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 331822,
+        "title": "Sunshine Girls",
+        "type": "tv",
+        "date": "2026-12-15",
+        "language": "en",
+        "genres": [
+          18,
+          35,
+          10762,
+          10751
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 6,
+        "vote_average": 5.7,
+        "job": null
+      },
+      {
+        "id": 256726,
+        "title": "O Espetáculo Vai Começar",
+        "type": "tv",
+        "date": "2026-12-11",
+        "language": "ko",
+        "genres": [
+          18
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 20,
+        "vote_average": 7.8,
+        "job": null
+      },
+      {
+        "id": 331480,
+        "title": "Afinal, Quem é Hamish?",
+        "type": "tv",
+        "date": "2026-12-10",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "AU",
+          "US"
+        ],
+        "vote_count": 8,
+        "vote_average": 7.625,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:296244",
+      "tv:320759",
+      "tv:289729",
+      "tv:283220",
+      "tv:345386",
+      "tv:284200",
+      "tv:337372",
+      "tv:331822",
+      "tv:256726",
+      "tv:331480",
+      "tv:270596",
+      "tv:338215",
+      "tv:336108",
+      "tv:310818",
+      "tv:329802",
+      "tv:258862",
+      "tv:233732",
+      "tv:334379",
+      "tv:288672",
+      "tv:341091"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-airing",
+    "folder": "Estreias recentes",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Novas séries",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "first_air_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "first_air_date.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 5,
+      "first_air_date.gte": "2025-12-24",
+      "first_air_date.lte": "2026-12-24"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 836,
+    "page_items": 20,
+    "pages": 42,
+    "sample": [
+      {
+        "id": 296244,
+        "title": "Frisco King",
+        "type": "tv",
+        "date": "2026-12-18",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          35
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 23,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 320759,
+        "title": "Além do que os Olhos Veem",
+        "type": "tv",
+        "date": "2026-12-17",
+        "language": "tr",
+        "genres": [
+          18,
+          9648,
+          80
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 7,
+        "vote_average": 6.1,
+        "job": null
+      },
+      {
+        "id": 289729,
+        "title": "Terra Descansada",
+        "type": "tv",
+        "date": "2026-12-17",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 9,
+        "vote_average": 6.6,
+        "job": null
+      },
+      {
+        "id": 283220,
+        "title": "Quiztopia",
+        "type": "tv",
+        "date": "2026-12-17",
+        "language": "ja",
+        "genres": [
+          18
+        ],
+        "country": [
+          "JP"
+        ],
+        "vote_count": 11,
+        "vote_average": 5.3,
+        "job": null
+      },
+      {
+        "id": 345386,
+        "title": "La isla misteriosa",
+        "type": "tv",
+        "date": "2026-12-16",
+        "language": "es",
+        "genres": [
+          10759,
+          10765
+        ],
+        "country": [
+          "ES"
+        ],
+        "vote_count": 5,
+        "vote_average": 6.6,
+        "job": null
+      },
+      {
+        "id": 284200,
+        "title": "Liao Zhai",
+        "type": "tv",
+        "date": "2026-12-16",
+        "language": "zh",
+        "genres": [
+          18,
+          10765
+        ],
+        "country": [
+          "CN"
+        ],
+        "vote_count": 6,
+        "vote_average": 7.8,
+        "job": null
+      },
+      {
+        "id": 337372,
+        "title": "Eşref Tek",
+        "type": "tv",
+        "date": "2026-12-15",
+        "language": "tr",
+        "genres": [
+          18
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 50,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 331822,
+        "title": "Sunshine Girls",
+        "type": "tv",
+        "date": "2026-12-15",
+        "language": "en",
+        "genres": [
+          18,
+          35,
+          10762,
+          10751
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 6,
+        "vote_average": 5.7,
+        "job": null
+      },
+      {
+        "id": 256726,
+        "title": "O Espetáculo Vai Começar",
+        "type": "tv",
+        "date": "2026-12-11",
+        "language": "ko",
+        "genres": [
+          18
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 20,
+        "vote_average": 7.8,
+        "job": null
+      },
+      {
+        "id": 331480,
+        "title": "Afinal, Quem é Hamish?",
+        "type": "tv",
+        "date": "2026-12-10",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "AU",
+          "US"
+        ],
+        "vote_count": 8,
+        "vote_average": 7.625,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:296244",
+      "tv:320759",
+      "tv:289729",
+      "tv:283220",
+      "tv:345386",
+      "tv:284200",
+      "tv:337372",
+      "tv:331822",
+      "tv:256726",
+      "tv:331480",
+      "tv:270596",
+      "tv:338215",
+      "tv:336108",
+      "tv:310818",
+      "tv:329802",
+      "tv:258862",
+      "tv:233732",
+      "tv:334379",
+      "tv:288672",
+      "tv:341091"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-airing",
+    "folder": "Estreias recentes",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Mais populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 20,
+      "first_air_date.gte": "2025-12-24",
+      "first_air_date.lte": "2026-12-24"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 300,
+    "page_items": 20,
+    "pages": 15,
+    "sample": [
+      {
+        "id": 337372,
+        "title": "Eşref Tek",
+        "type": "tv",
+        "date": "2026-12-15",
+        "language": "tr",
+        "genres": [
+          18
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 50,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 296244,
+        "title": "Frisco King",
+        "type": "tv",
+        "date": "2026-12-18",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          35
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 23,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 292741,
+        "title": "Noturno",
+        "type": "tv",
+        "date": "2026-10-29",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          9648
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 114,
+        "vote_average": 7.548,
+        "job": null
+      },
+      {
+        "id": 256726,
+        "title": "O Espetáculo Vai Começar",
+        "type": "tv",
+        "date": "2026-12-11",
+        "language": "ko",
+        "genres": [
+          18
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 20,
+        "vote_average": 7.8,
+        "job": null
+      },
+      {
+        "id": 330613,
+        "title": "As Regras",
+        "type": "tv",
+        "date": "2026-10-28",
+        "language": "th",
+        "genres": [
+          18,
+          9648,
+          10765
+        ],
+        "country": [
+          "TH"
+        ],
+        "vote_count": 26,
+        "vote_average": 8.654,
+        "job": null
+      },
+      {
+        "id": 213375,
+        "title": "VisionQuest",
+        "type": "tv",
+        "date": "2026-10-13",
+        "language": "en",
+        "genres": [
+          10765,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 687,
+        "vote_average": 8.114,
+        "job": null
+      },
+      {
+        "id": 291507,
+        "title": "O Corpo",
+        "type": "tv",
+        "date": "2026-11-11",
+        "language": "en",
+        "genres": [
+          9648,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 258,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 254630,
+        "title": "12 12 12",
+        "type": "tv",
+        "date": "2026-11-12",
+        "language": "en",
+        "genres": [
+          10759,
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 63,
+        "vote_average": 6.2,
+        "job": null
+      },
+      {
+        "id": 336108,
+        "title": "Rauls",
+        "type": "tv",
+        "date": "2026-12-09",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 21,
+        "vote_average": 6.8,
+        "job": null
+      },
+      {
+        "id": 290856,
+        "title": "Marshals: Uma História de Yellowstone",
+        "type": "tv",
+        "date": "2026-03-01",
+        "language": "en",
+        "genres": [
+          18,
+          80,
+          10759
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 459,
+        "vote_average": 7.964,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:337372",
+      "tv:296244",
+      "tv:292741",
+      "tv:256726",
+      "tv:330613",
+      "tv:213375",
+      "tv:291507",
+      "tv:254630",
+      "tv:336108",
+      "tv:290856",
+      "tv:171802",
+      "tv:273240",
+      "tv:276161",
+      "tv:270476",
+      "tv:279246",
+      "tv:279388",
+      "tv:95350",
+      "tv:303745",
+      "tv:224372",
+      "tv:293607"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-airing",
+    "folder": "Estreias recentes",
+    "source_index": 4,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Mais bem avaliadas do último ano",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 100,
+      "first_air_date.gte": "2025-12-24",
+      "first_air_date.lte": "2026-12-24"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 82,
+    "page_items": 20,
+    "pages": 5,
+    "sample": [
+      {
+        "id": 276161,
+        "title": "Aprendendo a Lição",
+        "type": "tv",
+        "date": "2026-06-05",
+        "language": "ko",
+        "genres": [
+          10759,
+          18,
+          35
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 1054,
+        "vote_average": 9.3,
+        "job": null
+      },
+      {
+        "id": 299167,
+        "title": "Rancho Dutton",
+        "type": "tv",
+        "date": "2026-05-15",
+        "language": "en",
+        "genres": [
+          37,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 689,
+        "vote_average": 9.093,
+        "job": null
+      },
+      {
+        "id": 278573,
+        "title": "A Coroa Perfeita",
+        "type": "tv",
+        "date": "2026-04-10",
+        "language": "ko",
+        "genres": [
+          35,
+          18
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 249,
+        "vote_average": 8.9,
+        "job": null
+      },
+      {
+        "id": 279246,
+        "title": "A Imperatriz Se Casou Novamente",
+        "type": "tv",
+        "date": "2026-11-03",
+        "language": "ko",
+        "genres": [
+          18,
+          10765
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 222,
+        "vote_average": 8.838,
+        "job": null
+      },
+      {
+        "id": 273240,
+        "title": "Off Campus: Amores Improváveis",
+        "type": "tv",
+        "date": "2026-05-13",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 948,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 303745,
+        "title": "Amor Disfarçado",
+        "type": "tv",
+        "date": "2026-10-19",
+        "language": "ko",
+        "genres": [
+          35,
+          18,
+          80
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 134,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 303143,
+        "title": "My Royal Nemesis",
+        "type": "tv",
+        "date": "2026-05-08",
+        "language": "ko",
+        "genres": [
+          18,
+          35,
+          10765
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 118,
+        "vote_average": 8.7,
+        "job": null
+      },
+      {
+        "id": 259837,
+        "title": "Os SUPERtontos",
+        "type": "tv",
+        "date": "2026-05-15",
+        "language": "ko",
+        "genres": [
+          10759,
+          35,
+          10765,
+          18
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 307,
+        "vote_average": 8.689,
+        "job": null
+      },
+      {
+        "id": 291496,
+        "title": "Um Grude de Amor",
+        "type": "tv",
+        "date": "2026-08-07",
+        "language": "ko",
+        "genres": [
+          18,
+          35
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 147,
+        "vote_average": 8.673,
+        "job": null
+      },
+      {
+        "id": 298610,
+        "title": "Assustadoramente Apaixonados",
+        "type": "tv",
+        "date": "2026-07-18",
+        "language": "ko",
+        "genres": [
+          35,
+          10765,
+          18
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 120,
+        "vote_average": 8.633,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:276161",
+      "tv:299167",
+      "tv:278573",
+      "tv:279246",
+      "tv:273240",
+      "tv:303745",
+      "tv:303143",
+      "tv:259837",
+      "tv:291496",
+      "tv:298610",
+      "tv:229891",
+      "tv:213562",
+      "tv:281016",
+      "tv:224372",
+      "tv:296206",
+      "tv:289560",
+      "tv:262388",
+      "tv:220102",
+      "tv:287527",
+      "tv:288673"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-airing",
+    "folder": "Estreias recentes",
+    "source_index": 5,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Mais votadas",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_count.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_count.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 100,
+      "first_air_date.gte": "2025-12-24",
+      "first_air_date.lte": "2026-12-24"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 82,
+    "page_items": 20,
+    "pages": 5,
+    "sample": [
+      {
+        "id": 224372,
+        "title": "O Cavaleiro dos Sete Reinos",
+        "type": "tv",
+        "date": "2026-01-18",
+        "language": "en",
+        "genres": [
+          18,
+          10765,
+          10759
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 1358,
+        "vote_average": 8.407,
+        "job": null
+      },
+      {
+        "id": 276161,
+        "title": "Aprendendo a Lição",
+        "type": "tv",
+        "date": "2026-06-05",
+        "language": "ko",
+        "genres": [
+          10759,
+          18,
+          35
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 1054,
+        "vote_average": 9.3,
+        "job": null
+      },
+      {
+        "id": 220102,
+        "title": "Spider-Noir",
+        "type": "tv",
+        "date": "2026-05-25",
+        "language": "en",
+        "genres": [
+          18,
+          9648,
+          80
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 988,
+        "vote_average": 8.233,
+        "job": null
+      },
+      {
+        "id": 95350,
+        "title": "Lanternas",
+        "type": "tv",
+        "date": "2026-08-16",
+        "language": "en",
+        "genres": [
+          18,
+          9648,
+          10765
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 949,
+        "vote_average": 8.115,
+        "job": null
+      },
+      {
+        "id": 273240,
+        "title": "Off Campus: Amores Improváveis",
+        "type": "tv",
+        "date": "2026-05-13",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 948,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 288673,
+        "title": "Carrie, a Estranha",
+        "type": "tv",
+        "date": "2026-10-07",
+        "language": "en",
+        "genres": [
+          9648,
+          18,
+          10765
+        ],
+        "country": [
+          "CA",
+          "US"
+        ],
+        "vote_count": 690,
+        "vote_average": 8.212,
+        "job": null
+      },
+      {
+        "id": 299167,
+        "title": "Rancho Dutton",
+        "type": "tv",
+        "date": "2026-05-15",
+        "language": "en",
+        "genres": [
+          37,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 689,
+        "vote_average": 9.093,
+        "job": null
+      },
+      {
+        "id": 213375,
+        "title": "VisionQuest",
+        "type": "tv",
+        "date": "2026-10-13",
+        "language": "en",
+        "genres": [
+          10765,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 687,
+        "vote_average": 8.114,
+        "job": null
+      },
+      {
+        "id": 270476,
+        "title": "O Segredo de Widow's Bay",
+        "type": "tv",
+        "date": "2026-04-28",
+        "language": "en",
+        "genres": [
+          18,
+          35,
+          9648
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 675,
+        "vote_average": 8.004,
+        "job": null
+      },
+      {
+        "id": 259731,
+        "title": "Dele & Dela",
+        "type": "tv",
+        "date": "2026-01-08",
+        "language": "en",
+        "genres": [
+          18,
+          80,
+          9648
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 613,
+        "vote_average": 7.263,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:224372",
+      "tv:276161",
+      "tv:220102",
+      "tv:95350",
+      "tv:273240",
+      "tv:288673",
+      "tv:299167",
+      "tv:213375",
+      "tv:270476",
+      "tv:259731",
+      "tv:278178",
+      "tv:290856",
+      "tv:279471",
+      "tv:213562",
+      "tv:198178",
+      "tv:255661",
+      "tv:278624",
+      "tv:224941",
+      "tv:285322",
+      "tv:259837"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-streaming-recent",
+    "folder": "Lançamentos no streaming",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries recentes disponíveis no Brasil",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "first_air_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "first_air_date.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 5,
+      "watch_region": "BR",
+      "with_watch_providers": "8|1796|119|2100|337|1899|1825|350|531|2303|582|307",
+      "first_air_date.gte": "2026-08-26",
+      "first_air_date.lte": "2026-12-24",
+      "with_watch_monetization_types": "flatrate|free|ads|rent|buy"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 125,
+    "page_items": 20,
+    "pages": 7,
+    "sample": [
+      {
+        "id": 296244,
+        "title": "Frisco King",
+        "type": "tv",
+        "date": "2026-12-18",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          35
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 23,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 320759,
+        "title": "Além do que os Olhos Veem",
+        "type": "tv",
+        "date": "2026-12-17",
+        "language": "tr",
+        "genres": [
+          18,
+          9648,
+          80
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 7,
+        "vote_average": 6.1,
+        "job": null
+      },
+      {
+        "id": 289729,
+        "title": "Terra Descansada",
+        "type": "tv",
+        "date": "2026-12-17",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 9,
+        "vote_average": 6.6,
+        "job": null
+      },
+      {
+        "id": 283220,
+        "title": "Quiztopia",
+        "type": "tv",
+        "date": "2026-12-17",
+        "language": "ja",
+        "genres": [
+          18
+        ],
+        "country": [
+          "JP"
+        ],
+        "vote_count": 11,
+        "vote_average": 5.3,
+        "job": null
+      },
+      {
+        "id": 331822,
+        "title": "Sunshine Girls",
+        "type": "tv",
+        "date": "2026-12-15",
+        "language": "en",
+        "genres": [
+          18,
+          35,
+          10762,
+          10751
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 6,
+        "vote_average": 5.7,
+        "job": null
+      },
+      {
+        "id": 256726,
+        "title": "O Espetáculo Vai Começar",
+        "type": "tv",
+        "date": "2026-12-11",
+        "language": "ko",
+        "genres": [
+          18
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 20,
+        "vote_average": 7.8,
+        "job": null
+      },
+      {
+        "id": 331480,
+        "title": "Afinal, Quem é Hamish?",
+        "type": "tv",
+        "date": "2026-12-10",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "AU",
+          "US"
+        ],
+        "vote_count": 8,
+        "vote_average": 7.625,
+        "job": null
+      },
+      {
+        "id": 270596,
+        "title": "O Assassinato de JonBenét Ramsey",
+        "type": "tv",
+        "date": "2026-12-10",
+        "language": "en",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 32,
+        "vote_average": 7.063,
+        "job": null
+      },
+      {
+        "id": 338215,
+        "title": "Rebelião",
+        "type": "tv",
+        "date": "2026-12-09",
+        "language": "pl",
+        "genres": [
+          18
+        ],
+        "country": [
+          "PL"
+        ],
+        "vote_count": 21,
+        "vote_average": 7.4,
+        "job": null
+      },
+      {
+        "id": 336108,
+        "title": "Rauls",
+        "type": "tv",
+        "date": "2026-12-09",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 21,
+        "vote_average": 6.8,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:296244",
+      "tv:320759",
+      "tv:289729",
+      "tv:283220",
+      "tv:331822",
+      "tv:256726",
+      "tv:331480",
+      "tv:270596",
+      "tv:338215",
+      "tv:336108",
+      "tv:258862",
+      "tv:233732",
+      "tv:334379",
+      "tv:288672",
+      "tv:341091",
+      "tv:294607",
+      "tv:274660",
+      "tv:338930",
+      "tv:302837",
+      "tv:292044"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-popular",
+    "folder": "Mais populares",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 20
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 8007,
+    "page_items": 20,
+    "pages": 401,
+    "sample": [
+      {
+        "id": 337372,
+        "title": "Eşref Tek",
+        "type": "tv",
+        "date": "2026-12-15",
+        "language": "tr",
+        "genres": [
+          18
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 50,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 2734,
+        "title": "Lei & Ordem: Unidade de Vítimas Especiais",
+        "type": "tv",
+        "date": "1999-09-20",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          9648
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 4453,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 1399,
+        "title": "Game of Thrones",
+        "type": "tv",
+        "date": "2011-04-17",
+        "language": "en",
+        "genres": [
+          10765,
+          18,
+          10759
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 28418,
+        "vote_average": 8.476,
+        "job": null
+      },
+      {
+        "id": 50821,
+        "title": "Barátok közt",
+        "type": "tv",
+        "date": "1998-10-26",
+        "language": "hu",
+        "genres": [
+          18,
+          10751
+        ],
+        "country": [
+          "HU"
+        ],
+        "vote_count": 21,
+        "vote_average": 3.786,
+        "job": null
+      },
+      {
+        "id": 549,
+        "title": "Lei & Ordem",
+        "type": "tv",
+        "date": "1990-09-13",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 753,
+        "vote_average": 7.279,
+        "job": null
+      },
+      {
+        "id": 2661,
+        "title": "Kamen Rider",
+        "type": "tv",
+        "date": "1971-04-03",
+        "language": "ja",
+        "genres": [
+          10759,
+          10765,
+          18
+        ],
+        "country": [
+          "JP"
+        ],
+        "vote_count": 113,
+        "vote_average": 6.442,
+        "job": null
+      },
+      {
+        "id": 4614,
+        "title": "NCIS: Investigação Naval",
+        "type": "tv",
+        "date": "2003-09-23",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          10759
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 2647,
+        "vote_average": 7.6,
+        "job": null
+      },
+      {
+        "id": 107113,
+        "title": "Only Murders in the Building",
+        "type": "tv",
+        "date": "2021-08-31",
+        "language": "en",
+        "genres": [
+          35,
+          9648,
+          80
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 2400,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 15226,
+        "title": "C.I.D",
+        "type": "tv",
+        "date": "1998-01-21",
+        "language": "hi",
+        "genres": [
+          10759,
+          80,
+          18,
+          9648
+        ],
+        "country": [
+          "IN"
+        ],
+        "vote_count": 36,
+        "vote_average": 5.4,
+        "job": null
+      },
+      {
+        "id": 1416,
+        "title": "Grey's Anatomy",
+        "type": "tv",
+        "date": "2005-03-27",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 11179,
+        "vote_average": 8.2,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:337372",
+      "tv:2734",
+      "tv:1399",
+      "tv:50821",
+      "tv:549",
+      "tv:2661",
+      "tv:4614",
+      "tv:107113",
+      "tv:15226",
+      "tv:1416",
+      "tv:5920",
+      "tv:153312",
+      "tv:1408",
+      "tv:65701",
+      "tv:1622",
+      "tv:79744",
+      "tv:4057",
+      "tv:91759",
+      "tv:764",
+      "tv:124364"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-popular",
+    "folder": "Mais populares",
+    "source_index": 2,
+    "provider": "trakt",
+    "kind": null,
+    "source_title": "Seleção de séries (Trakt)",
+    "tmdb_id": null,
+    "trakt_id": 35035001,
+    "media": "tv",
+    "sort": "rank",
+    "params": {
+      "extended": "full,images",
+      "page": 1,
+      "limit": 50,
+      "sort_by": "rank",
+      "sort_how": "asc"
+    },
+    "endpoint": "lists/35035001/items/show",
+    "http": "credential_unavailable",
+    "result": "untested",
+    "total": null,
+    "page_items": 0,
+    "sample": []
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-top-rated",
+    "folder": "Melhores avaliadas",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries aclamadas",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 300
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 1276,
+    "page_items": 20,
+    "pages": 64,
+    "sample": [
+      {
+        "id": 276161,
+        "title": "Aprendendo a Lição",
+        "type": "tv",
+        "date": "2026-06-05",
+        "language": "ko",
+        "genres": [
+          10759,
+          18,
+          35
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 1054,
+        "vote_average": 9.3,
+        "job": null
+      },
+      {
+        "id": 299167,
+        "title": "Rancho Dutton",
+        "type": "tv",
+        "date": "2026-05-15",
+        "language": "en",
+        "genres": [
+          37,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 689,
+        "vote_average": 9.093,
+        "job": null
+      },
+      {
+        "id": 1396,
+        "title": "Breaking Bad",
+        "type": "tv",
+        "date": "2008-01-20",
+        "language": "en",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 19397,
+        "vote_average": 8.962,
+        "job": null
+      },
+      {
+        "id": 85077,
+        "title": "The Chosen: Os Escolhidos",
+        "type": "tv",
+        "date": "2019-04-21",
+        "language": "en",
+        "genres": [
+          10759,
+          10751,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 1120,
+        "vote_average": 8.875,
+        "job": null
+      },
+      {
+        "id": 273240,
+        "title": "Off Campus: Amores Improváveis",
+        "type": "tv",
+        "date": "2026-05-13",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 948,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 259666,
+        "title": "Ninguém Vai Sentir Nossa Falta",
+        "type": "tv",
+        "date": "2024-08-09",
+        "language": "es",
+        "genres": [
+          18,
+          35
+        ],
+        "country": [
+          "MX"
+        ],
+        "vote_count": 403,
+        "vote_average": 8.804,
+        "job": null
+      },
+      {
+        "id": 219246,
+        "title": "Se a Vida Te Der Tangerinas...",
+        "type": "tv",
+        "date": "2025-03-07",
+        "language": "ko",
+        "genres": [
+          18
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 642,
+        "vote_average": 8.798,
+        "job": null
+      },
+      {
+        "id": 87108,
+        "title": "Chernobyl",
+        "type": "tv",
+        "date": "2019-05-06",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 8704,
+        "vote_average": 8.734,
+        "job": null
+      },
+      {
+        "id": 60059,
+        "title": "Better Call Saul",
+        "type": "tv",
+        "date": "2015-02-08",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 7219,
+        "vote_average": 8.717,
+        "job": null
+      },
+      {
+        "id": 250307,
+        "title": "The Pitt",
+        "type": "tv",
+        "date": "2025-01-09",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 1139,
+        "vote_average": 8.7,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:276161",
+      "tv:299167",
+      "tv:1396",
+      "tv:85077",
+      "tv:273240",
+      "tv:259666",
+      "tv:219246",
+      "tv:87108",
+      "tv:60059",
+      "tv:250307",
+      "tv:301507",
+      "tv:259837",
+      "tv:1398",
+      "tv:247718",
+      "tv:200709",
+      "tv:70785",
+      "tv:1438",
+      "tv:43",
+      "tv:3498",
+      "tv:4613"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-upcoming",
+    "folder": "Próximas estreias",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Novas séries anunciadas",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "first_air_date.gte": "2026-12-25",
+      "first_air_date.lte": "2027-12-24"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 343,
+    "page_items": 20,
+    "pages": 18,
+    "sample": [
+      {
+        "id": 224377,
+        "title": "Harry Potter",
+        "type": "tv",
+        "date": "2026-12-25",
+        "language": "en",
+        "genres": [
+          10765,
+          10759
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 11,
+        "vote_average": 7.227,
+        "job": null
+      },
+      {
+        "id": 215528,
+        "title": "Neuromancer",
+        "type": "tv",
+        "date": "2027-01-21",
+        "language": "en",
+        "genres": [
+          10765,
+          9648
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 290825,
+        "title": "Um Homem em Fuga",
+        "type": "tv",
+        "date": "2027-01-06",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "GB"
+        ],
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 248334,
+        "title": "Ilusão",
+        "type": "tv",
+        "date": "2027-01-06",
+        "language": "ko",
+        "genres": [
+          9648,
+          18,
+          10765
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 326902,
+        "title": "시고르 아모르",
+        "type": "tv",
+        "date": "2027-01-04",
+        "language": "ko",
+        "genres": [
+          18
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 248172,
+        "title": "S.O.S. Malibu",
+        "type": "tv",
+        "date": "2027-01-06",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 285887,
+        "title": "Bloodaxe",
+        "type": "tv",
+        "date": "2027-01-20",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "IE",
+          "US"
+        ],
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 259878,
+        "title": "Vought: A Origem",
+        "type": "tv",
+        "date": "2027-03-03",
+        "language": "en",
+        "genres": [
+          10765,
+          9648
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 243214,
+        "title": "Criminal: Herança do Crime",
+        "type": "tv",
+        "date": "2027-01-13",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 344609,
+        "title": "Bordet Fanger",
+        "type": "tv",
+        "date": "2026-12-26",
+        "language": "da",
+        "genres": [],
+        "country": [
+          "DK"
+        ],
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:224377",
+      "tv:215528",
+      "tv:290825",
+      "tv:248334",
+      "tv:326902",
+      "tv:248172",
+      "tv:285887",
+      "tv:259878",
+      "tv:243214",
+      "tv:344609",
+      "tv:262788",
+      "tv:339776",
+      "tv:286160",
+      "tv:323863",
+      "tv:249037",
+      "tv:344138",
+      "tv:302986",
+      "tv:322079",
+      "tv:337982",
+      "tv:310295"
+    ],
+    "missing_date": 0,
+    "future": 20
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-completed",
+    "folder": "Séries consagradas",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Clássicos modernos",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 200,
+      "first_air_date.lte": "2019-12-31"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 1121,
+    "page_items": 20,
+    "pages": 57,
+    "sample": [
+      {
+        "id": 1396,
+        "title": "Breaking Bad",
+        "type": "tv",
+        "date": "2008-01-20",
+        "language": "en",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 19397,
+        "vote_average": 8.962,
+        "job": null
+      },
+      {
+        "id": 85077,
+        "title": "The Chosen: Os Escolhidos",
+        "type": "tv",
+        "date": "2019-04-21",
+        "language": "en",
+        "genres": [
+          10759,
+          10751,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 1120,
+        "vote_average": 8.875,
+        "job": null
+      },
+      {
+        "id": 87108,
+        "title": "Chernobyl",
+        "type": "tv",
+        "date": "2019-05-06",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 8704,
+        "vote_average": 8.734,
+        "job": null
+      },
+      {
+        "id": 64010,
+        "title": "Responde 1988",
+        "type": "tv",
+        "date": "2015-11-06",
+        "language": "ko",
+        "genres": [
+          35
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 239,
+        "vote_average": 8.7,
+        "job": null
+      },
+      {
+        "id": 60059,
+        "title": "Better Call Saul",
+        "type": "tv",
+        "date": "2015-02-08",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 7219,
+        "vote_average": 8.717,
+        "job": null
+      },
+      {
+        "id": 1398,
+        "title": "Família Soprano",
+        "type": "tv",
+        "date": "1999-01-10",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 3882,
+        "vote_average": 8.683,
+        "job": null
+      },
+      {
+        "id": 70785,
+        "title": "Anne com um \"E\"",
+        "type": "tv",
+        "date": "2017-03-19",
+        "language": "en",
+        "genres": [
+          18,
+          10751
+        ],
+        "country": [
+          "CA"
+        ],
+        "vote_count": 5051,
+        "vote_average": 8.7,
+        "job": null
+      },
+      {
+        "id": 1438,
+        "title": "A Escuta",
+        "type": "tv",
+        "date": "2002-06-02",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 2971,
+        "vote_average": 8.647,
+        "job": null
+      },
+      {
+        "id": 43,
+        "title": "31 Minutos",
+        "type": "tv",
+        "date": "2003-03-15",
+        "language": "es",
+        "genres": [
+          35,
+          10762,
+          10751
+        ],
+        "country": [
+          "CL"
+        ],
+        "vote_count": 388,
+        "vote_average": 8.639,
+        "job": null
+      },
+      {
+        "id": 3498,
+        "title": "Os Feiticeiros de Waverly Place",
+        "type": "tv",
+        "date": "2007-10-12",
+        "language": "en",
+        "genres": [
+          35,
+          10765,
+          10762
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 1243,
+        "vote_average": 8.621,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:1396",
+      "tv:85077",
+      "tv:87108",
+      "tv:64010",
+      "tv:60059",
+      "tv:1398",
+      "tv:70785",
+      "tv:1438",
+      "tv:43",
+      "tv:3498",
+      "tv:4613",
+      "tv:67915",
+      "tv:62914",
+      "tv:21650",
+      "tv:36189",
+      "tv:2316",
+      "tv:46896",
+      "tv:31356",
+      "tv:1408",
+      "tv:12313"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-completed",
+    "folder": "Séries consagradas",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Populares de outras épocas",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 100,
+      "first_air_date.lte": "2020-12-31"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 2063,
+    "page_items": 20,
+    "pages": 104,
+    "sample": [
+      {
+        "id": 2734,
+        "title": "Lei & Ordem: Unidade de Vítimas Especiais",
+        "type": "tv",
+        "date": "1999-09-20",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          9648
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 4453,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 1399,
+        "title": "Game of Thrones",
+        "type": "tv",
+        "date": "2011-04-17",
+        "language": "en",
+        "genres": [
+          10765,
+          18,
+          10759
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 28418,
+        "vote_average": 8.476,
+        "job": null
+      },
+      {
+        "id": 549,
+        "title": "Lei & Ordem",
+        "type": "tv",
+        "date": "1990-09-13",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 753,
+        "vote_average": 7.279,
+        "job": null
+      },
+      {
+        "id": 2661,
+        "title": "Kamen Rider",
+        "type": "tv",
+        "date": "1971-04-03",
+        "language": "ja",
+        "genres": [
+          10759,
+          10765,
+          18
+        ],
+        "country": [
+          "JP"
+        ],
+        "vote_count": 113,
+        "vote_average": 6.442,
+        "job": null
+      },
+      {
+        "id": 4614,
+        "title": "NCIS: Investigação Naval",
+        "type": "tv",
+        "date": "2003-09-23",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          10759
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 2647,
+        "vote_average": 7.6,
+        "job": null
+      },
+      {
+        "id": 1416,
+        "title": "Grey's Anatomy",
+        "type": "tv",
+        "date": "2005-03-27",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 11179,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 5920,
+        "title": "O Mentalista",
+        "type": "tv",
+        "date": "2008-09-23",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          9648
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 5122,
+        "vote_average": 8.423,
+        "job": null
+      },
+      {
+        "id": 1408,
+        "title": "Dr. House",
+        "type": "tv",
+        "date": "2004-11-16",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 8151,
+        "vote_average": 8.552,
+        "job": null
+      },
+      {
+        "id": 65701,
+        "title": "Good Mythical Morning",
+        "type": "tv",
+        "date": "2012-01-09",
+        "language": "en",
+        "genres": [
+          35
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 102,
+        "vote_average": 6.9,
+        "job": null
+      },
+      {
+        "id": 1622,
+        "title": "Sobrenatural",
+        "type": "tv",
+        "date": "2005-09-13",
+        "language": "en",
+        "genres": [
+          18,
+          9648,
+          10765
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 8913,
+        "vote_average": 8.315,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:2734",
+      "tv:1399",
+      "tv:549",
+      "tv:2661",
+      "tv:4614",
+      "tv:1416",
+      "tv:5920",
+      "tv:1408",
+      "tv:65701",
+      "tv:1622",
+      "tv:79744",
+      "tv:4057",
+      "tv:764",
+      "tv:1431",
+      "tv:1911",
+      "tv:2316",
+      "tv:1405",
+      "tv:1396",
+      "tv:44217",
+      "tv:1421"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-completed",
+    "folder": "Séries consagradas",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries essenciais",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 100,
+      "first_air_date.lte": "2009-12-31"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 673,
+    "page_items": 20,
+    "pages": 34,
+    "sample": [
+      {
+        "id": 1396,
+        "title": "Breaking Bad",
+        "type": "tv",
+        "date": "2008-01-20",
+        "language": "en",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 19397,
+        "vote_average": 8.962,
+        "job": null
+      },
+      {
+        "id": 332,
+        "title": "Los simuladores",
+        "type": "tv",
+        "date": "2002-03-21",
+        "language": "es",
+        "genres": [
+          10759,
+          35,
+          9648
+        ],
+        "country": [
+          "AR"
+        ],
+        "vote_count": 172,
+        "vote_average": 8.718,
+        "job": null
+      },
+      {
+        "id": 1398,
+        "title": "Família Soprano",
+        "type": "tv",
+        "date": "1999-01-10",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 3882,
+        "vote_average": 8.683,
+        "job": null
+      },
+      {
+        "id": 1438,
+        "title": "A Escuta",
+        "type": "tv",
+        "date": "2002-06-02",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 2971,
+        "vote_average": 8.647,
+        "job": null
+      },
+      {
+        "id": 43,
+        "title": "31 Minutos",
+        "type": "tv",
+        "date": "2003-03-15",
+        "language": "es",
+        "genres": [
+          35,
+          10762,
+          10751
+        ],
+        "country": [
+          "CL"
+        ],
+        "vote_count": 388,
+        "vote_average": 8.639,
+        "job": null
+      },
+      {
+        "id": 3498,
+        "title": "Os Feiticeiros de Waverly Place",
+        "type": "tv",
+        "date": "2007-10-12",
+        "language": "en",
+        "genres": [
+          35,
+          10765,
+          10762
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 1243,
+        "vote_average": 8.621,
+        "job": null
+      },
+      {
+        "id": 4613,
+        "title": "Band of Brothers",
+        "type": "tv",
+        "date": "2001-09-09",
+        "language": "en",
+        "genres": [
+          18,
+          10768
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 4567,
+        "vote_average": 8.618,
+        "job": null
+      },
+      {
+        "id": 156249,
+        "title": "Das Boot",
+        "type": "tv",
+        "date": "1985-02-24",
+        "language": "de",
+        "genres": [
+          18,
+          10768
+        ],
+        "country": [
+          "DE"
+        ],
+        "vote_count": 182,
+        "vote_average": 8.599,
+        "job": null
+      },
+      {
+        "id": 21650,
+        "title": "Uma Banda Lá em Casa",
+        "type": "tv",
+        "date": "2009-11-27",
+        "language": "en",
+        "genres": [
+          35
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 280,
+        "vote_average": 8.584,
+        "job": null
+      },
+      {
+        "id": 36189,
+        "title": "Boris",
+        "type": "tv",
+        "date": "2007-04-16",
+        "language": "it",
+        "genres": [
+          35
+        ],
+        "country": [
+          "IT"
+        ],
+        "vote_count": 259,
+        "vote_average": 8.583,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:1396",
+      "tv:332",
+      "tv:1398",
+      "tv:1438",
+      "tv:43",
+      "tv:3498",
+      "tv:4613",
+      "tv:156249",
+      "tv:21650",
+      "tv:36189",
+      "tv:2316",
+      "tv:39651",
+      "tv:31356",
+      "tv:1408",
+      "tv:12313",
+      "tv:6484",
+      "tv:6357",
+      "tv:5381",
+      "tv:11466",
+      "tv:1600"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-completed",
+    "folder": "Séries consagradas",
+    "source_index": 4,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Clássicos de TV",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 500,
+      "first_air_date.lte": "2018-12-31"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 512,
+    "page_items": 20,
+    "pages": 26,
+    "sample": [
+      {
+        "id": 1396,
+        "title": "Breaking Bad",
+        "type": "tv",
+        "date": "2008-01-20",
+        "language": "en",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 19397,
+        "vote_average": 8.962,
+        "job": null
+      },
+      {
+        "id": 60059,
+        "title": "Better Call Saul",
+        "type": "tv",
+        "date": "2015-02-08",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 7219,
+        "vote_average": 8.717,
+        "job": null
+      },
+      {
+        "id": 1398,
+        "title": "Família Soprano",
+        "type": "tv",
+        "date": "1999-01-10",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 3882,
+        "vote_average": 8.683,
+        "job": null
+      },
+      {
+        "id": 70785,
+        "title": "Anne com um \"E\"",
+        "type": "tv",
+        "date": "2017-03-19",
+        "language": "en",
+        "genres": [
+          18,
+          10751
+        ],
+        "country": [
+          "CA"
+        ],
+        "vote_count": 5051,
+        "vote_average": 8.7,
+        "job": null
+      },
+      {
+        "id": 1438,
+        "title": "A Escuta",
+        "type": "tv",
+        "date": "2002-06-02",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 2971,
+        "vote_average": 8.647,
+        "job": null
+      },
+      {
+        "id": 3498,
+        "title": "Os Feiticeiros de Waverly Place",
+        "type": "tv",
+        "date": "2007-10-12",
+        "language": "en",
+        "genres": [
+          35,
+          10765,
+          10762
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 1243,
+        "vote_average": 8.621,
+        "job": null
+      },
+      {
+        "id": 4613,
+        "title": "Band of Brothers",
+        "type": "tv",
+        "date": "2001-09-09",
+        "language": "en",
+        "genres": [
+          18,
+          10768
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 4567,
+        "vote_average": 8.618,
+        "job": null
+      },
+      {
+        "id": 67915,
+        "title": "Goblin",
+        "type": "tv",
+        "date": "2016-12-02",
+        "language": "ko",
+        "genres": [
+          18,
+          10765,
+          35
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 3159,
+        "vote_average": 8.617,
+        "job": null
+      },
+      {
+        "id": 62914,
+        "title": "Merlí",
+        "type": "tv",
+        "date": "2015-09-14",
+        "language": "ca",
+        "genres": [
+          35,
+          18
+        ],
+        "country": [
+          "ES"
+        ],
+        "vote_count": 1197,
+        "vote_average": 8.594,
+        "job": null
+      },
+      {
+        "id": 2316,
+        "title": "The Office",
+        "type": "tv",
+        "date": "2005-03-24",
+        "language": "en",
+        "genres": [
+          35
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 5852,
+        "vote_average": 8.6,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:1396",
+      "tv:60059",
+      "tv:1398",
+      "tv:70785",
+      "tv:1438",
+      "tv:3498",
+      "tv:4613",
+      "tv:67915",
+      "tv:62914",
+      "tv:2316",
+      "tv:46896",
+      "tv:31356",
+      "tv:1408",
+      "tv:12313",
+      "tv:66732",
+      "tv:79744",
+      "tv:66433",
+      "tv:60574",
+      "tv:6357",
+      "tv:19885"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-completed",
+    "folder": "Séries consagradas",
+    "source_index": 5,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Seleções aclamadas · Séries populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 100,
+      "first_air_date.lte": "2025-12-23"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 2864,
+    "page_items": 20,
+    "pages": 144,
+    "sample": [
+      {
+        "id": 2734,
+        "title": "Lei & Ordem: Unidade de Vítimas Especiais",
+        "type": "tv",
+        "date": "1999-09-20",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          9648
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 4453,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 1399,
+        "title": "Game of Thrones",
+        "type": "tv",
+        "date": "2011-04-17",
+        "language": "en",
+        "genres": [
+          10765,
+          18,
+          10759
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 28418,
+        "vote_average": 8.476,
+        "job": null
+      },
+      {
+        "id": 549,
+        "title": "Lei & Ordem",
+        "type": "tv",
+        "date": "1990-09-13",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 753,
+        "vote_average": 7.279,
+        "job": null
+      },
+      {
+        "id": 2661,
+        "title": "Kamen Rider",
+        "type": "tv",
+        "date": "1971-04-03",
+        "language": "ja",
+        "genres": [
+          10759,
+          10765,
+          18
+        ],
+        "country": [
+          "JP"
+        ],
+        "vote_count": 113,
+        "vote_average": 6.442,
+        "job": null
+      },
+      {
+        "id": 4614,
+        "title": "NCIS: Investigação Naval",
+        "type": "tv",
+        "date": "2003-09-23",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          10759
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 2647,
+        "vote_average": 7.6,
+        "job": null
+      },
+      {
+        "id": 107113,
+        "title": "Only Murders in the Building",
+        "type": "tv",
+        "date": "2021-08-31",
+        "language": "en",
+        "genres": [
+          35,
+          9648,
+          80
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 2400,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 1416,
+        "title": "Grey's Anatomy",
+        "type": "tv",
+        "date": "2005-03-27",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 11179,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 5920,
+        "title": "O Mentalista",
+        "type": "tv",
+        "date": "2008-09-23",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          9648
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 5122,
+        "vote_average": 8.423,
+        "job": null
+      },
+      {
+        "id": 153312,
+        "title": "Tulsa King",
+        "type": "tv",
+        "date": "2022-11-13",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          35
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 3035,
+        "vote_average": 8.316,
+        "job": null
+      },
+      {
+        "id": 1408,
+        "title": "Dr. House",
+        "type": "tv",
+        "date": "2004-11-16",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 8151,
+        "vote_average": 8.552,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:2734",
+      "tv:1399",
+      "tv:549",
+      "tv:2661",
+      "tv:4614",
+      "tv:107113",
+      "tv:1416",
+      "tv:5920",
+      "tv:153312",
+      "tv:1408",
+      "tv:65701",
+      "tv:1622",
+      "tv:79744",
+      "tv:4057",
+      "tv:764",
+      "tv:124364",
+      "tv:259909",
+      "tv:1431",
+      "tv:1911",
+      "tv:2316"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-completed",
+    "folder": "Séries consagradas",
+    "source_index": 6,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries aclamadas desde 2010",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 100,
+      "first_air_date.gte": "2010-01-01",
+      "first_air_date.lte": "2025-12-23"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 2191,
+    "page_items": 20,
+    "pages": 110,
+    "sample": [
+      {
+        "id": 238754,
+        "title": "The Loyal Pin",
+        "type": "tv",
+        "date": "2024-08-04",
+        "language": "th",
+        "genres": [
+          18
+        ],
+        "country": [
+          "TH"
+        ],
+        "vote_count": 111,
+        "vote_average": 9.6,
+        "job": null
+      },
+      {
+        "id": 155513,
+        "title": "GAP The Series",
+        "type": "tv",
+        "date": "2022-11-19",
+        "language": "th",
+        "genres": [
+          18,
+          35
+        ],
+        "country": [
+          "TH"
+        ],
+        "vote_count": 141,
+        "vote_average": 8.9,
+        "job": null
+      },
+      {
+        "id": 225008,
+        "title": "漫长的季节",
+        "type": "tv",
+        "date": "2023-04-22",
+        "language": "zh",
+        "genres": [
+          80,
+          18,
+          9648
+        ],
+        "country": [
+          "CN"
+        ],
+        "vote_count": 122,
+        "vote_average": 8.9,
+        "job": null
+      },
+      {
+        "id": 85077,
+        "title": "The Chosen: Os Escolhidos",
+        "type": "tv",
+        "date": "2019-04-21",
+        "language": "en",
+        "genres": [
+          10759,
+          10751,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 1120,
+        "vote_average": 8.875,
+        "job": null
+      },
+      {
+        "id": 214999,
+        "title": "The Good Bad Mother",
+        "type": "tv",
+        "date": "2023-04-26",
+        "language": "ko",
+        "genres": [
+          18,
+          35
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 206,
+        "vote_average": 8.857,
+        "job": null
+      },
+      {
+        "id": 228547,
+        "title": "Quando Voo em Sua Direção",
+        "type": "tv",
+        "date": "2023-06-13",
+        "language": "zh",
+        "genres": [
+          18,
+          35
+        ],
+        "country": [
+          "CN"
+        ],
+        "vote_count": 127,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 259666,
+        "title": "Ninguém Vai Sentir Nossa Falta",
+        "type": "tv",
+        "date": "2024-08-09",
+        "language": "es",
+        "genres": [
+          18,
+          35
+        ],
+        "country": [
+          "MX"
+        ],
+        "vote_count": 403,
+        "vote_average": 8.804,
+        "job": null
+      },
+      {
+        "id": 219246,
+        "title": "Se a Vida Te Der Tangerinas...",
+        "type": "tv",
+        "date": "2025-03-07",
+        "language": "ko",
+        "genres": [
+          18
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 642,
+        "vote_average": 8.798,
+        "job": null
+      },
+      {
+        "id": 153378,
+        "title": "F4 Tailândia: Garotos Sobre Flores",
+        "type": "tv",
+        "date": "2021-12-18",
+        "language": "th",
+        "genres": [
+          35,
+          18
+        ],
+        "country": [
+          "TH"
+        ],
+        "vote_count": 124,
+        "vote_average": 8.79,
+        "job": null
+      },
+      {
+        "id": 245026,
+        "title": "Os Feiticeiros Além de Waverly Place",
+        "type": "tv",
+        "date": "2024-10-29",
+        "language": "en",
+        "genres": [
+          35,
+          10765,
+          10751
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 215,
+        "vote_average": 8.8,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:238754",
+      "tv:155513",
+      "tv:225008",
+      "tv:85077",
+      "tv:214999",
+      "tv:228547",
+      "tv:259666",
+      "tv:219246",
+      "tv:153378",
+      "tv:245026",
+      "tv:117067",
+      "tv:87108",
+      "tv:212204",
+      "tv:64010",
+      "tv:60059",
+      "tv:259288",
+      "tv:207484",
+      "tv:250307",
+      "tv:301507",
+      "tv:247718"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-completed",
+    "folder": "Séries consagradas",
+    "source_index": 7,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Seleções aclamadas · Séries consagradas",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 500,
+      "first_air_date.lte": "2025-12-23"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 816,
+    "page_items": 20,
+    "pages": 41,
+    "sample": [
+      {
+        "id": 1396,
+        "title": "Breaking Bad",
+        "type": "tv",
+        "date": "2008-01-20",
+        "language": "en",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 19397,
+        "vote_average": 8.962,
+        "job": null
+      },
+      {
+        "id": 85077,
+        "title": "The Chosen: Os Escolhidos",
+        "type": "tv",
+        "date": "2019-04-21",
+        "language": "en",
+        "genres": [
+          10759,
+          10751,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 1120,
+        "vote_average": 8.875,
+        "job": null
+      },
+      {
+        "id": 219246,
+        "title": "Se a Vida Te Der Tangerinas...",
+        "type": "tv",
+        "date": "2025-03-07",
+        "language": "ko",
+        "genres": [
+          18
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 642,
+        "vote_average": 8.798,
+        "job": null
+      },
+      {
+        "id": 87108,
+        "title": "Chernobyl",
+        "type": "tv",
+        "date": "2019-05-06",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 8704,
+        "vote_average": 8.734,
+        "job": null
+      },
+      {
+        "id": 60059,
+        "title": "Better Call Saul",
+        "type": "tv",
+        "date": "2015-02-08",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 7219,
+        "vote_average": 8.717,
+        "job": null
+      },
+      {
+        "id": 250307,
+        "title": "The Pitt",
+        "type": "tv",
+        "date": "2025-01-09",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 1139,
+        "vote_average": 8.7,
+        "job": null
+      },
+      {
+        "id": 301507,
+        "title": "Rivalidade Ardente",
+        "type": "tv",
+        "date": "2025-11-28",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "CA"
+        ],
+        "vote_count": 672,
+        "vote_average": 8.7,
+        "job": null
+      },
+      {
+        "id": 1398,
+        "title": "Família Soprano",
+        "type": "tv",
+        "date": "1999-01-10",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 3882,
+        "vote_average": 8.683,
+        "job": null
+      },
+      {
+        "id": 247718,
+        "title": "Terra da Máfia",
+        "type": "tv",
+        "date": "2025-03-30",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "GB",
+          "US"
+        ],
+        "vote_count": 1409,
+        "vote_average": 8.675,
+        "job": null
+      },
+      {
+        "id": 200709,
+        "title": "Classe dos Heróis Fracos",
+        "type": "tv",
+        "date": "2022-11-18",
+        "language": "ko",
+        "genres": [
+          10759,
+          18
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 581,
+        "vote_average": 8.666,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:1396",
+      "tv:85077",
+      "tv:219246",
+      "tv:87108",
+      "tv:60059",
+      "tv:250307",
+      "tv:301507",
+      "tv:1398",
+      "tv:247718",
+      "tv:200709",
+      "tv:70785",
+      "tv:1438",
+      "tv:3498",
+      "tv:4613",
+      "tv:67915",
+      "tv:62914",
+      "tv:2316",
+      "tv:46896",
+      "tv:135157",
+      "tv:31356"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-completed",
+    "folder": "Séries consagradas",
+    "source_index": 8,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Clássicas até 1999",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 100,
+      "first_air_date.lte": "1999-12-31"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 326,
+    "page_items": 20,
+    "pages": 17,
+    "sample": [
+      {
+        "id": 2734,
+        "title": "Lei & Ordem: Unidade de Vítimas Especiais",
+        "type": "tv",
+        "date": "1999-09-20",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          9648
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 4453,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 549,
+        "title": "Lei & Ordem",
+        "type": "tv",
+        "date": "1990-09-13",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 753,
+        "vote_average": 7.279,
+        "job": null
+      },
+      {
+        "id": 2661,
+        "title": "Kamen Rider",
+        "type": "tv",
+        "date": "1971-04-03",
+        "language": "ja",
+        "genres": [
+          10759,
+          10765,
+          18
+        ],
+        "country": [
+          "JP"
+        ],
+        "vote_count": 113,
+        "vote_average": 6.442,
+        "job": null
+      },
+      {
+        "id": 764,
+        "title": "Midsomer Murders",
+        "type": "tv",
+        "date": "1997-03-23",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          9648
+        ],
+        "country": [
+          "GB"
+        ],
+        "vote_count": 394,
+        "vote_average": 7.421,
+        "job": null
+      },
+      {
+        "id": 1668,
+        "title": "Friends",
+        "type": "tv",
+        "date": "1994-09-22",
+        "language": "en",
+        "genres": [
+          35
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 9729,
+        "vote_average": 8.399,
+        "job": null
+      },
+      {
+        "id": 502,
+        "title": "Vila Sésamo",
+        "type": "tv",
+        "date": "1969-11-10",
+        "language": "en",
+        "genres": [
+          10762,
+          35
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 308,
+        "vote_average": 7.1,
+        "job": null
+      },
+      {
+        "id": 121,
+        "title": "Doctor Who",
+        "type": "tv",
+        "date": "1963-11-23",
+        "language": "en",
+        "genres": [
+          18,
+          10759,
+          10765
+        ],
+        "country": [
+          "GB"
+        ],
+        "vote_count": 741,
+        "vote_average": 7.904,
+        "job": null
+      },
+      {
+        "id": 3034,
+        "title": "Tatort",
+        "type": "tv",
+        "date": "1970-11-29",
+        "language": "de",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "DE",
+          "AT",
+          "CH"
+        ],
+        "vote_count": 128,
+        "vote_average": 6.2,
+        "job": null
+      },
+      {
+        "id": 1400,
+        "title": "Seinfeld",
+        "type": "tv",
+        "date": "1989-07-05",
+        "language": "en",
+        "genres": [
+          35
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 2583,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 1398,
+        "title": "Família Soprano",
+        "type": "tv",
+        "date": "1999-01-10",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 3882,
+        "vote_average": 8.683,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:2734",
+      "tv:549",
+      "tv:2661",
+      "tv:764",
+      "tv:1668",
+      "tv:502",
+      "tv:121",
+      "tv:3034",
+      "tv:1400",
+      "tv:1398",
+      "tv:1981",
+      "tv:3452",
+      "tv:655",
+      "tv:4629",
+      "tv:4087",
+      "tv:688",
+      "tv:1855",
+      "tv:873",
+      "tv:4376",
+      "tv:4239"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-miniseries",
+    "folder": "Minisséries",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Minisséries aclamadas",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 50,
+      "with_keywords": "11162"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 467,
+    "page_items": 20,
+    "pages": 24,
+    "sample": [
+      {
+        "id": 253296,
+        "title": "Century of Love",
+        "type": "tv",
+        "date": "2024-07-10",
+        "language": "th",
+        "genres": [
+          18,
+          10765,
+          10759
+        ],
+        "country": [
+          "TH"
+        ],
+        "vote_count": 57,
+        "vote_average": 9.2,
+        "job": null
+      },
+      {
+        "id": 87108,
+        "title": "Chernobyl",
+        "type": "tv",
+        "date": "2019-05-06",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 8704,
+        "vote_average": 8.734,
+        "job": null
+      },
+      {
+        "id": 259837,
+        "title": "Os SUPERtontos",
+        "type": "tv",
+        "date": "2026-05-15",
+        "language": "ko",
+        "genres": [
+          10759,
+          35,
+          10765,
+          18
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 307,
+        "vote_average": 8.689,
+        "job": null
+      },
+      {
+        "id": 4613,
+        "title": "Band of Brothers",
+        "type": "tv",
+        "date": "2001-09-09",
+        "language": "en",
+        "genres": [
+          18,
+          10768
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 4567,
+        "vote_average": 8.618,
+        "job": null
+      },
+      {
+        "id": 280945,
+        "title": "Bon Appétit, Vossa Majestade",
+        "type": "tv",
+        "date": "2025-08-23",
+        "language": "ko",
+        "genres": [
+          18,
+          10765
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 277,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 106840,
+        "title": "Contei ao pôr do sol sobre você",
+        "type": "tv",
+        "date": "2020-10-22",
+        "language": "th",
+        "genres": [
+          18
+        ],
+        "country": [
+          "TH"
+        ],
+        "vote_count": 68,
+        "vote_average": 8.581,
+        "job": null
+      },
+      {
+        "id": 156249,
+        "title": "Das Boot",
+        "type": "tv",
+        "date": "1985-02-24",
+        "language": "de",
+        "genres": [
+          18,
+          10768
+        ],
+        "country": [
+          "DE"
+        ],
+        "vote_count": 182,
+        "vote_average": 8.599,
+        "job": null
+      },
+      {
+        "id": 250850,
+        "title": "Chefe da Casa",
+        "type": "tv",
+        "date": "2024-07-18",
+        "language": "th",
+        "genres": [
+          18,
+          9648
+        ],
+        "country": [
+          "TH"
+        ],
+        "vote_count": 50,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 114703,
+        "title": "1000 Stars",
+        "type": "tv",
+        "date": "2021-01-29",
+        "language": "th",
+        "genres": [
+          18
+        ],
+        "country": [
+          "TH"
+        ],
+        "vote_count": 70,
+        "vote_average": 8.529,
+        "job": null
+      },
+      {
+        "id": 6484,
+        "title": "1 Litro de Lágrimas",
+        "type": "tv",
+        "date": "2005-10-11",
+        "language": "ja",
+        "genres": [
+          18,
+          10751
+        ],
+        "country": [
+          "JP"
+        ],
+        "vote_count": 173,
+        "vote_average": 8.5,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:253296",
+      "tv:87108",
+      "tv:259837",
+      "tv:4613",
+      "tv:280945",
+      "tv:106840",
+      "tv:156249",
+      "tv:250850",
+      "tv:114703",
+      "tv:6484",
+      "tv:136283",
+      "tv:281016",
+      "tv:87739",
+      "tv:194764",
+      "tv:42699",
+      "tv:271885",
+      "tv:118357",
+      "tv:83755",
+      "tv:87784",
+      "tv:1457"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-miniseries",
+    "folder": "Minisséries",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Minisséries populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 10,
+      "with_keywords": "11162"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 1010,
+    "page_items": 20,
+    "pages": 51,
+    "sample": [
+      {
+        "id": 25406,
+        "title": "Jasão e o Velo de Ouro",
+        "type": "tv",
+        "date": "2000-05-07",
+        "language": "en",
+        "genres": [
+          10751,
+          10759,
+          10765
+        ],
+        "country": [
+          "US",
+          "TR"
+        ],
+        "vote_count": 79,
+        "vote_average": 6.456,
+        "job": null
+      },
+      {
+        "id": 213375,
+        "title": "VisionQuest",
+        "type": "tv",
+        "date": "2026-10-13",
+        "language": "en",
+        "genres": [
+          10765,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 687,
+        "vote_average": 8.114,
+        "job": null
+      },
+      {
+        "id": 85271,
+        "title": "WandaVision",
+        "type": "tv",
+        "date": "2021-01-15",
+        "language": "en",
+        "genres": [
+          10765,
+          9648,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 13141,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 87108,
+        "title": "Chernobyl",
+        "type": "tv",
+        "date": "2019-05-06",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 8704,
+        "vote_average": 8.734,
+        "job": null
+      },
+      {
+        "id": 171802,
+        "title": "Blade Runner 2099",
+        "type": "tv",
+        "date": "2026-11-24",
+        "language": "en",
+        "genres": [
+          10765,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 218,
+        "vote_average": 6.53,
+        "job": null
+      },
+      {
+        "id": 4613,
+        "title": "Band of Brothers",
+        "type": "tv",
+        "date": "2001-09-09",
+        "language": "en",
+        "genres": [
+          18,
+          10768
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 4567,
+        "vote_average": 8.618,
+        "job": null
+      },
+      {
+        "id": 88329,
+        "title": "Gavião Arqueiro",
+        "type": "tv",
+        "date": "2021-11-24",
+        "language": "en",
+        "genres": [
+          18,
+          35,
+          10759
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 3981,
+        "vote_average": 7.758,
+        "job": null
+      },
+      {
+        "id": 87739,
+        "title": "O Gambito da Rainha",
+        "type": "tv",
+        "date": "2020-10-23",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 6025,
+        "vote_average": 8.421,
+        "job": null
+      },
+      {
+        "id": 92749,
+        "title": "Cavaleiro da Lua",
+        "type": "tv",
+        "date": "2022-03-30",
+        "language": "en",
+        "genres": [
+          10765,
+          9648,
+          10759
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 3872,
+        "vote_average": 7.631,
+        "job": null
+      },
+      {
+        "id": 299939,
+        "title": "Monstro: A História de Lizzie Borden",
+        "type": "tv",
+        "date": "2026-09-17",
+        "language": "en",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 287,
+        "vote_average": 7.071,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:25406",
+      "tv:213375",
+      "tv:85271",
+      "tv:87108",
+      "tv:171802",
+      "tv:4613",
+      "tv:88329",
+      "tv:87739",
+      "tv:92749",
+      "tv:299939",
+      "tv:157065",
+      "tv:288672",
+      "tv:270596",
+      "tv:308007",
+      "tv:249042",
+      "tv:136283",
+      "tv:113988",
+      "tv:88396",
+      "tv:258165",
+      "tv:225634"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-miniseries",
+    "folder": "Minisséries",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Minisséries recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "first_air_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "first_air_date.desc",
+      "without_genres": "16,99,10763,10764,10766,10767",
+      "vote_count.gte": 10,
+      "with_keywords": "11162"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 1010,
+    "page_items": 20,
+    "pages": 51,
+    "sample": [
+      {
+        "id": 270596,
+        "title": "O Assassinato de JonBenét Ramsey",
+        "type": "tv",
+        "date": "2026-12-10",
+        "language": "en",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 32,
+        "vote_average": 7.063,
+        "job": null
+      },
+      {
+        "id": 233732,
+        "title": "Todo o Amor dos Nossos Corações",
+        "type": "tv",
+        "date": "2026-12-04",
+        "language": "ur",
+        "genres": [
+          18,
+          9648
+        ],
+        "country": [
+          "PK"
+        ],
+        "vote_count": 16,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 288672,
+        "title": "Orgulho e Preconceito",
+        "type": "tv",
+        "date": "2026-12-03",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": [
+          "GB"
+        ],
+        "vote_count": 56,
+        "vote_average": 6.205,
+        "job": null
+      },
+      {
+        "id": 302837,
+        "title": "Toos: Um Sequestro Entre os Van der Valk",
+        "type": "tv",
+        "date": "2026-11-26",
+        "language": "nl",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "NL"
+        ],
+        "vote_count": 15,
+        "vote_average": 7.7,
+        "job": null
+      },
+      {
+        "id": 171802,
+        "title": "Blade Runner 2099",
+        "type": "tv",
+        "date": "2026-11-24",
+        "language": "en",
+        "genres": [
+          10765,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 218,
+        "vote_average": 6.53,
+        "job": null
+      },
+      {
+        "id": 300523,
+        "title": "Estrada das Lágrimas",
+        "type": "tv",
+        "date": "2026-11-20",
+        "language": "ko",
+        "genres": [
+          80,
+          9648
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 38,
+        "vote_average": 7.895,
+        "job": null
+      },
+      {
+        "id": 308007,
+        "title": "Os Altruístas",
+        "type": "tv",
+        "date": "2026-11-19",
+        "language": "en",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "US"
+        ],
+        "vote_count": 31,
+        "vote_average": 6.21,
+        "job": null
+      },
+      {
+        "id": 340280,
+        "title": "Gordon",
+        "type": "tv",
+        "date": "2026-11-18",
+        "language": "es",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "AR"
+        ],
+        "vote_count": 21,
+        "vote_average": 7.2,
+        "job": null
+      },
+      {
+        "id": 271338,
+        "title": "La Comtesse de Monte-Cristo",
+        "type": "tv",
+        "date": "2026-11-16",
+        "language": "fr",
+        "genres": [
+          18
+        ],
+        "country": [
+          "FR"
+        ],
+        "vote_count": 16,
+        "vote_average": 6.0,
+        "job": null
+      },
+      {
+        "id": 303182,
+        "title": "O Crime de Pazos",
+        "type": "tv",
+        "date": "2026-11-13",
+        "language": "es",
+        "genres": [
+          18,
+          80,
+          9648
+        ],
+        "country": [
+          "ES"
+        ],
+        "vote_count": 36,
+        "vote_average": 6.3,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:270596",
+      "tv:233732",
+      "tv:288672",
+      "tv:302837",
+      "tv:171802",
+      "tv:300523",
+      "tv:308007",
+      "tv:340280",
+      "tv:271338",
+      "tv:303182",
+      "tv:249565",
+      "tv:339697",
+      "tv:289517",
+      "tv:283371",
+      "tv:213375",
+      "tv:336785",
+      "tv:285322",
+      "tv:258165",
+      "tv:290720",
+      "tv:310290"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-telenovelas",
+    "folder": "Novelas",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Brasil · Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "10766",
+      "with_original_language": "pt",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 678,
+    "page_items": 20,
+    "pages": 34,
+    "sample": [
+      {
+        "id": 14424,
+        "title": "Malhação",
+        "type": "tv",
+        "date": "1995-04-24",
+        "language": "pt",
+        "genres": [
+          10766,
+          35,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 43,
+        "vote_average": 6.291,
+        "job": null
+      },
+      {
+        "id": 26440,
+        "title": "Chiquititas",
+        "type": "tv",
+        "date": "1997-07-28",
+        "language": "pt",
+        "genres": [
+          10762,
+          10751,
+          10766,
+          35
+        ],
+        "country": [
+          "AR",
+          "BR"
+        ],
+        "vote_count": 10,
+        "vote_average": 7.1,
+        "job": null
+      },
+      {
+        "id": 230882,
+        "title": "Redenção",
+        "type": "tv",
+        "date": "1966-05-16",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 1,
+        "vote_average": 10.0,
+        "job": null
+      },
+      {
+        "id": 58566,
+        "title": "Chiquititas",
+        "type": "tv",
+        "date": "2013-07-15",
+        "language": "pt",
+        "genres": [
+          10762,
+          10751,
+          10766
+        ],
+        "country": [
+          "AR",
+          "BR"
+        ],
+        "vote_count": 42,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 81742,
+        "title": "Caça Talentos",
+        "type": "tv",
+        "date": "1996-09-16",
+        "language": "pt",
+        "genres": [
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 4,
+        "vote_average": 9.0,
+        "job": null
+      },
+      {
+        "id": 282883,
+        "title": "Nino, o Italianinho",
+        "type": "tv",
+        "date": "1969-05-01",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 1,
+        "vote_average": 9.0,
+        "job": null
+      },
+      {
+        "id": 16120,
+        "title": "Alma Gêmea",
+        "type": "tv",
+        "date": "2005-06-20",
+        "language": "pt",
+        "genres": [
+          10766,
+          18,
+          35,
+          9648
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 31,
+        "vote_average": 6.597,
+        "job": null
+      },
+      {
+        "id": 235630,
+        "title": "Os Imigrantes",
+        "type": "tv",
+        "date": "1981-04-27",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 2,
+        "vote_average": 7.0,
+        "job": null
+      },
+      {
+        "id": 95997,
+        "title": "As Aventuras de Poliana",
+        "type": "tv",
+        "date": "2018-05-16",
+        "language": "pt",
+        "genres": [
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 11,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 158620,
+        "title": "Plumas & Paetês",
+        "type": "tv",
+        "date": "1980-09-08",
+        "language": "pt",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 5,
+        "vote_average": 7.0,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:14424",
+      "tv:26440",
+      "tv:230882",
+      "tv:58566",
+      "tv:81742",
+      "tv:282883",
+      "tv:16120",
+      "tv:235630",
+      "tv:95997",
+      "tv:158620",
+      "tv:14853",
+      "tv:41743",
+      "tv:282637",
+      "tv:46121",
+      "tv:41698",
+      "tv:46101",
+      "tv:42886",
+      "tv:64146",
+      "tv:43937",
+      "tv:42883"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-telenovelas",
+    "folder": "Novelas",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Brasil · Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "first_air_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "first_air_date.desc",
+      "with_genres": "10766",
+      "vote_count.gte": 5,
+      "with_original_language": "pt",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 235,
+    "page_items": 20,
+    "pages": 12,
+    "sample": [
+      {
+        "id": 306956,
+        "title": "Quem Ama Cuida",
+        "type": "tv",
+        "date": "2026-05-18",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 6,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 318555,
+        "title": "Loquinha",
+        "type": "tv",
+        "date": "2026-04-06",
+        "language": "pt",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 8,
+        "vote_average": 8.063,
+        "job": null
+      },
+      {
+        "id": 301557,
+        "title": "A Nobreza do Amor",
+        "type": "tv",
+        "date": "2026-03-16",
+        "language": "pt",
+        "genres": [
+          18,
+          10765,
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 6,
+        "vote_average": 6.0,
+        "job": null
+      },
+      {
+        "id": 152401,
+        "title": "Dona Beja",
+        "type": "tv",
+        "date": "2026-02-02",
+        "language": "pt",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 19,
+        "vote_average": 7.1,
+        "job": null
+      },
+      {
+        "id": 289996,
+        "title": "Três Graças",
+        "type": "tv",
+        "date": "2025-10-20",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 18,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 215616,
+        "title": "Guerreiros do Sol",
+        "type": "tv",
+        "date": "2025-06-11",
+        "language": "pt",
+        "genres": [
+          18,
+          10766,
+          80,
+          10759
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 10,
+        "vote_average": 8.65,
+        "job": null
+      },
+      {
+        "id": 283073,
+        "title": "Paulo, o Apóstolo",
+        "type": "tv",
+        "date": "2025-05-28",
+        "language": "pt",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 8,
+        "vote_average": 8.5,
+        "job": null
+      },
+      {
+        "id": 283245,
+        "title": "Dona de Mim",
+        "type": "tv",
+        "date": "2025-04-28",
+        "language": "pt",
+        "genres": [
+          10766,
+          18,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 16,
+        "vote_average": 7.6,
+        "job": null
+      },
+      {
+        "id": 233519,
+        "title": "Vale Tudo",
+        "type": "tv",
+        "date": "2025-03-31",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 15,
+        "vote_average": 5.9,
+        "job": null
+      },
+      {
+        "id": 158596,
+        "title": "Beleza Fatal",
+        "type": "tv",
+        "date": "2025-01-27",
+        "language": "pt",
+        "genres": [
+          10766,
+          18,
+          9648,
+          80
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 38,
+        "vote_average": 8.276,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:306956",
+      "tv:318555",
+      "tv:301557",
+      "tv:152401",
+      "tv:289996",
+      "tv:215616",
+      "tv:283073",
+      "tv:283245",
+      "tv:233519",
+      "tv:158596",
+      "tv:257048",
+      "tv:257064",
+      "tv:237478",
+      "tv:233526",
+      "tv:237480",
+      "tv:222289",
+      "tv:223365",
+      "tv:219109",
+      "tv:213026",
+      "tv:209265"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-telenovelas",
+    "folder": "Novelas",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Brasil · Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "with_genres": "10766",
+      "vote_count.gte": 10,
+      "with_original_language": "pt",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 146,
+    "page_items": 20,
+    "pages": 8,
+    "sample": [
+      {
+        "id": 132734,
+        "title": "Gabriela",
+        "type": "tv",
+        "date": "1975-04-14",
+        "language": "pt",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 10,
+        "vote_average": 9.5,
+        "job": null
+      },
+      {
+        "id": 7055,
+        "title": "Beto Rockfeller",
+        "type": "tv",
+        "date": "1968-11-04",
+        "language": "pt",
+        "genres": [
+          10766,
+          35,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 10,
+        "vote_average": 9.5,
+        "job": null
+      },
+      {
+        "id": 46156,
+        "title": "Lado a Lado",
+        "type": "tv",
+        "date": "2012-09-10",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 15,
+        "vote_average": 9.1,
+        "job": null
+      },
+      {
+        "id": 233526,
+        "title": "A Rainha da Pérsia",
+        "type": "tv",
+        "date": "2024-06-17",
+        "language": "pt",
+        "genres": [
+          18,
+          10766,
+          10768,
+          10759,
+          9648
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 14,
+        "vote_average": 8.9,
+        "job": null
+      },
+      {
+        "id": 46019,
+        "title": "Roque Santeiro",
+        "type": "tv",
+        "date": "1985-06-24",
+        "language": "pt",
+        "genres": [
+          10766,
+          35,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 28,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 113225,
+        "title": "O Rebu",
+        "type": "tv",
+        "date": "2014-07-14",
+        "language": "pt",
+        "genres": [
+          10766,
+          9648
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 10,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 48892,
+        "title": "Guerra dos Sexos",
+        "type": "tv",
+        "date": "2012-10-01",
+        "language": "pt",
+        "genres": [
+          10766,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 10,
+        "vote_average": 8.7,
+        "job": null
+      },
+      {
+        "id": 215616,
+        "title": "Guerreiros do Sol",
+        "type": "tv",
+        "date": "2025-06-11",
+        "language": "pt",
+        "genres": [
+          18,
+          10766,
+          80,
+          10759
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 10,
+        "vote_average": 8.65,
+        "job": null
+      },
+      {
+        "id": 45776,
+        "title": "Guerra dos Sexos",
+        "type": "tv",
+        "date": "1983-06-06",
+        "language": "pt",
+        "genres": [
+          10766,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 11,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 20613,
+        "title": "A Viagem",
+        "type": "tv",
+        "date": "1994-04-11",
+        "language": "pt",
+        "genres": [
+          10766,
+          10765,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 25,
+        "vote_average": 8.44,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:132734",
+      "tv:7055",
+      "tv:46156",
+      "tv:233526",
+      "tv:46019",
+      "tv:113225",
+      "tv:48892",
+      "tv:215616",
+      "tv:45776",
+      "tv:20613",
+      "tv:46021",
+      "tv:42883",
+      "tv:45761",
+      "tv:46161",
+      "tv:71611",
+      "tv:41698",
+      "tv:46162",
+      "tv:41802",
+      "tv:158596",
+      "tv:58566"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-telenovelas",
+    "folder": "Novelas",
+    "source_index": 4,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "México",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "10766",
+      "with_original_language": "es",
+      "with_origin_country": "MX"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 475,
+    "page_items": 20,
+    "pages": 24,
+    "sample": [
+      {
+        "id": 30826,
+        "title": "A Rosa dos Milagres",
+        "type": "tv",
+        "date": "2008-02-05",
+        "language": "es",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "MX"
+        ],
+        "vote_count": 302,
+        "vote_average": 7.2,
+        "job": null
+      },
+      {
+        "id": 63764,
+        "title": "Señora Acero",
+        "type": "tv",
+        "date": "2014-09-23",
+        "language": "es",
+        "genres": [
+          18,
+          80,
+          10766
+        ],
+        "country": [
+          "MX"
+        ],
+        "vote_count": 685,
+        "vote_average": 7.907,
+        "job": null
+      },
+      {
+        "id": 11721,
+        "title": "A Feia Mais Bela",
+        "type": "tv",
+        "date": "2006-01-23",
+        "language": "es",
+        "genres": [
+          10766,
+          35,
+          18
+        ],
+        "country": [
+          "MX"
+        ],
+        "vote_count": 633,
+        "vote_average": 8.031,
+        "job": null
+      },
+      {
+        "id": 12800,
+        "title": "Mundo de Juguete",
+        "type": "tv",
+        "date": "1974-11-04",
+        "language": "es",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "MX"
+        ],
+        "vote_count": 2,
+        "vote_average": 9.0,
+        "job": null
+      },
+      {
+        "id": 5459,
+        "title": "Cuidado com o Anjo",
+        "type": "tv",
+        "date": "2008-06-09",
+        "language": "es",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "MX"
+        ],
+        "vote_count": 494,
+        "vote_average": 7.504,
+        "job": null
+      },
+      {
+        "id": 12614,
+        "title": "Clase 406",
+        "type": "tv",
+        "date": "2002-07-01",
+        "language": "es",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "MX"
+        ],
+        "vote_count": 265,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 1341,
+        "title": "Lola... Érase Una Vez",
+        "type": "tv",
+        "date": "2007-02-26",
+        "language": "es",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "MX"
+        ],
+        "vote_count": 141,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 7022,
+        "title": "Fuego en la Sangre",
+        "type": "tv",
+        "date": "2008-01-21",
+        "language": "es",
+        "genres": [
+          18,
+          9648,
+          10766
+        ],
+        "country": [
+          "MX"
+        ],
+        "vote_count": 150,
+        "vote_average": 7.533,
+        "job": null
+      },
+      {
+        "id": 12965,
+        "title": "Maria do Bairro",
+        "type": "tv",
+        "date": "1995-08-14",
+        "language": "es",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "MX"
+        ],
+        "vote_count": 588,
+        "vote_average": 7.4,
+        "job": null
+      },
+      {
+        "id": 58710,
+        "title": "Carinha de Anjo",
+        "type": "tv",
+        "date": "2000-06-19",
+        "language": "es",
+        "genres": [
+          10766,
+          18,
+          10762,
+          35
+        ],
+        "country": [
+          "MX"
+        ],
+        "vote_count": 427,
+        "vote_average": 7.804,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:30826",
+      "tv:63764",
+      "tv:11721",
+      "tv:12800",
+      "tv:5459",
+      "tv:12614",
+      "tv:1341",
+      "tv:7022",
+      "tv:12965",
+      "tv:58710",
+      "tv:101799",
+      "tv:18685",
+      "tv:58450",
+      "tv:12568",
+      "tv:37652",
+      "tv:12680",
+      "tv:82734",
+      "tv:117422",
+      "tv:33396",
+      "tv:68878"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-telenovelas",
+    "folder": "Novelas",
+    "source_index": 5,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Turquia",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "10766",
+      "with_original_language": "tr",
+      "with_origin_country": "TR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 67,
+    "page_items": 20,
+    "pages": 4,
+    "sample": [
+      {
+        "id": 119693,
+        "title": "Beni Affet",
+        "type": "tv",
+        "date": "2011-10-17",
+        "language": "tr",
+        "genres": [
+          10751,
+          18,
+          10766
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 4,
+        "vote_average": 4.5,
+        "job": null
+      },
+      {
+        "id": 302063,
+        "title": "Taşacak Bu Deniz",
+        "type": "tv",
+        "date": "2025-10-10",
+        "language": "tr",
+        "genres": [
+          18,
+          10751,
+          10766
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 31,
+        "vote_average": 8.5,
+        "job": null
+      },
+      {
+        "id": 49347,
+        "title": "Elif",
+        "type": "tv",
+        "date": "2014-09-15",
+        "language": "tr",
+        "genres": [
+          18,
+          10751,
+          10766
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 10,
+        "vote_average": 5.7,
+        "job": null
+      },
+      {
+        "id": 100868,
+        "title": "Emanet",
+        "type": "tv",
+        "date": "2020-09-07",
+        "language": "tr",
+        "genres": [
+          18,
+          10751,
+          10766
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 85,
+        "vote_average": 7.671,
+        "job": null
+      },
+      {
+        "id": 231100,
+        "title": "Amor Sem Limites",
+        "type": "tv",
+        "date": "2023-09-21",
+        "language": "tr",
+        "genres": [
+          18,
+          80,
+          10766
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 32,
+        "vote_average": 8.141,
+        "job": null
+      },
+      {
+        "id": 7723,
+        "title": "A Promessa",
+        "type": "tv",
+        "date": "2019-02-18",
+        "language": "tr",
+        "genres": [
+          18,
+          10751,
+          10766
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 9,
+        "vote_average": 5.8,
+        "job": null
+      },
+      {
+        "id": 80411,
+        "title": "A Sonhadora",
+        "type": "tv",
+        "date": "2018-06-26",
+        "language": "tr",
+        "genres": [
+          18,
+          35,
+          10766
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 122,
+        "vote_average": 8.23,
+        "job": null
+      },
+      {
+        "id": 49608,
+        "title": "Canım Annem",
+        "type": "tv",
+        "date": "2022-02-14",
+        "language": "tr",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 15,
+        "vote_average": 7.2,
+        "job": null
+      },
+      {
+        "id": 83964,
+        "title": "Prisoner of Love",
+        "type": "tv",
+        "date": "2016-09-19",
+        "language": "tr",
+        "genres": [
+          10751,
+          18,
+          10766
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 4,
+        "vote_average": 3.5,
+        "job": null
+      },
+      {
+        "id": 62922,
+        "title": "Binbir Gece",
+        "type": "tv",
+        "date": "2006-11-07",
+        "language": "tr",
+        "genres": [
+          10766
+        ],
+        "country": [
+          "TR"
+        ],
+        "vote_count": 4,
+        "vote_average": 6.6,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:119693",
+      "tv:302063",
+      "tv:49347",
+      "tv:100868",
+      "tv:231100",
+      "tv:7723",
+      "tv:80411",
+      "tv:49608",
+      "tv:83964",
+      "tv:62922",
+      "tv:284419",
+      "tv:66124",
+      "tv:238883",
+      "tv:322044",
+      "tv:333821",
+      "tv:256400",
+      "tv:297751",
+      "tv:49887",
+      "tv:224344",
+      "tv:342184"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-series",
+    "hub": "Séries",
+    "folder_id": "series-telenovelas",
+    "folder": "Novelas",
+    "source_index": 6,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Coreia do Sul",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "10766",
+      "with_original_language": "ko",
+      "with_origin_country": "KR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 50,
+    "page_items": 20,
+    "pages": 3,
+    "sample": [
+      {
+        "id": 114804,
+        "title": "보고 또 보고",
+        "type": "tv",
+        "date": "1998-03-02",
+        "language": "ko",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 2,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 101858,
+        "title": "Património Brilhante",
+        "type": "tv",
+        "date": "2020-04-20",
+        "language": "ko",
+        "genres": [
+          18,
+          10751,
+          35,
+          10766
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 3,
+        "vote_average": 6.0,
+        "job": null
+      },
+      {
+        "id": 108480,
+        "title": "Um Homem de Véu",
+        "type": "tv",
+        "date": "2020-09-07",
+        "language": "ko",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 5,
+        "vote_average": 4.8,
+        "job": null
+      },
+      {
+        "id": 52880,
+        "title": "주홍글씨",
+        "type": "tv",
+        "date": "2010-08-09",
+        "language": "ko",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 1,
+        "vote_average": 3.0,
+        "job": null
+      },
+      {
+        "id": 198161,
+        "title": "서울뚝배기",
+        "type": "tv",
+        "date": "1990-09-03",
+        "language": "ko",
+        "genres": [
+          10766
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 1,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 85413,
+        "title": "용왕님 보우하사",
+        "type": "tv",
+        "date": "2019-01-14",
+        "language": "ko",
+        "genres": [
+          18,
+          10766,
+          10751
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 4,
+        "vote_average": 5.2,
+        "job": null
+      },
+      {
+        "id": 111368,
+        "title": "No Matter What",
+        "type": "tv",
+        "date": "2020-10-12",
+        "language": "ko",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 2,
+        "vote_average": 6.0,
+        "job": null
+      },
+      {
+        "id": 70194,
+        "title": "My Father is Strange",
+        "type": "tv",
+        "date": "2017-03-04",
+        "language": "ko",
+        "genres": [
+          35,
+          18,
+          10751,
+          10766
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 15,
+        "vote_average": 7.467,
+        "job": null
+      },
+      {
+        "id": 2265,
+        "title": "미안하다, 사랑한다",
+        "type": "tv",
+        "date": "2004-11-08",
+        "language": "ko",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 28,
+        "vote_average": 7.9,
+        "job": null
+      },
+      {
+        "id": 57557,
+        "title": "Wang’s Family",
+        "type": "tv",
+        "date": "2013-08-31",
+        "language": "ko",
+        "genres": [
+          35,
+          18,
+          10766
+        ],
+        "country": [
+          "KR"
+        ],
+        "vote_count": 4,
+        "vote_average": 6.0,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:114804",
+      "tv:101858",
+      "tv:108480",
+      "tv:52880",
+      "tv:198161",
+      "tv:85413",
+      "tv:111368",
+      "tv:70194",
+      "tv:2265",
+      "tv:57557",
+      "tv:313735",
+      "tv:77705",
+      "tv:79069",
+      "tv:57556",
+      "tv:95984",
+      "tv:72701",
+      "tv:219556",
+      "tv:104972",
+      "tv:94940",
+      "tv:196532"
+    ],
+    "missing_date": 0,
+    "future": 0
+  }
+]

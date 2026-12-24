@@ -1,0 +1,754 @@
+[
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      500,
+      589,
+      625
+    ],
+    "title_lines": [
+      "Lançamentos",
+      "recentes"
+    ],
+    "title_to_art_horizontal_gap_px": 110,
+    "crop_centering": 0.1336257309941521,
+    "source": {
+      "work": "Jumanji: Mundo Real",
+      "media_type": "movie",
+      "tmdb_id": 1260649,
+      "date": "2026-12-23",
+      "backdrop_path": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "query_title": "Filmes recentes",
+      "page": 1
+    },
+    "id": "movies-recent",
+    "title": "Lançamentos recentes",
+    "path": "covers/v2/filmes/movies-recent-editorial-v1.webp",
+    "palette": [
+      81,
+      114,
+      145
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "8ab0919a373ae68c5e08ea34e91f62fe4f98958c4e5529bf591c5765baf9a27c"
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      486,
+      589,
+      625
+    ],
+    "title_lines": [
+      "Lançamentos",
+      "no streaming"
+    ],
+    "title_to_art_horizontal_gap_px": 110,
+    "crop_centering": 0,
+    "source": {
+      "work": "Felicidades",
+      "media_type": "movie",
+      "tmdb_id": 1619544,
+      "date": "2026-12-18",
+      "backdrop_path": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+      "query_title": "Filmes recentes disponíveis no Brasil",
+      "page": 1
+    },
+    "id": "movies-streaming-recent",
+    "title": "Lançamentos no streaming",
+    "path": "covers/v2/filmes/movies-streaming-recent-editorial-v1.webp",
+    "palette": [
+      84,
+      134,
+      116
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "82d924ff86eb7d469d24af864a00a1b68963e2012cde298ba012079379f6af2d"
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      485,
+      462,
+      625
+    ],
+    "title_lines": [
+      "Mais",
+      "populares"
+    ],
+    "title_to_art_horizontal_gap_px": 237,
+    "crop_centering": 0.19283625730994158,
+    "source": {
+      "work": "Vingadores: Doutor Destino",
+      "media_type": "movie",
+      "tmdb_id": 1003596,
+      "date": "2026-12-16",
+      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "query_title": "Filmes populares",
+      "page": 1
+    },
+    "id": "movies-popular",
+    "title": "Mais populares",
+    "path": "covers/v2/filmes/movies-popular-editorial-v1.webp",
+    "palette": [
+      149,
+      104,
+      76
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "5425772f7288633bf135446e36c72b483e9f744107d56297a67fa022289b43bb"
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      498,
+      444,
+      625
+    ],
+    "title_lines": [
+      "Melhores",
+      "avaliados"
+    ],
+    "title_to_art_horizontal_gap_px": 255,
+    "crop_centering": 0.5,
+    "source": {
+      "work": "Um Sonho de Liberdade",
+      "media_type": "movie",
+      "tmdb_id": 278,
+      "date": "1994-09-23",
+      "backdrop_path": "/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+      "query_title": "Filmes aclamados",
+      "page": 1
+    },
+    "id": "movies-top-rated",
+    "title": "Melhores avaliados",
+    "path": "covers/v2/filmes/movies-top-rated-editorial-v1.webp",
+    "palette": [
+      128,
+      106,
+      156
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "823356f5945be783787174b0714c1b2269694ccc2a6950f6bdb9606673b177ff"
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      496,
+      434,
+      625
+    ],
+    "title_lines": [
+      "Próximas",
+      "estreias"
+    ],
+    "title_to_art_horizontal_gap_px": 265,
+    "crop_centering": 0.5,
+    "source": {
+      "work": "Vingadores: Guerras Secretas",
+      "media_type": "movie",
+      "tmdb_id": 1003598,
+      "date": "2027-12-15",
+      "backdrop_path": "/rytc6Lf4447C0CDncwFa4gxe0vY.jpg",
+      "query_title": "Filmes anunciados",
+      "page": 1
+    },
+    "id": "movies-upcoming",
+    "title": "Próximas estreias",
+    "path": "covers/v2/filmes/movies-upcoming-editorial-v1.webp",
+    "palette": [
+      124,
+      145,
+      79
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "b109d4d692b23a9328ed39ca8ed28270e8f2f8b407e87439417a7d05218ef7a4"
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      498,
+      423,
+      625
+    ],
+    "title_lines": [
+      "Grandes",
+      "sucessos"
+    ],
+    "title_to_art_horizontal_gap_px": 276,
+    "crop_centering": 0.49400584795321645,
+    "source": {
+      "work": "Interestelar",
+      "media_type": "movie",
+      "tmdb_id": 157336,
+      "date": "2014-11-04",
+      "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+      "query_title": "Filmes mais votados",
+      "page": 1
+    },
+    "id": "movies-big-hits",
+    "title": "Grandes sucessos",
+    "path": "covers/v2/filmes/movies-big-hits-editorial-v1.webp",
+    "palette": [
+      157,
+      119,
+      80
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "71ba2bf140ce3aa5c9f37add879d0ddbcaa6e81bc4829ab48fb40956bb9a2a27"
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      482,
+      566,
+      625
+    ],
+    "title_lines": [
+      "Clássicos",
+      "consagrados"
+    ],
+    "title_to_art_horizontal_gap_px": 133,
+    "crop_centering": 0.4055555555555556,
+    "source": {
+      "work": "Esqueceram de Mim",
+      "media_type": "movie",
+      "tmdb_id": 771,
+      "date": "1990-11-16",
+      "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "query_title": "Populares até 1999",
+      "page": 1
+    },
+    "id": "movies-classics",
+    "title": "Clássicos consagrados",
+    "path": "covers/v2/filmes/movies-classics-editorial-v1.webp",
+    "palette": [
+      106,
+      124,
+      95
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "b2b533a75a10ecd8d7b54706a524300cac5dfe4b57c2be6bcbfc15835f9caeac"
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      498,
+      414,
+      625
+    ],
+    "title_lines": [
+      "Estreias",
+      "recentes"
+    ],
+    "title_to_art_horizontal_gap_px": 285,
+    "crop_centering": 0.5,
+    "source": {
+      "work": "Frisco King",
+      "media_type": "tv",
+      "tmdb_id": 296244,
+      "date": "2026-12-18",
+      "backdrop_path": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "query_title": "Estreias dos últimos 120 dias",
+      "page": 1
+    },
+    "id": "series-airing",
+    "title": "Estreias recentes",
+    "path": "covers/v2/series/series-airing-editorial-v1.webp",
+    "palette": [
+      76,
+      128,
+      145
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "f2f72459a9feaf8a7f9b3b91bdac1846384282c0f48eb3fa8d960a442e7e3162"
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      486,
+      589,
+      625
+    ],
+    "title_lines": [
+      "Lançamentos",
+      "no streaming"
+    ],
+    "title_to_art_horizontal_gap_px": 110,
+    "crop_centering": 1,
+    "source": {
+      "work": "Além do que os Olhos Veem",
+      "media_type": "tv",
+      "tmdb_id": 320759,
+      "date": "2026-12-17",
+      "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+      "query_title": "Séries recentes disponíveis no Brasil",
+      "page": 1
+    },
+    "id": "series-streaming-recent",
+    "title": "Lançamentos no streaming",
+    "path": "covers/v2/series/series-streaming-recent-editorial-v1.webp",
+    "palette": [
+      113,
+      151,
+      115
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "7fe9b615b1816bd0aab6813565220c6d5639792cda7d70d00556e19d5fae4deb"
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      485,
+      462,
+      625
+    ],
+    "title_lines": [
+      "Mais",
+      "populares"
+    ],
+    "title_to_art_horizontal_gap_px": 237,
+    "crop_centering": 0.6131578947368421,
+    "source": {
+      "work": "Eşref Tek",
+      "media_type": "tv",
+      "tmdb_id": 337372,
+      "date": "2026-12-15",
+      "backdrop_path": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+      "query_title": "Séries populares",
+      "page": 1
+    },
+    "id": "series-popular",
+    "title": "Mais populares",
+    "path": "covers/v2/series/series-popular-editorial-v1.webp",
+    "palette": [
+      146,
+      94,
+      91
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "27720cb8b52743e202bd27f9356267d8b570c6bca504c432b46bec2dd430da8a"
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      498,
+      444,
+      625
+    ],
+    "title_lines": [
+      "Melhores",
+      "avaliadas"
+    ],
+    "title_to_art_horizontal_gap_px": 255,
+    "crop_centering": 0.7776315789473686,
+    "source": {
+      "work": "Aprendendo a Lição",
+      "media_type": "tv",
+      "tmdb_id": 276161,
+      "date": "2026-06-05",
+      "backdrop_path": "/sGitHICLzIQQBiwE67lZLy6W67u.jpg",
+      "query_title": "Séries aclamadas",
+      "page": 1
+    },
+    "id": "series-top-rated",
+    "title": "Melhores avaliadas",
+    "path": "covers/v2/series/series-top-rated-editorial-v1.webp",
+    "palette": [
+      108,
+      111,
+      163
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "d0a60f1fb62ff60b985df08a653e1f1f69ab002d1f16cbe5d33a0f37ad04bea1"
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      496,
+      434,
+      625
+    ],
+    "title_lines": [
+      "Próximas",
+      "estreias"
+    ],
+    "title_to_art_horizontal_gap_px": 265,
+    "crop_centering": 0.03786549707602344,
+    "source": {
+      "work": "Harry Potter",
+      "media_type": "tv",
+      "tmdb_id": 224377,
+      "date": "2026-12-25",
+      "backdrop_path": "/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
+      "query_title": "Novas séries anunciadas",
+      "page": 1
+    },
+    "id": "series-upcoming",
+    "title": "Próximas estreias",
+    "path": "covers/v2/series/series-upcoming-editorial-v1.webp",
+    "palette": [
+      144,
+      126,
+      81
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "4864c1f1486f6e1ceffcf457b882439fa6a2adba64debde2fd4b2751eac8a477"
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      570,
+      513,
+      625
+    ],
+    "title_lines": [
+      "Minisséries"
+    ],
+    "title_to_art_horizontal_gap_px": 186,
+    "crop_centering": 0.12046783625730999,
+    "source": {
+      "work": "Century of Love",
+      "media_type": "tv",
+      "tmdb_id": 253296,
+      "date": "2024-07-10",
+      "backdrop_path": "/rTpw6JjsS4WIRSQ7xJoaqjIxS4b.jpg",
+      "query_title": "Minisséries aclamadas",
+      "page": 1
+    },
+    "id": "series-miniseries",
+    "title": "Minisséries",
+    "path": "covers/v2/series/series-miniseries-editorial-v1.webp",
+    "palette": [
+      148,
+      105,
+      138
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "3ee25b68a176176c8347eb71476de379a1e5cb2bf2a5f73b1986bf94acd9af14"
+  },
+  {
+    "layout": "moods-real-backdrop",
+    "title_lines": [
+      "Faroeste"
+    ],
+    "source": {
+      "work": "Angel and the Badman",
+      "media_type": "movie",
+      "tmdb_id": 1669915,
+      "date": "2026-10-08",
+      "backdrop_path": "/hULWeQoEJUhiZ6NlANxsLoMJJ5p.jpg",
+      "query_title": "Recentes",
+      "page": 1
+    },
+    "id": "movies-western",
+    "title": "Faroeste",
+    "path": "covers/v2/climas-e-temas/movies-western-editorial-v1.webp",
+    "palette": [
+      150,
+      104,
+      65
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "f213f28c017decf5cf58763bdc4bb3f0e0b4f91cd42d1d0401f0294bb1e03735"
+  },
+  {
+    "layout": "moods-real-backdrop",
+    "title_lines": [
+      "Música e musicais"
+    ],
+    "source": {
+      "work": "the eternal sunshine tour",
+      "media_type": "movie",
+      "tmdb_id": 1841136,
+      "date": "2026-12-12",
+      "backdrop_path": "/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+      "query_title": "Recentes",
+      "page": 1
+    },
+    "id": "movies-music",
+    "title": "Música e musicais",
+    "path": "covers/v2/climas-e-temas/movies-music-editorial-v1.webp",
+    "palette": [
+      125,
+      83,
+      142
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "b427799e60351f03676fbcf90165e1bf8a2da9cf12cbd7d716d93aca61b25828"
+  },
+  {
+    "layout": "anime-outline-approved",
+    "source": {
+      "character": "Denji",
+      "character_id": 130102,
+      "image_url": "https://chainsawman.dog/tvseries/assets/img/chara/chara_1_stand.png",
+      "representative_work": "Chainsaw Man",
+      "prior_cover": "covers/v2/anime/anime-upcoming-v1.4-type68.webp",
+      "prior_sha256": "9f2e8f54a3315719136fe32149e59fb0f9851eda3e3bd7fe514525123027dd47"
+    },
+    "id": "anime-next-premieres",
+    "title": "Próximas estreias",
+    "path": "covers/v2/anime/anime-next-premieres-editorial-v1.webp",
+    "palette": [
+      197,
+      108,
+      52
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "342f5eb4afdf421b367c296546ca7afec3bc5e4365ae865f1b800f7475d5935e"
+  },
+  {
+    "layout": "animation-open-scene",
+    "title_lines": [
+      "Próximas",
+      "animações"
+    ],
+    "title_to_art_horizontal_gap_px": 216,
+    "source": {
+      "work": "Homem-Aranha: Além do Aranhaverso",
+      "media_type": "movie",
+      "tmdb_id": 911916,
+      "date": "2027-06-16",
+      "backdrop_path": "/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
+      "query_title": "Filmes de animação anunciados",
+      "page": 1
+    },
+    "id": "animation-upcoming",
+    "title": "Próximas animações",
+    "path": "covers/v2/animacao-familia/animation-upcoming-editorial-v1.webp",
+    "palette": [
+      96,
+      122,
+      141
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "cda2d69c6dc6d64c3047389eac0181b3931954867ddb9aec570a4e099d908532"
+  },
+  {
+    "layout": "documentary-panorama",
+    "title_lines": [
+      "Documentários recentes"
+    ],
+    "title_box": [
+      80,
+      570,
+      1017,
+      625
+    ],
+    "photo_box": [
+      0,
+      0,
+      1280,
+      414
+    ],
+    "title_to_art_vertical_gap_px": 156,
+    "source": {
+      "work": "'Around the Room' with the cast of Avengers: Doomsday",
+      "media_type": "movie",
+      "tmdb_id": 1882756,
+      "date": "2026-12-16",
+      "backdrop_path": "/A3rvzpG92k4HZmLjaM6X58q2tSg.jpg",
+      "query_title": "Documentários recentes · Filmes",
+      "page": 1
+    },
+    "id": "docs-recent",
+    "title": "Documentários recentes",
+    "path": "covers/v2/documentarios/docs-recent-editorial-v1.webp",
+    "palette": [
+      98,
+      124,
+      96
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "2c9d5d080e7153f9c935c22518ceb2b2249e87897a0ae95661835c036f98590b"
+  },
+  {
+    "layout": "discovery-graphic",
+    "motif": "outside",
+    "title_lines": [
+      "Pérolas fora",
+      "do circuito"
+    ],
+    "id": "discover-gems",
+    "title": "Pérolas fora do circuito",
+    "path": "covers/v2/descobrir/discover-gems-editorial-v1.webp",
+    "palette": [
+      113,
+      67,
+      53
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "78a388c016a4964bb4d1db4aa5dc22657106ab141a2b9b6fff072dc3d36fc765"
+  },
+  {
+    "layout": "discovery-graphic",
+    "motif": "selection",
+    "title_lines": [
+      "Cinema",
+      "independente",
+      "e autoral"
+    ],
+    "id": "movies-independent",
+    "title": "Cinema independente e autoral",
+    "path": "covers/v2/descobrir/movies-independent-editorial-v1.webp",
+    "palette": [
+      62,
+      58,
+      91
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "6f9a15271f3262a359cd74f0e9c647e3268a4dcbfbeed5fe30bd952d2769e64a"
+  },
+  {
+    "layout": "discovery-graphic",
+    "motif": "world",
+    "title_lines": [
+      "Cinema",
+      "mundial fora",
+      "do radar"
+    ],
+    "id": "discover-cinema-mundial-em-alta",
+    "title": "Cinema mundial fora do radar",
+    "path": "covers/v2/descobrir/discover-cinema-mundial-em-alta-editorial-v1.webp",
+    "palette": [
+      43,
+      91,
+      82
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "0bf6f3b4ba6976c50f6eb045df8bdd79bbaa00d36a98d4ea208a57cac9f09eb5"
+  },
+  {
+    "layout": "discovery-graphic",
+    "motif": "production",
+    "title_lines": [
+      "Estreias de",
+      "diretores"
+    ],
+    "id": "discover-director-debuts",
+    "title": "Estreias de diretores",
+    "path": "covers/v2/descobrir/discover-director-debuts-editorial-v1.webp",
+    "palette": [
+      91,
+      73,
+      53
+    ],
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "55e51074f6aa11da608ab487e5c6944c87c1c6edff9b53fe354e30198d2dc3ec"
+  }
+]

@@ -1,7 +1,7 @@
 [
   {
     "id": "spotlight-em-destaque",
-    "title": "Em destaque",
+    "title": "Seleção editorial",
     "path": "covers/destaques/spotlight-em-destaque-v4-type68-live.webp",
     "layout": "spotlight-live-typography",
     "font_px": 68,
@@ -31,7 +31,7 @@
       95,
       95
     ],
-    "sha256": "bd78b500a90542e4fe02ec21a6fcda0fce73561e30bf42084ab6eb013bc51164"
+    "sha256": "c5fbce5e74ee9c90a09d4b9f1b2acd27f8db32aca89381e16a89490e1587561c"
   },
   {
     "id": "spotlight-diretor-em-destaque",

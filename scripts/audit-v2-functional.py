@@ -77,6 +77,8 @@ for h in CFG:
   for i,s in enumerate(f["sources"],1):rows.append({"hub_id":h["id"],"hub":h["title"],"folder_id":f["id"],"folder":f["title"],"source_index":i,"source":s,"effective":effective(s)})
 repair_summary=ROOT/'docs/collections-v2-functional-repair/summary.json'
 expected=json.loads(repair_summary.read_text())['final_sources'] if repair_summary.exists() else 1318
+editorial_summary=ROOT/'docs/collections-v2-editorial/summary.json'
+if editorial_summary.exists():expected=json.loads(editorial_summary.read_text())['final_sources']
 assert len(rows)==expected
 groups=collections.defaultdict(list)
 for row in rows:groups[request_key(row["effective"])].append(row)

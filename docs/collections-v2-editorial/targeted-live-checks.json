@@ -1,0 +1,935 @@
+[
+  {
+    "folder": "movies-recent",
+    "title": "Filmes recentes",
+    "total": 453,
+    "sample": [
+      "Jumanji: Mundo Real",
+      "Felicidades",
+      "Il ministero dell’amore",
+      "Nella gioia e nel dolore",
+      "Uma Pitada de Açúcar"
+    ]
+  },
+  {
+    "folder": "movies-recent",
+    "title": "Destaques dos últimos 90 dias",
+    "total": 210,
+    "sample": [
+      "Vingadores: Doutor Destino",
+      "Duna: Parte Três",
+      "Em Nome de Outro",
+      "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "As Novas Desventuras de Cliff Booth"
+    ]
+  },
+  {
+    "folder": "movies-streaming-recent",
+    "title": "Filmes recentes disponíveis no Brasil",
+    "total": 186,
+    "sample": [
+      "Felicidades",
+      "Il ministero dell’amore",
+      "Uma Pitada de Açúcar",
+      "Roubo pelos Mares 2",
+      "Os Campeões"
+    ]
+  },
+  {
+    "folder": "movies-popular",
+    "title": "Filmes populares",
+    "total": 20001,
+    "sample": [
+      "Vingadores: Doutor Destino",
+      "Duna: Parte Três",
+      "Homem-Aranha: Um Novo Dia",
+      "Em Nome de Outro",
+      "Recep İvedik 8 - Bölüm 1: Veresiye"
+    ]
+  },
+  {
+    "folder": "movies-popular",
+    "title": "Ranking global de filmes no streaming (TMDB)",
+    "total": 146,
+    "sample": [
+      "A Última Casa",
+      "Obsessão",
+      "A Boca do Diabo",
+      "Avatar Aang: O Último Mestre do Ar",
+      "Mestres do Universo"
+    ]
+  },
+  {
+    "folder": "movies-top-rated",
+    "title": "Filmes aclamados",
+    "total": 4612,
+    "sample": [
+      "Um Sonho de Liberdade",
+      "A Captura",
+      "O Poderoso Chefão",
+      "Devoradores de Estrelas",
+      "12 Homens e uma Sentença"
+    ]
+  },
+  {
+    "folder": "movies-upcoming",
+    "title": "Filmes anunciados",
+    "total": 2100,
+    "sample": [
+      "Vingadores: Guerras Secretas",
+      "A Lenda de Zelda",
+      "Sonic 4: O Filme",
+      "12 Encontros Antes do Natal",
+      "Beekeeper 2: Sem Perdão"
+    ]
+  },
+  {
+    "folder": "movies-big-hits",
+    "title": "Filmes mais votados",
+    "total": 4612,
+    "sample": [
+      "Interestelar",
+      "A Origem",
+      "Os Vingadores: The Avengers",
+      "Batman: O Cavaleiro das Trevas",
+      "Avatar"
+    ]
+  },
+  {
+    "folder": "movies-classics",
+    "title": "Populares até 1999",
+    "total": 2967,
+    "sample": [
+      "Esqueceram de Mim",
+      "Um Sonho de Liberdade",
+      "Esqueceram de Mim 2: Perdido em Nova York",
+      "O Poderoso Chefão",
+      "Três Homens em Conflito"
+    ]
+  },
+  {
+    "folder": "movies-classics",
+    "title": "Essenciais até 1979",
+    "total": 610,
+    "sample": [
+      "O Poderoso Chefão",
+      "12 Homens e uma Sentença",
+      "O Poderoso Chefão: Parte II",
+      "Harakiri",
+      "Três Homens em Conflito"
+    ]
+  },
+  {
+    "folder": "movies-classics",
+    "title": "Anos 1980 e 1990",
+    "total": 1383,
+    "sample": [
+      "Um Sonho de Liberdade",
+      "A Lista de Schindler",
+      "À Espera de um Milagre",
+      "Dilwale vai levar a noiva",
+      "Pulp Fiction: Tempo de Violência"
+    ]
+  },
+  {
+    "folder": "movies-classics",
+    "title": "Clássicos de 2000 a 2010",
+    "total": 1880,
+    "sample": [
+      "Batman: O Cavaleiro das Trevas",
+      "O Senhor dos Anéis: O Retorno do Rei",
+      "O Senhor dos Anéis: A Sociedade do Anel",
+      "O Senhor dos Anéis: As Duas Torres",
+      "Cidade de Deus"
+    ]
+  },
+  {
+    "folder": "series-airing",
+    "title": "Estreias dos últimos 120 dias",
+    "total": 258,
+    "sample": [
+      "Frisco King",
+      "Além do que os Olhos Veem",
+      "Terra Descansada",
+      "Quiztopia",
+      "La isla misteriosa"
+    ]
+  },
+  {
+    "folder": "series-airing",
+    "title": "Novas séries",
+    "total": 836,
+    "sample": [
+      "Frisco King",
+      "Além do que os Olhos Veem",
+      "Terra Descansada",
+      "Quiztopia",
+      "La isla misteriosa"
+    ]
+  },
+  {
+    "folder": "series-airing",
+    "title": "Mais populares",
+    "total": 300,
+    "sample": [
+      "Eşref Tek",
+      "Frisco King",
+      "Noturno",
+      "O Espetáculo Vai Começar",
+      "As Regras"
+    ]
+  },
+  {
+    "folder": "series-airing",
+    "title": "Mais bem avaliadas do último ano",
+    "total": 82,
+    "sample": [
+      "Aprendendo a Lição",
+      "Rancho Dutton",
+      "A Coroa Perfeita",
+      "A Imperatriz Se Casou Novamente",
+      "Off Campus: Amores Improváveis"
+    ]
+  },
+  {
+    "folder": "series-airing",
+    "title": "Mais votadas",
+    "total": 82,
+    "sample": [
+      "O Cavaleiro dos Sete Reinos",
+      "Aprendendo a Lição",
+      "Spider-Noir",
+      "Lanternas",
+      "Off Campus: Amores Improváveis"
+    ]
+  },
+  {
+    "folder": "series-streaming-recent",
+    "title": "Séries recentes disponíveis no Brasil",
+    "total": 125,
+    "sample": [
+      "Frisco King",
+      "Além do que os Olhos Veem",
+      "Terra Descansada",
+      "Quiztopia",
+      "Sunshine Girls"
+    ]
+  },
+  {
+    "folder": "series-popular",
+    "title": "Séries populares",
+    "total": 8007,
+    "sample": [
+      "Eşref Tek",
+      "Lei & Ordem: Unidade de Vítimas Especiais",
+      "Game of Thrones",
+      "Barátok közt",
+      "Lei & Ordem"
+    ]
+  },
+  {
+    "folder": "series-top-rated",
+    "title": "Séries aclamadas",
+    "total": 1276,
+    "sample": [
+      "Aprendendo a Lição",
+      "Rancho Dutton",
+      "Breaking Bad",
+      "The Chosen: Os Escolhidos",
+      "Off Campus: Amores Improváveis"
+    ]
+  },
+  {
+    "folder": "series-upcoming",
+    "title": "Novas séries anunciadas",
+    "total": 343,
+    "sample": [
+      "Harry Potter",
+      "Neuromancer",
+      "Um Homem em Fuga",
+      "Ilusão",
+      "시고르 아모르"
+    ]
+  },
+  {
+    "folder": "series-completed",
+    "title": "Clássicos modernos",
+    "total": 1121,
+    "sample": [
+      "Breaking Bad",
+      "The Chosen: Os Escolhidos",
+      "Chernobyl",
+      "Responde 1988",
+      "Better Call Saul"
+    ]
+  },
+  {
+    "folder": "series-completed",
+    "title": "Populares de outras épocas",
+    "total": 2063,
+    "sample": [
+      "Lei & Ordem: Unidade de Vítimas Especiais",
+      "Game of Thrones",
+      "Lei & Ordem",
+      "Kamen Rider",
+      "NCIS: Investigação Naval"
+    ]
+  },
+  {
+    "folder": "series-completed",
+    "title": "Séries essenciais",
+    "total": 673,
+    "sample": [
+      "Breaking Bad",
+      "Los simuladores",
+      "Família Soprano",
+      "A Escuta",
+      "31 Minutos"
+    ]
+  },
+  {
+    "folder": "series-completed",
+    "title": "Clássicos de TV",
+    "total": 512,
+    "sample": [
+      "Breaking Bad",
+      "Better Call Saul",
+      "Família Soprano",
+      "Anne com um \"E\"",
+      "A Escuta"
+    ]
+  },
+  {
+    "folder": "series-completed",
+    "title": "Seleções aclamadas · Séries populares",
+    "total": 2864,
+    "sample": [
+      "Lei & Ordem: Unidade de Vítimas Especiais",
+      "Game of Thrones",
+      "Lei & Ordem",
+      "Kamen Rider",
+      "NCIS: Investigação Naval"
+    ]
+  },
+  {
+    "folder": "series-completed",
+    "title": "Séries aclamadas desde 2010",
+    "total": 2191,
+    "sample": [
+      "The Loyal Pin",
+      "GAP The Series",
+      "漫长的季节",
+      "The Chosen: Os Escolhidos",
+      "The Good Bad Mother"
+    ]
+  },
+  {
+    "folder": "series-completed",
+    "title": "Seleções aclamadas · Séries consagradas",
+    "total": 816,
+    "sample": [
+      "Breaking Bad",
+      "The Chosen: Os Escolhidos",
+      "Se a Vida Te Der Tangerinas...",
+      "Chernobyl",
+      "Better Call Saul"
+    ]
+  },
+  {
+    "folder": "series-completed",
+    "title": "Clássicas até 1999",
+    "total": 326,
+    "sample": [
+      "Lei & Ordem: Unidade de Vítimas Especiais",
+      "Lei & Ordem",
+      "Kamen Rider",
+      "Midsomer Murders",
+      "Friends"
+    ]
+  },
+  {
+    "folder": "series-miniseries",
+    "title": "Minisséries aclamadas",
+    "total": 467,
+    "sample": [
+      "Century of Love",
+      "Chernobyl",
+      "Os SUPERtontos",
+      "Band of Brothers",
+      "Bon Appétit, Vossa Majestade"
+    ]
+  },
+  {
+    "folder": "series-miniseries",
+    "title": "Minisséries populares",
+    "total": 1010,
+    "sample": [
+      "Jasão e o Velo de Ouro",
+      "VisionQuest",
+      "WandaVision",
+      "Chernobyl",
+      "Blade Runner 2099"
+    ]
+  },
+  {
+    "folder": "series-miniseries",
+    "title": "Minisséries recentes",
+    "total": 1010,
+    "sample": [
+      "O Assassinato de JonBenét Ramsey",
+      "Todo o Amor dos Nossos Corações",
+      "Orgulho e Preconceito",
+      "Toos: Um Sequestro Entre os Van der Valk",
+      "Blade Runner 2099"
+    ]
+  },
+  {
+    "folder": "series-telenovelas",
+    "title": "Brasil · Populares",
+    "total": 678,
+    "sample": [
+      "Malhação",
+      "Chiquititas",
+      "Redenção",
+      "Chiquititas",
+      "Caça Talentos"
+    ]
+  },
+  {
+    "folder": "series-telenovelas",
+    "title": "Brasil · Recentes",
+    "total": 235,
+    "sample": [
+      "Quem Ama Cuida",
+      "Loquinha",
+      "A Nobreza do Amor",
+      "Dona Beja",
+      "Três Graças"
+    ]
+  },
+  {
+    "folder": "series-telenovelas",
+    "title": "Brasil · Melhores",
+    "total": 146,
+    "sample": [
+      "Gabriela",
+      "Beto Rockfeller",
+      "Lado a Lado",
+      "A Rainha da Pérsia",
+      "Roque Santeiro"
+    ]
+  },
+  {
+    "folder": "series-telenovelas",
+    "title": "México",
+    "total": 475,
+    "sample": [
+      "A Rosa dos Milagres",
+      "Señora Acero",
+      "A Feia Mais Bela",
+      "Mundo de Juguete",
+      "Cuidado com o Anjo"
+    ]
+  },
+  {
+    "folder": "series-telenovelas",
+    "title": "Turquia",
+    "total": 67,
+    "sample": [
+      "Beni Affet",
+      "Taşacak Bu Deniz",
+      "Elif",
+      "Emanet",
+      "Amor Sem Limites"
+    ]
+  },
+  {
+    "folder": "series-telenovelas",
+    "title": "Coreia do Sul",
+    "total": 50,
+    "sample": [
+      "보고 또 보고",
+      "Património Brilhante",
+      "Um Homem de Véu",
+      "주홍글씨",
+      "서울뚝배기"
+    ]
+  },
+  {
+    "folder": "movies-western",
+    "title": "Recentes",
+    "total": 1173,
+    "sample": [
+      "Angel and the Badman",
+      "A Ladra Solitária",
+      "Casa Grande",
+      "Sem Perdão no Velho Oeste",
+      "Entre a Lei e a Vingança"
+    ]
+  },
+  {
+    "folder": "movies-western",
+    "title": "Populares",
+    "total": 10629,
+    "sample": [
+      "Três Homens em Conflito",
+      "Os Imperdoáveis",
+      "Django Livre",
+      "Por um Punhado de Dólares",
+      "Onde os Fracos Não Têm Vez"
+    ]
+  },
+  {
+    "folder": "movies-western",
+    "title": "Melhores",
+    "total": 169,
+    "sample": [
+      "Três Homens em Conflito",
+      "Era uma Vez no Oeste",
+      "Django Livre",
+      "Por uns Dólares a Mais",
+      "O Inferno"
+    ]
+  },
+  {
+    "folder": "movies-western",
+    "title": "Clássicos",
+    "total": 138,
+    "sample": [
+      "Três Homens em Conflito",
+      "Era uma Vez no Oeste",
+      "Por uns Dólares a Mais",
+      "Onde os Fracos Não Têm Vez",
+      "O Tesouro de Sierra Madre"
+    ]
+  },
+  {
+    "folder": "movies-western",
+    "title": "Séries de faroeste · Populares",
+    "total": 116,
+    "sample": [
+      "Westworld",
+      "Bonanza",
+      "Yellowstone",
+      "Wagon Train",
+      "Have Gun, Will Travel"
+    ]
+  },
+  {
+    "folder": "movies-western",
+    "title": "Séries de faroeste · Melhores",
+    "total": 50,
+    "sample": [
+      "Rancho Dutton",
+      "Yellowstone",
+      "1923",
+      "1883",
+      "Quando Chama o Coração"
+    ]
+  },
+  {
+    "folder": "movies-music",
+    "title": "Recentes",
+    "total": 1659,
+    "sample": [
+      "the eternal sunshine tour",
+      "Behemoth! Uma Vida Composta em Peças",
+      "Gospel de Natal",
+      "Drummer Boy",
+      "Je so’ pazzo"
+    ]
+  },
+  {
+    "folder": "movies-music",
+    "title": "Populares",
+    "total": 20001,
+    "sample": [
+      "Whiplash: Em Busca da Perfeição",
+      "Michael",
+      "A Grande Estreia",
+      "O Conto de Natal dos Muppets",
+      "Drummer Boy"
+    ]
+  },
+  {
+    "folder": "movies-music",
+    "title": "Melhores",
+    "total": 258,
+    "sample": [
+      "Michael",
+      "Whiplash: Em Busca da Perfeição",
+      "Como caído del cielo",
+      "Michael Jackson: Thriller",
+      "Clouds"
+    ]
+  },
+  {
+    "folder": "movies-music",
+    "title": "Clássicos",
+    "total": 145,
+    "sample": [
+      "Michael Jackson: Thriller",
+      "A Lenda do Pianista do Mar",
+      "Ghosts",
+      "Amadeus",
+      "Pink Floyd: The Wall"
+    ]
+  },
+  {
+    "folder": "anime-next-premieres",
+    "title": "Animes anunciados",
+    "total": 51,
+    "sample": [
+      "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyo de Ikeru Densetsu to Naru",
+      "幼稚園WARS",
+      "O cara que estou a fim não é um cara?!",
+      "ペンと手錠と事実婚",
+      "バイオハザード フラグメンツ"
+    ]
+  },
+  {
+    "folder": "animation-upcoming",
+    "title": "Filmes de animação anunciados",
+    "total": 163,
+    "sample": [
+      "Homem-Aranha: Além do Aranhaverso",
+      "A Era do Gelo: Mundo de Lava",
+      "Shrek 5",
+      "Gatto",
+      "Interligados"
+    ]
+  },
+  {
+    "folder": "animation-upcoming",
+    "title": "Séries de animação anunciadas",
+    "total": 71,
+    "sample": [
+      "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyo de Ikeru Densetsu to Naru",
+      "幼稚園WARS",
+      "O cara que estou a fim não é um cara?!",
+      "ペンと手錠と事実婚",
+      "バイオハザード フラグメンツ"
+    ]
+  },
+  {
+    "folder": "docs-recent",
+    "title": "Documentários recentes · Filmes",
+    "total": 92,
+    "sample": [
+      "'Around the Room' with the cast of Avengers: Doomsday",
+      "Um Envolvimento Fatal: A História de Pamela Smart",
+      "O Diário de Eternal Sunshine: Os Bastidores da Turnê",
+      "Quem Matou a Viúva do Banqueiro?",
+      "Marcos: Outro Mundo É Possível"
+    ]
+  },
+  {
+    "folder": "docs-recent",
+    "title": "Documentários recentes · Séries",
+    "total": 28,
+    "sample": [
+      "TIMBERLAKE",
+      "Vozes da Segunda Guerra: Atrás das Linhas Inimigas",
+      "O Garoto Que Roubou Bilhões?",
+      "Os Julgamentos de Karen Read",
+      "Oobah Butler: Trapaças por um Futuro Melhor"
+    ]
+  },
+  {
+    "folder": "discover-gems",
+    "title": "Produções de baixo orçamento · Mais bem avaliados",
+    "total": 2,
+    "sample": [
+      "Curados de espantos",
+      "Ghostwatch"
+    ]
+  },
+  {
+    "folder": "discover-gems",
+    "title": "Cinema experimental · Mais bem avaliados",
+    "total": 17,
+    "sample": [
+      "Günlər, Aylar, İllər və Başqa Heç Nə",
+      "(NULL)",
+      "O Espelho",
+      "Dogville",
+      "Senhoras e Senhores: Corte Final"
+    ]
+  },
+  {
+    "folder": "discover-gems",
+    "title": "Art house · Mais bem avaliados",
+    "total": 13,
+    "sample": [
+      "A Mulher da Areia",
+      "O Tango de Satã",
+      "Evolução de Uma Família Filipina",
+      "Dogville",
+      "Bramayugam"
+    ]
+  },
+  {
+    "folder": "movies-independent",
+    "title": "MUBI · Melhores (EUA)",
+    "total": 13,
+    "sample": [
+      "Glória Feita de Sangue",
+      "Dançando no Escuro",
+      "Dogville",
+      "O Grande Golpe",
+      "Dublê de Anjo"
+    ]
+  },
+  {
+    "folder": "movies-independent",
+    "title": "Criterion · Melhores (EUA)",
+    "total": 55,
+    "sample": [
+      "O Silêncio dos Inocentes",
+      "O Grande Ditador",
+      "Tempos Modernos",
+      "Luzes da Cidade",
+      "O Garoto"
+    ]
+  },
+  {
+    "folder": "movies-independent",
+    "title": "MUBI · Populares (EUA)",
+    "total": 46,
+    "sample": [
+      "Rosebush Pruning",
+      "A Substância",
+      "Morra, Amor",
+      "Wasteman",
+      "Pai Mãe Irmã Irmão"
+    ]
+  },
+  {
+    "folder": "movies-independent",
+    "title": "Cinema independente · Aclamados",
+    "total": 61,
+    "sample": [
+      "My Last Best Friend",
+      "Jesus - Segundo o Evangelho de Lucas",
+      "A Forja – O Poder da Transformação",
+      "Obsessão",
+      "Ainda Estou Aqui"
+    ]
+  },
+  {
+    "folder": "movies-independent",
+    "title": "Cinema independente · Recentes",
+    "total": 432,
+    "sample": [
+      "Tigre de Papel",
+      "Best Pancakes in the County",
+      "Club Kid",
+      "Christmas at the Kringles",
+      "O Criadouro"
+    ]
+  },
+  {
+    "folder": "discover-cult-favorites",
+    "title": "Cult dos anos 90",
+    "total": 10,
+    "sample": [
+      "Regresso à Praia Selvagem",
+      "A Guerra dos Donos do Amanhã",
+      "Língua Assassina",
+      "Esquadrão Cobra 3",
+      "Criaturas do Mal"
+    ]
+  },
+  {
+    "folder": "discover-cult-favorites",
+    "title": "Cinema cult · Populares",
+    "total": 241,
+    "sample": [
+      "Blade Runner: O Caçador de Andróides",
+      "A Vida de Brian",
+      "Os Pássaros",
+      "A Centopéia Humana 3",
+      "Os Mortos Não Morrem"
+    ]
+  },
+  {
+    "folder": "discover-rediscovered",
+    "title": "Filmes de outras épocas · 7 ou mais",
+    "total": 3411,
+    "sample": [
+      "แดร็กคูล่าต๊อก",
+      "Walt Disney Cartoon Classics, Volume 3: Scary Tales",
+      "War",
+      "Gekauftes Glück",
+      "Dark Shadows"
+    ]
+  },
+  {
+    "folder": "discover-rediscovered",
+    "title": "Séries de outras épocas · 7 ou mais",
+    "total": 573,
+    "sample": [
+      "红楼梦",
+      "Los Polivoces",
+      "La Carabina de Ambrosio",
+      "The Jim Henson Hour",
+      "Guerreiro Dimensional Spielvan"
+    ]
+  },
+  {
+    "folder": "discover-rediscovered",
+    "title": "Filmes de 1990 a 2009 para redescobrir",
+    "total": 1980,
+    "sample": [
+      "久石譲 in 武道館 ~宮崎アニメと共に歩んだ25年間",
+      "La bicicleta de los Huanca",
+      "Fatal Mission",
+      "El Cementerio de los Elefantes",
+      "Héroes del Silencio Tour 2007"
+    ]
+  },
+  {
+    "folder": "discover-rediscovered",
+    "title": "Séries de 1990 a 2009 para redescobrir",
+    "total": 985,
+    "sample": [
+      "Дюжина правосудия",
+      "大明王朝1566",
+      "走向共和",
+      "Yedi Numara",
+      "白い巨塔"
+    ]
+  },
+  {
+    "folder": "discover-cinema-mundial-em-alta",
+    "title": "África e Oriente Médio · Filmes",
+    "total": 337,
+    "sample": [
+      "The Visual Bible: Matthew",
+      "Al-risâlah",
+      "Escola de Malandros",
+      "Zübük",
+      "Sıfır Bir"
+    ]
+  },
+  {
+    "folder": "discover-cinema-mundial-em-alta",
+    "title": "Europa Oriental e Cáucaso · Filmes",
+    "total": 169,
+    "sample": [
+      "Kekčeve ukane",
+      "A Gravata Amarela",
+      "Опасен чар",
+      "A Testemunha",
+      "Marija"
+    ]
+  },
+  {
+    "folder": "discover-cinema-mundial-em-alta",
+    "title": "América Latina · Filmes",
+    "total": 108,
+    "sample": [
+      "Colao 2",
+      "Engaño a primera vista",
+      "Mi socio",
+      "Um Poeta",
+      "Do Outro Lado do Jardim"
+    ]
+  },
+  {
+    "folder": "discover-cinema-mundial-em-alta",
+    "title": "África e Oriente Médio · Séries",
+    "total": 278,
+    "sample": [
+      "El Sultán",
+      "Azize",
+      "Yedi Numara",
+      "Arafta",
+      "Meu Lado Esquerdo"
+    ]
+  },
+  {
+    "folder": "discover-cinema-mundial-em-alta",
+    "title": "Europa Oriental e Cáucaso · Séries",
+    "total": 51,
+    "sample": [
+      "Bila jednom jedna zemlja",
+      "Пёс",
+      "Crno-bijeli svijet",
+      "Toate pînzele sus",
+      "Případy 1. oddělení"
+    ]
+  },
+  {
+    "folder": "discover-cinema-mundial-em-alta",
+    "title": "Sul e Sudeste Asiático · Séries",
+    "total": 38,
+    "sample": [
+      "پری‌زاد",
+      "කූඹියෝ",
+      "A Garota Que Ele Nunca Notou",
+      "Chuvas na España",
+      "Hijrah Jannah"
+    ]
+  },
+  {
+    "folder": "discover-cinema-mundial-em-alta",
+    "title": "Sul e Sudeste Asiático · Filmes",
+    "total": 73,
+    "sample": [
+      "Apaixonar-se como nos Filmes",
+      "উৎসব",
+      "1 Kakak 7 Ponakan",
+      "Home Sweet Loan",
+      "Kisapmata"
+    ]
+  },
+  {
+    "folder": "discover-cinema-mundial-em-alta",
+    "title": "América Latina · Séries",
+    "total": 155,
+    "sample": [
+      "Luz María",
+      "Pa' Seguirte Queriendo",
+      "Las Hermanitas Calle",
+      "Misterio",
+      "Mentiras Perfectas"
+    ]
+  },
+  {
+    "folder": "discover-director-debuts",
+    "title": "Estreias na direção · Recentes",
+    "total": 19,
+    "sample": [
+      "Allen",
+      "Chicas tristes",
+      "Aventuras nas Alturas",
+      "Ardente Vingança",
+      "Nosso Herói, Balthazar"
+    ]
+  },
+  {
+    "folder": "discover-director-debuts",
+    "title": "Estreias na direção · Mais bem avaliadas",
+    "total": 13,
+    "sample": [
+      "Adeus Júlia",
+      "Chicas tristes",
+      "A Cronologia da Água",
+      "Allen",
+      "Não Vai Dar"
+    ]
+  },
+  {
+    "folder": "spotlight-em-destaque",
+    "title": "Seleção editorial",
+    "total": 40,
+    "sample": [
+      "O Sexto Sentido",
+      "Duro de Matar",
+      "O Quinto Elemento",
+      "Corpo Fechado",
+      "Os 12 Macacos"
+    ]
+  }
+]

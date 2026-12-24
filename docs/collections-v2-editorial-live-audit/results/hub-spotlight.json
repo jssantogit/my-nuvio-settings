@@ -1,0 +1,1618 @@
+[
+  {
+    "hub_id": "hub-spotlight",
+    "hub": "Destaques",
+    "folder_id": "spotlight-em-destaque",
+    "folder": "Seleção editorial",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "LIST",
+    "source_title": "Seleção editorial",
+    "tmdb_id": 8687275,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1
+    },
+    "endpoint": "list/8687275",
+    "http": 200,
+    "entity_name": "Nuvio Spotlight: The Headliner",
+    "media_counts": {
+      "movie": 20
+    },
+    "result": "ok",
+    "total": 40,
+    "page_items": 20,
+    "pages": 2,
+    "sample": [
+      {
+        "id": 745,
+        "title": "O Sexto Sentido",
+        "type": "movie",
+        "date": "1999-08-06",
+        "language": "en",
+        "genres": [
+          9648,
+          53,
+          18
+        ],
+        "country": null,
+        "vote_count": 13807,
+        "vote_average": 7.958,
+        "job": null
+      },
+      {
+        "id": 562,
+        "title": "Duro de Matar",
+        "type": "movie",
+        "date": "1988-07-15",
+        "language": "en",
+        "genres": [
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 13056,
+        "vote_average": 7.82,
+        "job": null
+      },
+      {
+        "id": 18,
+        "title": "O Quinto Elemento",
+        "type": "movie",
+        "date": "1997-05-02",
+        "language": "fr",
+        "genres": [
+          878,
+          28,
+          12
+        ],
+        "country": null,
+        "vote_count": 12507,
+        "vote_average": 7.596,
+        "job": null
+      },
+      {
+        "id": 9741,
+        "title": "Corpo Fechado",
+        "type": "movie",
+        "date": "2000-11-22",
+        "language": "en",
+        "genres": [
+          53,
+          18,
+          9648
+        ],
+        "country": null,
+        "vote_count": 10393,
+        "vote_average": 7.146,
+        "job": null
+      },
+      {
+        "id": 63,
+        "title": "Os 12 Macacos",
+        "type": "movie",
+        "date": "1995-12-29",
+        "language": "en",
+        "genres": [
+          878,
+          53,
+          9648
+        ],
+        "country": null,
+        "vote_count": 9689,
+        "vote_average": 7.616,
+        "job": null
+      },
+      {
+        "id": 187,
+        "title": "Sin City: A Cidade do Pecado",
+        "type": "movie",
+        "date": "2005-04-01",
+        "language": "en",
+        "genres": [
+          80,
+          53
+        ],
+        "country": null,
+        "vote_count": 9362,
+        "vote_average": 7.466,
+        "job": null
+      },
+      {
+        "id": 95,
+        "title": "Armageddon",
+        "type": "movie",
+        "date": "1998-07-01",
+        "language": "en",
+        "genres": [
+          28,
+          878,
+          12
+        ],
+        "country": null,
+        "vote_count": 9075,
+        "vote_average": 6.838,
+        "job": null
+      },
+      {
+        "id": 39514,
+        "title": "RED - Aposentados e Perigosos",
+        "type": "movie",
+        "date": "2010-10-13",
+        "language": "en",
+        "genres": [
+          28,
+          12,
+          35,
+          80,
+          53
+        ],
+        "country": null,
+        "vote_count": 7480,
+        "vote_average": 6.712,
+        "job": null
+      },
+      {
+        "id": 47964,
+        "title": "Duro de Matar: Um Bom Dia para Morrer",
+        "type": "movie",
+        "date": "2013-02-06",
+        "language": "en",
+        "genres": [
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 6990,
+        "vote_average": 5.3,
+        "job": null
+      },
+      {
+        "id": 1573,
+        "title": "Duro de Matar 2",
+        "type": "movie",
+        "date": "1990-07-03",
+        "language": "en",
+        "genres": [
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 6795,
+        "vote_average": 6.974,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:745",
+      "movie:562",
+      "movie:18",
+      "movie:9741",
+      "movie:63",
+      "movie:187",
+      "movie:95",
+      "movie:39514",
+      "movie:47964",
+      "movie:1573",
+      "movie:1571",
+      "movie:146216",
+      "movie:19959",
+      "movie:395990",
+      "movie:9567",
+      "movie:59967",
+      "movie:4824",
+      "movie:9319",
+      "movie:2207",
+      "movie:2069"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-spotlight",
+    "hub": "Destaques",
+    "folder_id": "spotlight-diretor-em-destaque",
+    "folder": "Diretor em destaque",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "LIST",
+    "source_title": "Seleção editorial",
+    "tmdb_id": 8687276,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1
+    },
+    "endpoint": "list/8687276",
+    "http": 200,
+    "entity_name": "Nuvio Spotlight: The Visionary",
+    "media_counts": {
+      "movie": 20
+    },
+    "result": "ok",
+    "total": 40,
+    "page_items": 20,
+    "pages": 2,
+    "sample": [
+      {
+        "id": 1585,
+        "title": "A Felicidade Não Se Compra",
+        "type": "movie",
+        "date": "1946-12-20",
+        "language": "en",
+        "genres": [
+          18,
+          10751,
+          14
+        ],
+        "country": null,
+        "vote_count": 5275,
+        "vote_average": 8.28,
+        "job": null
+      },
+      {
+        "id": 3078,
+        "title": "Aconteceu Naquela Noite",
+        "type": "movie",
+        "date": "1934-02-22",
+        "language": "en",
+        "genres": [
+          35,
+          10749
+        ],
+        "country": null,
+        "vote_count": 1508,
+        "vote_average": 7.826,
+        "job": null
+      },
+      {
+        "id": 3083,
+        "title": "A Mulher Faz o Homem",
+        "type": "movie",
+        "date": "1939-10-19",
+        "language": "en",
+        "genres": [
+          35,
+          18
+        ],
+        "country": null,
+        "vote_count": 1279,
+        "vote_average": 7.8,
+        "job": null
+      },
+      {
+        "id": 212,
+        "title": "Esse Mundo é um Hospício",
+        "type": "movie",
+        "date": "1944-09-01",
+        "language": "en",
+        "genres": [
+          35,
+          80
+        ],
+        "country": null,
+        "vote_count": 1119,
+        "vote_average": 7.622,
+        "job": null
+      },
+      {
+        "id": 34106,
+        "title": "Do Mundo Nada Se Leva",
+        "type": "movie",
+        "date": "1938-09-01",
+        "language": "en",
+        "genres": [
+          35,
+          10749
+        ],
+        "country": null,
+        "vote_count": 477,
+        "vote_average": 7.5,
+        "job": null
+      },
+      {
+        "id": 24807,
+        "title": "O Galante Mr. Deeds",
+        "type": "movie",
+        "date": "1936-04-09",
+        "language": "en",
+        "genres": [
+          35,
+          18,
+          10749
+        ],
+        "country": null,
+        "vote_count": 427,
+        "vote_average": 7.5,
+        "job": null
+      },
+      {
+        "id": 32574,
+        "title": "Adorável Vagabundo",
+        "type": "movie",
+        "date": "1941-03-14",
+        "language": "en",
+        "genres": [
+          18,
+          35,
+          10749
+        ],
+        "country": null,
+        "vote_count": 301,
+        "vote_average": 7.3,
+        "job": null
+      },
+      {
+        "id": 3598,
+        "title": "Horizonte Perdido",
+        "type": "movie",
+        "date": "1937-03-03",
+        "language": "en",
+        "genres": [
+          12,
+          14,
+          10749,
+          878
+        ],
+        "country": null,
+        "vote_count": 260,
+        "vote_average": 7.0,
+        "job": null
+      },
+      {
+        "id": 248,
+        "title": "Dama por Um Dia",
+        "type": "movie",
+        "date": "1961-12-18",
+        "language": "en",
+        "genres": [
+          35,
+          18
+        ],
+        "country": null,
+        "vote_count": 196,
+        "vote_average": 7.291,
+        "job": null
+      },
+      {
+        "id": 34187,
+        "title": "O Último Chá do General Yen",
+        "type": "movie",
+        "date": "1933-01-06",
+        "language": "en",
+        "genres": [
+          18,
+          10749,
+          10752
+        ],
+        "country": null,
+        "vote_count": 107,
+        "vote_average": 6.332,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1585",
+      "movie:3078",
+      "movie:3083",
+      "movie:212",
+      "movie:34106",
+      "movie:24807",
+      "movie:32574",
+      "movie:3598",
+      "movie:248",
+      "movie:34187",
+      "movie:43130",
+      "movie:33792",
+      "movie:23336",
+      "movie:26884",
+      "movie:44463",
+      "movie:33725",
+      "movie:1773",
+      "movie:50072",
+      "movie:51263",
+      "movie:122047"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-spotlight",
+    "hub": "Destaques",
+    "folder_id": "spotlight-artista-em-destaque",
+    "folder": "Artista em destaque",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "LIST",
+    "source_title": "Seleção editorial",
+    "tmdb_id": 8687277,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1
+    },
+    "endpoint": "list/8687277",
+    "http": 200,
+    "entity_name": "Nuvio Spotlight: The Powerhouse",
+    "media_counts": {
+      "movie": 20
+    },
+    "result": "ok",
+    "total": 48,
+    "page_items": 20,
+    "pages": 3,
+    "sample": [
+      {
+        "id": 19995,
+        "title": "Avatar",
+        "type": "movie",
+        "date": "2009-12-16",
+        "language": "en",
+        "genres": [
+          878,
+          28,
+          12
+        ],
+        "country": null,
+        "vote_count": 35292,
+        "vote_average": 7.613,
+        "job": null
+      },
+      {
+        "id": 293660,
+        "title": "Deadpool",
+        "type": "movie",
+        "date": "2016-02-09",
+        "language": "en",
+        "genres": [
+          28,
+          12,
+          35
+        ],
+        "country": null,
+        "vote_count": 33896,
+        "vote_average": 7.626,
+        "job": null
+      },
+      {
+        "id": 550,
+        "title": "Clube da Luta",
+        "type": "movie",
+        "date": "1999-10-15",
+        "language": "en",
+        "genres": [
+          18,
+          53
+        ],
+        "country": null,
+        "vote_count": 33674,
+        "vote_average": 8.439,
+        "job": null
+      },
+      {
+        "id": 597,
+        "title": "Titanic",
+        "type": "movie",
+        "date": "1997-12-18",
+        "language": "en",
+        "genres": [
+          18,
+          10749
+        ],
+        "country": null,
+        "vote_count": 28323,
+        "vote_average": 7.9,
+        "job": null
+      },
+      {
+        "id": 286217,
+        "title": "Perdido em Marte",
+        "type": "movie",
+        "date": "2015-09-30",
+        "language": "en",
+        "genres": [
+          878,
+          18,
+          12
+        ],
+        "country": null,
+        "vote_count": 22363,
+        "vote_average": 7.714,
+        "job": null
+      },
+      {
+        "id": 263115,
+        "title": "Logan",
+        "type": "movie",
+        "date": "2017-02-28",
+        "language": "en",
+        "genres": [
+          28,
+          18,
+          878
+        ],
+        "country": null,
+        "vote_count": 21288,
+        "vote_average": 7.824,
+        "job": null
+      },
+      {
+        "id": 210577,
+        "title": "Garota Exemplar",
+        "type": "movie",
+        "date": "2014-10-01",
+        "language": "en",
+        "genres": [
+          9648,
+          53,
+          18
+        ],
+        "country": null,
+        "vote_count": 20899,
+        "vote_average": 7.89,
+        "job": null
+      },
+      {
+        "id": 383498,
+        "title": "Deadpool 2",
+        "type": "movie",
+        "date": "2018-05-15",
+        "language": "en",
+        "genres": [
+          28,
+          35,
+          12
+        ],
+        "country": null,
+        "vote_count": 20142,
+        "vote_average": 7.486,
+        "job": null
+      },
+      {
+        "id": 198663,
+        "title": "Maze Runner: Correr ou Morrer",
+        "type": "movie",
+        "date": "2014-09-10",
+        "language": "en",
+        "genres": [
+          28,
+          9648,
+          878,
+          53
+        ],
+        "country": null,
+        "vote_count": 18804,
+        "vote_average": 7.186,
+        "job": null
+      },
+      {
+        "id": 207703,
+        "title": "Kingsman: Serviço Secreto",
+        "type": "movie",
+        "date": "2015-01-24",
+        "language": "en",
+        "genres": [
+          80,
+          35,
+          28
+        ],
+        "country": null,
+        "vote_count": 18581,
+        "vote_average": 7.612,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:19995",
+      "movie:293660",
+      "movie:550",
+      "movie:597",
+      "movie:286217",
+      "movie:263115",
+      "movie:210577",
+      "movie:383498",
+      "movie:198663",
+      "movie:207703",
+      "movie:424694",
+      "movie:127585",
+      "movie:425",
+      "movie:162",
+      "movie:70981",
+      "movie:61791",
+      "movie:2048",
+      "movie:771",
+      "movie:562",
+      "movie:8358"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-spotlight",
+    "hub": "Destaques",
+    "folder_id": "spotlight-saga-em-destaque",
+    "folder": "Saga em destaque",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "LIST",
+    "source_title": "Seleção editorial",
+    "tmdb_id": 8687278,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1
+    },
+    "endpoint": "list/8687278",
+    "http": 200,
+    "entity_name": "Nuvio Spotlight: The Saga",
+    "media_counts": {
+      "movie": 5
+    },
+    "result": "ok",
+    "total": 5,
+    "page_items": 5,
+    "pages": 1,
+    "sample": [
+      {
+        "id": 562,
+        "title": "Duro de Matar",
+        "type": "movie",
+        "date": "1988-07-15",
+        "language": "en",
+        "genres": [
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 13056,
+        "vote_average": 7.82,
+        "job": null
+      },
+      {
+        "id": 1573,
+        "title": "Duro de Matar 2",
+        "type": "movie",
+        "date": "1990-07-03",
+        "language": "en",
+        "genres": [
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 6795,
+        "vote_average": 6.974,
+        "job": null
+      },
+      {
+        "id": 1572,
+        "title": "Duro de Matar - A Vingança",
+        "type": "movie",
+        "date": "1995-05-19",
+        "language": "en",
+        "genres": [
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 7048,
+        "vote_average": 7.293,
+        "job": null
+      },
+      {
+        "id": 1571,
+        "title": "Duro de Matar 4.0",
+        "type": "movie",
+        "date": "2007-06-20",
+        "language": "en",
+        "genres": [
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 6698,
+        "vote_average": 6.645,
+        "job": null
+      },
+      {
+        "id": 47964,
+        "title": "Duro de Matar: Um Bom Dia para Morrer",
+        "type": "movie",
+        "date": "2013-02-06",
+        "language": "en",
+        "genres": [
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 6990,
+        "vote_average": 5.3,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:562",
+      "movie:1573",
+      "movie:1572",
+      "movie:1571",
+      "movie:47964"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-spotlight",
+    "hub": "Destaques",
+    "folder_id": "spotlight-pulso-cultural",
+    "folder": "Pulso cultural",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "LIST",
+    "source_title": "Seleção editorial",
+    "tmdb_id": 8687279,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1
+    },
+    "endpoint": "list/8687279",
+    "http": 200,
+    "entity_name": "Nuvio Spotlight: The Cultural Pulse",
+    "media_counts": {
+      "movie": 20
+    },
+    "result": "ok",
+    "total": 28,
+    "page_items": 20,
+    "pages": 2,
+    "sample": [
+      {
+        "id": 562,
+        "title": "Duro de Matar",
+        "type": "movie",
+        "date": "1988-07-15",
+        "language": "en",
+        "genres": [
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 13056,
+        "vote_average": 7.82,
+        "job": null
+      },
+      {
+        "id": 1585,
+        "title": "A Felicidade Não Se Compra",
+        "type": "movie",
+        "date": "1946-12-20",
+        "language": "en",
+        "genres": [
+          18,
+          10751,
+          14
+        ],
+        "country": null,
+        "vote_count": 5275,
+        "vote_average": 8.28,
+        "job": null
+      },
+      {
+        "id": 10437,
+        "title": "O Conto de Natal dos Muppets",
+        "type": "movie",
+        "date": "1992-12-11",
+        "language": "en",
+        "genres": [
+          10402,
+          35,
+          10751,
+          14,
+          18
+        ],
+        "country": null,
+        "vote_count": 1288,
+        "vote_average": 7.477,
+        "job": null
+      },
+      {
+        "id": 39514,
+        "title": "RED - Aposentados e Perigosos",
+        "type": "movie",
+        "date": "2010-10-13",
+        "language": "en",
+        "genres": [
+          28,
+          12,
+          35,
+          80,
+          53
+        ],
+        "country": null,
+        "vote_count": 7480,
+        "vote_average": 6.712,
+        "job": null
+      },
+      {
+        "id": 1573,
+        "title": "Duro de Matar 2",
+        "type": "movie",
+        "date": "1990-07-03",
+        "language": "en",
+        "genres": [
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 6795,
+        "vote_average": 6.974,
+        "job": null
+      },
+      {
+        "id": 941,
+        "title": "Máquina Mortífera",
+        "type": "movie",
+        "date": "1987-03-06",
+        "language": "en",
+        "genres": [
+          28,
+          53,
+          80
+        ],
+        "country": null,
+        "vote_count": 5390,
+        "vote_average": 7.313,
+        "job": null
+      },
+      {
+        "id": 17979,
+        "title": "Os Fantasmas de Scrooge",
+        "type": "movie",
+        "date": "2009-11-04",
+        "language": "en",
+        "genres": [
+          16,
+          10751,
+          14,
+          18
+        ],
+        "country": null,
+        "vote_count": 5118,
+        "vote_average": 6.915,
+        "job": null
+      },
+      {
+        "id": 82682,
+        "title": "Caça aos Gângsteres",
+        "type": "movie",
+        "date": "2013-01-09",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 4422,
+        "vote_average": 6.385,
+        "job": null
+      },
+      {
+        "id": 395990,
+        "title": "Desejo de Matar",
+        "type": "movie",
+        "date": "2018-03-01",
+        "language": "en",
+        "genres": [
+          28,
+          80,
+          53,
+          18
+        ],
+        "country": null,
+        "vote_count": 2948,
+        "vote_average": 6.237,
+        "job": null
+      },
+      {
+        "id": 345938,
+        "title": "A Cabana",
+        "type": "movie",
+        "date": "2017-03-02",
+        "language": "en",
+        "genres": [
+          18,
+          10751
+        ],
+        "country": null,
+        "vote_count": 2330,
+        "vote_average": 7.522,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:562",
+      "movie:1585",
+      "movie:10437",
+      "movie:39514",
+      "movie:1573",
+      "movie:941",
+      "movie:17979",
+      "movie:82682",
+      "movie:395990",
+      "movie:345938",
+      "movie:1197306",
+      "movie:2636",
+      "movie:339984",
+      "movie:450322",
+      "movie:1106289",
+      "movie:17917",
+      "movie:1001865",
+      "movie:1567605",
+      "movie:1024546",
+      "movie:765897"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-spotlight",
+    "hub": "Destaques",
+    "folder_id": "spotlight-cinema-de-prestigio",
+    "folder": "Cinema de prestígio",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "LIST",
+    "source_title": "Seleção editorial",
+    "tmdb_id": 8687280,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1
+    },
+    "endpoint": "list/8687280",
+    "http": 200,
+    "entity_name": "Nuvio Spotlight: The Prestige Darling",
+    "media_counts": {
+      "movie": 20
+    },
+    "result": "ok",
+    "total": 30,
+    "page_items": 20,
+    "pages": 2,
+    "sample": [
+      {
+        "id": 562,
+        "title": "Duro de Matar",
+        "type": "movie",
+        "date": "1988-07-15",
+        "language": "en",
+        "genres": [
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 13056,
+        "vote_average": 7.82,
+        "job": null
+      },
+      {
+        "id": 927,
+        "title": "Gremlins",
+        "type": "movie",
+        "date": "1984-06-08",
+        "language": "en",
+        "genres": [
+          14,
+          27,
+          35
+        ],
+        "country": null,
+        "vote_count": 7361,
+        "vote_average": 7.152,
+        "job": null
+      },
+      {
+        "id": 275,
+        "title": "Fargo: Uma Comédia de Erros",
+        "type": "movie",
+        "date": "1996-03-08",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          53
+        ],
+        "country": null,
+        "vote_count": 9746,
+        "vote_average": 7.849,
+        "job": null
+      },
+      {
+        "id": 629,
+        "title": "Os Suspeitos",
+        "type": "movie",
+        "date": "1995-07-19",
+        "language": "en",
+        "genres": [
+          18,
+          80,
+          53
+        ],
+        "country": null,
+        "vote_count": 12108,
+        "vote_average": 8.161,
+        "job": null
+      },
+      {
+        "id": 39514,
+        "title": "RED - Aposentados e Perigosos",
+        "type": "movie",
+        "date": "2010-10-13",
+        "language": "en",
+        "genres": [
+          28,
+          12,
+          35,
+          80,
+          53
+        ],
+        "country": null,
+        "vote_count": 7480,
+        "vote_average": 6.712,
+        "job": null
+      },
+      {
+        "id": 1573,
+        "title": "Duro de Matar 2",
+        "type": "movie",
+        "date": "1990-07-03",
+        "language": "en",
+        "genres": [
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 6795,
+        "vote_average": 6.974,
+        "job": null
+      },
+      {
+        "id": 941,
+        "title": "Máquina Mortífera",
+        "type": "movie",
+        "date": "1987-03-06",
+        "language": "en",
+        "genres": [
+          28,
+          53,
+          80
+        ],
+        "country": null,
+        "vote_count": 5390,
+        "vote_average": 7.313,
+        "job": null
+      },
+      {
+        "id": 82682,
+        "title": "Caça aos Gângsteres",
+        "type": "movie",
+        "date": "2013-01-09",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          28,
+          53
+        ],
+        "country": null,
+        "vote_count": 4422,
+        "vote_average": 6.385,
+        "job": null
+      },
+      {
+        "id": 928,
+        "title": "Gremlins 2: A Nova Geração",
+        "type": "movie",
+        "date": "1990-06-15",
+        "language": "en",
+        "genres": [
+          35,
+          27,
+          14
+        ],
+        "country": null,
+        "vote_count": 3082,
+        "vote_average": 6.53,
+        "job": null
+      },
+      {
+        "id": 395990,
+        "title": "Desejo de Matar",
+        "type": "movie",
+        "date": "2018-03-01",
+        "language": "en",
+        "genres": [
+          28,
+          80,
+          53,
+          18
+        ],
+        "country": null,
+        "vote_count": 2948,
+        "vote_average": 6.237,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:562",
+      "movie:927",
+      "movie:275",
+      "movie:629",
+      "movie:39514",
+      "movie:1573",
+      "movie:941",
+      "movie:82682",
+      "movie:928",
+      "movie:395990",
+      "movie:287903",
+      "movie:23202",
+      "movie:1197306",
+      "movie:7972",
+      "movie:2636",
+      "movie:16281",
+      "movie:10223",
+      "movie:9573",
+      "movie:10155",
+      "movie:1242332"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-spotlight",
+    "hub": "Destaques",
+    "folder_id": "spotlight-lendas-do-cinema",
+    "folder": "Lendas do cinema",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "LIST",
+    "source_title": "Seleção editorial",
+    "tmdb_id": 8687281,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1
+    },
+    "endpoint": "list/8687281",
+    "http": 200,
+    "entity_name": "Nuvio Spotlight: The Living Legend",
+    "media_counts": {
+      "movie": 20
+    },
+    "result": "ok",
+    "total": 40,
+    "page_items": 20,
+    "pages": 2,
+    "sample": [
+      {
+        "id": 272,
+        "title": "Batman Begins",
+        "type": "movie",
+        "date": "2005-06-10",
+        "language": "en",
+        "genres": [
+          18,
+          80,
+          28
+        ],
+        "country": null,
+        "vote_count": 23772,
+        "vote_average": 7.734,
+        "job": null
+      },
+      {
+        "id": 157336,
+        "title": "Interestelar",
+        "type": "movie",
+        "date": "2014-11-04",
+        "language": "en",
+        "genres": [
+          12,
+          18,
+          878
+        ],
+        "country": null,
+        "vote_count": 42395,
+        "vote_average": 8.495,
+        "job": null
+      },
+      {
+        "id": 310593,
+        "title": "Juventude",
+        "type": "movie",
+        "date": "2015-05-20",
+        "language": "it",
+        "genres": [
+          35,
+          18,
+          10749
+        ],
+        "country": null,
+        "vote_count": 2362,
+        "vote_average": 6.919,
+        "job": null
+      },
+      {
+        "id": 1124,
+        "title": "O Grande Truque",
+        "type": "movie",
+        "date": "2006-10-19",
+        "language": "en",
+        "genres": [
+          18,
+          9648,
+          878
+        ],
+        "country": null,
+        "vote_count": 18723,
+        "vote_average": 8.212,
+        "job": null
+      },
+      {
+        "id": 10437,
+        "title": "O Conto de Natal dos Muppets",
+        "type": "movie",
+        "date": "1992-12-11",
+        "language": "en",
+        "genres": [
+          10402,
+          35,
+          10751,
+          14,
+          18
+        ],
+        "country": null,
+        "vote_count": 1288,
+        "vote_average": 7.477,
+        "job": null
+      },
+      {
+        "id": 25941,
+        "title": "Harry Brown",
+        "type": "movie",
+        "date": "2009-11-11",
+        "language": "en",
+        "genres": [
+          53,
+          80,
+          18,
+          28
+        ],
+        "country": null,
+        "vote_count": 1253,
+        "vote_average": 6.82,
+        "job": null
+      },
+      {
+        "id": 1493,
+        "title": "Miss Simpatia",
+        "type": "movie",
+        "date": "2000-12-22",
+        "language": "en",
+        "genres": [
+          35,
+          80,
+          28
+        ],
+        "country": null,
+        "vote_count": 4446,
+        "vote_average": 6.532,
+        "job": null
+      },
+      {
+        "id": 10536,
+        "title": "Um Golpe à Italiana",
+        "type": "movie",
+        "date": "1969-06-02",
+        "language": "en",
+        "genres": [
+          80,
+          35,
+          53
+        ],
+        "country": null,
+        "vote_count": 939,
+        "vote_average": 6.926,
+        "job": null
+      },
+      {
+        "id": 13156,
+        "title": "Lições Para Toda Vida",
+        "type": "movie",
+        "date": "2003-09-19",
+        "language": "en",
+        "genres": [
+          10751,
+          35,
+          18
+        ],
+        "country": null,
+        "vote_count": 887,
+        "vote_average": 7.232,
+        "job": null
+      },
+      {
+        "id": 353070,
+        "title": "Despedida em Grande Estilo",
+        "type": "movie",
+        "date": "2017-04-06",
+        "language": "en",
+        "genres": [
+          80,
+          35,
+          18
+        ],
+        "country": null,
+        "vote_count": 3180,
+        "vote_average": 6.7,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:272",
+      "movie:157336",
+      "movie:310593",
+      "movie:1124",
+      "movie:10437",
+      "movie:25941",
+      "movie:1493",
+      "movie:10536",
+      "movie:13156",
+      "movie:353070",
+      "movie:4520",
+      "movie:1485",
+      "movie:520360",
+      "movie:11372",
+      "movie:15247",
+      "movie:8198",
+      "movie:17590",
+      "movie:201749",
+      "movie:11033",
+      "movie:12582"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-spotlight",
+    "hub": "Destaques",
+    "folder_id": "spotlight-sessao-nostalgia",
+    "folder": "Sessão nostalgia",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "LIST",
+    "source_title": "Seleção editorial",
+    "tmdb_id": 8687282,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1
+    },
+    "endpoint": "list/8687282",
+    "http": 200,
+    "entity_name": "Nuvio Spotlight: Retro Rewind",
+    "media_counts": {
+      "movie": 20
+    },
+    "result": "ok",
+    "total": 30,
+    "page_items": 20,
+    "pages": 2,
+    "sample": [
+      {
+        "id": 1585,
+        "title": "A Felicidade Não Se Compra",
+        "type": "movie",
+        "date": "1946-12-20",
+        "language": "en",
+        "genres": [
+          18,
+          10751,
+          14
+        ],
+        "country": null,
+        "vote_count": 5275,
+        "vote_average": 8.28,
+        "job": null
+      },
+      {
+        "id": 11881,
+        "title": "De Ilusão Também se Vive",
+        "type": "movie",
+        "date": "1947-06-04",
+        "language": "en",
+        "genres": [
+          35,
+          18,
+          10751
+        ],
+        "country": null,
+        "vote_count": 904,
+        "vote_average": 7.367,
+        "job": null
+      },
+      {
+        "id": 13374,
+        "title": "Sonhos no Gelo",
+        "type": "movie",
+        "date": "2005-03-17",
+        "language": "en",
+        "genres": [
+          10751,
+          18,
+          35
+        ],
+        "country": null,
+        "vote_count": 985,
+        "vote_average": 6.447,
+        "job": null
+      },
+      {
+        "id": 330457,
+        "title": "Frozen II",
+        "type": "movie",
+        "date": "2019-11-20",
+        "language": "en",
+        "genres": [
+          10751,
+          16,
+          12,
+          35,
+          14
+        ],
+        "country": null,
+        "vote_count": 10651,
+        "vote_average": 7.213,
+        "job": null
+      },
+      {
+        "id": 10719,
+        "title": "Um Duende em Nova York",
+        "type": "movie",
+        "date": "2003-11-07",
+        "language": "en",
+        "genres": [
+          35,
+          10751,
+          14
+        ],
+        "country": null,
+        "vote_count": 4912,
+        "vote_average": 6.693,
+        "job": null
+      },
+      {
+        "id": 9279,
+        "title": "Um Herói de Brinquedo",
+        "type": "movie",
+        "date": "1996-11-21",
+        "language": "en",
+        "genres": [
+          10751,
+          12,
+          35
+        ],
+        "country": null,
+        "vote_count": 3179,
+        "vote_average": 6.094,
+        "job": null
+      },
+      {
+        "id": 11395,
+        "title": "Meu Papai é Noel",
+        "type": "movie",
+        "date": "1994-11-11",
+        "language": "en",
+        "genres": [
+          14,
+          18,
+          35,
+          10751
+        ],
+        "country": null,
+        "vote_count": 2461,
+        "vote_average": 6.544,
+        "job": null
+      },
+      {
+        "id": 345938,
+        "title": "A Cabana",
+        "type": "movie",
+        "date": "2017-03-02",
+        "language": "en",
+        "genres": [
+          18,
+          10751
+        ],
+        "country": null,
+        "vote_count": 2330,
+        "vote_average": 7.522,
+        "job": null
+      },
+      {
+        "id": 51052,
+        "title": "Operação Presente",
+        "type": "movie",
+        "date": "2011-11-10",
+        "language": "en",
+        "genres": [
+          18,
+          16,
+          10751,
+          35
+        ],
+        "country": null,
+        "vote_count": 1749,
+        "vote_average": 6.794,
+        "job": null
+      },
+      {
+        "id": 339984,
+        "title": "Milagres do Paraíso",
+        "type": "movie",
+        "date": "2016-03-17",
+        "language": "en",
+        "genres": [
+          10751,
+          18
+        ],
+        "country": null,
+        "vote_count": 1313,
+        "vote_average": 7.5,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1585",
+      "movie:11881",
+      "movie:13374",
+      "movie:330457",
+      "movie:10719",
+      "movie:9279",
+      "movie:11395",
+      "movie:345938",
+      "movie:51052",
+      "movie:339984",
+      "movie:454467",
+      "movie:15653",
+      "movie:10115",
+      "movie:33871",
+      "movie:785522",
+      "movie:765897",
+      "movie:78080",
+      "movie:35645",
+      "movie:499338",
+      "movie:55504"
+    ],
+    "missing_date": 0,
+    "future": 0
+  }
+]
