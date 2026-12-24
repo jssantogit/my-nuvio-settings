@@ -1,0 +1,34 @@
+name: Audit flagged external credits and animation
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - scripts/audit-v2-external-content.py
+      - .github/workflows/audit-v2-external-content.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: v2-live-refresh
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: collections-v2-spotlight-covers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/audit-v2-external-content.py
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - run: |
+          git add docs/collections-v2-content-filter/external-special-audit.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Record metadata-only audit of external director and animation sources"
+          git push origin HEAD
