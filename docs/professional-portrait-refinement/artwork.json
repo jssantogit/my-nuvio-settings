@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "special-directors",
+    "title": "Diretores essenciais",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      498,
+      475,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        698,
+        391,
+        920,
+        720
+      ],
+      [
+        909,
+        278,
+        1143,
+        720
+      ],
+      [
+        1052,
+        439,
+        1252,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 223,
+    "sources": [
+      {
+        "person": "Christopher Nolan",
+        "tmdb_id": 525,
+        "profile_path": "/liKOi4aHywQh9UguLgf6wFyGFMU.jpg",
+        "candidate": 3,
+        "folder_id": "special-directors",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          734,
+          445,
+          876,
+          587
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      },
+      {
+        "person": "Denis Villeneuve",
+        "tmdb_id": 137427,
+        "profile_path": "/c9vs3EJpx555US89I975csyf5js.jpg",
+        "candidate": 3,
+        "folder_id": "special-directors",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          890,
+          354,
+          1065,
+          529
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      },
+      {
+        "person": "Martin Scorsese",
+        "tmdb_id": 1032,
+        "profile_path": "/9U9Y5GQuWX3EZy39B8nkk4NY01S.jpg",
+        "candidate": 2,
+        "folder_id": "special-directors",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          1086,
+          478,
+          1226,
+          618
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      }
+    ],
+    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "palette": [
+      161,
+      140,
+      107
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "b1251c262d8bc89d25979f60824ca488219b54db30401dfbb2722c411e8ddd4b",
+    "path": "covers/v2/epocas-paises-autores/special-directors-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "357dcf4c476bd97515779c9b776a9608cd1d2f5ff3baf4d23e52c943f5c0c989",
+    "face_boxes": [
+      [
+        734,
+        445,
+        876,
+        587
+      ],
+      [
+        890,
+        354,
+        1065,
+        529
+      ],
+      [
+        1086,
+        478,
+        1226,
+        618
+      ]
+    ],
+    "display_title": "Diretores essenciais",
+    "title_separator": false,
+    "candidate_path": "docs/professional-portrait-refinement/special-directors.webp",
+    "edge_treatment": "No outlines; source crop transitions limited to lower clothes; opaque faces; full head separation; anchored to lower-right."
+  },
+  {
+    "id": "special-actors",
+    "title": "Atores em destaque",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      487,
+      473,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        670,
+        394,
+        894,
+        720
+      ],
+      [
+        837,
+        330,
+        1097,
+        720
+      ],
+      [
+        1041,
+        373,
+        1269,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 197,
+    "sources": [
+      {
+        "person": "Margot Robbie",
+        "tmdb_id": 234352,
+        "profile_path": "/pbSz7d1aURy88HGzFWng5EoFU81.jpg",
+        "candidate": 4,
+        "folder_id": "special-actors",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          734,
+          460,
+          876,
+          602
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      },
+      {
+        "person": "Leonardo DiCaprio",
+        "tmdb_id": 6193,
+        "profile_path": "/jqbqNrOIB3alGMX6Gh2MbOKMXZO.jpg",
+        "candidate": 3,
+        "folder_id": "special-actors",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          891,
+          396,
+          1066,
+          571
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      },
+      {
+        "person": "Denzel Washington",
+        "tmdb_id": 5292,
+        "profile_path": "/semwsON3dN3np6cyzlCw7F2YDGe.jpg",
+        "candidate": 5,
+        "folder_id": "special-actors",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          1086,
+          412,
+          1226,
+          552
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      }
+    ],
+    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "palette": [
+      164,
+      119,
+      147
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "3f4202fa3c9fd774105ca5651d5d3d7d0c5b4fddd15402971d7140faad0de0b7",
+    "path": "covers/v2/epocas-paises-autores/special-actors-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "2675c2d04092c538251751df84ce687f25337861502201a63b2e0d491ea70f19",
+    "face_boxes": [
+      [
+        734,
+        460,
+        876,
+        602
+      ],
+      [
+        891,
+        396,
+        1066,
+        571
+      ],
+      [
+        1086,
+        412,
+        1226,
+        552
+      ]
+    ],
+    "display_title": "Atores em destaque",
+    "title_separator": false,
+    "candidate_path": "docs/professional-portrait-refinement/special-actors.webp",
+    "edge_treatment": "No outlines; source crop transitions limited to lower clothes; opaque faces; full head separation; anchored to lower-right."
+  },
+  {
+    "id": "specials-diretores-grandes-mestres",
+    "title": "Diretores · grandes mestres",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      424,
+      439,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        692,
+        411,
+        889,
+        720
+      ],
+      [
+        802,
+        317,
+        1080,
+        720
+      ],
+      [
+        1081,
+        455,
+        1251,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 253,
+    "sources": [
+      {
+        "person": "Alfred Hitchcock",
+        "tmdb_id": 2636,
+        "profile_path": "/osE39XteDT85B6sML8uTXFFv1sb.jpg",
+        "candidate": 1,
+        "folder_id": "specials-diretores-grandes-mestres",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          734,
+          425,
+          876,
+          567
+        ],
+        "source_size": [
+          780,
+          1169
+        ]
+      },
+      {
+        "person": "Stanley Kubrick",
+        "tmdb_id": 240,
+        "profile_path": "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg",
+        "candidate": 1,
+        "folder_id": "specials-diretores-grandes-mestres",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          891,
+          392,
+          1066,
+          567
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      },
+      {
+        "person": "Akira Kurosawa",
+        "tmdb_id": 5026,
+        "profile_path": "/hLli4aiZRzqBhTda3ZOoqoeCKiK.jpg",
+        "candidate": 3,
+        "folder_id": "specials-diretores-grandes-mestres",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          1086,
+          497,
+          1226,
+          637
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      }
+    ],
+    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "palette": [
+      179,
+      152,
+      120
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "1373f7c014a73fc40223980ca70299a65a2c028e6c3b00d5ecbb8a55071b76f4",
+    "path": "covers/v2/epocas-paises-autores/specials-diretores-grandes-mestres-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "19239f5edde7afef416f835436bd2fc70487e4c724b8fb99a1dd6f31d1a94915",
+    "face_boxes": [
+      [
+        734,
+        425,
+        876,
+        567
+      ],
+      [
+        891,
+        392,
+        1066,
+        567
+      ],
+      [
+        1086,
+        497,
+        1226,
+        637
+      ]
+    ],
+    "display_title": "Diretores grandes mestres",
+    "title_separator": false,
+    "candidate_path": "docs/professional-portrait-refinement/specials-diretores-grandes-mestres.webp",
+    "edge_treatment": "No outlines; source crop transitions limited to lower clothes; opaque faces; full head separation; anchored to lower-right."
+  },
+  {
+    "id": "specials-diretores-cinema-contemporaneo",
+    "title": "Diretores · cinema contemporâneo",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      411,
+      681,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        718,
+        398,
+        916,
+        720
+      ],
+      [
+        824,
+        258,
+        1163,
+        720
+      ],
+      [
+        1028,
+        359,
+        1280,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 37,
+    "sources": [
+      {
+        "person": "Guillermo del Toro",
+        "tmdb_id": 10828,
+        "profile_path": "/cWvt8FdPAH0j3QtLzAN1j7ZJJrr.jpg",
+        "candidate": 2,
+        "folder_id": "specials-diretores-cinema-contemporaneo",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          735,
+          440,
+          877,
+          582
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      },
+      {
+        "person": "Wes Anderson",
+        "tmdb_id": 5655,
+        "profile_path": "/dfhay5ryMKh2XToCdvB2utTUWhD.jpg",
+        "candidate": 4,
+        "folder_id": "specials-diretores-cinema-contemporaneo",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          891,
+          328,
+          1066,
+          503
+        ],
+        "source_size": [
+          780,
+          1173
+        ]
+      },
+      {
+        "person": "Alfonso Cuarón",
+        "tmdb_id": 11218,
+        "profile_path": "/gaHhrzPfxfc3cbQLkDt54gtP3n1.jpg",
+        "candidate": 1,
+        "folder_id": "specials-diretores-cinema-contemporaneo",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          1086,
+          430,
+          1226,
+          570
+        ],
+        "source_size": [
+          780,
+          1171
+        ]
+      }
+    ],
+    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "palette": [
+      119,
+      159,
+      152
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "a9d7ee370f2576c2bd01a5846d22eb5c94d850a15ddb3b64299bad1697909143",
+    "path": "covers/v2/epocas-paises-autores/specials-diretores-cinema-contemporaneo-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "65c49eb17c144351657281be691dfacd81db488f3319cc2079cae84b49734e91",
+    "face_boxes": [
+      [
+        735,
+        440,
+        877,
+        582
+      ],
+      [
+        891,
+        328,
+        1066,
+        503
+      ],
+      [
+        1086,
+        430,
+        1226,
+        570
+      ]
+    ],
+    "display_title": "Diretores cinema contemporâneo",
+    "title_separator": false,
+    "candidate_path": "docs/professional-portrait-refinement/specials-diretores-cinema-contemporaneo.webp",
+    "edge_treatment": "No outlines; source crop transitions limited to lower clothes; opaque faces; full head separation; anchored to lower-right."
+  },
+  {
+    "id": "specials-atores-grandes-nomes",
+    "title": "Atores · grandes nomes",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      426,
+      392,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        681,
+        352,
+        935,
+        720
+      ],
+      [
+        844,
+        314,
+        1116,
+        720
+      ],
+      [
+        1038,
+        433,
+        1218,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 289,
+    "sources": [
+      {
+        "person": "Meryl Streep",
+        "tmdb_id": 5064,
+        "profile_path": "/emAAzyK1rJ6aiMi0wsWYp51EC3h.jpg",
+        "candidate": 2,
+        "folder_id": "specials-atores-grandes-nomes",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          734,
+          406,
+          876,
+          548
+        ],
+        "source_size": [
+          780,
+          1171
+        ]
+      },
+      {
+        "person": "Al Pacino",
+        "tmdb_id": 1158,
+        "profile_path": "/jZjzU3wHXThL6J0eCzrm9pNvOLV.jpg",
+        "candidate": 3,
+        "folder_id": "specials-atores-grandes-nomes",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          890,
+          382,
+          1065,
+          557
+        ],
+        "source_size": [
+          780,
+          1171
+        ]
+      },
+      {
+        "person": "Robert De Niro",
+        "tmdb_id": 380,
+        "profile_path": "/gBFAOYOF1qIC6Xm2LOyah9BqYaW.jpg",
+        "candidate": 2,
+        "folder_id": "specials-atores-grandes-nomes",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          1086,
+          474,
+          1226,
+          614
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      }
+    ],
+    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "palette": [
+      114,
+      152,
+      177
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "61b1b4c419d71ab70ca8afabe8f1fc07cb49a9a692b68e5a3ca295f38678ebf0",
+    "path": "covers/v2/epocas-paises-autores/specials-atores-grandes-nomes-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "8a6f471907e0f3572b48898ed3c82d1289dae8bbe78d3e43955bce728ca09142",
+    "face_boxes": [
+      [
+        734,
+        406,
+        876,
+        548
+      ],
+      [
+        890,
+        382,
+        1065,
+        557
+      ],
+      [
+        1086,
+        474,
+        1226,
+        614
+      ]
+    ],
+    "display_title": "Atores grandes nomes",
+    "title_separator": false,
+    "candidate_path": "docs/professional-portrait-refinement/specials-atores-grandes-nomes.webp",
+    "edge_treatment": "No outlines; source crop transitions limited to lower clothes; opaque faces; full head separation; anchored to lower-right."
+  },
+  {
+    "id": "specials-direcao-de-fotografia",
+    "title": "Direção de fotografia",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      482,
+      491,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        708,
+        373,
+        935,
+        720
+      ],
+      [
+        858,
+        359,
+        1106,
+        720
+      ],
+      [
+        1037,
+        407,
+        1252,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 217,
+    "sources": [
+      {
+        "person": "Emmanuel Lubezki",
+        "tmdb_id": 4185,
+        "profile_path": "/v5reoqVqGobAVAq4RploSoWD3DZ.jpg",
+        "candidate": 1,
+        "folder_id": "specials-direcao-de-fotografia",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          734,
+          429,
+          876,
+          571
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      },
+      {
+        "person": "Roger Deakins",
+        "tmdb_id": 151,
+        "profile_path": "/pSCN7CfILlfQrxX43Kgqrx5mBYQ.jpg",
+        "candidate": 2,
+        "folder_id": "specials-direcao-de-fotografia",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          890,
+          419,
+          1065,
+          594
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      },
+      {
+        "person": "Hoyte van Hoytema",
+        "tmdb_id": 74401,
+        "profile_path": "/y2HXvac1oPzciwxfdyWc5syThRk.jpg",
+        "candidate": 1,
+        "folder_id": "specials-direcao-de-fotografia",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          1086,
+          445,
+          1226,
+          585
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      }
+    ],
+    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "palette": [
+      151,
+      128,
+      177
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "d167afeec2b8cc5faa17d8d5188e9f3c3b74efd07c9fc22645a6deaf173ae1e9",
+    "path": "covers/v2/epocas-paises-autores/specials-direcao-de-fotografia-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "2003207ebf76d752b5dad6e6b1d0584c99bdcfde015363c1c853dcc1c344fc6b",
+    "face_boxes": [
+      [
+        734,
+        429,
+        876,
+        571
+      ],
+      [
+        890,
+        419,
+        1065,
+        594
+      ],
+      [
+        1086,
+        445,
+        1226,
+        585
+      ]
+    ],
+    "display_title": "Direção de fotografia",
+    "title_separator": false,
+    "candidate_path": "docs/professional-portrait-refinement/specials-direcao-de-fotografia.webp",
+    "edge_treatment": "No outlines; source crop transitions limited to lower clothes; opaque faces; full head separation; anchored to lower-right."
+  },
+  {
+    "id": "specials-compositores-de-cinema",
+    "title": "Compositores de cinema",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      498,
+      606,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        697,
+        380,
+        935,
+        720
+      ],
+      [
+        898,
+        405,
+        1079,
+        720
+      ],
+      [
+        1089,
+        457,
+        1238,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 91,
+    "sources": [
+      {
+        "person": "Hans Zimmer",
+        "tmdb_id": 947,
+        "profile_path": "/tpQnDeHY15szIXvpnhlprufz4d.jpg",
+        "candidate": 1,
+        "folder_id": "specials-compositores-de-cinema",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          734,
+          423,
+          876,
+          565
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      },
+      {
+        "person": "John Williams",
+        "tmdb_id": 491,
+        "profile_path": "/aw3Kat8SZ8BpXNNBwni0M0XznIR.jpg",
+        "candidate": 2,
+        "folder_id": "specials-compositores-de-cinema",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          891,
+          466,
+          1066,
+          641
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      },
+      {
+        "person": "Ennio Morricone",
+        "tmdb_id": 1259,
+        "profile_path": "/bp0Kif9FllsyI97X9jaaAKmPzdp.jpg",
+        "candidate": 2,
+        "folder_id": "specials-compositores-de-cinema",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          1086,
+          498,
+          1226,
+          638
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      }
+    ],
+    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "palette": [
+      122,
+      152,
+      181
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "cf465ff478e3f0d3845a1a3e9d2135d6c207d97ee9b2fa3c4f35f4cb8ea59070",
+    "path": "covers/v2/epocas-paises-autores/specials-compositores-de-cinema-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "63881a6b02e22f304f3b0e94a0100ffa2dff59d8854c44c56fef6e65c347db75",
+    "face_boxes": [
+      [
+        734,
+        423,
+        876,
+        565
+      ],
+      [
+        891,
+        466,
+        1066,
+        641
+      ],
+      [
+        1086,
+        498,
+        1226,
+        638
+      ]
+    ],
+    "display_title": "Compositores de cinema",
+    "title_separator": false,
+    "candidate_path": "docs/professional-portrait-refinement/specials-compositores-de-cinema.webp",
+    "edge_treatment": "No outlines; source crop transitions limited to lower clothes; opaque faces; full head separation; anchored to lower-right."
+  },
+  {
+    "id": "specials-roteiristas",
+    "title": "Roteiristas",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      572,
+      497,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        697,
+        356,
+        934,
+        720
+      ],
+      [
+        846,
+        318,
+        1116,
+        720
+      ],
+      [
+        1071,
+        411,
+        1267,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 200,
+    "sources": [
+      {
+        "person": "Nora Ephron",
+        "tmdb_id": 9248,
+        "profile_path": "/qPosM473aULwkCS73JrlntsTTLq.jpg",
+        "candidate": 4,
+        "folder_id": "specials-roteiristas",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          734,
+          421,
+          876,
+          563
+        ],
+        "source_size": [
+          780,
+          1171
+        ]
+      },
+      {
+        "person": "Aaron Sorkin",
+        "tmdb_id": 13520,
+        "profile_path": "/26kuOFfR2RgcNqq6fm2qdWq0kyI.jpg",
+        "candidate": 4,
+        "folder_id": "specials-roteiristas",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          890,
+          375,
+          1065,
+          550
+        ],
+        "source_size": [
+          780,
+          1171
+        ]
+      },
+      {
+        "person": "Charlie Kaufman",
+        "tmdb_id": 202,
+        "profile_path": "/75aOpLBpvdtQM3BkWGFUvMs6LvH.jpg",
+        "candidate": 1,
+        "folder_id": "specials-roteiristas",
+        "matting_model": "isnet-general-use",
+        "face_detection": true,
+        "face_box": [
+          1086,
+          485,
+          1226,
+          625
+        ],
+        "source_size": [
+          780,
+          1170
+        ]
+      }
+    ],
+    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "palette": [
+      175,
+      128,
+      131
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "a3d0f1635ed1a4ffda843c066d68fe5bbe340ded185055d7a25b13826f800603",
+    "path": "covers/v2/epocas-paises-autores/specials-roteiristas-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "67d064d0373a9b9753eb6270ac58ce92ff3e754e0641afbbaa2a7e47a1066507",
+    "face_boxes": [
+      [
+        734,
+        421,
+        876,
+        563
+      ],
+      [
+        890,
+        375,
+        1065,
+        550
+      ],
+      [
+        1086,
+        485,
+        1226,
+        625
+      ]
+    ],
+    "display_title": "Roteiristas",
+    "title_separator": false,
+    "candidate_path": "docs/professional-portrait-refinement/specials-roteiristas.webp",
+    "edge_treatment": "No outlines; source crop transitions limited to lower clothes; opaque faces; full head separation; anchored to lower-right."
+  }
+]
