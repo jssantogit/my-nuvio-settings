@@ -1,0 +1,276 @@
+[
+  {
+    "id": "spotlight-em-destaque",
+    "title": "Em destaque",
+    "path": "covers/destaques/spotlight-em-destaque-v4-type68-live.webp",
+    "layout": "spotlight-live-typography",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "list_id": 8687275,
+    "list_name": "Nuvio Spotlight: The Headliner",
+    "list_fingerprint": "607ed13f2db3f27eda3dde2a0d816ff015cd1d5ade1db1719a9e363241499254",
+    "list_count": 40,
+    "source": {
+      "type": "movie",
+      "id": 745,
+      "name": "O Sexto Sentido",
+      "path": "/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg"
+    },
+    "crop_center": [
+      0.62,
+      0.5
+    ],
+    "fade_px": 265,
+    "source_face": null,
+    "sha256": "a8986fc4cf8c1263d7fd28d182041a356d6a1cf5c8d11b5fe8e7e43b82f64cb8"
+  },
+  {
+    "id": "spotlight-diretor-em-destaque",
+    "title": "Diretor em destaque",
+    "path": "covers/destaques/spotlight-diretor-em-destaque-v4-type68-live.webp",
+    "layout": "spotlight-live-typography",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "list_id": 8687276,
+    "list_name": "Nuvio Spotlight: The Visionary",
+    "list_fingerprint": "37ba9d977911d162730a2f8c2b9c50588567ce9a7eaf7b8ceb4017ce58ec2d0f",
+    "list_count": 40,
+    "source": {
+      "type": "person",
+      "id": 2662,
+      "name": "Frank Capra",
+      "path": "/1OTZ7CEdEawDgA4qiBidpWTKE2x.jpg",
+      "role": "director",
+      "credited_work_ids": [
+        "movie:1585",
+        "movie:1773",
+        "movie:212",
+        "movie:248",
+        "movie:24807",
+        "movie:3078",
+        "movie:3083",
+        "movie:32574",
+        "movie:33792",
+        "movie:34106",
+        "movie:3598",
+        "movie:43130"
+      ]
+    },
+    "crop_center": [
+      0.5,
+      0.4778
+    ],
+    "fade_px": 108,
+    "source_face": [
+      214,
+      388,
+      940,
+      940
+    ],
+    "sha256": "add70befaa9d05b9f2910072e663367213ab572ffd28fc8963bc8668dfae5e93"
+  },
+  {
+    "id": "spotlight-artista-em-destaque",
+    "title": "Artista em destaque",
+    "path": "covers/destaques/spotlight-artista-em-destaque-v4-type68-live.webp",
+    "layout": "spotlight-live-typography",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "list_id": 8687277,
+    "list_name": "Nuvio Spotlight: The Powerhouse",
+    "list_fingerprint": "ab69c841bd7f5e6ca1b8f603d6cec4e5102a16374a97ecea5ad643449184bc39",
+    "list_count": 48,
+    "source": {
+      "type": "movie",
+      "id": 550,
+      "name": "Clube da Luta",
+      "path": "/c6OLXfKAk5BKeR6broC8pYiCquX.jpg"
+    },
+    "crop_center": [
+      0.62,
+      0.5
+    ],
+    "fade_px": 265,
+    "source_face": null,
+    "sha256": "6020afd73625289a63b0e0432c5c8bce21571cdf11ce5e178558b760e7058cf5"
+  },
+  {
+    "id": "spotlight-saga-em-destaque",
+    "title": "Saga em destaque",
+    "path": "covers/destaques/spotlight-saga-em-destaque-v4-type68-live.webp",
+    "layout": "spotlight-live-typography",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "list_id": 8687278,
+    "list_name": "Nuvio Spotlight: The Saga",
+    "list_fingerprint": "6b621a49099af918f04d680c6ca898d107e3ba6a02fe5f14010bc7027d6071b9",
+    "list_count": 5,
+    "source": {
+      "type": "movie",
+      "id": 562,
+      "name": "Duro de Matar",
+      "path": "/uNfsaypC3jeSkNhN2ulMEE5926.jpg"
+    },
+    "crop_center": [
+      0.62,
+      0.5
+    ],
+    "fade_px": 265,
+    "source_face": null,
+    "sha256": "c2426dbb36c60fc14497a26b1910009b28b7340ab77941e2a1cf62ce9c219f89"
+  },
+  {
+    "id": "spotlight-pulso-cultural",
+    "title": "Pulso cultural",
+    "path": "covers/destaques/spotlight-pulso-cultural-v4-type68-live.webp",
+    "layout": "spotlight-live-typography",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "list_id": 8687279,
+    "list_name": "Nuvio Spotlight: The Cultural Pulse",
+    "list_fingerprint": "7069f18dd6043a18bac75325524b3e541d722827fe12df7ae9a3cf8952f111f4",
+    "list_count": 28,
+    "source": {
+      "type": "movie",
+      "id": 1585,
+      "name": "A Felicidade Não Se Compra",
+      "path": "/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg"
+    },
+    "crop_center": [
+      0.0,
+      0.5
+    ],
+    "fade_px": 265,
+    "source_face": [
+      347,
+      441,
+      147,
+      147
+    ],
+    "sha256": "0f66c73597c1eb5f7783df9eb8eaa5f3c7505244404b3680190f12b109d22c00"
+  },
+  {
+    "id": "spotlight-cinema-de-prestigio",
+    "title": "Cinema de prestígio",
+    "path": "covers/destaques/spotlight-cinema-de-prestigio-v4-type68-live.webp",
+    "layout": "spotlight-live-typography",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "list_id": 8687280,
+    "list_name": "Nuvio Spotlight: The Prestige Darling",
+    "list_fingerprint": "7a0c0efda873cfd1e830eacd478f0190561c7e351a78337c7b55557e8a47686b",
+    "list_count": 30,
+    "source": {
+      "type": "movie",
+      "id": 629,
+      "name": "Os Suspeitos",
+      "path": "/hy0Hx9fMPk2fmw26Li60z1S2giU.jpg"
+    },
+    "crop_center": [
+      0.62,
+      0.5
+    ],
+    "fade_px": 265,
+    "source_face": null,
+    "sha256": "18fd6d26842b755f78dca6aa66e6911c98d0500a40e58868c8bc65138afbc74d"
+  },
+  {
+    "id": "spotlight-lendas-do-cinema",
+    "title": "Lendas do cinema",
+    "path": "covers/destaques/spotlight-lendas-do-cinema-v4-type68-live.webp",
+    "layout": "spotlight-live-typography",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "list_id": 8687281,
+    "list_name": "Nuvio Spotlight: The Living Legend",
+    "list_fingerprint": "92f0bfaf9380da880c0c4c6ca9dc17cd4d940168abc6b181306f4b4f398a20da",
+    "list_count": 40,
+    "source": {
+      "type": "person",
+      "id": 3895,
+      "name": "Michael Caine",
+      "path": "/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg",
+      "role": "actor",
+      "credited_work_ids": [
+        "movie:10437",
+        "movie:10536",
+        "movie:11033",
+        "movie:1124",
+        "movie:12582",
+        "movie:13156",
+        "movie:1485",
+        "movie:15247",
+        "movie:157336",
+        "movie:25941",
+        "movie:272",
+        "movie:310593"
+      ]
+    },
+    "crop_center": [
+      0.5,
+      0.435
+    ],
+    "fade_px": 91,
+    "source_face": [
+      184,
+      392,
+      874,
+      874
+    ],
+    "sha256": "f13026be893923b2651f493aee8c4d0eee46308fbb74063c4ab5368ccd26427f"
+  },
+  {
+    "id": "spotlight-sessao-nostalgia",
+    "title": "Sessão nostalgia",
+    "path": "covers/destaques/spotlight-sessao-nostalgia-v4-type68-live.webp",
+    "layout": "spotlight-live-typography",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "list_id": 8687282,
+    "list_name": "Nuvio Spotlight: Retro Rewind",
+    "list_fingerprint": "4b779004bc74aac70a281dd846f866c1d23ffd25a83d8bc5c3b1d9bc95a37a96",
+    "list_count": 30,
+    "source": {
+      "type": "movie",
+      "id": 1585,
+      "name": "A Felicidade Não Se Compra",
+      "path": "/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg"
+    },
+    "crop_center": [
+      0.0,
+      0.5
+    ],
+    "fade_px": 265,
+    "source_face": [
+      347,
+      441,
+      147,
+      147
+    ],
+    "sha256": "b38045942b4a50a222ccac4ebc42d0bcdf9a8412b2677bcd7827e3d7ac35487a"
+  }
+]
