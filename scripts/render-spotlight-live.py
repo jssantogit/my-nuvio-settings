@@ -57,21 +57,37 @@ def crop_photo(p,person):
  fade=265
  if b:fade=max(30,min(fade,round((b[0]-ox)*scale-16)))
  return im,[round(cx,4),round(cy,4)],fade,b
-def choose(folder,items,ranked):
+def choose(folder,items,ranked,used):
  ident=folder["id"];role={"spotlight-diretor-em-destaque":"director","spotlight-artista-em-destaque":"actor","spotlight-lendas-do-cinema":"actor"}.get(ident)
  if role:
   person=actor_or_director(ranked,role)
-  if person:
+  if person and ("person",person["id"]) not in used:
    try:p=api.art(person["path"]);return p,person
    except RuntimeError:pass
- for item in ranked+[i for i in items.values() if i not in ranked]:
-  path=item.get("backdrop_path") or item.get("poster_path")
-  if not path:continue
-  try:p=api.art(path)
-  except RuntimeError:continue
+ # For performer/saga covers, prefer authentic stills with a clearly detected
+ # face. Keep artworks unique even when current external lists overlap.
+ wants_face=ident in ("spotlight-artista-em-destaque","spotlight-saga-em-destaque","spotlight-em-destaque")
+ fallback=None;seen=set()
+ for rank,item in enumerate(ranked+[i for i in items.values() if i not in ranked]):
   typ,id=identity(item)
-  return p,{"type":typ,"id":id,"name":item.get("title") or item.get("name"),"path":path}
- raise RuntimeError("No actual list artwork for "+ident)
+  if (typ,id) in used:continue
+  paths=[item.get("backdrop_path") or item.get("poster_path")]
+  if wants_face and rank<6:
+   try:
+    bs=api.get(f"{typ}/{id}/images",include_image_language="null").get("backdrops",[])
+    paths.extend(x["file_path"] for x in sorted(bs,key=lambda v:(v.get("vote_count",0),v.get("width",0)),reverse=True)[:3] if x.get("iso_639_1") is None and x.get("width",0)>=960)
+   except RuntimeError:pass
+  for path in paths:
+   if not path or path in seen:continue
+   seen.add(path)
+   try:p=api.art(path)
+   except RuntimeError:continue
+   asset={"type":typ,"id":id,"name":item.get("title") or item.get("name"),"path":path}
+   if fallback is None:fallback=(p,asset)
+   if not wants_face or face(p):return p,asset
+  if wants_face and rank>=6 and fallback:break
+ if fallback:return fallback
+ raise RuntimeError("No distinct, authentic list artwork for "+ident)
 def compose(folder,p,asset):
  ident=folder["id"];base=spot.base_gradient(spot.STYLES[ident][1]);img,centering,fade,b=crop_photo(p,asset["type"]=="person")
  img=ImageEnhance.Brightness(img).enhance(.80 if asset["type"]=="person" else .84)
@@ -86,22 +102,22 @@ def main():
  cfg=read(CFG);status=read(STATUS);before={f["id"]:f["coverImageUrl"] for h in cfg for f in h["folders"]};folders=next(h for h in cfg if h["id"]=="hub-spotlight")["folders"]
  assert len(folders)==8 and {f["id"] for f in folders}==set(spot.STYLES)
  old={r["id"]:r for r in read(DOC/"artwork.json")} if (DOC/"artwork.json").exists() else {}
- manifest=[];rendered=[]
+ manifest=[];rendered=[];used=set()
  with tempfile.TemporaryDirectory() as tmp:
   tmp=Path(tmp)
   for folder in folders:
    id=folder["id"];lid,name,fp,items,ranked=read_list(folder);dest=OUT/(id+"-v4-type68-live.webp");path=str(dest.relative_to(ROOT))
    prev=old.get(id)
-   if prev and prev["list_fingerprint"]==fp and dest.is_file() and hashlib.sha256(dest.read_bytes()).hexdigest()==prev["sha256"]:
-    manifest.append(prev);continue
-   p,asset=choose(folder,items,ranked);im,cx,fade,fb=compose(folder,p,asset)
+   if prev and prev.get("selection_revision")==2 and (prev["source"]["type"],prev["source"]["id"]) not in used and prev["list_fingerprint"]==fp and dest.is_file() and hashlib.sha256(dest.read_bytes()).hexdigest()==prev["sha256"]:
+    manifest.append(prev);used.add((prev['source']['type'],prev['source']['id']));continue
+   p,asset=choose(folder,items,ranked,used);used.add((asset['type'],asset['id']));im,cx,fade,fb=compose(folder,p,asset)
    file=tmp/dest.name;im.save(file,"WEBP",quality=93,method=5)
    with Image.open(file) as ch:assert ch.size==(1280,720) and ch.format=="WEBP";ch.verify()
    if asset["type"]=="person":assert all((s.split(":")[0],int(s.split(":")[1])) in items for s in asset["credited_work_ids"])
    else:assert (asset["type"],asset["id"]) in items
-   manifest.append({"id":id,"title":folder["title"],"path":path,"layout":"spotlight-live-typography","font_px":68,"dimensions":[1280,720],"list_id":lid,"list_name":name,"list_fingerprint":fp,"list_count":len(items),"source":asset,"crop_center":cx,"fade_px":fade,"source_face":list(fb) if fb else None,"sha256":hashlib.sha256(file.read_bytes()).hexdigest()})
+   manifest.append({"id":id,"title":folder["title"],"path":path,"layout":"spotlight-live-typography","font_px":68,"dimensions":[1280,720],"list_id":lid,"list_name":name,"list_fingerprint":fp,"list_count":len(items),"selection_revision":2,"source":asset,"crop_center":cx,"fade_px":fade,"source_face":list(fb) if fb else None,"sha256":hashlib.sha256(file.read_bytes()).hexdigest()})
    rendered.append((file,dest));print(folder["title"],lid,asset["name"],flush=True)
-  assert len(manifest)==8
+  assert len(manifest)==8 and len(used)==8
   # Stage all eight before replacing actual live assets; never publish a partial batch.
   for src,dest in rendered:os.replace(src,dest)
  for f,r in zip(folders,manifest):
