@@ -176,7 +176,11 @@ if sp_path.exists():
    assert (r['map_source'] is not None)==(len(expected)==1)
    assert r['font_px']==68 and r['title_rendered'] is True
   elif r['layout']=='editorial-cutout-portraits':
-   assert len(r['sources'])==3 and {s['person'] for s in r['sources']}<={s['title'] for s in f['sources']}
+   assert len(r['sources'])==r.get('portrait_count',3) and {s['person'] for s in r['sources']}<={s['title'] for s in f['sources']}
+   if 'portrait_count' in r:
+    assert r['portrait_count']==2 and r['title_separator'] is False and r['display_title']==f['title'].replace(' ·','')
+    assert len(r['face_boxes'])==2 and r['face_boxes'][0][2]+24<=r['face_boxes'][1][0]
+    assert all(b[0]>=r['title_box'][2]+24 for b in r['face_boxes'])
    assert all(s['profile_path'] for s in r['sources']) and all(b[3]==720 for b in r['portrait_boxes'])
    assert r['font_px']==68 and r['title_to_art_horizontal_gap_px']>=40
   else:assert r['layout']=='awards-laurel' and r['font_px']==68
