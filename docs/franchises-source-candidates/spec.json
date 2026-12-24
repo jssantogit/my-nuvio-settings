@@ -1,0 +1,1219 @@
+{
+  "franchise-marvel": {
+    "parts": [
+      [
+        "marvel",
+        [
+          "movie",
+          "The Avengers",
+          2012
+        ],
+        [
+          "company",
+          "Marvel",
+          420
+        ]
+      ]
+    ],
+    "color": [
+      174,
+      46,
+      51
+    ]
+  },
+  "franchise-dc": {
+    "parts": [
+      [
+        "dc",
+        [
+          "movie",
+          "The Dark Knight",
+          2008
+        ],
+        [
+          "company",
+          "DC Comics",
+          429
+        ]
+      ]
+    ],
+    "color": [
+      72,
+      128,
+      183
+    ]
+  },
+  "franchise-star-wars": {
+    "parts": [
+      [
+        "star-wars",
+        [
+          "movie",
+          "Star Wars",
+          1977
+        ],
+        [
+          "movie",
+          "Star Wars",
+          1977
+        ]
+      ]
+    ],
+    "color": [
+      190,
+      155,
+      75
+    ],
+    "pilot": "star-wars"
+  },
+  "franchise-star-trek": {
+    "parts": [
+      [
+        "star-trek",
+        [
+          "movie",
+          "Star Trek",
+          2009
+        ],
+        [
+          "movie",
+          "Star Trek",
+          2009
+        ]
+      ]
+    ],
+    "color": [
+      105,
+      147,
+      193
+    ]
+  },
+  "franchise-middle-earth": {
+    "parts": [
+      [
+        "lotr",
+        [
+          "movie",
+          "The Lord of the Rings: The Fellowship of the Ring",
+          2001
+        ],
+        [
+          "movie",
+          "The Lord of the Rings: The Fellowship of the Ring",
+          2001
+        ]
+      ],
+      [
+        "hobbit",
+        [
+          "movie",
+          "The Hobbit: An Unexpected Journey",
+          2012
+        ],
+        [
+          "movie",
+          "The Hobbit: An Unexpected Journey",
+          2012
+        ]
+      ]
+    ],
+    "color": [
+      167,
+      137,
+      83
+    ],
+    "modifier": "TERRA-MÉDIA"
+  },
+  "franchise-wizarding-world": {
+    "parts": [
+      [
+        "harry-potter",
+        [
+          "movie",
+          "Harry Potter and the Philosopher's Stone",
+          2001
+        ],
+        [
+          "movie",
+          "Harry Potter and the Philosopher's Stone",
+          2001
+        ]
+      ],
+      [
+        "fantastic-beasts",
+        [
+          "movie",
+          "Fantastic Beasts and Where to Find Them",
+          2016
+        ],
+        [
+          "movie",
+          "Fantastic Beasts and Where to Find Them",
+          2016
+        ]
+      ]
+    ],
+    "color": [
+      165,
+      134,
+      91
+    ],
+    "modifier": "MUNDO BRUXO"
+  },
+  "franchise-jurassic": {
+    "parts": [
+      [
+        "jurassic-park",
+        [
+          "movie",
+          "Jurassic Park",
+          1993
+        ],
+        [
+          "movie",
+          "Jurassic Park",
+          1993
+        ]
+      ],
+      [
+        "jurassic-world",
+        [
+          "movie",
+          "Jurassic World",
+          2015
+        ],
+        [
+          "movie",
+          "Jurassic World",
+          2015
+        ]
+      ]
+    ],
+    "color": [
+      170,
+      128,
+      67
+    ]
+  },
+  "franchise-alien-predator": {
+    "parts": [
+      [
+        "alien",
+        [
+          "movie",
+          "Alien",
+          1979
+        ],
+        [
+          "movie",
+          "Alien",
+          1979
+        ]
+      ],
+      [
+        "predator",
+        [
+          "movie",
+          "Predator",
+          1987
+        ],
+        [
+          "movie",
+          "Predator",
+          1987
+        ]
+      ]
+    ],
+    "color": [
+      108,
+      151,
+      113
+    ]
+  },
+  "franchise-monsterverse": {
+    "parts": [
+      [
+        "godzilla",
+        [
+          "movie",
+          "Godzilla",
+          2014
+        ],
+        [
+          "movie",
+          "Godzilla",
+          2014
+        ]
+      ],
+      [
+        "kong",
+        [
+          "movie",
+          "Kong: Skull Island",
+          2017
+        ],
+        [
+          "movie",
+          "King Kong",
+          2005
+        ]
+      ]
+    ],
+    "color": [
+      108,
+      136,
+      157
+    ],
+    "modifier": "MONSTERVERSE"
+  },
+  "franchise-spy": {
+    "parts": [
+      [
+        "007",
+        [
+          "movie",
+          "Casino Royale",
+          2006
+        ],
+        [
+          "movie",
+          "Casino Royale",
+          2006
+        ]
+      ],
+      [
+        "mission-impossible",
+        [
+          "movie",
+          "Mission: Impossible",
+          1996
+        ],
+        [
+          "movie",
+          "Mission: Impossible",
+          1996
+        ]
+      ]
+    ],
+    "color": [
+      137,
+      154,
+      170
+    ],
+    "modifier": "ESPIONAGEM"
+  },
+  "franchise-indiana-jones": {
+    "parts": [
+      [
+        "indiana-jones",
+        [
+          "movie",
+          "Raiders of the Lost Ark",
+          1981
+        ],
+        [
+          "movie",
+          "Raiders of the Lost Ark",
+          1981
+        ]
+      ]
+    ],
+    "color": [
+      192,
+      139,
+      63
+    ]
+  },
+  "franchises-avatar": {
+    "parts": [
+      [
+        "avatar",
+        [
+          "movie",
+          "Avatar",
+          2009
+        ],
+        [
+          "movie",
+          "Avatar",
+          2009
+        ]
+      ]
+    ],
+    "color": [
+      74,
+      147,
+      190
+    ]
+  },
+  "franchises-de-volta-para-o-futuro": {
+    "parts": [
+      [
+        "de-volta-para-o-futuro",
+        [
+          "movie",
+          "Back to the Future",
+          1985
+        ],
+        [
+          "movie",
+          "Back to the Future",
+          1985
+        ]
+      ]
+    ],
+    "color": [
+      193,
+      120,
+      50
+    ]
+  },
+  "franchises-blade-runner": {
+    "parts": [
+      [
+        "blade-runner",
+        [
+          "movie",
+          "Blade Runner",
+          1982
+        ],
+        [
+          "movie",
+          "Blade Runner",
+          1982
+        ]
+      ]
+    ],
+    "color": [
+      150,
+      113,
+      170
+    ]
+  },
+  "franchises-duna": {
+    "parts": [
+      [
+        "duna",
+        [
+          "movie",
+          "Dune",
+          2021
+        ],
+        [
+          "movie",
+          "Dune",
+          2021
+        ]
+      ]
+    ],
+    "color": [
+      184,
+      126,
+      80
+    ]
+  },
+  "franchises-velozes-e-furiosos": {
+    "parts": [
+      [
+        "velozes-e-furiosos",
+        [
+          "movie",
+          "The Fast and the Furious",
+          2001
+        ],
+        [
+          "movie",
+          "The Fast and the Furious",
+          2001
+        ]
+      ]
+    ],
+    "color": [
+      147,
+      148,
+      154
+    ]
+  },
+  "franchises-john-wick": {
+    "parts": [
+      [
+        "john-wick",
+        [
+          "movie",
+          "John Wick",
+          2014
+        ],
+        [
+          "movie",
+          "John Wick",
+          2014
+        ]
+      ]
+    ],
+    "color": [
+      130,
+      111,
+      160
+    ]
+  },
+  "franchises-matrix": {
+    "parts": [
+      [
+        "matrix",
+        [
+          "movie",
+          "The Matrix",
+          1999
+        ],
+        [
+          "movie",
+          "The Matrix",
+          1999
+        ]
+      ]
+    ],
+    "color": [
+      83,
+      158,
+      122
+    ],
+    "pilot": "matrix"
+  },
+  "franchises-transformers": {
+    "parts": [
+      [
+        "transformers",
+        [
+          "movie",
+          "Transformers",
+          2007
+        ],
+        [
+          "movie",
+          "Transformers",
+          2007
+        ]
+      ]
+    ],
+    "color": [
+      127,
+      145,
+      174
+    ]
+  },
+  "franchises-o-poderoso-chefao": {
+    "parts": [
+      [
+        "o-poderoso-chefao",
+        [
+          "movie",
+          "The Godfather",
+          1972
+        ],
+        [
+          "movie",
+          "The Godfather",
+          1972
+        ]
+      ]
+    ],
+    "color": [
+      167,
+      133,
+      96
+    ]
+  },
+  "franchises-jogos-vorazes": {
+    "parts": [
+      [
+        "jogos-vorazes",
+        [
+          "movie",
+          "The Hunger Games",
+          2012
+        ],
+        [
+          "movie",
+          "The Hunger Games",
+          2012
+        ]
+      ]
+    ],
+    "color": [
+      195,
+      119,
+      65
+    ]
+  },
+  "franchises-maze-runner": {
+    "parts": [
+      [
+        "maze-runner",
+        [
+          "movie",
+          "The Maze Runner",
+          2014
+        ],
+        [
+          "movie",
+          "The Maze Runner",
+          2014
+        ]
+      ]
+    ],
+    "color": [
+      113,
+      139,
+      113
+    ]
+  },
+  "franchises-piratas-do-caribe": {
+    "parts": [
+      [
+        "piratas-do-caribe",
+        [
+          "movie",
+          "Pirates of the Caribbean: The Curse of the Black Pearl",
+          2003
+        ],
+        [
+          "movie",
+          "Pirates of the Caribbean: The Curse of the Black Pearl",
+          2003
+        ]
+      ]
+    ],
+    "color": [
+      148,
+      140,
+      89
+    ]
+  },
+  "franchises-as-cronicas-de-narnia": {
+    "parts": [
+      [
+        "as-cronicas-de-narnia",
+        [
+          "movie",
+          "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+          2005
+        ],
+        [
+          "movie",
+          "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+          2005
+        ]
+      ]
+    ],
+    "color": [
+      159,
+      139,
+      185
+    ]
+  },
+  "franchises-invocacao-do-mal": {
+    "parts": [
+      [
+        "invocacao-do-mal",
+        [
+          "movie",
+          "The Conjuring",
+          2013
+        ],
+        [
+          "movie",
+          "The Conjuring",
+          2013
+        ]
+      ]
+    ],
+    "color": [
+      143,
+      122,
+      98
+    ]
+  },
+  "franchises-jogos-mortais": {
+    "parts": [
+      [
+        "jogos-mortais",
+        [
+          "movie",
+          "Saw",
+          2004
+        ],
+        [
+          "movie",
+          "Saw",
+          2004
+        ]
+      ]
+    ],
+    "color": [
+      159,
+      89,
+      86
+    ]
+  },
+  "franchises-panico": {
+    "parts": [
+      [
+        "panico",
+        [
+          "movie",
+          "Scream",
+          1996
+        ],
+        [
+          "movie",
+          "Scream",
+          1996
+        ]
+      ]
+    ],
+    "color": [
+      148,
+      129,
+      144
+    ]
+  },
+  "franchises-halloween": {
+    "parts": [
+      [
+        "halloween",
+        [
+          "movie",
+          "Halloween",
+          1978
+        ],
+        [
+          "movie",
+          "Halloween",
+          1978
+        ]
+      ]
+    ],
+    "color": [
+      182,
+      112,
+      61
+    ]
+  },
+  "franchises-premonicao": {
+    "parts": [
+      [
+        "premonicao",
+        [
+          "movie",
+          "Final Destination",
+          2000
+        ],
+        [
+          "movie",
+          "Final Destination",
+          2000
+        ]
+      ]
+    ],
+    "color": [
+      132,
+      142,
+      159
+    ]
+  },
+  "franchises-mad-max": {
+    "parts": [
+      [
+        "mad-max",
+        [
+          "movie",
+          "Mad Max",
+          1979
+        ],
+        [
+          "movie",
+          "Mad Max",
+          1979
+        ]
+      ]
+    ],
+    "color": [
+      189,
+      123,
+      67
+    ]
+  },
+  "franchises-o-exterminador-do-futuro": {
+    "parts": [
+      [
+        "o-exterminador-do-futuro",
+        [
+          "movie",
+          "The Terminator",
+          1984
+        ],
+        [
+          "movie",
+          "The Terminator",
+          1984
+        ]
+      ]
+    ],
+    "color": [
+      114,
+      145,
+      181
+    ]
+  },
+  "franchises-rocky": {
+    "parts": [
+      [
+        "rocky",
+        [
+          "movie",
+          "Rocky",
+          1976
+        ],
+        [
+          "movie",
+          "Rocky",
+          1976
+        ]
+      ]
+    ],
+    "color": [
+      169,
+      142,
+      102
+    ]
+  },
+  "franchises-creed": {
+    "parts": [
+      [
+        "creed",
+        [
+          "movie",
+          "Creed",
+          2015
+        ],
+        [
+          "movie",
+          "Creed",
+          2015
+        ]
+      ]
+    ],
+    "color": [
+      129,
+      142,
+      169
+    ]
+  },
+  "franchises-jason-bourne": {
+    "parts": [
+      [
+        "jason-bourne",
+        [
+          "movie",
+          "The Bourne Identity",
+          2002
+        ],
+        [
+          "movie",
+          "The Bourne Identity",
+          2002
+        ]
+      ]
+    ],
+    "color": [
+      122,
+      144,
+      155
+    ]
+  },
+  "franchises-kingsman": {
+    "parts": [
+      [
+        "kingsman",
+        [
+          "movie",
+          "Kingsman: The Secret Service",
+          2014
+        ],
+        [
+          "movie",
+          "Kingsman: The Secret Service",
+          2014
+        ]
+      ]
+    ],
+    "color": [
+      177,
+      145,
+      87
+    ]
+  },
+  "franchises-planeta-dos-macacos-reinicio": {
+    "parts": [
+      [
+        "planeta-dos-macacos-reinicio",
+        [
+          "movie",
+          "Rise of the Planet of the Apes",
+          2011
+        ],
+        [
+          "movie",
+          "Rise of the Planet of the Apes",
+          2011
+        ]
+      ]
+    ],
+    "color": [
+      137,
+      157,
+      107
+    ],
+    "modifier": "REINÍCIO"
+  },
+  "franchises-shrek": {
+    "parts": [
+      [
+        "shrek",
+        [
+          "movie",
+          "Shrek",
+          2001
+        ],
+        [
+          "movie",
+          "Shrek",
+          2001
+        ]
+      ]
+    ],
+    "color": [
+      124,
+      165,
+      78
+    ],
+    "pilot": "shrek"
+  },
+  "franchises-toy-story": {
+    "parts": [
+      [
+        "toy-story",
+        [
+          "movie",
+          "Toy Story",
+          1995
+        ],
+        [
+          "movie",
+          "Toy Story",
+          1995
+        ]
+      ]
+    ],
+    "color": [
+      80,
+      150,
+      194
+    ]
+  },
+  "franchises-como-treinar-o-seu-dragao": {
+    "parts": [
+      [
+        "como-treinar-o-seu-dragao",
+        [
+          "movie",
+          "How to Train Your Dragon",
+          2010
+        ],
+        [
+          "movie",
+          "How to Train Your Dragon",
+          2010
+        ]
+      ]
+    ],
+    "color": [
+      117,
+      157,
+      133
+    ]
+  },
+  "franchises-kung-fu-panda": {
+    "parts": [
+      [
+        "kung-fu-panda",
+        [
+          "movie",
+          "Kung Fu Panda",
+          2008
+        ],
+        [
+          "movie",
+          "Kung Fu Panda",
+          2008
+        ]
+      ]
+    ],
+    "color": [
+      192,
+      127,
+      61
+    ]
+  },
+  "franchises-a-era-do-gelo": {
+    "parts": [
+      [
+        "a-era-do-gelo",
+        [
+          "movie",
+          "Ice Age",
+          2002
+        ],
+        [
+          "movie",
+          "Ice Age",
+          2002
+        ]
+      ]
+    ],
+    "color": [
+      119,
+      173,
+      199
+    ]
+  },
+  "franchises-meu-malvado-favorito": {
+    "parts": [
+      [
+        "meu-malvado-favorito",
+        [
+          "movie",
+          "Despicable Me",
+          2010
+        ],
+        [
+          "movie",
+          "Despicable Me",
+          2010
+        ]
+      ]
+    ],
+    "color": [
+      185,
+      155,
+      76
+    ]
+  },
+  "franchises-sonic": {
+    "parts": [
+      [
+        "sonic",
+        [
+          "movie",
+          "Sonic the Hedgehog",
+          2020
+        ],
+        [
+          "movie",
+          "Sonic the Hedgehog",
+          2020
+        ]
+      ]
+    ],
+    "color": [
+      80,
+      149,
+      219
+    ]
+  },
+  "franchises-dragon-ball-filmes": {
+    "parts": [
+      [
+        "dragon-ball",
+        [
+          "movie",
+          "Dragon Ball Super: Broly",
+          2018
+        ],
+        [
+          "tv",
+          "Dragon Ball",
+          1986
+        ]
+      ]
+    ],
+    "color": [
+      199,
+      130,
+      63
+    ],
+    "modifier": "FILMES",
+    "pilot": "dragon-ball"
+  },
+  "franchises-naruto-filmes": {
+    "parts": [
+      [
+        "naruto",
+        [
+          "movie",
+          "Naruto the Movie: Ninja Clash in the Land of Snow",
+          2004
+        ],
+        [
+          "tv",
+          "Naruto",
+          2002
+        ]
+      ]
+    ],
+    "color": [
+      191,
+      132,
+      66
+    ],
+    "modifier": "FILMES"
+  },
+  "franchises-one-piece-filmes": {
+    "parts": [
+      [
+        "one-piece",
+        [
+          "movie",
+          "One Piece Film Red",
+          2022
+        ],
+        [
+          "tv",
+          "One Piece",
+          1999
+        ]
+      ]
+    ],
+    "color": [
+      169,
+      98,
+      89
+    ],
+    "modifier": "FILMES"
+  },
+  "franchises-demon-slayer-filmes": {
+    "parts": [
+      [
+        "demon-slayer",
+        [
+          "movie",
+          "Demon Slayer: Kimetsu no Yaiba - The Movie: Mugen Train",
+          2020
+        ],
+        [
+          "tv",
+          "Demon Slayer: Kimetsu no Yaiba",
+          2019
+        ]
+      ]
+    ],
+    "color": [
+      167,
+      100,
+      103
+    ],
+    "modifier": "FILMES"
+  },
+  "franchises-evangelion-filmes": {
+    "parts": [
+      [
+        "evangelion",
+        [
+          "movie",
+          "Evangelion: 1.0 You Are (Not) Alone",
+          2007
+        ],
+        [
+          "tv",
+          "Neon Genesis Evangelion",
+          1995
+        ]
+      ]
+    ],
+    "color": [
+      150,
+      112,
+      180
+    ],
+    "modifier": "FILMES"
+  },
+  "franchises-pokemon-filmes": {
+    "parts": [
+      [
+        "pokemon",
+        [
+          "movie",
+          "Pokémon: The First Movie",
+          1998
+        ],
+        [
+          "tv",
+          "Pokémon",
+          1997
+        ]
+      ]
+    ],
+    "color": [
+      184,
+      160,
+      65
+    ],
+    "modifier": "FILMES"
+  },
+  "franchises-detective-conan-filmes": {
+    "parts": [
+      [
+        "detective-conan",
+        [
+          "movie",
+          "Detective Conan: The Time Bombed Skyscraper",
+          1997
+        ],
+        [
+          "tv",
+          "Detective Conan",
+          1996
+        ]
+      ]
+    ],
+    "color": [
+      103,
+      141,
+      192
+    ],
+    "modifier": "FILMES"
+  },
+  "franchises-my-hero-academia-filmes": {
+    "parts": [
+      [
+        "my-hero-academia",
+        [
+          "movie",
+          "My Hero Academia: Two Heroes",
+          2018
+        ],
+        [
+          "tv",
+          "My Hero Academia",
+          2016
+        ]
+      ]
+    ],
+    "color": [
+      164,
+      147,
+      74
+    ],
+    "modifier": "FILMES"
+  }
+}
