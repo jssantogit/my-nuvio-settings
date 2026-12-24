@@ -1,0 +1,149 @@
+{
+  "logos": {
+    "mgm": {
+      "key": "mgm",
+      "kind": "company",
+      "id": 21,
+      "name": "Metro-Goldwyn-Mayer",
+      "index": 3,
+      "file_path": "/aOWKh4gkNrfFZ3Ep7n0ckPhoGb5.png",
+      "kind_source": "tmdb-logo",
+      "url": "https://image.tmdb.org/t/p/original/aOWKh4gkNrfFZ3Ep7n0ckPhoGb5.png"
+    },
+    "lantz": {
+      "key": "lantz",
+      "kind": "company",
+      "id": 8520,
+      "name": "Walter Lantz Productions",
+      "index": 1,
+      "file_path": "/x6HLTQILKcImVQ3GvVCwy35W5fz.png",
+      "kind_source": "tmdb-logo",
+      "url": "https://image.tmdb.org/t/p/original/x6HLTQILKcImVQ3GvVCwy35W5fz.png"
+    },
+    "ghibli": {
+      "key": "ghibli",
+      "kind": "company",
+      "id": 10342,
+      "name": "Studio Ghibli",
+      "index": 1,
+      "file_path": "/uFuxPEZRUcBTEiYIxjHJq62Vr77.png",
+      "kind_source": "tmdb-logo",
+      "url": "https://image.tmdb.org/t/p/original/uFuxPEZRUcBTEiYIxjHJq62Vr77.png"
+    },
+    "illumination": {
+      "key": "illumination",
+      "kind": "company",
+      "id": 6704,
+      "name": "Illumination",
+      "index": 2,
+      "file_path": "/xte4JnhtBJfHSR5jqtHQwvyLgk0.png",
+      "kind_source": "tmdb-logo",
+      "url": "https://image.tmdb.org/t/p/original/xte4JnhtBJfHSR5jqtHQwvyLgk0.png"
+    },
+    "warner-animation": {
+      "key": "warner-animation",
+      "kind": "company",
+      "id": 174,
+      "name": "Warner Bros. Pictures",
+      "index": 1,
+      "file_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "kind_source": "tmdb-logo",
+      "url": "https://image.tmdb.org/t/p/original/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png"
+    },
+    "adult-swim": {
+      "key": "adult-swim",
+      "kind": "network",
+      "id": 80,
+      "name": "Adult Swim",
+      "index": 1,
+      "file_path": "/tHZPHOLc6iF27G34cAZGPsMtMSy.png",
+      "kind_source": "tmdb-logo",
+      "url": "https://image.tmdb.org/t/p/original/tHZPHOLc6iF27G34cAZGPsMtMSy.png"
+    },
+    "disney-junior": {
+      "key": "disney-junior",
+      "kind": "network",
+      "id": 281,
+      "name": "Disney Junior",
+      "index": 1,
+      "file_path": "/wlkOIl5YUluIn1VjUF829jau4y4.png",
+      "kind_source": "tmdb-logo",
+      "url": "https://image.tmdb.org/t/p/original/wlkOIl5YUluIn1VjUF829jau4y4.png"
+    },
+    "pbs": {
+      "key": "pbs",
+      "kind": "network",
+      "id": 14,
+      "name": "PBS",
+      "index": 3,
+      "file_path": "/jUjwHMchBZRR8NNajTOGOevzJ98.png",
+      "kind_source": "tmdb-logo",
+      "url": "https://image.tmdb.org/t/p/original/jUjwHMchBZRR8NNajTOGOevzJ98.png"
+    },
+    "depatie": {
+      "key": "depatie",
+      "name": "DePatie–Freleng Enterprises",
+      "kind_source": "commons-logo",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/DePatie%E2%80%93Freleng_Enterprises.svg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:DePatie%E2%80%93Freleng_Enterprises.svg"
+    }
+  },
+  "scenes": {
+    "animation-recent": {
+      "id": "animation-recent",
+      "work": "O Gatola da Cartola",
+      "media_type": "movie",
+      "tmdb_id": 1117898,
+      "date": "2026-10-31",
+      "backdrop_path": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+      "index": 2
+    },
+    "animation-great": {
+      "id": "animation-great",
+      "work": "Spider-Man: Into the Spider-Verse",
+      "media_type": "movie",
+      "tmdb_id": 324857,
+      "year": 2018,
+      "backdrop_path": "/shROD2YqREzo4TuonTsTVnnjpPC.jpg",
+      "index": 3
+    },
+    "animation-kids": {
+      "id": "animation-kids",
+      "work": "Bluey",
+      "media_type": "tv",
+      "tmdb_id": 82728,
+      "year": 2018,
+      "backdrop_path": "/7iTOLVTKoBLwDYcoOA1qTS6NY5y.jpg",
+      "index": 2
+    },
+    "animation-family-animacao-musical": {
+      "id": "animation-family-animacao-musical",
+      "work": "Coco",
+      "media_type": "movie",
+      "tmdb_id": 354912,
+      "year": 2017,
+      "backdrop_path": "/bnkf3C2ZMF6i7MLOemWqEHDMqfh.jpg",
+      "index": 3
+    },
+    "animation-family": {
+      "group": "family",
+      "media_type": "movie",
+      "work": "Paddington 2",
+      "year": 2017,
+      "tmdb_id": 346648,
+      "backdrop_path": "/kRVUMsXFzhuXjr20JcCGc6TapxA.jpg",
+      "index": 2,
+      "id": "animation-family"
+    },
+    "animation-adult": {
+      "group": "adult",
+      "media_type": "tv",
+      "work": "BoJack Horseman",
+      "year": 2014,
+      "tmdb_id": 61222,
+      "backdrop_path": "/81BCTObfPk0EvarJpUgnGXHvM9x.jpg",
+      "index": 4,
+      "id": "animation-adult"
+    }
+  }
+}

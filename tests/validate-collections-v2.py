@@ -61,6 +61,16 @@ if nostalgia_path.exists():
  assert len({r['backdrop_path'] for r in nostalgia.values()})==13
  assert all(r['font_px']==68 and r['screen_size']==[432,243] and r['title_to_tv_horizontal_gap_px']>=72 for r in nostalgia.values())
  CM.update(nostalgia)
+brand_path=ROOT/'docs/brand-animation-production/artwork.json'
+if brand_path.exists():
+ brand={r['id']:r for r in read('docs/brand-animation-production/artwork.json')}
+ assert len(brand)==25 and sum(r['kind']=='logo' for r in brand.values())==19
+ assert sum(r['kind']=='scene' for r in brand.values())==6
+ assert all(r['font_px']==68 and r['sources'] for r in brand.values())
+ assert all(r['kind']=='logo' and r['screen_size']==[432,243] and r['title_to_tv_horizontal_gap_px']>=72 for r in brand.values() if r['id'].startswith('cartoons-'))
+ assert all(r['title_to_art_horizontal_gap_px']>=74 for r in brand.values() if not r['id'].startswith('cartoons-'))
+ CM.update(brand)
+
 prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
 for c in covers:
  h,f=F[c['folder_id']]

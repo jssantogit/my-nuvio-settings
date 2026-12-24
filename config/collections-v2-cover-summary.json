@@ -1,9 +1,9 @@
 {
   "total": 325,
   "counts": {
-    "approved": 140,
-    "pending": 130,
-    "legacy": 55
+    "approved": 155,
+    "pending": 123,
+    "legacy": 47
   },
   "sections": [
     {
@@ -66,8 +66,7 @@
       "id": "hub-animation-family",
       "title": "Animação e Família",
       "counts": {
-        "pending": 7,
-        "legacy": 8
+        "approved": 15
       }
     },
     {
