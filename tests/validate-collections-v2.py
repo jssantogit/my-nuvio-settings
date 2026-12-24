@@ -28,6 +28,14 @@ if nav_applied:
  nav_summary=read('docs/collections-v2-navigation/summary.json');nav_plan=read('docs/collections-v2-navigation/plan.json')
  summary=dict(summary,final_sources=nav_summary['final_sources'],final_folders=nav_summary['final_folders'])
  ledger=read('docs/collections-v2-navigation/source-ledger.json')
+content_path=ROOT/'docs/collections-v2-content-filter/summary.json'
+content_applied=content_path.exists()
+if content_applied:
+ ledger=read('docs/collections-v2-content-filter/source-ledger.json')
+ import importlib.util
+ content_spec=importlib.util.spec_from_file_location('content_filter',ROOT/'scripts/apply-collections-v2-content-filter.py')
+ content_filter=importlib.util.module_from_spec(content_spec);content_spec.loader.exec_module(content_filter)
+ content_filter.validate(new,read('docs/collections-v2-content-filter/policy.json'))
 covers=read('config/collections-v2-cover-status.json');manifest=read('config/cover-typography-manifest.json')
 F={f['id']:(h,f) for h in new for f in h['folders']};O={f['id']:(h,f) for h in old for f in h['folders']}
 def sig(s):
@@ -109,6 +117,7 @@ if repair_applied:
  changed.update(read('docs/collections-v2-functional-repair/changed-origins.json'))
  if editorial_applied:changed.update(read('docs/collections-v2-editorial/changed-origins.json'))
  if nav_applied:changed.update(read('docs/collections-v2-navigation/changed-origins.json'))
+ if content_applied:changed.update(read('docs/collections-v2-content-filter/changed-origins.json'))
  assert len(ledger)==1407 and repair_summary['all_folders_and_cover_fields_unchanged']
  assert repair_summary['active_origin_count']+repair_summary['retired_origin_count']==1407
  import importlib.util

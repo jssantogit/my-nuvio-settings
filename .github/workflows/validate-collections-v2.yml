@@ -16,6 +16,8 @@ on:
       - docs/collections-v2-functional-repair/**
       - docs/collections-v2-editorial/**
       - docs/collections-v2-navigation/**
+      - docs/collections-v2-content-filter/**
+      - scripts/apply-collections-v2-content-filter.py
       - scripts/organize-collections-v2-navigation.py
       - scripts/reorganize-collections-v2.py
       - scripts/repair-collections-v2.py
@@ -73,9 +75,14 @@ jobs:
           else
             cp /tmp/brand-consolidated/editorial.json /tmp/brand-consolidated/navigation.json
           fi
+          if test -f docs/collections-v2-content-filter/summary.json; then
+            python scripts/apply-collections-v2-content-filter.py /tmp/brand-consolidated/navigation.json --output /tmp/brand-consolidated/content-filter.json
+          else
+            cp /tmp/brand-consolidated/navigation.json /tmp/brand-consolidated/content-filter.json
+          fi
           python - <<'PY'
           import json
-          a=json.load(open('/tmp/brand-consolidated/navigation.json'))
+          a=json.load(open('/tmp/brand-consolidated/content-filter.json'))
           b=json.load(open('config/collections-v2.json'))
           for data in (a,b):
               for h in data:

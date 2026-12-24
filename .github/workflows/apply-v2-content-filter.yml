@@ -1,0 +1,57 @@
+name: Apply V2 targeted content filter
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - scripts/audit-v2-content-filter.py
+      - .github/workflows/apply-v2-content-filter.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: v2-live-refresh
+  cancel-in-progress: false
+jobs:
+  content-filter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: collections-v2-spotlight-covers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python scripts/audit-v2-content-filter.py probe
+          python scripts/apply-collections-v2-content-filter.py config/collections-v2.json --output config/collections-v2.json --publish
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - run: |
+          python tests/validate-collections-v2.py
+          python scripts/export-collections-v2.py
+          python scripts/refresh-collections-v2-windows.py config/collections-v2.json --date 2027-01-01 --output /tmp/content-new-year.json
+          python - <<'PY'
+          import json, importlib.util
+          spec=importlib.util.spec_from_file_location('policy','scripts/apply-collections-v2-content-filter.py')
+          m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+          p=json.load(open('docs/collections-v2-content-filter/policy.json'))
+          for path in ('exports/collections-v2.json','/tmp/content-new-year.json'):
+              m.validate(json.load(open(path)),p)
+          PY
+      - run: python scripts/audit-v2-content-filter.py audit
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          TRAKT_CLIENT_ID: ${{ secrets.TRAKT_CLIENT_ID }}
+      - run: |
+          git add config/collections-v2.json exports/ docs/collections-v2-content-filter/
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish verified targeted adult-content exclusions across V2 Discover sources"
+          git push origin HEAD
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: content-filter-audit
+          path: docs/collections-v2-content-filter/
