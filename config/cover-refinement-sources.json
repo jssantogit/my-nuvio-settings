@@ -1,0 +1,152 @@
+{
+  "spotlight": {
+    "spotlight-em-destaque": {
+      "file": "spot-notting.jpg",
+      "url": "https://image.tmdb.org/t/p/w1280/gznkDTmyJflVCImfC36dr0EDy5W.jpg",
+      "center": [
+        0.74,
+        0.47
+      ],
+      "tone": 0.84,
+      "work": "Um Lugar Chamado Notting Hill"
+    },
+    "spotlight-diretor-em-destaque": {
+      "file": "spot-director.jpg",
+      "url": "https://image.tmdb.org/t/p/w1280/oguBZ1ubDnY1FTrUXxjULulbXKV.jpg",
+      "center": [
+        0.5,
+        0.28
+      ],
+      "tone": 0.8,
+      "work": "Nancy Meyers"
+    },
+    "spotlight-artista-em-destaque": {
+      "file": "spot-artist.jpg",
+      "url": "https://image.tmdb.org/t/p/w1280/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg",
+      "center": [
+        0.79,
+        0.43
+      ],
+      "tone": 0.84,
+      "work": "Orgulho e Preconceito"
+    },
+    "spotlight-saga-em-destaque": {
+      "file": "spot-saga.jpg",
+      "url": "https://image.tmdb.org/t/p/w1280/9rSpxsMhG1FnFtUDdvSAXdtLtb3.jpg",
+      "center": [
+        0.82,
+        0.42
+      ],
+      "tone": 0.78,
+      "work": "O Diário de Bridget Jones"
+    },
+    "spotlight-pulso-cultural": {
+      "file": "spot-pulso.jpg",
+      "url": "https://image.tmdb.org/t/p/w1280/gz1Lr0WcKJ1eg7mfN0AfAPXbI7h.jpg",
+      "center": [
+        0.5,
+        0.48
+      ],
+      "tone": 0.84,
+      "work": "Amor à Primeira Vista"
+    },
+    "spotlight-cinema-de-prestigio": {
+      "file": "spot-prestige.jpg",
+      "url": "https://image.tmdb.org/t/p/w1280/A8EzeMnCrQfnNZVpULItCbYlK7C.jpg",
+      "center": [
+        0.72,
+        0.4
+      ],
+      "tone": 0.84,
+      "work": "Adoráveis Mulheres"
+    },
+    "spotlight-lendas-do-cinema": {
+      "file": "spot-legend.jpg",
+      "url": "https://image.tmdb.org/t/p/w1280/cPRq7uH3PIFcHilP15BrMKunink.jpg",
+      "center": [
+        0.5,
+        0.25
+      ],
+      "tone": 0.8,
+      "work": "Kate Winslet"
+    },
+    "spotlight-sessao-nostalgia": {
+      "file": "spot-nostalgia.jpg",
+      "url": "https://image.tmdb.org/t/p/w1280/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
+      "center": [
+        0.52,
+        0.45
+      ],
+      "tone": 0.84,
+      "work": "Se Meu Apartamento Falasse"
+    }
+  },
+  "moods": {
+    "moods-themes-inteligencia-artificial-e-robos": {
+      "file": "mood-ai-main.jpg",
+      "url": "https://api-asset-production.s3.amazonaws.com/media/images/ExMachina_ThumbA_LmwqAYf.jpg",
+      "work": "Ex Machina",
+      "tmdb_id": 264660,
+      "media_type": "movie",
+      "source": "A24",
+      "source_page": "https://a24films.com/films/ex-machina",
+      "palette": "#649ccc",
+      "exposure": 1
+    },
+    "moods-themes-adaptacoes-de-anime-e-manga": {
+      "file": "mood-alice-3.jpg",
+      "url": "https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQUQO4SFVYgngtcXZhzTIVGk_FNltXTTWk4j1VixB9dxbOqlPV9IIkATCgHvReAXU4gsPhSKZihv7qGG31QPT3mkyXyauEzImpws9-ZEZLaS7xJaGScJJk7kgX7KvAIwjezj3bvGg2NaEtCeZ_U_gGSxu.jpg?r=7b8",
+      "work": "Alice in Borderland",
+      "tmdb_id": 110316,
+      "media_type": "tv",
+      "source": "Netflix Tudum",
+      "source_page": "https://www.netflix.com/tudum/articles/alice-in-borderland-season-3-release-date-news",
+      "palette": "#9a65ae",
+      "exposure": 1
+    },
+    "moods-themes-tribunais-e-dramas-juridicos": {
+      "file": "mood-jury.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/12_Angry_Men_scene.jpg",
+      "work": "12 Angry Men",
+      "tmdb_id": 389,
+      "media_type": "movie",
+      "source": "United Artists trailer via Wikimedia Commons",
+      "source_page": "https://commons.wikimedia.org/wiki/File:12_Angry_Men_scene.jpg",
+      "palette": "#a99b70",
+      "exposure": 1
+    },
+    "moods-themes-terror-gotico-e-de-epoca": {
+      "file": "mood-gothic-scene.jpg",
+      "url": "https://imgix.bustle.com/wmag/2016/12/15/5852c5d957dfc3b0230f4bed_2449_D009_00122R_CROP.jpg?w=1280&fm=jpg",
+      "work": "Crimson Peak",
+      "tmdb_id": 201085,
+      "media_type": "movie",
+      "source": "W Magazine / production still",
+      "source_page": "https://www.wmagazine.com/story/behind-the-scenes-of-crimson-peak",
+      "palette": "#9b6ba1",
+      "exposure": 1.12
+    }
+  },
+  "anime": {
+    "anime-vida-escolar": {
+      "file": "kaguya-full.png",
+      "url": "https://kaguyasama-anime.com/2nd/assets/img/chara/img_chara01.png",
+      "source_page": "https://kaguyasama-anime.com/2nd/character/",
+      "accent": "#ab4d68",
+      "character": "Kaguya Shinomiya"
+    },
+    "anime-amadurecimento-e-juventude": {
+      "base": "covers/v2/anime/anime-amadurecimento-e-juventude-v1.4.webp",
+      "file": "anime-amadurecimento-e-juventude.webp",
+      "accent": "#b36b98",
+      "character": "Hitori Gotou",
+      "method": "reuse exact approved V1.4 right-side artwork; redraw left typographic area"
+    }
+  },
+  "asiaMap": {
+    "source": "https://commons.wikimedia.org/wiki/File:Blank_Map-Asia-Locator.svg",
+    "license": "CC0-1.0",
+    "raw": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Blank_Map-Asia-Locator.svg",
+    "asset": "assets/asia-continent-mask.png"
+  }
+}
