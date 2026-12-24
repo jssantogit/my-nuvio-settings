@@ -634,49 +634,49 @@
     "folder_id": "movies-western",
     "title": "Faroeste",
     "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-western-v2.webp"
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-western-v3-transmission.webp"
   },
   {
     "section_id": "hub-movies",
     "folder_id": "movies-music",
     "title": "Música e musicais",
     "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-music-v2.webp"
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-music-v3-transmission.webp"
   },
   {
     "section_id": "hub-movies",
     "folder_id": "movies-independent",
     "title": "Cinema independente",
     "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-independent-v2.webp"
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-independent-v3-transmission.webp"
   },
   {
     "section_id": "hub-series",
     "folder_id": "series-airing",
     "title": "Séries atuais",
     "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-airing-v2.webp"
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-airing-v3-transmission.webp"
   },
   {
     "section_id": "hub-series",
     "folder_id": "series-completed",
     "title": "Séries consagradas",
     "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-completed-v2.webp"
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-completed-v3-transmission.webp"
   },
   {
     "section_id": "hub-series",
     "folder_id": "series-miniseries",
     "title": "Minisséries e telefilmes premiados",
     "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-miniseries-v2.webp"
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-miniseries-v3-transmission.webp"
   },
   {
     "section_id": "hub-series",
     "folder_id": "series-telenovelas",
     "title": "Novelas",
     "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-telenovelas-v2.webp"
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-telenovelas-v3-transmission.webp"
   },
   {
     "section_id": "hub-anime",
