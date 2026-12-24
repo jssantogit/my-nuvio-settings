@@ -33,17 +33,18 @@ def background(color,center=(1010,250)):
    pixels.append(tuple(round(b+g*c) for b,c in zip((15,16,19),color)))
  small.putdata(pixels)
  return small.resize((W,H),Image.Resampling.BICUBIC)
-def title(im,t,base=625):
+def title(im,t,base=625,max_width=590):
  d=ImageDraw.Draw(im)
  b=d.multiline_textbbox((0,0),t,font=F,spacing=10)
- assert b[2]-b[0]<=590
+ assert b[2]-b[0]<=max_width,(t,b)
  d.multiline_text((80-b[0],base-b[3]),t,font=F,spacing=10,fill=(246,244,241))
  # The right-hand artwork begins at x=680 or later; typography stays clear.
 def accent(color,k=.9):return tuple(round(c*k) for c in color)
 
 def graphic(title_s,photo,color,kind):
  im=background(color,(980,320))
- d=ImageDraw.Draw(im)
+ layer=Image.new('RGBA',(W,H)) if kind=='relacionamentos' else im
+ d=ImageDraw.Draw(layer)
  c=accent(color,.95); faint=accent(color,.38)
  # Clean pictograms rather than a TV-shaped container.
  d.arc((749,110,1195,556),204,349,fill=faint,width=3)
@@ -140,10 +141,14 @@ def graphic(title_s,photo,color,kind):
   d.line([(836,470),(900,470)],fill=faint,width=7)
   d.line([(1044,470),(1108,470)],fill=faint,width=7)
  else:raise ValueError(kind)
- title(im,title_s)
+ if kind=='relacionamentos':
+  icon=layer.crop((747,108,1198,559)).resize((370,370),Image.Resampling.LANCZOS)
+  im.paste(icon,(825,149),icon)
+ title(im,title_s,max_width=665 if kind=='relacionamentos' else 590)
  return im
 
 def wrap(s):
+ if s=='Relacionamentos e encontros':return 'Relacionamentos\ne encontros'
  d=ImageDraw.Draw(Image.new("RGB",(1,1))); words=s.split()
  for n in range(1,len(words)+1):
   valid=[]
@@ -172,7 +177,7 @@ for folder in hub["folders"]:
  path=str(p.relative_to(ROOT))
  d=ImageDraw.Draw(im);b=d.multiline_textbbox((0,0),t,font=F,spacing=10)
  title_box=[80,625-(b[3]-b[1]),80+b[2]-b[0],625]
- gap=749-title_box[2];assert gap>=72,(id,gap)
+ gap=(825 if kind=='relacionamentos' else 749)-title_box[2];assert gap>=72,(id,gap)
  rows.append({"id":id,"title":name,"path":path,"kind":"pictogram","layout":"tv-programs-graphic","font_px":68,"dimensions":[1280,720],"palette":"#"+"".join(f"{c:02x}" for c in color),"symbol":kind,"title_box":title_box,"title_to_art_horizontal_gap_px":gap,"sha256":hashlib.sha256(p.read_bytes()).hexdigest()})
  imgs.append(im)
  folder["coverImageUrl"]=PREFIX+path;folder["hideTitle"]=True;folder["tileShape"]="LANDSCAPE" if folder.get("tileShape")=="LANDSCAPE" else folder.get("tileShape")
