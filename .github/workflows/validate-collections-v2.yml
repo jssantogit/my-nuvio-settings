@@ -1,0 +1,28 @@
+name: Validate consolidated Collections V2
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - config/collections-v2.json
+      - config/collections-v2-original.json
+      - config/collections-v2-cover-status.json
+      - docs/collections-v2-consolidation/**
+      - scripts/consolidate-collections-v2.py
+      - scripts/refresh-collections-v2-windows.py
+      - tests/validate-collections-v2.py
+      - .github/workflows/validate-collections-v2.yml
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tests/validate-collections-v2.py
+      - run: |
+          python scripts/consolidate-collections-v2.py config/collections-v2-original.json config/cover-typography-manifest.json /tmp/consolidated --as-of 2026-12-24
+          cmp /tmp/consolidated/collections-v2.json config/collections-v2.json
+          python scripts/refresh-collections-v2-windows.py config/collections-v2.json --date 2026-12-25 --output /tmp/refreshed.json

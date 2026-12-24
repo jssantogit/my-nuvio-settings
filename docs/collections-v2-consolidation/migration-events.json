@@ -1,0 +1,5780 @@
+[
+  {
+    "kind": "create",
+    "folder": "mood-action-adventure",
+    "title": "Ação e aventura"
+  },
+  {
+    "kind": "create",
+    "folder": "mood-science-fiction",
+    "title": "Ficção científica"
+  },
+  {
+    "kind": "create",
+    "folder": "mood-drama",
+    "title": "Drama"
+  },
+  {
+    "kind": "create",
+    "folder": "mood-horror",
+    "title": "Terror"
+  },
+  {
+    "kind": "create",
+    "folder": "mood-suspense",
+    "title": "Suspense"
+  },
+  {
+    "kind": "create",
+    "folder": "mood-crime",
+    "title": "Crime e investigação"
+  },
+  {
+    "kind": "create",
+    "folder": "mood-history",
+    "title": "História e política"
+  },
+  {
+    "kind": "create",
+    "folder": "mood-sports",
+    "title": "Esportes"
+  },
+  {
+    "kind": "route",
+    "source": "movies-romance",
+    "target": "mood-romance",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-romance",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "series-romance",
+    "target": "mood-romance",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "series-romance",
+    "section": "hub-series"
+  },
+  {
+    "kind": "route",
+    "source": "movies-romance-e-comedia",
+    "target": "mood-romance",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-romance-e-comedia",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "movies-fantasy",
+    "target": "mood-fantasy",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-fantasy",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "series-scifi-fantasy",
+    "target": "mood-fantasy",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "series-scifi-fantasy",
+    "section": "hub-series"
+  },
+  {
+    "kind": "route",
+    "source": "movies-scifi",
+    "target": "mood-science-fiction",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-scifi",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "movies-action-adventure",
+    "target": "mood-action-adventure",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-action-adventure",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "series-action-adventure",
+    "target": "mood-action-adventure",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "series-action-adventure",
+    "section": "hub-series"
+  },
+  {
+    "kind": "route",
+    "source": "movies-aventura",
+    "target": "mood-action-adventure",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-aventura",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "movies-horror",
+    "target": "mood-horror",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-horror",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "movies-thriller",
+    "target": "mood-suspense",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-thriller",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "movies-misterio",
+    "target": "mood-mystery-investigation",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-misterio",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "series-mystery-thriller",
+    "target": "mood-mystery-investigation",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "series-mystery-thriller",
+    "section": "hub-series"
+  },
+  {
+    "kind": "route",
+    "source": "series-series-de-misterio",
+    "target": "mood-mystery-investigation",
+    "count": 3
+  },
+  {
+    "kind": "remove",
+    "folder": "series-series-de-misterio",
+    "section": "hub-series"
+  },
+  {
+    "kind": "route",
+    "source": "movies-crime-mafia",
+    "target": "mood-crime",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-crime-mafia",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "movies-drama",
+    "target": "mood-drama",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-drama",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "series-drama",
+    "target": "mood-drama",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "series-drama",
+    "section": "hub-series"
+  },
+  {
+    "kind": "route",
+    "source": "movies-comedy",
+    "target": "mood-comedy",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-comedy",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "series-comedy",
+    "target": "mood-comedy",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "series-comedy",
+    "section": "hub-series"
+  },
+  {
+    "kind": "route",
+    "source": "movies-historia-e-biografias",
+    "target": "mood-history",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-historia-e-biografias",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "movies-sports",
+    "target": "mood-sports",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-sports",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "series-series-historicas-e-de-guerra",
+    "target": "mood-history",
+    "count": 3
+  },
+  {
+    "kind": "remove",
+    "folder": "series-series-historicas-e-de-guerra",
+    "section": "hub-series"
+  },
+  {
+    "kind": "route",
+    "source": "movies-cinema-de-animacao",
+    "target": "animation-great",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-cinema-de-animacao",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "series-series-de-animacao",
+    "target": "animation-great",
+    "count": 3
+  },
+  {
+    "kind": "remove",
+    "folder": "series-series-de-animacao",
+    "section": "hub-series"
+  },
+  {
+    "kind": "route",
+    "source": "movies-cinema-familiar",
+    "target": "animation-family",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-cinema-familiar",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "route",
+    "source": "series-series-familiares",
+    "target": "animation-family",
+    "count": 3
+  },
+  {
+    "kind": "remove",
+    "folder": "series-series-familiares",
+    "section": "hub-series"
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-war-history:1"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "10752"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-war-history:1"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "36"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-war-history:2"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "10752"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-war-history:2"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "36"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-war-history:3"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "10752"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-war-history:3",
+      "movies-historia-e-biografias:2"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "36"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-war-history:4"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "10752"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-war-history:4",
+      "movies-historia-e-biografias:4"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "36"
+    }
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-war-history",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-thriller-mystery:1"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "53"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-thriller-mystery:1"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-thriller-mystery:2"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "53"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-thriller-mystery:2"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-thriller-mystery:3",
+      "movies-thriller:2"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "53"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-thriller-mystery:3",
+      "movies-misterio:2"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-thriller-mystery:4",
+      "movies-thriller:4"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "53"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-thriller-mystery:4",
+      "movies-misterio:4"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "remove",
+    "folder": "movies-thriller-mystery",
+    "section": "hub-movies"
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:1"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "80"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:1"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:2"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "80"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:2"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:3"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "80"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:3"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:4"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "80"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:4"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "remove",
+    "folder": "series-crime-investigation",
+    "section": "hub-series"
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:1"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:1"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "10765"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:2"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:2"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "10765"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:3"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:3"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "10765"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:4"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:4"
+    ],
+    "reason": "Distribute original OR across mutually labelled theme owners",
+    "changes": {
+      "withGenres": "10765"
+    }
+  },
+  {
+    "kind": "remove",
+    "folder": "series-horror-supernatural",
+    "section": "hub-series"
+  },
+  {
+    "kind": "route",
+    "source": "anime-romance-slice",
+    "target": "anime-shoujo-josei",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "anime-romance-slice",
+    "section": "hub-anime"
+  },
+  {
+    "kind": "route",
+    "source": "anime-shoujo-josei",
+    "target": "mood-romance",
+    "count": 4
+  },
+  {
+    "kind": "route",
+    "source": "anime-shoujo-josei",
+    "target": "mood-drama",
+    "count": 2
+  },
+  {
+    "kind": "route",
+    "source": "anime-shoujo-josei",
+    "target": "anime-vida-escolar",
+    "count": 2
+  },
+  {
+    "kind": "remove",
+    "folder": "anime-shoujo-josei",
+    "section": "hub-anime"
+  },
+  {
+    "kind": "route",
+    "source": "anime-shounen",
+    "target": "anime-action-adventure",
+    "count": 3
+  },
+  {
+    "kind": "remove",
+    "folder": "anime-shounen",
+    "section": "hub-anime"
+  },
+  {
+    "kind": "route",
+    "source": "anime-action-adventure",
+    "target": "anime-artes-marciais-e-torneios",
+    "count": 2
+  },
+  {
+    "kind": "route",
+    "source": "anime-action-adventure",
+    "target": "mood-fantasy",
+    "count": 1
+  },
+  {
+    "kind": "route",
+    "source": "anime-action-adventure",
+    "target": "mood-action-adventure",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "anime-action-adventure",
+    "section": "hub-anime"
+  },
+  {
+    "kind": "route",
+    "source": "anime-upcoming",
+    "target": "anime-current-season",
+    "count": 3
+  },
+  {
+    "kind": "remove",
+    "folder": "anime-upcoming",
+    "section": "hub-anime"
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-current-season:1",
+      "discover-new-releases:3"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-08-26",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-current-season:2"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-06-27",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-upcoming:1"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-08-26",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-upcoming:2"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-08-26",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-upcoming:3"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-08-26",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "route",
+    "source": "anime-popular",
+    "target": "mood-action-adventure",
+    "count": 1
+  },
+  {
+    "kind": "route",
+    "source": "anime-popular",
+    "target": "mood-fantasy",
+    "count": 1
+  },
+  {
+    "kind": "route",
+    "source": "anime-seinen",
+    "target": "mood-drama",
+    "count": 2
+  },
+  {
+    "kind": "route",
+    "source": "anime-seinen",
+    "target": "mood-mystery-investigation",
+    "count": 1
+  },
+  {
+    "kind": "route",
+    "source": "anime-seinen",
+    "target": "mood-fantasy",
+    "count": 1
+  },
+  {
+    "kind": "remove",
+    "folder": "anime-seinen",
+    "section": "hub-anime"
+  },
+  {
+    "kind": "route",
+    "source": "anime-horror-psychological",
+    "target": "mood-mystery-investigation",
+    "count": 1
+  },
+  {
+    "kind": "route",
+    "source": "anime-horror-psychological",
+    "target": "mood-drama",
+    "count": 1
+  },
+  {
+    "kind": "route",
+    "source": "anime-horror-psychological",
+    "target": "mood-horror",
+    "count": 2
+  },
+  {
+    "kind": "remove",
+    "folder": "anime-horror-psychological",
+    "section": "hub-anime"
+  },
+  {
+    "kind": "route",
+    "source": "anime-isekai-fantasy",
+    "target": "mood-fantasy",
+    "count": 2
+  },
+  {
+    "kind": "route",
+    "source": "anime-isekai-fantasy",
+    "target": "anime-isekai-e-mundos-de-jogo",
+    "count": 2
+  },
+  {
+    "kind": "remove",
+    "folder": "anime-isekai-fantasy",
+    "section": "hub-anime"
+  },
+  {
+    "kind": "route",
+    "source": "special-asia",
+    "target": "asia-cinema",
+    "count": 6
+  },
+  {
+    "kind": "remove",
+    "folder": "special-asia",
+    "section": "hub-specials"
+  },
+  {
+    "kind": "remove",
+    "folder": "asia-romance",
+    "section": "hub-asia"
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-historical:1"
+    ],
+    "reason": "Drama geral cannot be called historical; preserve country drama query",
+    "changes": {
+      "withGenres": "18"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-historical:1"
+    ],
+    "reason": "TV war/politics is not an attestation of historical doramas",
+    "changes": {
+      "withGenres": "10768"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-historical:2"
+    ],
+    "reason": "Drama geral cannot be called historical; preserve country drama query",
+    "changes": {
+      "withGenres": "18"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-historical:2"
+    ],
+    "reason": "TV war/politics is not an attestation of historical doramas",
+    "changes": {
+      "withGenres": "10768"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-historical:3"
+    ],
+    "reason": "Drama geral cannot be called historical; preserve country drama query",
+    "changes": {
+      "withGenres": "18"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-historical:3"
+    ],
+    "reason": "TV war/politics is not an attestation of historical doramas",
+    "changes": {
+      "withGenres": "10768"
+    }
+  },
+  {
+    "kind": "remove",
+    "folder": "asia-historical",
+    "section": "hub-asia"
+  },
+  {
+    "kind": "route",
+    "source": "asia-crime-thriller",
+    "target": "mood-crime",
+    "count": 5
+  },
+  {
+    "kind": "remove",
+    "folder": "asia-crime-thriller",
+    "section": "hub-asia"
+  },
+  {
+    "kind": "route",
+    "source": "asia-fantasy",
+    "target": "mood-fantasy",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "asia-fantasy",
+    "section": "hub-asia"
+  },
+  {
+    "kind": "route",
+    "source": "discover-community",
+    "target": "special-awards",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "discover-community",
+    "section": "hub-discover"
+  },
+  {
+    "kind": "route",
+    "source": "discover-classicos-para-redescobrir",
+    "target": "discover-rediscovered",
+    "count": 6
+  },
+  {
+    "kind": "remove",
+    "folder": "discover-classicos-para-redescobrir",
+    "section": "hub-discover"
+  },
+  {
+    "kind": "route",
+    "source": "special-classics",
+    "target": "discover-rediscovered",
+    "count": 5
+  },
+  {
+    "kind": "remove",
+    "folder": "special-classics",
+    "section": "hub-specials"
+  },
+  {
+    "kind": "route",
+    "source": "discover-hidden-gems",
+    "target": "discover-cinema-mundial-em-alta",
+    "count": 1
+  },
+  {
+    "kind": "route",
+    "source": "discover-hidden-gems",
+    "target": "movies-independent",
+    "count": 2
+  },
+  {
+    "kind": "remove",
+    "folder": "discover-hidden-gems",
+    "section": "hub-discover"
+  },
+  {
+    "kind": "remove",
+    "folder": "discover-animacao-em-evidencia",
+    "section": "hub-discover"
+  },
+  {
+    "kind": "filter",
+    "origins": [],
+    "reason": "Cross-provider recent theatrical/TV release available in BR",
+    "changes": {
+      "withWatchProviders": "8|1796|9|119|337|384|1899|1825|350|531|2303|2616|307",
+      "releaseDateGte": "2026-06-27",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [],
+    "reason": "Cross-provider recent theatrical/TV release available in BR",
+    "changes": {
+      "withWatchProviders": "8|1796|9|119|337|384|1899|1825|350|531|2303|2616|307|283",
+      "releaseDateGte": "2026-08-26",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "rename",
+    "folder": "discover-streaming-new",
+    "old": "Novidades no streaming",
+    "new": "Lançamentos disponíveis no streaming"
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "discover-anticipated:1"
+    ],
+    "reason": "Upcoming release window; existing project uses this contract",
+    "changes": {
+      "releaseDateGte": "2026-12-25",
+      "releaseDateLte": "2027-12-24",
+      "voteCountGte": null
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "discover-anticipated:2"
+    ],
+    "reason": "Upcoming release window; existing project uses this contract",
+    "changes": {
+      "releaseDateGte": "2026-12-25",
+      "releaseDateLte": "2027-12-24",
+      "voteCountGte": null
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "discover-anticipated:3"
+    ],
+    "reason": "Upcoming release window; existing project uses this contract",
+    "changes": {
+      "releaseDateGte": "2026-12-25",
+      "releaseDateLte": "2027-12-24",
+      "voteCountGte": null
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "discover-anticipated:4"
+    ],
+    "reason": "Upcoming release window; existing project uses this contract",
+    "changes": {
+      "releaseDateGte": "2026-12-25",
+      "releaseDateLte": "2027-12-24",
+      "voteCountGte": null
+    }
+  },
+  {
+    "kind": "rename",
+    "folder": "discover-anticipated",
+    "old": "Grandes produções em evidência",
+    "new": "Próximas estreias"
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "discover-new-releases:1"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-06-27",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "discover-new-releases:2"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-08-26",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "discover-new-releases:3"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-08-26",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "discover-new-releases:4"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-06-27",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "route",
+    "source": "discover-cult-favorites",
+    "target": "movies-independent",
+    "count": 1
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-airing:1"
+    ],
+    "reason": "Séries atuais must have an explicit recent window",
+    "changes": {
+      "releaseDateGte": "2025-12-24",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-airing:2"
+    ],
+    "reason": "Séries atuais must have an explicit recent window",
+    "changes": {
+      "releaseDateGte": "2025-12-24",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-airing:3"
+    ],
+    "reason": "Séries atuais must have an explicit recent window",
+    "changes": {
+      "releaseDateGte": "2025-12-24",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-airing:4"
+    ],
+    "reason": "Séries atuais must have an explicit recent window",
+    "changes": {
+      "releaseDateGte": "2025-12-24",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "route",
+    "source": "discover-binge",
+    "target": "series-miniseries",
+    "count": 1
+  },
+  {
+    "kind": "route",
+    "source": "discover-binge",
+    "target": "series-completed",
+    "count": 3
+  },
+  {
+    "kind": "remove",
+    "folder": "discover-binge",
+    "section": "hub-discover"
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "discover-binge:1"
+    ],
+    "reason": "Preserve disjoint current and established catalog windows",
+    "changes": {
+      "releaseDateLte": "2025-12-23"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "discover-binge:2"
+    ],
+    "reason": "Preserve disjoint current and established catalog windows",
+    "changes": {
+      "releaseDateLte": "2025-12-23"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "discover-binge:4"
+    ],
+    "reason": "Preserve disjoint current and established catalog windows",
+    "changes": {
+      "releaseDateLte": "2025-12-23"
+    }
+  },
+  {
+    "kind": "route",
+    "source": "classic-cartoons-nickelodeon-acervo-classico",
+    "target": "cartoons-nickelodeon",
+    "count": 3
+  },
+  {
+    "kind": "remove",
+    "folder": "classic-cartoons-nickelodeon-acervo-classico",
+    "section": "hub-classic-cartoons"
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-nickelodeon:1"
+    ],
+    "reason": "Cartoon network must select animation, not live action",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-nickelodeon:2"
+    ],
+    "reason": "Cartoon network must select animation, not live action",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-nickelodeon:3"
+    ],
+    "reason": "Cartoon network must select animation, not live action",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "classic-cartoons-nickelodeon-acervo-classico:1"
+    ],
+    "reason": "Cartoon network must select animation, not live action",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "classic-cartoons-nickelodeon-acervo-classico:2"
+    ],
+    "reason": "Cartoon network must select animation, not live action",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "classic-cartoons-nickelodeon-acervo-classico:3"
+    ],
+    "reason": "Cartoon network must select animation, not live action",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "route",
+    "source": "cartoons-brazilian",
+    "target": "brazil-animacao-brasileira",
+    "count": 2
+  },
+  {
+    "kind": "remove",
+    "folder": "cartoons-brazilian",
+    "section": "hub-classic-cartoons"
+  },
+  {
+    "kind": "route",
+    "source": "animation-family-walt-disney-studios",
+    "target": "animation-disney",
+    "count": 6
+  },
+  {
+    "kind": "remove",
+    "folder": "animation-family-walt-disney-studios",
+    "section": "hub-animation-family"
+  },
+  {
+    "kind": "route",
+    "source": "animation-disney",
+    "target": "special-studios",
+    "count": 1
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-disney-classics:1"
+    ],
+    "reason": "Cartoons and nostalgic catalogue requires animation",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-disney-classics:1"
+    ],
+    "reason": "Classic Disney temporal cut",
+    "changes": {
+      "releaseDateLte": "2009-12-31"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-disney-classics:2"
+    ],
+    "reason": "Cartoons and nostalgic catalogue requires animation",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-disney-classics:2"
+    ],
+    "reason": "Classic Disney temporal cut",
+    "changes": {
+      "releaseDateLte": "2009-12-31"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-disney-classics:3"
+    ],
+    "reason": "Cartoons and nostalgic catalogue requires animation",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-disney-classics:3"
+    ],
+    "reason": "Classic Disney temporal cut",
+    "changes": {
+      "releaseDateLte": "2009-12-31"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-disney-tv:1"
+    ],
+    "reason": "Cartoons and nostalgic catalogue requires animation",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-disney-tv:2"
+    ],
+    "reason": "Cartoons and nostalgic catalogue requires animation",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-disney-tv:3"
+    ],
+    "reason": "Cartoons and nostalgic catalogue requires animation",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-dreamworks-tv:1"
+    ],
+    "reason": "Cartoons and nostalgic catalogue requires animation",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-dreamworks-tv:2"
+    ],
+    "reason": "Cartoons and nostalgic catalogue requires animation",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-dreamworks-tv:3"
+    ],
+    "reason": "Cartoons and nostalgic catalogue requires animation",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-warner-looney:1"
+    ],
+    "reason": "Cartoons and nostalgic catalogue requires animation",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-warner-looney:2"
+    ],
+    "reason": "Cartoons and nostalgic catalogue requires animation",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "cartoons-warner-looney:3"
+    ],
+    "reason": "Cartoons and nostalgic catalogue requires animation",
+    "changes": {
+      "withGenres": "16"
+    }
+  },
+  {
+    "kind": "move",
+    "folder": "classic-cartoons-adult-swim",
+    "old": "hub-classic-cartoons",
+    "new": "hub-animation-family"
+  },
+  {
+    "kind": "move",
+    "folder": "classic-cartoons-disney-junior",
+    "old": "hub-classic-cartoons",
+    "new": "hub-animation-family"
+  },
+  {
+    "kind": "move",
+    "folder": "classic-cartoons-pbs-animacoes",
+    "old": "hub-classic-cartoons",
+    "new": "hub-animation-family"
+  },
+  {
+    "kind": "route",
+    "source": "animation-family-aventura-em-familia",
+    "target": "animation-family",
+    "count": 3
+  },
+  {
+    "kind": "remove",
+    "folder": "animation-family-aventura-em-familia",
+    "section": "hub-animation-family"
+  },
+  {
+    "kind": "route",
+    "source": "animation-family-comedia-para-toda-a-familia",
+    "target": "animation-family",
+    "count": 3
+  },
+  {
+    "kind": "remove",
+    "folder": "animation-family-comedia-para-toda-a-familia",
+    "section": "hub-animation-family"
+  },
+  {
+    "kind": "route",
+    "source": "animation-family-fantasia-para-toda-a-familia",
+    "target": "animation-family",
+    "count": 3
+  },
+  {
+    "kind": "remove",
+    "folder": "animation-family-fantasia-para-toda-a-familia",
+    "section": "hub-animation-family"
+  },
+  {
+    "kind": "route",
+    "source": "animation-great",
+    "target": "animation-recent",
+    "count": 1
+  },
+  {
+    "kind": "route",
+    "source": "animation-great",
+    "target": "animation-recent",
+    "count": 1
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "animation-recent:1"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-06-27",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "animation-recent:2"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-08-26",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "animation-recent:3"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-06-27",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "animation-recent:4",
+      "animation-recent:2",
+      "discover-animacao-em-evidencia:6",
+      "series-series-de-animacao:3"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-08-26",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "discover-animacao-em-evidencia:3",
+      "animation-recent:1",
+      "movies-cinema-de-animacao:3"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-06-27",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "discover-animacao-em-evidencia:6"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-08-26",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-cinema-de-animacao:3"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-06-27",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-series-de-animacao:3"
+    ],
+    "reason": "Bound the stated recent-release window",
+    "changes": {
+      "releaseDateGte": "2026-08-26",
+      "releaseDateLte": "2026-12-24"
+    }
+  },
+  {
+    "kind": "rename",
+    "folder": "animation-great",
+    "old": "Grandes animações",
+    "new": "Animações populares e aclamadas"
+  },
+  {
+    "kind": "move",
+    "folder": "tv-programs-a-e",
+    "old": "hub-tv-programs",
+    "new": "hub-streaming"
+  },
+  {
+    "kind": "move",
+    "folder": "tv-programs-mtv",
+    "old": "hub-tv-programs",
+    "new": "hub-streaming"
+  },
+  {
+    "kind": "move",
+    "folder": "tv-programs-bravo",
+    "old": "hub-tv-programs",
+    "new": "hub-streaming"
+  },
+  {
+    "kind": "move",
+    "folder": "tv-programs-travel-channel",
+    "old": "hub-tv-programs",
+    "new": "hub-streaming"
+  },
+  {
+    "kind": "move",
+    "folder": "tv-programs-science-channel",
+    "old": "hub-tv-programs",
+    "new": "hub-streaming"
+  },
+  {
+    "kind": "move",
+    "folder": "tv-programs-motortrend",
+    "old": "hub-tv-programs",
+    "new": "hub-streaming"
+  },
+  {
+    "kind": "move",
+    "folder": "tv-programs-smithsonian-channel",
+    "old": "hub-tv-programs",
+    "new": "hub-streaming"
+  },
+  {
+    "kind": "move",
+    "folder": "tv-programs-oxygen",
+    "old": "hub-tv-programs",
+    "new": "hub-streaming"
+  },
+  {
+    "kind": "move",
+    "folder": "tv-programs-cooking-channel",
+    "old": "hub-tv-programs",
+    "new": "hub-streaming"
+  },
+  {
+    "kind": "move",
+    "folder": "tv-programs-game-show-network",
+    "old": "hub-tv-programs",
+    "new": "hub-streaming"
+  },
+  {
+    "kind": "move",
+    "folder": "tv-history-channel",
+    "old": "hub-tv-programs",
+    "new": "hub-streaming"
+  },
+  {
+    "kind": "move",
+    "folder": "tv-national-geographic",
+    "old": "hub-tv-programs",
+    "new": "hub-streaming"
+  },
+  {
+    "kind": "route",
+    "source": "tv-animal-planet",
+    "target": "docs-nature",
+    "count": 4
+  },
+  {
+    "kind": "remove",
+    "folder": "tv-animal-planet",
+    "section": "hub-tv-programs"
+  },
+  {
+    "kind": "create",
+    "folder": "streaming-food-network-rede",
+    "title": "Food Network · rede"
+  },
+  {
+    "kind": "create",
+    "folder": "streaming-tlc-rede",
+    "title": "TLC · rede"
+  },
+  {
+    "kind": "create",
+    "folder": "streaming-hgtv-rede",
+    "title": "HGTV · rede"
+  },
+  {
+    "kind": "create",
+    "folder": "streaming-discovery-rede",
+    "title": "Discovery Channel · rede"
+  },
+  {
+    "kind": "rename",
+    "folder": "tv-food-network",
+    "old": "Culinária e Food Network",
+    "new": "Culinária e gastronomia"
+  },
+  {
+    "kind": "rename",
+    "folder": "tv-tlc-lifestyle",
+    "old": "TLC e estilo de vida",
+    "new": "Transformações e estilo de vida"
+  },
+  {
+    "kind": "rename",
+    "folder": "tv-hgtv-homes",
+    "old": "HGTV, casas e reformas",
+    "new": "Casas e reformas"
+  },
+  {
+    "kind": "route",
+    "source": "tv-discovery-science",
+    "target": "tv-cars-machines",
+    "count": 1
+  },
+  {
+    "kind": "remove",
+    "folder": "tv-discovery-science",
+    "section": "hub-tv-programs"
+  },
+  {
+    "kind": "create",
+    "folder": "streaming-investigation-discovery",
+    "title": "Investigation Discovery · rede"
+  },
+  {
+    "kind": "route",
+    "source": "tv-investigation-id",
+    "target": "docs-true-crime",
+    "count": 3
+  },
+  {
+    "kind": "remove",
+    "folder": "tv-investigation-id",
+    "section": "hub-tv-programs"
+  },
+  {
+    "kind": "route",
+    "source": "tv-programs-imoveis-e-estilo-de-vida",
+    "target": "tv-hgtv-homes",
+    "count": 2
+  },
+  {
+    "kind": "remove",
+    "folder": "tv-programs-imoveis-e-estilo-de-vida",
+    "section": "hub-tv-programs"
+  },
+  {
+    "kind": "route",
+    "source": "tv-programs-talentos-e-conhecimentos",
+    "target": "tv-game-shows",
+    "count": 3
+  },
+  {
+    "kind": "remove",
+    "folder": "tv-programs-talentos-e-conhecimentos",
+    "section": "hub-tv-programs"
+  },
+  {
+    "kind": "route",
+    "source": "tv-talk-late-night",
+    "target": "brazil-programas-brasileiros",
+    "count": 1
+  },
+  {
+    "kind": "rename",
+    "folder": "tv-talk-late-night",
+    "old": "Talk shows e programas brasileiros",
+    "new": "Talk shows e entrevistas"
+  },
+  {
+    "kind": "route",
+    "source": "documentaries-biografias-e-historias-reais",
+    "target": "docs-biographies",
+    "count": 6
+  },
+  {
+    "kind": "remove",
+    "folder": "documentaries-biografias-e-historias-reais",
+    "section": "hub-documentaries"
+  },
+  {
+    "kind": "route",
+    "source": "brazil-globoplay-brasil",
+    "target": "streaming-globoplay",
+    "count": 6
+  },
+  {
+    "kind": "remove",
+    "folder": "brazil-globoplay-brasil",
+    "section": "hub-brazil"
+  },
+  {
+    "kind": "rename",
+    "folder": "brazil-cinema-de-outros-tempos",
+    "old": "Cinema de outros tempos",
+    "new": "Cinema brasileiro de 1990–2009"
+  },
+  {
+    "kind": "rename",
+    "folder": "streaming-max",
+    "old": "Max e HBO",
+    "new": "Max"
+  },
+  {
+    "kind": "route",
+    "source": "special-studios",
+    "target": "movies-independent",
+    "count": 3
+  },
+  {
+    "kind": "route",
+    "source": "special-studios",
+    "target": "animation-pixar",
+    "count": 1
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:1"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "80"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:1"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:2"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "80"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:2"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:3"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "80"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:3"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:4"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "80"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:4"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "53"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:5"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "80"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:5"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "53"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-action-adventure:3"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "16,10759"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-action-adventure:3"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "16,10765"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-horror-psychological:2"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "16,18"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-horror-psychological:2"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "16,9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-horror-psychological:4"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "16,27"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-horror-psychological:4"
+    ],
+    "reason": "Split ambiguous union into explicit named genre",
+    "changes": {
+      "withGenres": "16,9648"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "movies-sports:4"
+    ],
+    "reason": "Use same 6075 sports predicate as its original popular/recent/best rows",
+    "changes": {
+      "withKeywords": "6075"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [],
+    "reason": "TV science fiction from existing space/alien/AI keywords",
+    "changes": {
+      "withGenres": "10765",
+      "withKeywords": "9882|9951|310|14544|803|679",
+      "voteCountGte": 10
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [],
+    "reason": "TV horror from existing supernatural and psychological keywords",
+    "changes": {
+      "withKeywords": "256183|12565|2340"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-romance:1"
+    ],
+    "reason": "Separate general live-action route from explicit animation subroutes",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-fantasy:1"
+    ],
+    "reason": "Separate general live-action route from explicit animation subroutes",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-comedy:1"
+    ],
+    "reason": "Separate general live-action route from explicit animation subroutes",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-mystery-investigation:1"
+    ],
+    "reason": "Separate general live-action route from explicit animation subroutes",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-mystery-investigation:5"
+    ],
+    "reason": "Separate general live-action route from explicit animation subroutes",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-action-adventure:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-action-adventure:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-action-adventure:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-action-adventure:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-action-adventure:1",
+      "anime-shounen:1",
+      "anime-popular:3",
+      "anime-action-adventure:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-action-adventure:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-shounen:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-popular:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-action-adventure:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-drama:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-drama:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-drama:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-drama:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-shoujo-josei:2",
+      "anime-romance-slice:3",
+      "anime-seinen:1",
+      "anime-horror-psychological:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-romance-slice:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-seinen:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-seinen:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-horror-psychological:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-horror-psychological:3",
+      "anime-horror-psychological:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-horror-psychological:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:5"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:5"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-series-historicas-e-de-guerra:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-series-historicas-e-de-guerra:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-series-historicas-e-de-guerra:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-historical:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-historical:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-historical:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-historical:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-romance:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-romance:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-romance:4",
+      "asia-romance:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-romance:5"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-romance:6",
+      "anime-shoujo-josei:1",
+      "anime-romance-slice:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-romance:1",
+      "mood-romance:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-romance:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-romance:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-romance:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-shoujo-josei:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-shoujo-josei:4",
+      "anime-romance-slice:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-romance-slice:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-romance-slice:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-romance:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-school-romance:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-school-romance:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-school-romance:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-school-romance:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-school-romance:5"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-apocalypse:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-apocalypse:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-apocalypse:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-apocalypse:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-apocalypse:5",
+      "mood-disasters:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-post-apocalypse:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-post-apocalypse:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-post-apocalypse:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-post-apocalypse:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-zombies:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-zombies:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-zombies:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-zombies:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-survival:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-survival:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-survival:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-survival:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-disasters:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-disasters:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-disasters:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-disasters:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-space:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-space:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-space:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-space:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-aliens:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-aliens:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-aliens:3",
+      "mood-apocalypse:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-aliens:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-monsters:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-monsters:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-monsters:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-monsters:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-magic-witchcraft:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-magic-witchcraft:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-magic-witchcraft:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-magic-witchcraft:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-magic-witchcraft:5"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-gods-mythology:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-gods-mythology:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-gods-mythology:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-gods-mythology:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-gods-mythology:5"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-demons-occult:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-demons-occult:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-demons-occult:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-demons-occult:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-demons-occult:5"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-vampires:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-vampires:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-fantasy:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-fantasy:3",
+      "anime-shounen:3",
+      "anime-popular:4",
+      "anime-seinen:3",
+      "anime-action-adventure:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-scifi-fantasy:1",
+      "series-horror-supernatural:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-scifi-fantasy:2",
+      "mood-fantasy:2",
+      "series-horror-supernatural:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-scifi-fantasy:3",
+      "series-horror-supernatural:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-scifi-fantasy:4",
+      "series-horror-supernatural:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-shounen:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-popular:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-seinen:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-isekai-fantasy:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-isekai-fantasy:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-fantasy:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-fantasy:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-fantasy:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-fantasy:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-action-adventure:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-time-travel:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-time-travel:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-time-travel:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-time-travel:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-revenge:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-revenge:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-revenge:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-revenge:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-revenge:5"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-organized-crime:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-organized-crime:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-organized-crime:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-organized-crime:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-organized-crime:5"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-vigilantes-antiheroes:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-vigilantes-antiheroes:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-vigilantes-antiheroes:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-vigilantes-antiheroes:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-teens-school:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-teens-school:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-teens-school:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-teens-school:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-teens-school:5"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-teens-school:6"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-war:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-war:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-war:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-war:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-mystery-investigation:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-mystery-investigation:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-mystery-investigation:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-mystery-thriller:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-mystery-thriller:2",
+      "mood-mystery-investigation:2",
+      "series-series-de-misterio:1",
+      "series-crime-investigation:2",
+      "series-horror-supernatural:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-mystery-thriller:3",
+      "series-series-de-misterio:2",
+      "series-crime-investigation:3",
+      "series-horror-supernatural:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-mystery-thriller:4",
+      "series-crime-investigation:4",
+      "series-horror-supernatural:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-series-de-misterio:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-series-de-misterio:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-series-de-misterio:3",
+      "series-mystery-thriller:1",
+      "series-crime-investigation:1",
+      "series-horror-supernatural:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-crime-investigation:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-horror-supernatural:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-seinen:2",
+      "anime-horror-psychological:1",
+      "anime-horror-psychological:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-horror-psychological:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-crime-thriller:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-horror-psychological:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "anime-horror-psychological:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-supernatural-horror:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-supernatural-horror:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-supernatural-horror:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-supernatural-horror:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-supernatural-horror:5"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-comedy:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-comedy:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-comedy:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-comedy:2",
+      "mood-comedy:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-comedy:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-comedy:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-leves-e-aconchegantes:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-leves-e-aconchegantes:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-leves-e-aconchegantes:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-leves-e-aconchegantes:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-quebra-cabecas-mentais:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-quebra-cabecas-mentais:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-quebra-cabecas-mentais:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-quebra-cabecas-mentais:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-suspense-de-ritmo-lento:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-suspense-de-ritmo-lento:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-suspense-de-ritmo-lento:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-suspense-de-ritmo-lento:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-para-se-emocionar:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-para-se-emocionar:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-para-se-emocionar:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-para-se-emocionar:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-sombrios-e-intensos:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-sombrios-e-intensos:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-sombrios-e-intensos:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-sombrios-e-intensos:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-epicos-e-grandiosos:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-epicos-e-grandiosos:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-epicos-e-grandiosos:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-epicos-e-grandiosos:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-baseados-em-historias-reais:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-baseados-em-historias-reais:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-baseados-em-historias-reais:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-baseados-em-historias-reais:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-baseados-em-historias-reais:5"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-baseados-em-historias-reais:6"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-de-jogos:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-de-jogos:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-de-jogos:6"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-literarias:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-literarias:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-literarias:6"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-de-quadrinhos:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-de-quadrinhos:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-de-quadrinhos:6"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-contos-de-fadas:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-contos-de-fadas:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-contos-de-fadas:6"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-de-anime-e-manga:1"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-de-anime-e-manga:2"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-de-anime-e-manga:3"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-de-anime-e-manga:4"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-de-anime-e-manga:5"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "moods-themes-adaptacoes-de-anime-e-manga:6"
+    ],
+    "reason": "Separate fictional themes from documentaries, news, reality and talk formats",
+    "changes": {
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "mood-romance:2"
+    ],
+    "reason": "One live-action series romance predicate instead of general plus genre-restricted copy",
+    "changes": {
+      "withGenres": null,
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-romance:1",
+      "mood-romance:2"
+    ],
+    "reason": "One live-action series romance predicate instead of general plus genre-restricted copy",
+    "changes": {
+      "withGenres": null,
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-romance:2"
+    ],
+    "reason": "One live-action series romance predicate instead of general plus genre-restricted copy",
+    "changes": {
+      "withGenres": null,
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-romance:3"
+    ],
+    "reason": "One live-action series romance predicate instead of general plus genre-restricted copy",
+    "changes": {
+      "withGenres": null,
+      "withoutGenres": "16,99,10763,10764,10767"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "series-romance:4"
+    ],
+    "reason": "KR/JP/CN are represented as separate existing rows",
+    "changes": {
+      "withOriginCountry": "TW|TH"
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [
+      "asia-romance:2"
+    ],
+    "reason": "Same verified romance keyword and Japan scope, avoid duplicate drama-only branch",
+    "changes": {
+      "withGenres": null
+    }
+  },
+  {
+    "kind": "filter",
+    "origins": [],
+    "reason": "TV fiction sports uses original sports keyword 6075",
+    "changes": {
+      "withGenres": null,
+      "withoutGenres": "16,99,10763,10764,10767",
+      "voteCountGte": 5
+    }
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "discover-rediscovered",
+    "origins": [
+      "special-classics:2"
+    ],
+    "kept": "Obras essenciais",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-romance",
+    "origins": [
+      "mood-romance:1"
+    ],
+    "kept": "Filmes · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-romance",
+    "origins": [
+      "mood-romance:2"
+    ],
+    "kept": "Séries · Séries · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-romance",
+    "origins": [
+      "asia-romance:2"
+    ],
+    "kept": "Doramas Japão",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-romance",
+    "origins": [
+      "anime-shoujo-josei:1"
+    ],
+    "kept": "Anime",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-romance",
+    "origins": [
+      "anime-romance-slice:1"
+    ],
+    "kept": "Anime",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-romance",
+    "origins": [
+      "anime-romance-slice:4"
+    ],
+    "kept": "Anime · Filmes de romance",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-fantasy",
+    "origins": [
+      "mood-fantasy:1"
+    ],
+    "kept": "Filmes · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-fantasy",
+    "origins": [
+      "mood-fantasy:2"
+    ],
+    "kept": "Séries · ficção e fantasia · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-fantasy",
+    "origins": [
+      "series-horror-supernatural:2"
+    ],
+    "kept": "Séries · ficção e fantasia · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-fantasy",
+    "origins": [
+      "anime-shounen:3"
+    ],
+    "kept": "Anime",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-fantasy",
+    "origins": [
+      "anime-popular:4"
+    ],
+    "kept": "Anime",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-fantasy",
+    "origins": [
+      "anime-seinen:3"
+    ],
+    "kept": "Anime",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-fantasy",
+    "origins": [
+      "anime-action-adventure:3"
+    ],
+    "kept": "Anime",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-fantasy",
+    "origins": [
+      "series-horror-supernatural:1"
+    ],
+    "kept": "Séries · ficção e fantasia · Recentes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-fantasy",
+    "origins": [
+      "series-horror-supernatural:3"
+    ],
+    "kept": "Séries · ficção e fantasia · Melhores",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-fantasy",
+    "origins": [
+      "series-horror-supernatural:4"
+    ],
+    "kept": "Séries · ficção e fantasia · Clássicas",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "mood-mystery-investigation:1"
+    ],
+    "kept": "Filmes · Filmes · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "movies-thriller-mystery:2"
+    ],
+    "kept": "Filmes · Filmes · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "mood-mystery-investigation:2"
+    ],
+    "kept": "Séries · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "series-series-de-misterio:1"
+    ],
+    "kept": "Séries · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "series-crime-investigation:2"
+    ],
+    "kept": "Séries · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "series-horror-supernatural:2"
+    ],
+    "kept": "Séries · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "movies-misterio:2"
+    ],
+    "kept": "Melhores",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "movies-thriller-mystery:1"
+    ],
+    "kept": "Filmes · Filmes · Recentes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "movies-misterio:4"
+    ],
+    "kept": "Clássicos",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "series-mystery-thriller:1"
+    ],
+    "kept": "Séries · Séries · Recentes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "series-crime-investigation:1"
+    ],
+    "kept": "Séries · Séries · Recentes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "series-horror-supernatural:1"
+    ],
+    "kept": "Séries · Séries · Recentes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "series-series-de-misterio:2"
+    ],
+    "kept": "Séries · Melhores",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "series-crime-investigation:3"
+    ],
+    "kept": "Séries · Melhores",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "series-horror-supernatural:3"
+    ],
+    "kept": "Séries · Melhores",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "series-crime-investigation:4"
+    ],
+    "kept": "Séries · Clássicas",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "series-horror-supernatural:4"
+    ],
+    "kept": "Séries · Clássicas",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "anime-horror-psychological:1"
+    ],
+    "kept": "Anime · Mistério",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-mystery-investigation",
+    "origins": [
+      "anime-horror-psychological:2"
+    ],
+    "kept": "Anime · Mistério",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-comedy",
+    "origins": [
+      "mood-comedy:1"
+    ],
+    "kept": "Filmes · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-comedy",
+    "origins": [
+      "mood-comedy:2"
+    ],
+    "kept": "Séries · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "movies-independent",
+    "origins": [
+      "special-studios:9"
+    ],
+    "kept": "Searchlight Pictures",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "movies-independent",
+    "origins": [
+      "special-studios:10"
+    ],
+    "kept": "Focus Features",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "movies-independent",
+    "origins": [
+      "discover-hidden-gems:1"
+    ],
+    "kept": "Curadoria MUBI",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "movies-independent",
+    "origins": [
+      "discover-hidden-gems:2"
+    ],
+    "kept": "Criterion",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "movies-independent",
+    "origins": [
+      "discover-cult-favorites:4"
+    ],
+    "kept": "Criterion",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "anime-artes-marciais-e-torneios",
+    "origins": [
+      "anime-shounen:2"
+    ],
+    "kept": "Artes marciais",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "anime-vida-escolar",
+    "origins": [
+      "anime-romance-slice:2"
+    ],
+    "kept": "Vida escolar",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "asia-kdramas",
+    "origins": [
+      "asia-romance:1"
+    ],
+    "kept": "Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "asia-kdramas",
+    "origins": [
+      "asia-historical:1"
+    ],
+    "kept": "Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "asia-jdramas",
+    "origins": [
+      "asia-historical:3"
+    ],
+    "kept": "Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "asia-cdramas",
+    "origins": [
+      "asia-romance:3"
+    ],
+    "kept": "Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "asia-cdramas",
+    "origins": [
+      "asia-historical:2"
+    ],
+    "kept": "Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "asia-cinema",
+    "origins": [
+      "special-asia:1"
+    ],
+    "kept": "Japão",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "asia-cinema",
+    "origins": [
+      "special-asia:2"
+    ],
+    "kept": "Coreia do Sul",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "asia-cinema",
+    "origins": [
+      "special-asia:3"
+    ],
+    "kept": "China",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "asia-cinema",
+    "origins": [
+      "special-asia:4"
+    ],
+    "kept": "Índia",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "asia-cinema",
+    "origins": [
+      "special-asia:5"
+    ],
+    "kept": "Tailândia",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-recent",
+    "origins": [
+      "animation-recent:1"
+    ],
+    "kept": "Filmes · Recentes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-recent",
+    "origins": [
+      "movies-cinema-de-animacao:3"
+    ],
+    "kept": "Filmes · Recentes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-recent",
+    "origins": [
+      "animation-recent:2"
+    ],
+    "kept": "Séries de animação recentes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-recent",
+    "origins": [
+      "discover-animacao-em-evidencia:6"
+    ],
+    "kept": "Séries de animação recentes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-recent",
+    "origins": [
+      "series-series-de-animacao:3"
+    ],
+    "kept": "Séries de animação recentes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-great",
+    "origins": [
+      "movies-cinema-de-animacao:2"
+    ],
+    "kept": "Filmes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-great",
+    "origins": [
+      "discover-animacao-em-evidencia:2"
+    ],
+    "kept": "Filmes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-great",
+    "origins": [
+      "series-series-de-animacao:2"
+    ],
+    "kept": "Séries",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-great",
+    "origins": [
+      "discover-animacao-em-evidencia:5"
+    ],
+    "kept": "Séries",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-great",
+    "origins": [
+      "movies-cinema-de-animacao:4"
+    ],
+    "kept": "Clássicos",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-great",
+    "origins": [
+      "discover-animacao-em-evidencia:1"
+    ],
+    "kept": "Filmes de animação · Filmes · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-great",
+    "origins": [
+      "discover-animacao-em-evidencia:4"
+    ],
+    "kept": "Séries de animação · Séries · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-pixar",
+    "origins": [
+      "special-studios:8"
+    ],
+    "kept": "Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-family",
+    "origins": [
+      "movies-cinema-familiar:1"
+    ],
+    "kept": "Filmes populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-family",
+    "origins": [
+      "movies-cinema-familiar:2"
+    ],
+    "kept": "Filmes aclamados",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-family",
+    "origins": [
+      "series-series-familiares:1"
+    ],
+    "kept": "Séries familiares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-family",
+    "origins": [
+      "movies-cinema-familiar:4"
+    ],
+    "kept": "Clássicos para família",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "animation-adult",
+    "origins": [
+      "animation-adult:1"
+    ],
+    "kept": "Recentes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "tv-cars-machines",
+    "origins": [
+      "tv-cars-machines:4"
+    ],
+    "kept": "Restauração de carros",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "docs-true-crime",
+    "origins": [
+      "tv-investigation-id:4"
+    ],
+    "kept": "Investigações",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-netflix",
+    "origins": [
+      "discover-streaming-new:1"
+    ],
+    "kept": "Filmes · Lançamentos por data",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-prime",
+    "origins": [
+      "discover-streaming-new:2"
+    ],
+    "kept": "Filmes · Lançamentos por data",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-disney",
+    "origins": [
+      "discover-streaming-new:3"
+    ],
+    "kept": "Filmes · Lançamentos por data",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-max",
+    "origins": [
+      "discover-streaming-new:4"
+    ],
+    "kept": "Filmes · Lançamentos por data",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-apple",
+    "origins": [
+      "discover-streaming-new:5"
+    ],
+    "kept": "Filmes · Lançamentos por data",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-paramount",
+    "origins": [
+      "discover-streaming-new:6"
+    ],
+    "kept": "Filmes · Lançamentos por data",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-globoplay",
+    "origins": [
+      "brazil-globoplay-brasil:1"
+    ],
+    "kept": "Filmes · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-globoplay",
+    "origins": [
+      "brazil-globoplay-brasil:2"
+    ],
+    "kept": "Filmes · Melhores",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-globoplay",
+    "origins": [
+      "discover-streaming-new:7"
+    ],
+    "kept": "Filmes · Lançamentos por data",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-globoplay",
+    "origins": [
+      "brazil-globoplay-brasil:3"
+    ],
+    "kept": "Filmes · Lançamentos por data",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-globoplay",
+    "origins": [
+      "brazil-globoplay-brasil:4"
+    ],
+    "kept": "Séries · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-globoplay",
+    "origins": [
+      "brazil-globoplay-brasil:5"
+    ],
+    "kept": "Séries · Melhores",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-globoplay",
+    "origins": [
+      "brazil-globoplay-brasil:6"
+    ],
+    "kept": "Séries · Lançamentos por data",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "streaming-crunchyroll",
+    "origins": [
+      "streaming-crunchyroll:6"
+    ],
+    "kept": "Crunchyroll · Séries",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "special-awards",
+    "origins": [
+      "discover-community:1"
+    ],
+    "kept": "Oscar · Melhor Filme",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "special-awards",
+    "origins": [
+      "discover-community:4"
+    ],
+    "kept": "Oscar · Animação",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "special-awards",
+    "origins": [
+      "discover-community:2"
+    ],
+    "kept": "Cannes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "special-awards",
+    "origins": [
+      "discover-community:3"
+    ],
+    "kept": "Globo de Ouro · Drama",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-action-adventure",
+    "origins": [
+      "anime-shounen:1"
+    ],
+    "kept": "Anime · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-action-adventure",
+    "origins": [
+      "anime-popular:3"
+    ],
+    "kept": "Anime · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-action-adventure",
+    "origins": [
+      "anime-action-adventure:3"
+    ],
+    "kept": "Anime · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-drama",
+    "origins": [
+      "anime-romance-slice:3"
+    ],
+    "kept": "Anime · Drama",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-drama",
+    "origins": [
+      "anime-seinen:1"
+    ],
+    "kept": "Anime · Drama",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-drama",
+    "origins": [
+      "anime-horror-psychological:2"
+    ],
+    "kept": "Anime · Drama",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-horror",
+    "origins": [
+      "anime-horror-psychological:4"
+    ],
+    "kept": "Anime · Terror",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-suspense",
+    "origins": [
+      "movies-thriller-mystery:2"
+    ],
+    "kept": "Filmes · Filmes · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-suspense",
+    "origins": [
+      "movies-thriller:2"
+    ],
+    "kept": "Melhores",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-suspense",
+    "origins": [
+      "movies-thriller-mystery:1"
+    ],
+    "kept": "Filmes · Filmes · Recentes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-suspense",
+    "origins": [
+      "movies-thriller:4"
+    ],
+    "kept": "Clássicos",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-history",
+    "origins": [
+      "movies-war-history:2"
+    ],
+    "kept": "Filmes históricos · Filmes · Populares",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-history",
+    "origins": [
+      "movies-historia-e-biografias:2"
+    ],
+    "kept": "Melhores",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-history",
+    "origins": [
+      "movies-war-history:1"
+    ],
+    "kept": "Filmes históricos · Filmes · Recentes",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_within",
+    "folder": "mood-history",
+    "origins": [
+      "movies-historia-e-biografias:4"
+    ],
+    "kept": "Clássicos",
+    "reason": "Same query/sort with only voting minimum different; preserve broad availability or quality floor."
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "discover-trending",
+    "target": "anime-popular",
+    "origins": [
+      "discover-trending:3"
+    ],
+    "query": "Séries"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "discover-trending",
+    "target": "discover-weekly-top",
+    "origins": [
+      "discover-trending:4"
+    ],
+    "query": "Seleção de filmes"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "discover-new-releases",
+    "target": "anime-current-season",
+    "origins": [
+      "discover-new-releases:3"
+    ],
+    "query": "Séries recentes"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "discover-top-rated",
+    "target": "anime-top-rated",
+    "origins": [
+      "discover-top-rated:3"
+    ],
+    "query": "Séries"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "discover-top-rated",
+    "target": "special-awards",
+    "origins": [
+      "discover-top-rated:4"
+    ],
+    "query": "Globo de Ouro · Minissérie"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "series-miniseries",
+    "target": "special-awards",
+    "origins": [
+      "discover-binge:3"
+    ],
+    "query": "Globo de Ouro · Minissérie"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "mood-apocalypse",
+    "target": "mood-aliens",
+    "origins": [
+      "mood-apocalypse:4"
+    ],
+    "query": "Invasão"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "mood-disasters",
+    "target": "mood-apocalypse",
+    "origins": [
+      "mood-disasters:4"
+    ],
+    "query": "Catástrofes"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "anime-popular",
+    "target": "anime-films",
+    "origins": [
+      "anime-popular:2"
+    ],
+    "query": "Em alta"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "animation-great",
+    "target": "anime-top-rated",
+    "origins": [
+      "animation-great:3"
+    ],
+    "query": "Filmes"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "anime-studios",
+    "target": "anime-films",
+    "origins": [
+      "anime-studios:1"
+    ],
+    "query": "Studio Ghibli"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "asia-korean-films",
+    "target": "asia-cinema",
+    "origins": [
+      "asia-korean-films:1"
+    ],
+    "query": "Coreia do Sul"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "tv-food-network",
+    "target": "tv-competitions-talents",
+    "origins": [
+      "tv-food-network:2"
+    ],
+    "query": "Culinária"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "tv-tlc-lifestyle",
+    "target": "tv-competitions-talents",
+    "origins": [
+      "tv-tlc-lifestyle:2"
+    ],
+    "query": "Moda e transformações"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "special-latin-america",
+    "target": "specials-cinema-mexicano",
+    "origins": [
+      "special-latin-america:2"
+    ],
+    "query": "Filmes · Populares"
+  },
+  {
+    "kind": "dedup_global",
+    "folder": "special-latin-america",
+    "target": "specials-cinema-argentino",
+    "origins": [
+      "special-latin-america:3"
+    ],
+    "query": "Filmes · Populares"
+  },
+  {
+    "kind": "remove",
+    "folder": "tv-tlc-lifestyle",
+    "section": "hub-tv-programs"
+  }
+]

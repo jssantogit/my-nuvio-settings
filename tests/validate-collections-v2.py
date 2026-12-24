@@ -1,0 +1,67 @@
+"""Static regression of V2 taxonomy, source lineage, and the cover assignments."""
+import collections, hashlib, json, re, sys
+from pathlib import Path
+ROOT=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parents[1]
+def read(path):return json.loads((ROOT/path).read_text())
+old=read('config/collections-v2-original.json');new=read('config/collections-v2.json')
+ledger=read('docs/collections-v2-consolidation/source-ledger.json');events=read('docs/collections-v2-consolidation/migration-events.json')
+summary=read('docs/collections-v2-consolidation/summary.json');covers=read('config/collections-v2-cover-status.json');manifest=read('config/cover-typography-manifest.json')
+F={f['id']:(h,f) for h in new for f in h['folders']};O={f['id']:(h,f) for h in old for f in h['folders']}
+def sig(s):
+ def c(v):
+  if isinstance(v,str) and re.fullmatch(r'[\w-]+(?:[,|][\w-]+)+',v) and not (',' in v and '|' in v):
+   sep=',' if ',' in v else '|';return sep.join(sorted(v.split(sep)))
+  return v
+ d={k:c(v) for k,v in s.items() if k not in ('title','filters') and v is not None}
+ if s.get('tmdbId') is not None or s.get('traktListId') is not None:d.pop('genre',None)
+ d['filters']={k:c(v) for k,v in (s.get('filters') or {}).items() if v is not None}
+ return hashlib.sha256(json.dumps(d,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
+assert hashlib.sha256((ROOT/'config/collections-v2-original.json').read_bytes()).hexdigest()=='53903c64e18682eb43f3b732dc5f0c8cca9bbf9ef0c88de832b40459037512f7'
+assert len(old)==len(new)==15
+assert len(O)==375 and len(F)==summary['final_folders']==sum(len(h['folders']) for h in new)
+assert [{k:v for k,v in h.items() if k!='folders'} for h in old]==[{k:v for k,v in h.items() if k!='folders'} for h in new]
+assert all(h['folders'] for h in new) and all(f['sources'] for h,f in F.values())
+keys={k for h,f in O.values() for s in f['sources'] for k in s}
+filterkeys={k for h,f in O.values() for s in f['sources'] for k in (s['filters'] or {})}
+all_signatures=[]
+for h,f in F.values():
+ assert len({s['title'] for s in f['sources']})==len(f['sources'])
+ for s in f['sources']:
+  assert set(s)==keys
+  fl=s.get('filters') or {}
+  assert not fl or set(fl)==filterkeys
+  if fl.get('releaseDateGte') and fl.get('releaseDateLte'):assert fl['releaseDateGte']<=fl['releaseDateLte']
+  included=set(re.split('[,|]',fl.get('withGenres') or ''))-{''};excluded=set(re.split('[,|]',fl.get('withoutGenres') or ''))-{''}
+  assert not included&excluded,(f['id'],s['title'])
+  if h['id']=='hub-moods-themes' and s.get('tmdbSourceType')=='DISCOVER':assert '99' in excluded
+  all_signatures.append(sig(s))
+assert len(all_signatures)==len(set(all_signatures))==summary['final_sources']
+original={f'{id}:{i+1}':s for id,(_,f) in O.items() for i,s in enumerate(f['sources'])}
+assert len(original)==1407==len(ledger)==summary['original_source_origins_accounted']
+assert set(original)==set(ledger)
+changed=set(oid for e in events if e['kind'] in ('filter','dedup_within') for oid in e.get('origins',[]))
+for oid,targets in ledger.items():
+ assert targets
+ mapped=[]
+ for t in targets:
+  actual=sig(F[t['folder']][1]['sources'][t['source_index']-1]);assert actual==t['signature'];mapped.append(actual)
+ if sig(original[oid]) not in mapped:assert oid in changed,(oid,'unexplained change')
+# Every original high-priority consolidation target has been migrated.
+import csv
+with (ROOT/'docs/collections-v2-audit/folder-recommendations.csv').open(encoding='utf-8') as fi:
+ rows=list(csv.DictReader(fi))
+assert len(rows)==375
+assert all(r['folder_id'] not in F for r in rows if r['action']=='consolidar')
+assert len(covers)==len(F) and {c['folder_id'] for c in covers}==set(F)
+CM={x['id']:x for x in manifest}
+prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
+for c in covers:
+ h,f=F[c['folder_id']]
+ assert c['section_id']==h['id'] and c['title']==f['title'] and c['url']==f['coverImageUrl']
+ if c['status']=='approved':
+  r=CM[f['id']];assert r['title']==f['title'] and c['url']==prefix+r['path'] and f['hideTitle']
+  assert (ROOT/r['path']).is_file(),r['path']
+ elif c['status']=='pending':assert not f['coverImageUrl'] and not f['hideTitle']
+ else:assert c['status']=='legacy' and f['coverImageUrl']
+assert dict(collections.Counter(c['status'] for c in covers))==summary['covers']
+print(f"15 sections, {len(F)} folders, {len(all_signatures)} distinct queries, 1407 tracked origins; all 39 prior consolidation targets resolved.")
