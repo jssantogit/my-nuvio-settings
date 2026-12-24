@@ -46516,7 +46516,7 @@
             "genre": null,
             "title": "Quentin Tarantino",
             "sortBy": "popularity.desc",
-            "tmdbId": 138,
+            "tmdbId": 8659082,
             "addonId": null,
             "filters": {
               "withGenres": null,
@@ -46543,7 +46543,7 @@
             "catalogId": null,
             "mediaType": "MOVIE",
             "traktListId": null,
-            "tmdbSourceType": "DIRECTOR"
+            "tmdbSourceType": "LIST"
           },
           {
             "type": null,

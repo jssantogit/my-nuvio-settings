@@ -15,5 +15,12 @@
   },
   "separator": "|",
   "scope": "pornography-specific keyword exclusions, not age classification; native TMDB Discover adult default false",
-  "metadata_only": true
+  "metadata_only": true,
+  "external_replacement": {
+    "folder": "special-directors",
+    "source": "Quentin Tarantino",
+    "old_tmdb_id": 138,
+    "list_id": 8659082,
+    "verified_safe_credits": 15
+  }
 }
