@@ -1,0 +1,35 @@
+name: Render consolidation cover backfill
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - scripts/render-v2-consolidation-backfill.py
+      - .github/workflows/render-v2-consolidation-backfill.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: v2-cover-backfill-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/collections-v2-spotlight-covers'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0 numpy==2.2.6
+      - run: python scripts/render-v2-consolidation-backfill.py
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - name: Publish rendered artwork only
+        run: |
+          git add covers/v2/descobrir/*-v2-type68.webp covers/v2/climas-e-temas/*-v3.3-type68.webp docs/cover-backfill/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Render ten consolidation cover backfills"
+          git push origin HEAD
