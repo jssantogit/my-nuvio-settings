@@ -79,9 +79,9 @@ def cinema(photo,logo,color,modifier):
  im=ImageEnhance.Brightness(im).enhance(.38)
  im=Image.blend(im,background(color,(640,360)),.23)
  return paste_logo(im,logo,640,342,690,260,modifier)
-def signature(photo,logo,color,modifier):
+def signature(photo,logo,color,modifier,cx=.52):
  im=background(color,(870,280))
- art=ImageOps.fit(photo,(646,720),Image.Resampling.LANCZOS,centering=(.52,.5))
+ art=ImageOps.fit(photo,(646,720),Image.Resampling.LANCZOS,centering=(cx,.5))
  im.paste(art,(634,0))
  ImageDraw.Draw(im).line((633,0,633,720),fill=accent(color,.7),width=2)
  return paste_logo(im,logo,333,342,495,265,modifier)
@@ -93,12 +93,17 @@ def scene(photo,title_s,color,modifier):
  shade=Image.new("RGB",(W,H),(15,16,19))
  im=Image.composite(shade,im,alpha.resize((W,H)))
  title(im,title_s);return im
+PICKS=json.loads("{\"star-wars\":{\"sample\":\"star-wars\",\"index\":4,\"path\":\"/uuYGkf8rGl7nJ92jaXt7f9plL4p.png\",\"language\":\"en\",\"tmdb_id\":11,\"media_type\":\"movie\"},\"dragon-ball\":{\"sample\":\"dragon-ball\",\"index\":2,\"path\":\"/bfGb8uMRWCglNSukoCC43rJHAYw.png\",\"language\":\"en\",\"tmdb_id\":12609,\"media_type\":\"tv\"}}")
+CROP={"star-wars":.85,"shrek":.75,"matrix":.88,"dragon-ball":.5}
 styles={"01-logo-cinematografico":[],"02-assinatura":[],"03-cena":[]};records=[]
 for key,title_s,color,work,logo_work,modifier in ROWS:
  photo,source=source_art(work);logo,logo_source=source_logo(logo_work)
+ if key in PICKS:
+  pick=PICKS[key];logo=Image.open(io.BytesIO(m.download('https://image.tmdb.org/t/p/original'+pick['path']))).convert('RGBA');logo=logo.crop(logo.getchannel('A').getbbox())
+  logo_source.update(logo_path=pick['path'],language=pick['language'])
  # Store source logos and image provenance for review; images are genuine existing assets.
  logo.save(OUT/f"{key}-source-logo.png")
- for name,im in (("01-logo-cinematografico",cinema(photo,logo,color,modifier)),("02-assinatura",signature(photo,logo,color,modifier)),("03-cena",scene(photo,title_s.replace(" · ","\n") if modifier else title_s,color,modifier))):
+ for name,im in (("01-logo-cinematografico",cinema(photo,logo,color,modifier)),("02-assinatura",signature(photo,logo,color,modifier,CROP[key])),("03-cena",scene(photo,title_s.replace(" · ","\n") if modifier else title_s,color,modifier))):
   path=OUT/f"{name}-{key}.webp";im.save(path,quality=92,method=6);styles[name].append(im)
   records.append({"variant":name,"sample":key,"title":title_s,"source":source,"logo_source":logo_source if name!="03-cena" else None,"palette":color,"path":str(path.relative_to(ROOT)),"font_px":68 if name=="03-cena" else None,"modifier":modifier})
 sheet=Image.new("RGB",(3*426+4*10,4*240+5*10+38),(9,10,12));d=ImageDraw.Draw(sheet);small=ImageFont.truetype(FONT,21)
