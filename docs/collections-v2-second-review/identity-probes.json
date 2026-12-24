@@ -1,0 +1,768 @@
+{
+  "keywords": [
+    {
+      "term": "jedi",
+      "http": 200,
+      "exact": {
+        "id": 357717,
+        "name": "jedi"
+      },
+      "top": [
+        {
+          "id": 357717,
+          "name": "jedi"
+        },
+        {
+          "id": 377344,
+          "name": "last jedi"
+        },
+        {
+          "id": 326769,
+          "name": "jedi me to taj keks"
+        },
+        {
+          "id": 285349,
+          "name": "judi"
+        },
+        {
+          "id": 272888,
+          "name": "kedi"
+        }
+      ]
+    },
+    {
+      "term": "sith",
+      "http": 200,
+      "exact": {
+        "id": 363313,
+        "name": "sith"
+      },
+      "top": [
+        {
+          "id": 363313,
+          "name": "sith"
+        },
+        {
+          "id": 338783,
+          "name": "with"
+        },
+        {
+          "id": 338790,
+          "name": "site"
+        },
+        {
+          "id": 320573,
+          "name": "sikh"
+        },
+        {
+          "id": 279418,
+          "name": "sita"
+        }
+      ]
+    },
+    {
+      "term": "lightsaber",
+      "http": 200,
+      "exact": null,
+      "top": [
+        {
+          "id": 363890,
+          "name": "lightsaber battles"
+        },
+        {
+          "id": 332312,
+          "name": "lightsabers"
+        }
+      ]
+    },
+    {
+      "term": "galactic empire",
+      "http": 200,
+      "exact": null,
+      "top": []
+    },
+    {
+      "term": "space opera",
+      "http": 200,
+      "exact": {
+        "id": 161176,
+        "name": "space opera"
+      },
+      "top": [
+        {
+          "id": 161176,
+          "name": "space opera"
+        }
+      ]
+    },
+    {
+      "term": "star wars rebels",
+      "http": 200,
+      "exact": {
+        "id": 375109,
+        "name": "star wars rebels"
+      },
+      "top": [
+        {
+          "id": 375109,
+          "name": "star wars rebels"
+        }
+      ]
+    },
+    {
+      "term": "transformers",
+      "http": 200,
+      "exact": {
+        "id": 339148,
+        "name": "transformers"
+      },
+      "top": [
+        {
+          "id": 339148,
+          "name": "transformers"
+        },
+        {
+          "id": 387337,
+          "name": "transformers fan film"
+        },
+        {
+          "id": 339226,
+          "name": "transformer"
+        }
+      ]
+    },
+    {
+      "term": "transforming robot",
+      "http": 200,
+      "exact": {
+        "id": 166594,
+        "name": "transforming robot"
+      },
+      "top": [
+        {
+          "id": 166594,
+          "name": "transforming robot"
+        }
+      ]
+    },
+    {
+      "term": "midnight movie",
+      "http": 200,
+      "exact": {
+        "id": 367333,
+        "name": "midnight movie"
+      },
+      "top": [
+        {
+          "id": 367333,
+          "name": "midnight movie"
+        }
+      ]
+    },
+    {
+      "term": "b movie",
+      "http": 200,
+      "exact": {
+        "id": 11034,
+        "name": "b movie"
+      },
+      "top": [
+        {
+          "id": 11034,
+          "name": "b movie"
+        },
+        {
+          "id": 367739,
+          "name": "b‑movie action"
+        },
+        {
+          "id": 284520,
+          "name": "bmovie"
+        },
+        {
+          "id": 370700,
+          "name": "web movie"
+        },
+        {
+          "id": 381195,
+          "name": "tv movie"
+        }
+      ]
+    },
+    {
+      "term": "cult following",
+      "http": 200,
+      "exact": {
+        "id": 341654,
+        "name": "cult following"
+      },
+      "top": [
+        {
+          "id": 341654,
+          "name": "cult following"
+        }
+      ]
+    },
+    {
+      "term": "cult movie",
+      "http": 200,
+      "exact": {
+        "id": 369049,
+        "name": "cult movie"
+      },
+      "top": [
+        {
+          "id": 369049,
+          "name": "cult movie"
+        },
+        {
+          "id": 366446,
+          "name": "cult kannada movie"
+        },
+        {
+          "id": 372918,
+          "name": "adult movie"
+        }
+      ]
+    },
+    {
+      "term": "cult favorite",
+      "http": 200,
+      "exact": {
+        "id": 391039,
+        "name": "cult favorite"
+      },
+      "top": [
+        {
+          "id": 391039,
+          "name": "cult favorite"
+        },
+        {
+          "id": 391008,
+          "name": "cult favourite"
+        }
+      ]
+    },
+    {
+      "term": "cult cinema",
+      "http": 200,
+      "exact": {
+        "id": 230887,
+        "name": "cult cinema"
+      },
+      "top": [
+        {
+          "id": 230887,
+          "name": "cult cinema"
+        }
+      ]
+    },
+    {
+      "term": "cult classic",
+      "http": 200,
+      "exact": {
+        "id": 391007,
+        "name": "cult classic"
+      },
+      "top": [
+        {
+          "id": 391007,
+          "name": "cult classic"
+        }
+      ]
+    },
+    {
+      "term": "cult film",
+      "http": 200,
+      "exact": {
+        "id": 374649,
+        "name": "cult film"
+      },
+      "top": [
+        {
+          "id": 374649,
+          "name": "cult film"
+        },
+        {
+          "id": 365278,
+          "name": "multfilm"
+        },
+        {
+          "id": 335552,
+          "name": "film cut"
+        }
+      ]
+    },
+    {
+      "term": "surrealism",
+      "http": 200,
+      "exact": {
+        "id": 9887,
+        "name": "surrealism"
+      },
+      "top": [
+        {
+          "id": 9887,
+          "name": "surrealism"
+        },
+        {
+          "id": 379484,
+          "name": "gnostic surrealism,"
+        },
+        {
+          "id": 303940,
+          "name": "digital surrealism"
+        },
+        {
+          "id": 292792,
+          "name": "experimental surrealism"
+        },
+        {
+          "id": 365148,
+          "name": "suburban surrealism"
+        }
+      ]
+    },
+    {
+      "term": "independent film",
+      "http": 200,
+      "exact": {
+        "id": 281237,
+        "name": "independent film"
+      },
+      "top": [
+        {
+          "id": 281237,
+          "name": "independent film"
+        },
+        {
+          "id": 360004,
+          "name": "scottish independent film"
+        },
+        {
+          "id": 358868,
+          "name": "telugu independent film"
+        },
+        {
+          "id": 370508,
+          "name": "utah independent film"
+        },
+        {
+          "id": 370509,
+          "name": "colorado independent film"
+        }
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "name": "star-wars-movie",
+      "media": "movie",
+      "params": {
+        "with_companies": "1",
+        "with_keywords": "357717|363313|161176|375109",
+        "without_genres": "99",
+        "sort_by": "popularity.desc"
+      },
+      "http": 200,
+      "total": 18,
+      "sample": [
+        {
+          "id": 11,
+          "title": "Guerra nas Estrelas"
+        },
+        {
+          "id": 1228710,
+          "title": "Star Wars: O Mandaloriano e Grogu"
+        },
+        {
+          "id": 181808,
+          "title": "Star Wars: Os Últimos Jedi"
+        },
+        {
+          "id": 140607,
+          "title": "Star Wars: O Despertar da Força"
+        },
+        {
+          "id": 1891,
+          "title": "Guerra nas Estrelas: O Império Contra-Ataca"
+        },
+        {
+          "id": 181812,
+          "title": "Star Wars: A Ascensão Skywalker"
+        },
+        {
+          "id": 1893,
+          "title": "Star Wars: Episódio I - A Ameaça Fantasma"
+        },
+        {
+          "id": 1895,
+          "title": "Star Wars: Episódio III - A Vingança dos Sith"
+        },
+        {
+          "id": 330459,
+          "title": "Rogue One: Uma História Star Wars"
+        },
+        {
+          "id": 1892,
+          "title": "Guerra nas Estrelas: O Retorno de Jedi"
+        },
+        {
+          "id": 1894,
+          "title": "Star Wars: Episódio II - Ataque dos Clones"
+        },
+        {
+          "id": 348350,
+          "title": "Han Solo: Uma História Star Wars"
+        },
+        {
+          "id": 1417668,
+          "title": "Star Wars: Starfighter"
+        },
+        {
+          "id": 12180,
+          "title": "Star Wars: A Guerra dos Clones"
+        },
+        {
+          "id": 74849,
+          "title": "Guerra nas Estrelas - Especial de Natal"
+        },
+        {
+          "id": 70608,
+          "title": "Lego Star Wars: A Ameaça Padawan"
+        },
+        {
+          "id": 81234,
+          "title": "LEGO Star Wars: Revenge of The Brick"
+        },
+        {
+          "id": 248931,
+          "title": "Star Wars: Droids - The Great Heep"
+        }
+      ]
+    },
+    {
+      "name": "star-wars-movie",
+      "media": "movie",
+      "params": {
+        "with_companies": "1",
+        "with_keywords": "357717|363313|161176|375109",
+        "without_genres": "99",
+        "sort_by": "vote_average.desc",
+        "vote_count.gte": 15
+      },
+      "http": 200,
+      "total": 17,
+      "sample": [
+        {
+          "id": 1891,
+          "title": "Guerra nas Estrelas: O Império Contra-Ataca"
+        },
+        {
+          "id": 11,
+          "title": "Guerra nas Estrelas"
+        },
+        {
+          "id": 1892,
+          "title": "Guerra nas Estrelas: O Retorno de Jedi"
+        },
+        {
+          "id": 330459,
+          "title": "Rogue One: Uma História Star Wars"
+        },
+        {
+          "id": 1895,
+          "title": "Star Wars: Episódio III - A Vingança dos Sith"
+        },
+        {
+          "id": 1228710,
+          "title": "Star Wars: O Mandaloriano e Grogu"
+        },
+        {
+          "id": 140607,
+          "title": "Star Wars: O Despertar da Força"
+        },
+        {
+          "id": 181808,
+          "title": "Star Wars: Os Últimos Jedi"
+        },
+        {
+          "id": 70608,
+          "title": "Lego Star Wars: A Ameaça Padawan"
+        },
+        {
+          "id": 1894,
+          "title": "Star Wars: Episódio II - Ataque dos Clones"
+        },
+        {
+          "id": 1893,
+          "title": "Star Wars: Episódio I - A Ameaça Fantasma"
+        },
+        {
+          "id": 348350,
+          "title": "Han Solo: Uma História Star Wars"
+        },
+        {
+          "id": 181812,
+          "title": "Star Wars: A Ascensão Skywalker"
+        },
+        {
+          "id": 248931,
+          "title": "Star Wars: Droids - The Great Heep"
+        },
+        {
+          "id": 12180,
+          "title": "Star Wars: A Guerra dos Clones"
+        },
+        {
+          "id": 81234,
+          "title": "LEGO Star Wars: Revenge of The Brick"
+        },
+        {
+          "id": 74849,
+          "title": "Guerra nas Estrelas - Especial de Natal"
+        }
+      ]
+    },
+    {
+      "name": "transformers-movie",
+      "media": "movie",
+      "params": {
+        "with_companies": "4",
+        "with_keywords": "339148|166594",
+        "sort_by": "popularity.desc"
+      },
+      "http": 200,
+      "total": 1,
+      "sample": [
+        {
+          "id": 424783,
+          "title": "Bumblebee"
+        }
+      ]
+    },
+    {
+      "name": "star-wars-tv",
+      "media": "tv",
+      "params": {
+        "with_companies": "1",
+        "with_keywords": "357717|363313|161176|375109",
+        "without_genres": "99",
+        "sort_by": "popularity.desc"
+      },
+      "http": 200,
+      "total": 11,
+      "sample": [
+        {
+          "id": 4194,
+          "title": "Star Wars: The Clone Wars"
+        },
+        {
+          "id": 82856,
+          "title": "The Mandalorian"
+        },
+        {
+          "id": 83867,
+          "title": "Andor"
+        },
+        {
+          "id": 60554,
+          "title": "Star Wars: Rebels"
+        },
+        {
+          "id": 114478,
+          "title": "Star Wars: Visions"
+        },
+        {
+          "id": 202998,
+          "title": "Star Wars: Aventuras dos Jovens Jedi"
+        },
+        {
+          "id": 114461,
+          "title": "Ahsoka"
+        },
+        {
+          "id": 79093,
+          "title": "Star Wars: A Resistência"
+        },
+        {
+          "id": 3122,
+          "title": "Star Wars: Guerras Clônicas"
+        },
+        {
+          "id": 3478,
+          "title": "Star Wars: Ewoks"
+        },
+        {
+          "id": 63722,
+          "title": "LEGO Star Wars: Aventuras Droids"
+        }
+      ]
+    },
+    {
+      "name": "star-wars-tv",
+      "media": "tv",
+      "params": {
+        "with_companies": "1",
+        "with_keywords": "357717|363313|161176|375109",
+        "without_genres": "99",
+        "sort_by": "vote_average.desc",
+        "vote_count.gte": 15
+      },
+      "http": 200,
+      "total": 11,
+      "sample": [
+        {
+          "id": 4194,
+          "title": "Star Wars: The Clone Wars"
+        },
+        {
+          "id": 82856,
+          "title": "The Mandalorian"
+        },
+        {
+          "id": 83867,
+          "title": "Andor"
+        },
+        {
+          "id": 3122,
+          "title": "Star Wars: Guerras Clônicas"
+        },
+        {
+          "id": 60554,
+          "title": "Star Wars: Rebels"
+        },
+        {
+          "id": 114461,
+          "title": "Ahsoka"
+        },
+        {
+          "id": 114478,
+          "title": "Star Wars: Visions"
+        },
+        {
+          "id": 63722,
+          "title": "LEGO Star Wars: Aventuras Droids"
+        },
+        {
+          "id": 79093,
+          "title": "Star Wars: A Resistência"
+        },
+        {
+          "id": 3478,
+          "title": "Star Wars: Ewoks"
+        },
+        {
+          "id": 202998,
+          "title": "Star Wars: Aventuras dos Jovens Jedi"
+        }
+      ]
+    },
+    {
+      "name": "transformers-tv",
+      "media": "tv",
+      "params": {
+        "with_companies": "4",
+        "with_keywords": "339148|166594",
+        "sort_by": "popularity.desc"
+      },
+      "http": 200,
+      "total": 0,
+      "sample": []
+    },
+    {
+      "name": "cult",
+      "media": "movie",
+      "params": {
+        "with_keywords": "367333|11034|341654|369049|391039|230887|391007|374649",
+        "sort_by": "popularity.desc",
+        "vote_count.gte": 10,
+        "without_genres": "99"
+      },
+      "http": 200,
+      "total": 241,
+      "sample": [
+        {
+          "id": 78,
+          "title": "Blade Runner: O Caçador de Andróides"
+        },
+        {
+          "id": 583,
+          "title": "A Vida de Brian"
+        },
+        {
+          "id": 571,
+          "title": "Os Pássaros"
+        },
+        {
+          "id": 94365,
+          "title": "A Centopéia Humana 3"
+        },
+        {
+          "id": 535581,
+          "title": "Os Mortos Não Morrem"
+        },
+        {
+          "id": 540,
+          "title": "D.E.B.S. - As Super Espiãs"
+        },
+        {
+          "id": 980078,
+          "title": "Ursinho Pooh: Sangue e Mel"
+        },
+        {
+          "id": 34697,
+          "title": "Butterfly"
+        },
+        {
+          "id": 67395,
+          "title": "Regresso à Praia Selvagem"
+        },
+        {
+          "id": 10703,
+          "title": "Sete Espadas"
+        },
+        {
+          "id": 42218,
+          "title": "O Ataque das Formigas Gigantes"
+        },
+        {
+          "id": 28914,
+          "title": "Repeat Performance"
+        },
+        {
+          "id": 11867,
+          "title": "Barb Wire: A Justiceira"
+        },
+        {
+          "id": 16093,
+          "title": "O Parque Macabro"
+        },
+        {
+          "id": 2182,
+          "title": "O Ataque dos Tomates Assassinos"
+        },
+        {
+          "id": 30924,
+          "title": "Motel Diabólico"
+        },
+        {
+          "id": 980478,
+          "title": "Metamorphosis"
+        },
+        {
+          "id": 26715,
+          "title": "Perigosas"
+        },
+        {
+          "id": 23535,
+          "title": "A Guerra dos Donos do Amanhã"
+        },
+        {
+          "id": 24194,
+          "title": "A Visão do Terror"
+        }
+      ]
+    }
+  ]
+}
