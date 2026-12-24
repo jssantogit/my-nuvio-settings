@@ -19,14 +19,14 @@
         720
       ],
       [
-        909,
-        278,
-        1143,
+        853,
+        341,
+        1125,
         720
       ],
       [
-        1052,
-        439,
+        1049,
+        440,
         1252,
         720
       ]
@@ -39,7 +39,7 @@
         "profile_path": "/liKOi4aHywQh9UguLgf6wFyGFMU.jpg",
         "candidate": 3,
         "folder_id": "special-directors",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           734,
@@ -55,16 +55,16 @@
       {
         "person": "Denis Villeneuve",
         "tmdb_id": 137427,
-        "profile_path": "/c9vs3EJpx555US89I975csyf5js.jpg",
-        "candidate": 3,
+        "profile_path": "/zdDx9Xs93UIrJFWYApYR28J8M6b.jpg",
+        "candidate": 2,
         "folder_id": "special-directors",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
-          890,
-          354,
-          1065,
-          529
+          891,
+          398,
+          1066,
+          573
         ],
         "source_size": [
           780,
@@ -77,7 +77,7 @@
         "profile_path": "/9U9Y5GQuWX3EZy39B8nkk4NY01S.jpg",
         "candidate": 2,
         "folder_id": "special-directors",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           1086,
@@ -91,7 +91,7 @@
         ]
       }
     ],
-    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "matting_model": "isnet-general-use + u2net_human_seg body fusion",
     "palette": [
       161,
       140,
@@ -101,7 +101,7 @@
       1280,
       720
     ],
-    "sha256": "b1251c262d8bc89d25979f60824ca488219b54db30401dfbb2722c411e8ddd4b",
+    "sha256": "90b45369b1ec935de817de56a70daaf96da67dba185262182fd417c04b1d72bc",
     "path": "covers/v2/epocas-paises-autores/special-directors-v2-editorial-cutout-portraits.webp",
     "reviewed_candidate_sha256": "357dcf4c476bd97515779c9b776a9608cd1d2f5ff3baf4d23e52c943f5c0c989",
     "face_boxes": [
@@ -112,10 +112,10 @@
         587
       ],
       [
-        890,
-        354,
-        1065,
-        529
+        891,
+        398,
+        1066,
+        573
       ],
       [
         1086,
@@ -143,15 +143,15 @@
     ],
     "portrait_boxes": [
       [
-        670,
-        394,
-        894,
+        637,
+        345,
+        884,
         720
       ],
       [
-        837,
-        330,
-        1097,
+        835,
+        328,
+        1099,
         720
       ],
       [
@@ -161,21 +161,21 @@
         720
       ]
     ],
-    "title_to_art_horizontal_gap_px": 197,
+    "title_to_art_horizontal_gap_px": 164,
     "sources": [
       {
         "person": "Margot Robbie",
         "tmdb_id": 234352,
-        "profile_path": "/pbSz7d1aURy88HGzFWng5EoFU81.jpg",
-        "candidate": 4,
+        "profile_path": "/ecv9SBN9m1cEZFfSopph6wf8fk.jpg",
+        "candidate": 3,
         "folder_id": "special-actors",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           734,
-          460,
+          412,
           876,
-          602
+          554
         ],
         "source_size": [
           780,
@@ -188,13 +188,13 @@
         "profile_path": "/jqbqNrOIB3alGMX6Gh2MbOKMXZO.jpg",
         "candidate": 3,
         "folder_id": "special-actors",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
-          891,
-          396,
-          1066,
-          571
+          890,
+          395,
+          1065,
+          570
         ],
         "source_size": [
           780,
@@ -207,7 +207,7 @@
         "profile_path": "/semwsON3dN3np6cyzlCw7F2YDGe.jpg",
         "candidate": 5,
         "folder_id": "special-actors",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           1086,
@@ -221,7 +221,7 @@
         ]
       }
     ],
-    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "matting_model": "isnet-general-use + u2net_human_seg body fusion",
     "palette": [
       164,
       119,
@@ -231,21 +231,21 @@
       1280,
       720
     ],
-    "sha256": "3f4202fa3c9fd774105ca5651d5d3d7d0c5b4fddd15402971d7140faad0de0b7",
+    "sha256": "bdf0d79e12ebc325d95f1ed3401863e442350eb2a16ae0365424eb2de23aff14",
     "path": "covers/v2/epocas-paises-autores/special-actors-v2-editorial-cutout-portraits.webp",
     "reviewed_candidate_sha256": "2675c2d04092c538251751df84ce687f25337861502201a63b2e0d491ea70f19",
     "face_boxes": [
       [
         734,
-        460,
+        412,
         876,
-        602
+        554
       ],
       [
-        891,
-        396,
-        1066,
-        571
+        890,
+        395,
+        1065,
+        570
       ],
       [
         1086,
@@ -285,7 +285,7 @@
         720
       ],
       [
-        1081,
+        1075,
         455,
         1251,
         720
@@ -299,7 +299,7 @@
         "profile_path": "/osE39XteDT85B6sML8uTXFFv1sb.jpg",
         "candidate": 1,
         "folder_id": "specials-diretores-grandes-mestres",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           734,
@@ -318,7 +318,7 @@
         "profile_path": "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg",
         "candidate": 1,
         "folder_id": "specials-diretores-grandes-mestres",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           891,
@@ -337,7 +337,7 @@
         "profile_path": "/hLli4aiZRzqBhTda3ZOoqoeCKiK.jpg",
         "candidate": 3,
         "folder_id": "specials-diretores-grandes-mestres",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           1086,
@@ -351,7 +351,7 @@
         ]
       }
     ],
-    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "matting_model": "isnet-general-use + u2net_human_seg body fusion",
     "palette": [
       179,
       152,
@@ -361,7 +361,7 @@
       1280,
       720
     ],
-    "sha256": "1373f7c014a73fc40223980ca70299a65a2c028e6c3b00d5ecbb8a55071b76f4",
+    "sha256": "56c03654bd22bfcb52c2b14e1e9e7ed4faddb85a2c8d046f3cd1c06e5b87af04",
     "path": "covers/v2/epocas-paises-autores/specials-diretores-grandes-mestres-v2-editorial-cutout-portraits.webp",
     "reviewed_candidate_sha256": "19239f5edde7afef416f835436bd2fc70487e4c724b8fb99a1dd6f31d1a94915",
     "face_boxes": [
@@ -403,14 +403,14 @@
     ],
     "portrait_boxes": [
       [
-        718,
-        398,
+        690,
+        399,
         916,
         720
       ],
       [
         824,
-        258,
+        259,
         1163,
         720
       ],
@@ -421,7 +421,7 @@
         720
       ]
     ],
-    "title_to_art_horizontal_gap_px": 37,
+    "title_to_art_horizontal_gap_px": 9,
     "sources": [
       {
         "person": "Guillermo del Toro",
@@ -429,7 +429,7 @@
         "profile_path": "/cWvt8FdPAH0j3QtLzAN1j7ZJJrr.jpg",
         "candidate": 2,
         "folder_id": "specials-diretores-cinema-contemporaneo",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           735,
@@ -448,7 +448,7 @@
         "profile_path": "/dfhay5ryMKh2XToCdvB2utTUWhD.jpg",
         "candidate": 4,
         "folder_id": "specials-diretores-cinema-contemporaneo",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           891,
@@ -467,7 +467,7 @@
         "profile_path": "/gaHhrzPfxfc3cbQLkDt54gtP3n1.jpg",
         "candidate": 1,
         "folder_id": "specials-diretores-cinema-contemporaneo",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           1086,
@@ -481,7 +481,7 @@
         ]
       }
     ],
-    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "matting_model": "isnet-general-use + u2net_human_seg body fusion",
     "palette": [
       119,
       159,
@@ -491,7 +491,7 @@
       1280,
       720
     ],
-    "sha256": "a9d7ee370f2576c2bd01a5846d22eb5c94d850a15ddb3b64299bad1697909143",
+    "sha256": "896dcd884192dd7868a2a04f3519701af9ae6915ae8ca5ed4cc93ca1dc25a6d4",
     "path": "covers/v2/epocas-paises-autores/specials-diretores-cinema-contemporaneo-v2-editorial-cutout-portraits.webp",
     "reviewed_candidate_sha256": "65c49eb17c144351657281be691dfacd81db488f3319cc2079cae84b49734e91",
     "face_boxes": [
@@ -533,25 +533,25 @@
     ],
     "portrait_boxes": [
       [
-        681,
+        673,
         352,
         935,
         720
       ],
       [
         844,
-        314,
+        315,
         1116,
         720
       ],
       [
         1038,
-        433,
-        1218,
+        434,
+        1232,
         720
       ]
     ],
-    "title_to_art_horizontal_gap_px": 289,
+    "title_to_art_horizontal_gap_px": 281,
     "sources": [
       {
         "person": "Meryl Streep",
@@ -559,7 +559,7 @@
         "profile_path": "/emAAzyK1rJ6aiMi0wsWYp51EC3h.jpg",
         "candidate": 2,
         "folder_id": "specials-atores-grandes-nomes",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           734,
@@ -578,7 +578,7 @@
         "profile_path": "/jZjzU3wHXThL6J0eCzrm9pNvOLV.jpg",
         "candidate": 3,
         "folder_id": "specials-atores-grandes-nomes",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           890,
@@ -597,7 +597,7 @@
         "profile_path": "/gBFAOYOF1qIC6Xm2LOyah9BqYaW.jpg",
         "candidate": 2,
         "folder_id": "specials-atores-grandes-nomes",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           1086,
@@ -611,7 +611,7 @@
         ]
       }
     ],
-    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "matting_model": "isnet-general-use + u2net_human_seg body fusion",
     "palette": [
       114,
       152,
@@ -621,7 +621,7 @@
       1280,
       720
     ],
-    "sha256": "61b1b4c419d71ab70ca8afabe8f1fc07cb49a9a692b68e5a3ca295f38678ebf0",
+    "sha256": "e20a698973c525d8693285cfe29aada97fbbcbf2a47f8d3836a1325ffee202f5",
     "path": "covers/v2/epocas-paises-autores/specials-atores-grandes-nomes-v2-editorial-cutout-portraits.webp",
     "reviewed_candidate_sha256": "8a6f471907e0f3572b48898ed3c82d1289dae8bbe78d3e43955bce728ca09142",
     "face_boxes": [
@@ -670,8 +670,8 @@
       ],
       [
         858,
-        359,
-        1106,
+        372,
+        1094,
         720
       ],
       [
@@ -689,7 +689,7 @@
         "profile_path": "/v5reoqVqGobAVAq4RploSoWD3DZ.jpg",
         "candidate": 1,
         "folder_id": "specials-direcao-de-fotografia",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           734,
@@ -705,16 +705,16 @@
       {
         "person": "Roger Deakins",
         "tmdb_id": 151,
-        "profile_path": "/pSCN7CfILlfQrxX43Kgqrx5mBYQ.jpg",
-        "candidate": 2,
+        "profile_path": "/y6tSqoDvl705BnLELyCuUqQujfv.jpg",
+        "candidate": 1,
         "folder_id": "specials-direcao-de-fotografia",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
-          890,
-          419,
-          1065,
-          594
+          891,
+          436,
+          1066,
+          611
         ],
         "source_size": [
           780,
@@ -727,7 +727,7 @@
         "profile_path": "/y2HXvac1oPzciwxfdyWc5syThRk.jpg",
         "candidate": 1,
         "folder_id": "specials-direcao-de-fotografia",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           1086,
@@ -741,7 +741,7 @@
         ]
       }
     ],
-    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "matting_model": "isnet-general-use + u2net_human_seg body fusion",
     "palette": [
       151,
       128,
@@ -751,7 +751,7 @@
       1280,
       720
     ],
-    "sha256": "d167afeec2b8cc5faa17d8d5188e9f3c3b74efd07c9fc22645a6deaf173ae1e9",
+    "sha256": "533952864253f9aaa19a78c081a3db6e447317ce8797dea72b14ea38d3a1ef4b",
     "path": "covers/v2/epocas-paises-autores/specials-direcao-de-fotografia-v2-editorial-cutout-portraits.webp",
     "reviewed_candidate_sha256": "2003207ebf76d752b5dad6e6b1d0584c99bdcfde015363c1c853dcc1c344fc6b",
     "face_boxes": [
@@ -762,10 +762,10 @@
         571
       ],
       [
-        890,
-        419,
-        1065,
-        594
+        891,
+        436,
+        1066,
+        611
       ],
       [
         1086,
@@ -794,20 +794,20 @@
     "portrait_boxes": [
       [
         697,
-        380,
+        379,
         935,
         720
       ],
       [
-        898,
-        405,
-        1079,
+        859,
+        378,
+        1087,
         720
       ],
       [
-        1089,
-        457,
-        1238,
+        1066,
+        471,
+        1236,
         720
       ]
     ],
@@ -819,7 +819,7 @@
         "profile_path": "/tpQnDeHY15szIXvpnhlprufz4d.jpg",
         "candidate": 1,
         "folder_id": "specials-compositores-de-cinema",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           734,
@@ -835,16 +835,16 @@
       {
         "person": "John Williams",
         "tmdb_id": 491,
-        "profile_path": "/aw3Kat8SZ8BpXNNBwni0M0XznIR.jpg",
-        "candidate": 2,
+        "profile_path": "/wswitHP5jQNvsIxd6Yypa1Crmn1.jpg",
+        "candidate": 1,
         "folder_id": "specials-compositores-de-cinema",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
-          891,
-          466,
-          1066,
-          641
+          890,
+          442,
+          1065,
+          617
         ],
         "source_size": [
           780,
@@ -854,16 +854,16 @@
       {
         "person": "Ennio Morricone",
         "tmdb_id": 1259,
-        "profile_path": "/bp0Kif9FllsyI97X9jaaAKmPzdp.jpg",
-        "candidate": 2,
+        "profile_path": "/lMID2Ovs2PUPLfHhA4YgBbiQJEW.jpg",
+        "candidate": 1,
         "folder_id": "specials-compositores-de-cinema",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           1086,
-          498,
+          526,
           1226,
-          638
+          666
         ],
         "source_size": [
           780,
@@ -871,7 +871,7 @@
         ]
       }
     ],
-    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "matting_model": "isnet-general-use + u2net_human_seg body fusion",
     "palette": [
       122,
       152,
@@ -881,7 +881,7 @@
       1280,
       720
     ],
-    "sha256": "cf465ff478e3f0d3845a1a3e9d2135d6c207d97ee9b2fa3c4f35f4cb8ea59070",
+    "sha256": "27f546bb5268b695a02214d6b5adeeb8c7558e0285fc64364ead62bc6815e34e",
     "path": "covers/v2/epocas-paises-autores/specials-compositores-de-cinema-v2-editorial-cutout-portraits.webp",
     "reviewed_candidate_sha256": "63881a6b02e22f304f3b0e94a0100ffa2dff59d8854c44c56fef6e65c347db75",
     "face_boxes": [
@@ -892,16 +892,16 @@
         565
       ],
       [
-        891,
-        466,
-        1066,
-        641
+        890,
+        442,
+        1065,
+        617
       ],
       [
         1086,
-        498,
+        526,
         1226,
-        638
+        666
       ]
     ],
     "display_title": "Compositores de cinema",
@@ -923,39 +923,39 @@
     ],
     "portrait_boxes": [
       [
-        697,
-        356,
-        934,
+        702,
+        379,
+        928,
         720
       ],
       [
-        846,
-        318,
-        1116,
+        769,
+        243,
+        1113,
         720
       ],
       [
-        1071,
+        1057,
         411,
-        1267,
+        1271,
         720
       ]
     ],
-    "title_to_art_horizontal_gap_px": 200,
+    "title_to_art_horizontal_gap_px": 205,
     "sources": [
       {
         "person": "Nora Ephron",
         "tmdb_id": 9248,
-        "profile_path": "/qPosM473aULwkCS73JrlntsTTLq.jpg",
-        "candidate": 4,
+        "profile_path": "/qG1nPylDETIrgnp9MkM5ZYsIuCu.jpg",
+        "candidate": 2,
         "folder_id": "specials-roteiristas",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           734,
-          421,
+          437,
           876,
-          563
+          579
         ],
         "source_size": [
           780,
@@ -965,20 +965,20 @@
       {
         "person": "Aaron Sorkin",
         "tmdb_id": 13520,
-        "profile_path": "/26kuOFfR2RgcNqq6fm2qdWq0kyI.jpg",
-        "candidate": 4,
+        "profile_path": "/siaVVapMA9gtR7taq4AlAsPrhNS.jpg",
+        "candidate": 2,
         "folder_id": "specials-roteiristas",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
-          890,
-          375,
-          1065,
-          550
+          891,
+          331,
+          1066,
+          506
         ],
         "source_size": [
           780,
-          1171
+          1170
         ]
       },
       {
@@ -987,7 +987,7 @@
         "profile_path": "/75aOpLBpvdtQM3BkWGFUvMs6LvH.jpg",
         "candidate": 1,
         "folder_id": "specials-roteiristas",
-        "matting_model": "isnet-general-use",
+        "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           1086,
@@ -1001,7 +1001,7 @@
         ]
       }
     ],
-    "matting_model": "isnet-general-use with reviewed human-seg fallback",
+    "matting_model": "isnet-general-use + u2net_human_seg body fusion",
     "palette": [
       175,
       128,
@@ -1011,21 +1011,21 @@
       1280,
       720
     ],
-    "sha256": "a3d0f1635ed1a4ffda843c066d68fe5bbe340ded185055d7a25b13826f800603",
+    "sha256": "1c4675c441a6ba920f6fad17b0f0279d2e1c8498bf7ad82b27a62aa3781aa380",
     "path": "covers/v2/epocas-paises-autores/specials-roteiristas-v2-editorial-cutout-portraits.webp",
     "reviewed_candidate_sha256": "67d064d0373a9b9753eb6270ac58ce92ff3e754e0641afbbaa2a7e47a1066507",
     "face_boxes": [
       [
         734,
-        421,
+        437,
         876,
-        563
+        579
       ],
       [
-        890,
-        375,
-        1065,
-        550
+        891,
+        331,
+        1066,
+        506
       ],
       [
         1086,
