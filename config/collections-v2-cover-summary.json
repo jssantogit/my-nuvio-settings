@@ -1,9 +1,9 @@
 {
   "total": 337,
   "counts": {
-    "approved": 212,
-    "pending": 85,
-    "legacy": 40
+    "approved": 224,
+    "legacy": 33,
+    "pending": 80
   },
   "sections": [
     {
@@ -73,8 +73,7 @@
       "id": "hub-tv-programs",
       "title": "Programas de TV",
       "counts": {
-        "pending": 5,
-        "legacy": 7
+        "approved": 12
       }
     },
     {

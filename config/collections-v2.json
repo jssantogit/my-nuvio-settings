@@ -23985,13 +23985,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-food-network-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
@@ -24137,13 +24137,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/HGTV_logo.png",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-hgtv-homes-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
@@ -24289,13 +24289,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-travel-cultures-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-travel-cultures-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
@@ -24441,13 +24441,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-survival-adventure-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-survival-adventure-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
@@ -24593,13 +24593,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-cars-machines-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-cars-machines-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
@@ -24745,13 +24745,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-auctions-restoration-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-auctions-restoration-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
@@ -24897,13 +24897,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-competitions-talents-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-competitions-talents-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
@@ -25151,13 +25151,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-game-shows-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-game-shows-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
@@ -25269,13 +25269,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://i.ibb.co/ymrq1SpG/comedy-central-logo-television-channel-comedy-e983e6aa5a9a3e41b57160d443b80a20.png",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-talk-late-night-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
@@ -25421,13 +25421,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Stand_Up_Comedy_TitleLogo.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-standup-live-comedy-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-standup-live-comedy-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
@@ -25573,13 +25573,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-programs-reality-shows-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -25691,13 +25691,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-programs-relacionamentos-e-encontros-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null

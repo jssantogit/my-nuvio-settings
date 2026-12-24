@@ -948,85 +948,85 @@
     "section_id": "hub-tv-programs",
     "folder_id": "tv-food-network",
     "title": "Culinária e gastronomia",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-food-network-v2-graphic.webp"
   },
   {
     "section_id": "hub-tv-programs",
     "folder_id": "tv-hgtv-homes",
     "title": "Casas e reformas",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-hgtv-homes-v2-graphic.webp"
   },
   {
     "section_id": "hub-tv-programs",
     "folder_id": "tv-travel-cultures",
     "title": "Viagens e culturas",
-    "status": "legacy",
-    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-travel-cultures-v1.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-travel-cultures-v2-graphic.webp"
   },
   {
     "section_id": "hub-tv-programs",
     "folder_id": "tv-survival-adventure",
     "title": "Sobrevivência e aventura",
-    "status": "legacy",
-    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-survival-adventure-v1.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-survival-adventure-v2-graphic.webp"
   },
   {
     "section_id": "hub-tv-programs",
     "folder_id": "tv-cars-machines",
     "title": "Carros, oficinas e máquinas",
-    "status": "legacy",
-    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-cars-machines-v1.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-cars-machines-v2-graphic.webp"
   },
   {
     "section_id": "hub-tv-programs",
     "folder_id": "tv-auctions-restoration",
     "title": "Leilões, antiguidades e restauração",
-    "status": "legacy",
-    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-auctions-restoration-v1.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-auctions-restoration-v2-graphic.webp"
   },
   {
     "section_id": "hub-tv-programs",
     "folder_id": "tv-competitions-talents",
     "title": "Competições e talentos",
-    "status": "legacy",
-    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-competitions-talents-v1.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-competitions-talents-v2-graphic.webp"
   },
   {
     "section_id": "hub-tv-programs",
     "folder_id": "tv-game-shows",
     "title": "Game shows",
-    "status": "legacy",
-    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-game-shows-v1.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-game-shows-v2-graphic.webp"
   },
   {
     "section_id": "hub-tv-programs",
     "folder_id": "tv-talk-late-night",
     "title": "Talk shows e entrevistas",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-talk-late-night-v2-graphic.webp"
   },
   {
     "section_id": "hub-tv-programs",
     "folder_id": "tv-standup-live-comedy",
     "title": "Stand-up e comédia ao vivo",
-    "status": "legacy",
-    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-standup-live-comedy-v1.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-standup-live-comedy-v2-graphic.webp"
   },
   {
     "section_id": "hub-tv-programs",
     "folder_id": "tv-programs-reality-shows",
     "title": "Reality shows",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-programs-reality-shows-v2-graphic.webp"
   },
   {
     "section_id": "hub-tv-programs",
     "folder_id": "tv-programs-relacionamentos-e-encontros",
     "title": "Relacionamentos e encontros",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-programs-relacionamentos-e-encontros-v2-graphic.webp"
   },
   {
     "section_id": "hub-documentaries",
