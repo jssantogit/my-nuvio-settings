@@ -25854,13 +25854,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-trending-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-trending-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
@@ -26142,13 +26142,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-nature-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-nature-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
@@ -26294,13 +26294,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-science-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-science-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
@@ -26446,13 +26446,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-history-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-history-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
@@ -26666,13 +26666,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-true-crime-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-true-crime-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
@@ -26818,13 +26818,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-music-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-music-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
@@ -26970,13 +26970,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-sports-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-sports-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
@@ -27326,13 +27326,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-biographies-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-biographies-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
@@ -27478,13 +27478,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-society-politics-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-society-politics-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
@@ -27630,13 +27630,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-war-conflicts-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-war-conflicts-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
@@ -27782,13 +27782,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-culture-travel-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-culture-travel-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
@@ -27968,13 +27968,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/documentaries-escandalos-e-investigacoes-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -28188,13 +28188,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/documentaries-espaco-e-astronomia-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -28408,13 +28408,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/documentaries-oceanos-e-vida-marinha-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -28628,13 +28628,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/documentaries-civilizacoes-antigas-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -28848,13 +28848,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/documentaries-segunda-guerra-mundial-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null

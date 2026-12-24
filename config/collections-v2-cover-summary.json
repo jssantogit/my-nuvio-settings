@@ -1,9 +1,9 @@
 {
   "total": 337,
   "counts": {
-    "approved": 224,
-    "legacy": 33,
-    "pending": 80
+    "approved": 240,
+    "legacy": 22,
+    "pending": 75
   },
   "sections": [
     {
@@ -80,8 +80,7 @@
       "id": "hub-documentaries",
       "title": "Documentários",
       "counts": {
-        "legacy": 11,
-        "pending": 5
+        "approved": 16
       }
     },
     {
