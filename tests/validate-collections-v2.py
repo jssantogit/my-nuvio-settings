@@ -154,6 +154,35 @@ if br_path.exists():
  assert all(r['font_px']==68 and r['layout']=='brasil-em-cena' and r['dimensions']==[1280,720] and r['title_to_art_horizontal_gap_px']>=50 and r['map_source']['feature']=='Brazil' for r in br_art.values())
  CM.update(br_art)
 
+sp_path=ROOT/'docs/specials-production/artwork.json'
+if sp_path.exists():
+ sp_art={r['id']:r for r in read('docs/specials-production/artwork.json')}
+ assert len(sp_art)==34 and set(sp_art)=={f['id'] for f in next(h for h in new if h['id']=='hub-specials')['folders']}
+ assert collections.Counter(r['layout'] for r in sp_art.values())=={'central-decade-numerals':9,'national-flag-atlas':9,'regional-real-flags':7,'editorial-cutout-portraits':8,'awards-laurel':1}
+ assert len({tuple(r['palette']) for r in sp_art.values()})==34
+ assert all(r['dimensions']==[1280,720] and r['reviewed_candidate_sha256']==r['sha256'] for r in sp_art.values())
+ for id,r in sp_art.items():
+  h,f=F[id]
+  if r['layout']=='central-decade-numerals':
+   x,y,x2,y2=r['number_box'];assert abs((x+x2)/2-640)<=1 and abs((y+y2)/2-360)<=1
+   assert r['title_rendered'] is False and r['font_px'] is None and r['source']['backdrop_path']
+   if id=='specials-antes-de-1950':assert r['number']=='<1950' and r['source']['year']<1950
+   else:assert r['number']==f['title'].split()[-1] and int(r['number'])<=r['source']['year']<int(r['number'])+10
+  elif r['layout'] in ('national-flag-atlas','regional-real-flags'):
+   expected={c for s in f['sources'] for c in (s['filters']['withOriginCountry'] or '').split('|') if c}
+   assert set(r['countries'])==expected=={s['code'] for s in r['flags']}
+   assert all(s['svg_sha256'] and '/svg/' in s['url'] for s in r['flags'])
+   assert len(r['flag_boxes'])==len(r['flags']) and r['title_to_art_horizontal_gap_px']>=45
+   assert (r['map_source'] is not None)==(len(expected)==1)
+   assert r['font_px']==68 and r['title_rendered'] is True
+  elif r['layout']=='editorial-cutout-portraits':
+   assert len(r['sources'])==3 and {s['person'] for s in r['sources']}<={s['title'] for s in f['sources']}
+   assert all(s['profile_path'] for s in r['sources']) and all(b[3]==720 for b in r['portrait_boxes'])
+   assert r['font_px']==68 and r['title_to_art_horizontal_gap_px']>=40
+  else:assert r['layout']=='awards-laurel' and r['font_px']==68
+ CM.update(sp_art)
+ assert all(c['status']=='approved' for c in covers)
+
 prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
 for c in covers:
  h,f=F[c['folder_id']]
@@ -163,7 +192,7 @@ for c in covers:
   assert (ROOT/r['path']).is_file(),r['path']
   if 'sha256' in r:
    assert hashlib.sha256((ROOT/r['path']).read_bytes()).hexdigest()==r['sha256']
-   assert r['font_px']==68 or (r.get('layout') in ('centered-logo-only','franchise-cinematic-logo') and r['font_px'] is None)
+   assert r['font_px']==68 or (r.get('layout') in ('centered-logo-only','franchise-cinematic-logo','central-decade-numerals') and r['font_px'] is None)
  elif c['status']=='pending':assert not f['coverImageUrl'] and not f['hideTitle']
  else:assert c['status']=='legacy' and f['coverImageUrl']
 current_cover_summary=read('config/collections-v2-cover-summary.json') if (ROOT/'config/collections-v2-cover-summary.json').exists() else {'counts':summary['covers'],'total':len(F)}

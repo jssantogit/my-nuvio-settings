@@ -17,6 +17,8 @@ on:
       - docs/documentaries-production/**
       - docs/franchises-production/**
       - docs/brazil-cinema-production/**
+      - docs/specials-production/**
+      - scripts/publish-specials-production.py
       - scripts/render-brazil-cinema-production.py
       - scripts/consolidate-brand-hub.py
       - scripts/render-brand-hub-logos.py
