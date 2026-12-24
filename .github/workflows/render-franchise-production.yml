@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install Pillow==11.3.0 cairosvg==2.7.1
+      - run: pip install Pillow==11.3.0 cairosvg==2.7.1 numpy scipy
       - run: python scripts/render-franchise-production.py
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
@@ -25,5 +25,5 @@ jobs:
           git add docs/franchises-production/ covers/v2/franquias/ config/collections-v2.json config/collections-v2-cover-status.json config/collections-v2-cover-summary.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Apply 51 approved cinematic franchise covers"
+          git commit -m "Finish 51 cinematic franchise covers after final visual refinement"
           git push origin HEAD

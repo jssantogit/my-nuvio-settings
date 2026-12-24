@@ -3,6 +3,8 @@ import collections, concurrent.futures, copy, hashlib, importlib.util, io, json,
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageEnhance, ImageChops
 import cairosvg
+import numpy as np
+from scipy import ndimage
 ROOT=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location("moods",ROOT/"scripts/render-moods-tmdb.py");m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 api=m.TMDB(os.environ["TMDB_API_KEY"])
@@ -12,6 +14,7 @@ OUT=ROOT/"covers/v2/franquias";OUT.mkdir(parents=True,exist_ok=True)
 PREFIX="https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/"
 PICKS=json.loads("{\"marvel\":2,\"dc\":1,\"star-wars\":1,\"star-trek\":1,\"lotr\":1,\"hobbit\":1,\"harry-potter\":2,\"fantastic-beasts\":3,\"jurassic-park\":2,\"jurassic-world\":2,\"alien\":6,\"predator\":4,\"godzilla\":1,\"kong\":1,\"007\":1,\"mission-impossible\":1,\"indiana-jones\":1,\"avatar\":1,\"de-volta-para-o-futuro\":1,\"blade-runner\":2,\"duna\":4,\"velozes-e-furiosos\":2,\"john-wick\":2,\"matrix\":1,\"transformers\":3,\"o-poderoso-chefao\":1,\"jogos-vorazes\":5,\"maze-runner\":5,\"piratas-do-caribe\":1,\"as-cronicas-de-narnia\":5,\"invocacao-do-mal\":5,\"jogos-mortais\":1,\"panico\":3,\"halloween\":2,\"premonicao\":1,\"mad-max\":1,\"o-exterminador-do-futuro\":5,\"rocky\":2,\"creed\":2,\"jason-bourne\":2,\"kingsman\":1,\"planeta-dos-macacos-reinicio\":3,\"shrek\":1,\"toy-story\":2,\"como-treinar-o-seu-dragao\":3,\"kung-fu-panda\":2,\"a-era-do-gelo\":5,\"meu-malvado-favorito\":5,\"sonic\":1,\"dragon-ball\":1,\"naruto\":1,\"one-piece\":2,\"demon-slayer\":1,\"evangelion\":1,\"pokemon\":2,\"detective-conan\":2,\"my-hero-academia\":1}")
 # Isolate only extraneous subtitles on alpha-bearing existing wordmarks.
+ART_OVERRIDE=json.loads("{\"dc\":{\"work\":\"Justice League\",\"year\":2017,\"media_type\":\"movie\",\"tmdb_id\":141052,\"backdrop_path\":\"/jorgjEk6a0bed6jdR5wu4S6ZvRm.jpg\"},\"kong\":{\"work\":\"Kong: Skull Island\",\"year\":2017,\"media_type\":\"movie\",\"tmdb_id\":293167,\"backdrop_path\":\"/x0RApsCncKWEMZgkqV6l8ZpCJ80.jpg\"},\"one-piece\":{\"work\":\"One Piece Film Red\",\"year\":2022,\"media_type\":\"movie\",\"tmdb_id\":900667,\"backdrop_path\":\"/s974GBBFZ1I4SlZHFu2XIffk1dv.jpg\"},\"como-treinar-o-seu-dragao\":{\"work\":\"How to Train Your Dragon\",\"year\":2010,\"media_type\":\"movie\",\"tmdb_id\":10191,\"backdrop_path\":\"/aH9KWmXFMamXkHMgLjnQmSYjScL.jpg\"}}")
 CROPS={
 "lotr":("erase",[.17,.68,.87,1]),
 "hobbit":("erase",[.16,.76,.84,1]),
@@ -72,6 +75,19 @@ def trim(im):
  if not box or a.getextrema()[0]==255:raise ValueError("Logo lacks transparent alpha")
  return im.crop(box)
 def isolate(im,key):
+ if key in ("lotr","hobbit"):
+  a=np.array(im.getchannel("A"));h,w=a.shape;labels,n=ndimage.label(a>6);targets=[]
+  for i,b in enumerate(ndimage.find_objects(labels),1):
+   if b is None:continue
+   yy,xx=b
+   if yy.start>=.52*h and xx.start>=.08*w and xx.stop<=.95*w:targets.append(i)
+  removal=ndimage.binary_dilation(np.isin(labels,targets),iterations=2)
+  arr=np.array(im);arr[removal,3]=0
+  # The LOTR subtitle's terminal word touches the main logo's shadow;
+  # remove only that isolated lower-right text band, not the main glyphs.
+  if key=="lotr":arr[round(.66*h):,round(.60*w):round(.90*w),3]=0
+  out=trim(Image.fromarray(arr,"RGBA"))
+  return out,{"mode":"alpha-component-subtitle-isolation","threshold":.52,"removed_components":len(targets),"additional_lower_mask":key=="lotr"}
  if key not in CROPS:return im,None
  mode,box=CROPS[key];w,h=im.size;px=tuple(round(n*v) for n,v in zip(box,(w,h,w,h)))
  if mode=="crop":out=im.crop(px)
@@ -104,7 +120,8 @@ def load_mark(part,pilot=False):
  src.update({"key":key,"isolation":isol,"reverse_monochrome":polarity,"logo_sha256":hashlib.sha256(mark.tobytes()).hexdigest()})
  return mark,src
 def get_photo(part):
- for r in part["artworks"]:
+ candidates=[ART_OVERRIDE[part["key"]]] if part["key"] in ART_OVERRIDE else part["artworks"]
+ for r in candidates:
   try:return api.art(r["backdrop_path"]),r
   except RuntimeError:continue
  raise RuntimeError("No genuine art for "+part["key"])
@@ -133,10 +150,16 @@ def produce(f):
   mark,source=load_mark(part,bool(s.get("pilot")));photo,art=get_photo(part)
   marks.append(mark);logos.append(source);photos.append(photo);artwork.append(art)
  if len(parts)==1:
-  im=cinema(photos[0],marks[0],color,modifier)
-  a=logo_fit(marks[0],690,260);x=round(640-a.width/2);y=round(342-a.height/2);boxes=[[x,y,x+a.width,y+a.height]]
- else:im,boxes=group_scene(photos,marks,color,modifier)
- p=OUT/f"{id}-v2-cinematic-logo.webp";im.save(p,quality=92,method=6)
+  tall=not s.get("pilot") and marks[0].width/marks[0].height<1.55
+  mh=330 if tall else 260
+  if tall:
+   im=ImageOps.fit(photos[0],(W,H),Image.Resampling.LANCZOS);im=ImageEnhance.Brightness(im).enhance(.38);im=Image.blend(im,background(color,(640,360)),.23);im=paste_logo(im,marks[0],640,342,690,mh,modifier)
+  else:im=cinema(photos[0],marks[0],color,modifier)
+  a=logo_fit(marks[0],690,mh);x=round(640-a.width/2);y=round(342-a.height/2);boxes=[[x,y,x+a.width,y+a.height]]
+ else:tall=False;im,boxes=group_scene(photos,marks,color,modifier)
+ refined=tall or any(p["key"] in ART_OVERRIDE or p["key"] in ("lotr","hobbit") for p in parts)
+ version=3 if refined else 2
+ p=OUT/f"{id}-v{version}-cinematic-logo.webp";im.save(p,quality=92,method=6)
  if s.get("pilot"):
   pilot=ROOT/"docs/franchises-pilot"/f"01-logo-cinematografico-{s['pilot']}.webp"
   assert p.read_bytes()==pilot.read_bytes(),id
