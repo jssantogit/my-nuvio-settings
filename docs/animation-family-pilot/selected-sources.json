@@ -1,0 +1,29 @@
+{
+  "pixar": {
+    "group": "pixar",
+    "media_type": "movie",
+    "work": "Toy Story",
+    "year": 1995,
+    "tmdb_id": 862,
+    "backdrop_path": "/lxD5ak7BOoinRNehOCA85CQ8ubr.jpg",
+    "index": 2
+  },
+  "family": {
+    "group": "family",
+    "media_type": "movie",
+    "work": "Paddington 2",
+    "year": 2017,
+    "tmdb_id": 346648,
+    "backdrop_path": "/kRVUMsXFzhuXjr20JcCGc6TapxA.jpg",
+    "index": 2
+  },
+  "adult": {
+    "group": "adult",
+    "media_type": "tv",
+    "work": "BoJack Horseman",
+    "year": 2014,
+    "tmdb_id": 61222,
+    "backdrop_path": "/81BCTObfPk0EvarJpUgnGXHvM9x.jpg",
+    "index": 4
+  }
+}
