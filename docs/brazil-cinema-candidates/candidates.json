@@ -1,0 +1,2000 @@
+[
+  {
+    "id": "special-brazil",
+    "title": "Cinema brasileiro",
+    "title_lines": [
+      "Cinema",
+      "brasileiro"
+    ],
+    "palette": [
+      157,
+      160,
+      91
+    ],
+    "source": {
+      "work": "Central do Brasil",
+      "year": 1998,
+      "tmdb_id": 666,
+      "media_type": "movie",
+      "backdrop_path": "/lrLIy9OFRQg4VkhrCyolfNXJEUH.jpg"
+    },
+    "candidate": "1-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "special-brazil",
+    "title": "Cinema brasileiro",
+    "title_lines": [
+      "Cinema",
+      "brasileiro"
+    ],
+    "palette": [
+      157,
+      160,
+      91
+    ],
+    "source": {
+      "work": "Central do Brasil",
+      "year": 1998,
+      "tmdb_id": 666,
+      "media_type": "movie",
+      "backdrop_path": "/lrLIy9OFRQg4VkhrCyolfNXJEUH.jpg"
+    },
+    "candidate": "1-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "special-brazil",
+    "title": "Cinema brasileiro",
+    "title_lines": [
+      "Cinema",
+      "brasileiro"
+    ],
+    "palette": [
+      157,
+      160,
+      91
+    ],
+    "source": {
+      "work": "Central do Brasil",
+      "year": 1998,
+      "tmdb_id": 666,
+      "media_type": "movie",
+      "backdrop_path": "/lrLIy9OFRQg4VkhrCyolfNXJEUH.jpg"
+    },
+    "candidate": "1-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-cinema-contemporaneo",
+    "title": "Cinema contemporâneo",
+    "title_lines": [
+      "Cinema",
+      "contemporâneo"
+    ],
+    "palette": [
+      130,
+      167,
+      180
+    ],
+    "source": {
+      "work": "Ainda Estou Aqui",
+      "year": 2024,
+      "tmdb_id": 1000837,
+      "media_type": "movie",
+      "backdrop_path": "/j9uruwRe9qM8RnP758dF7ISB8Bj.jpg"
+    },
+    "candidate": "1-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-cinema-contemporaneo",
+    "title": "Cinema contemporâneo",
+    "title_lines": [
+      "Cinema",
+      "contemporâneo"
+    ],
+    "palette": [
+      130,
+      167,
+      180
+    ],
+    "source": {
+      "work": "Ainda Estou Aqui",
+      "year": 2024,
+      "tmdb_id": 1000837,
+      "media_type": "movie",
+      "backdrop_path": "/j9uruwRe9qM8RnP758dF7ISB8Bj.jpg"
+    },
+    "candidate": "1-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-cinema-contemporaneo",
+    "title": "Cinema contemporâneo",
+    "title_lines": [
+      "Cinema",
+      "contemporâneo"
+    ],
+    "palette": [
+      130,
+      167,
+      180
+    ],
+    "source": {
+      "work": "Ainda Estou Aqui",
+      "year": 2024,
+      "tmdb_id": 1000837,
+      "media_type": "movie",
+      "backdrop_path": "/j9uruwRe9qM8RnP758dF7ISB8Bj.jpg"
+    },
+    "candidate": "1-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-cinema-contemporaneo",
+    "title": "Cinema contemporâneo",
+    "title_lines": [
+      "Cinema",
+      "contemporâneo"
+    ],
+    "palette": [
+      130,
+      167,
+      180
+    ],
+    "source": {
+      "work": "Ainda Estou Aqui",
+      "year": 2024,
+      "tmdb_id": 1000837,
+      "media_type": "movie",
+      "backdrop_path": "/x0pkoGlwWdkzRxgQioD3cUG0awu.jpg"
+    },
+    "candidate": "2-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-cinema-contemporaneo",
+    "title": "Cinema contemporâneo",
+    "title_lines": [
+      "Cinema",
+      "contemporâneo"
+    ],
+    "palette": [
+      130,
+      167,
+      180
+    ],
+    "source": {
+      "work": "Ainda Estou Aqui",
+      "year": 2024,
+      "tmdb_id": 1000837,
+      "media_type": "movie",
+      "backdrop_path": "/x0pkoGlwWdkzRxgQioD3cUG0awu.jpg"
+    },
+    "candidate": "2-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-cinema-contemporaneo",
+    "title": "Cinema contemporâneo",
+    "title_lines": [
+      "Cinema",
+      "contemporâneo"
+    ],
+    "palette": [
+      130,
+      167,
+      180
+    ],
+    "source": {
+      "work": "Ainda Estou Aqui",
+      "year": 2024,
+      "tmdb_id": 1000837,
+      "media_type": "movie",
+      "backdrop_path": "/x0pkoGlwWdkzRxgQioD3cUG0awu.jpg"
+    },
+    "candidate": "2-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-cinema-contemporaneo",
+    "title": "Cinema contemporâneo",
+    "title_lines": [
+      "Cinema",
+      "contemporâneo"
+    ],
+    "palette": [
+      130,
+      167,
+      180
+    ],
+    "source": {
+      "work": "Ainda Estou Aqui",
+      "year": 2024,
+      "tmdb_id": 1000837,
+      "media_type": "movie",
+      "backdrop_path": "/8YS6xNfCGRaoACbqR41m17x824B.jpg"
+    },
+    "candidate": "3-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-cinema-contemporaneo",
+    "title": "Cinema contemporâneo",
+    "title_lines": [
+      "Cinema",
+      "contemporâneo"
+    ],
+    "palette": [
+      130,
+      167,
+      180
+    ],
+    "source": {
+      "work": "Ainda Estou Aqui",
+      "year": 2024,
+      "tmdb_id": 1000837,
+      "media_type": "movie",
+      "backdrop_path": "/8YS6xNfCGRaoACbqR41m17x824B.jpg"
+    },
+    "candidate": "3-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-cinema-contemporaneo",
+    "title": "Cinema contemporâneo",
+    "title_lines": [
+      "Cinema",
+      "contemporâneo"
+    ],
+    "palette": [
+      130,
+      167,
+      180
+    ],
+    "source": {
+      "work": "Ainda Estou Aqui",
+      "year": 2024,
+      "tmdb_id": 1000837,
+      "media_type": "movie",
+      "backdrop_path": "/8YS6xNfCGRaoACbqR41m17x824B.jpg"
+    },
+    "candidate": "3-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-classicos-brasileiros",
+    "title": "Clássicos brasileiros",
+    "title_lines": [
+      "Clássicos",
+      "brasileiros"
+    ],
+    "palette": [
+      178,
+      154,
+      111
+    ],
+    "source": {
+      "work": "Dona Flor e Seus Dois Maridos",
+      "year": 1976,
+      "tmdb_id": 42234,
+      "media_type": "movie",
+      "backdrop_path": "/vNOg89YlXafR4TojOQnKEl8UNjw.jpg"
+    },
+    "candidate": "1-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-classicos-brasileiros",
+    "title": "Clássicos brasileiros",
+    "title_lines": [
+      "Clássicos",
+      "brasileiros"
+    ],
+    "palette": [
+      178,
+      154,
+      111
+    ],
+    "source": {
+      "work": "Dona Flor e Seus Dois Maridos",
+      "year": 1976,
+      "tmdb_id": 42234,
+      "media_type": "movie",
+      "backdrop_path": "/vNOg89YlXafR4TojOQnKEl8UNjw.jpg"
+    },
+    "candidate": "1-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-classicos-brasileiros",
+    "title": "Clássicos brasileiros",
+    "title_lines": [
+      "Clássicos",
+      "brasileiros"
+    ],
+    "palette": [
+      178,
+      154,
+      111
+    ],
+    "source": {
+      "work": "Dona Flor e Seus Dois Maridos",
+      "year": 1976,
+      "tmdb_id": 42234,
+      "media_type": "movie",
+      "backdrop_path": "/vNOg89YlXafR4TojOQnKEl8UNjw.jpg"
+    },
+    "candidate": "1-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-classicos-brasileiros",
+    "title": "Clássicos brasileiros",
+    "title_lines": [
+      "Clássicos",
+      "brasileiros"
+    ],
+    "palette": [
+      178,
+      154,
+      111
+    ],
+    "source": {
+      "work": "Dona Flor e Seus Dois Maridos",
+      "year": 1976,
+      "tmdb_id": 42234,
+      "media_type": "movie",
+      "backdrop_path": "/bWsG4JAMerJmSb0MbTB2eQUpi58.jpg"
+    },
+    "candidate": "2-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-classicos-brasileiros",
+    "title": "Clássicos brasileiros",
+    "title_lines": [
+      "Clássicos",
+      "brasileiros"
+    ],
+    "palette": [
+      178,
+      154,
+      111
+    ],
+    "source": {
+      "work": "Dona Flor e Seus Dois Maridos",
+      "year": 1976,
+      "tmdb_id": 42234,
+      "media_type": "movie",
+      "backdrop_path": "/bWsG4JAMerJmSb0MbTB2eQUpi58.jpg"
+    },
+    "candidate": "2-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-classicos-brasileiros",
+    "title": "Clássicos brasileiros",
+    "title_lines": [
+      "Clássicos",
+      "brasileiros"
+    ],
+    "palette": [
+      178,
+      154,
+      111
+    ],
+    "source": {
+      "work": "Dona Flor e Seus Dois Maridos",
+      "year": 1976,
+      "tmdb_id": 42234,
+      "media_type": "movie",
+      "backdrop_path": "/bWsG4JAMerJmSb0MbTB2eQUpi58.jpg"
+    },
+    "candidate": "2-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-classicos-brasileiros",
+    "title": "Clássicos brasileiros",
+    "title_lines": [
+      "Clássicos",
+      "brasileiros"
+    ],
+    "palette": [
+      178,
+      154,
+      111
+    ],
+    "source": {
+      "work": "Dona Flor e Seus Dois Maridos",
+      "year": 1976,
+      "tmdb_id": 42234,
+      "media_type": "movie",
+      "backdrop_path": "/mgQHi6X00YD3OTT0PQ3HAlhSsYi.jpg"
+    },
+    "candidate": "3-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-classicos-brasileiros",
+    "title": "Clássicos brasileiros",
+    "title_lines": [
+      "Clássicos",
+      "brasileiros"
+    ],
+    "palette": [
+      178,
+      154,
+      111
+    ],
+    "source": {
+      "work": "Dona Flor e Seus Dois Maridos",
+      "year": 1976,
+      "tmdb_id": 42234,
+      "media_type": "movie",
+      "backdrop_path": "/mgQHi6X00YD3OTT0PQ3HAlhSsYi.jpg"
+    },
+    "candidate": "3-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-classicos-brasileiros",
+    "title": "Clássicos brasileiros",
+    "title_lines": [
+      "Clássicos",
+      "brasileiros"
+    ],
+    "palette": [
+      178,
+      154,
+      111
+    ],
+    "source": {
+      "work": "Dona Flor e Seus Dois Maridos",
+      "year": 1976,
+      "tmdb_id": 42234,
+      "media_type": "movie",
+      "backdrop_path": "/mgQHi6X00YD3OTT0PQ3HAlhSsYi.jpg"
+    },
+    "candidate": "3-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-comedia-brasileira",
+    "title": "Comédia brasileira",
+    "title_lines": [
+      "Comédia",
+      "brasileira"
+    ],
+    "palette": [
+      190,
+      127,
+      81
+    ],
+    "source": {
+      "work": "Minha Mãe é uma Peça: O Filme",
+      "year": 2013,
+      "tmdb_id": 203217,
+      "media_type": "movie",
+      "backdrop_path": "/fUfPjSBBRlbBBbyWdGVEm222wlN.jpg"
+    },
+    "candidate": "1-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-comedia-brasileira",
+    "title": "Comédia brasileira",
+    "title_lines": [
+      "Comédia",
+      "brasileira"
+    ],
+    "palette": [
+      190,
+      127,
+      81
+    ],
+    "source": {
+      "work": "Minha Mãe é uma Peça: O Filme",
+      "year": 2013,
+      "tmdb_id": 203217,
+      "media_type": "movie",
+      "backdrop_path": "/fUfPjSBBRlbBBbyWdGVEm222wlN.jpg"
+    },
+    "candidate": "1-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-comedia-brasileira",
+    "title": "Comédia brasileira",
+    "title_lines": [
+      "Comédia",
+      "brasileira"
+    ],
+    "palette": [
+      190,
+      127,
+      81
+    ],
+    "source": {
+      "work": "Minha Mãe é uma Peça: O Filme",
+      "year": 2013,
+      "tmdb_id": 203217,
+      "media_type": "movie",
+      "backdrop_path": "/fUfPjSBBRlbBBbyWdGVEm222wlN.jpg"
+    },
+    "candidate": "1-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-drama-brasileiro",
+    "title": "Drama brasileiro",
+    "title_lines": [
+      "Drama",
+      "brasileiro"
+    ],
+    "palette": [
+      169,
+      126,
+      156
+    ],
+    "source": {
+      "work": "Que Horas Ela Volta?",
+      "year": 2015,
+      "tmdb_id": 310569,
+      "media_type": "movie",
+      "backdrop_path": "/47zznnFceNHsQCyVPMCsKEONJjc.jpg"
+    },
+    "candidate": "1-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-drama-brasileiro",
+    "title": "Drama brasileiro",
+    "title_lines": [
+      "Drama",
+      "brasileiro"
+    ],
+    "palette": [
+      169,
+      126,
+      156
+    ],
+    "source": {
+      "work": "Que Horas Ela Volta?",
+      "year": 2015,
+      "tmdb_id": 310569,
+      "media_type": "movie",
+      "backdrop_path": "/47zznnFceNHsQCyVPMCsKEONJjc.jpg"
+    },
+    "candidate": "1-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-drama-brasileiro",
+    "title": "Drama brasileiro",
+    "title_lines": [
+      "Drama",
+      "brasileiro"
+    ],
+    "palette": [
+      169,
+      126,
+      156
+    ],
+    "source": {
+      "work": "Que Horas Ela Volta?",
+      "year": 2015,
+      "tmdb_id": 310569,
+      "media_type": "movie",
+      "backdrop_path": "/47zznnFceNHsQCyVPMCsKEONJjc.jpg"
+    },
+    "candidate": "1-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-drama-brasileiro",
+    "title": "Drama brasileiro",
+    "title_lines": [
+      "Drama",
+      "brasileiro"
+    ],
+    "palette": [
+      169,
+      126,
+      156
+    ],
+    "source": {
+      "work": "Que Horas Ela Volta?",
+      "year": 2015,
+      "tmdb_id": 310569,
+      "media_type": "movie",
+      "backdrop_path": "/oirihXGa5nm08QssHHH4qi59Dm6.jpg"
+    },
+    "candidate": "2-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-drama-brasileiro",
+    "title": "Drama brasileiro",
+    "title_lines": [
+      "Drama",
+      "brasileiro"
+    ],
+    "palette": [
+      169,
+      126,
+      156
+    ],
+    "source": {
+      "work": "Que Horas Ela Volta?",
+      "year": 2015,
+      "tmdb_id": 310569,
+      "media_type": "movie",
+      "backdrop_path": "/oirihXGa5nm08QssHHH4qi59Dm6.jpg"
+    },
+    "candidate": "2-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-drama-brasileiro",
+    "title": "Drama brasileiro",
+    "title_lines": [
+      "Drama",
+      "brasileiro"
+    ],
+    "palette": [
+      169,
+      126,
+      156
+    ],
+    "source": {
+      "work": "Que Horas Ela Volta?",
+      "year": 2015,
+      "tmdb_id": 310569,
+      "media_type": "movie",
+      "backdrop_path": "/oirihXGa5nm08QssHHH4qi59Dm6.jpg"
+    },
+    "candidate": "2-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-drama-brasileiro",
+    "title": "Drama brasileiro",
+    "title_lines": [
+      "Drama",
+      "brasileiro"
+    ],
+    "palette": [
+      169,
+      126,
+      156
+    ],
+    "source": {
+      "work": "Que Horas Ela Volta?",
+      "year": 2015,
+      "tmdb_id": 310569,
+      "media_type": "movie",
+      "backdrop_path": "/9h5BsxRmxLAvASADo2VcTlTUdb0.jpg"
+    },
+    "candidate": "3-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-drama-brasileiro",
+    "title": "Drama brasileiro",
+    "title_lines": [
+      "Drama",
+      "brasileiro"
+    ],
+    "palette": [
+      169,
+      126,
+      156
+    ],
+    "source": {
+      "work": "Que Horas Ela Volta?",
+      "year": 2015,
+      "tmdb_id": 310569,
+      "media_type": "movie",
+      "backdrop_path": "/9h5BsxRmxLAvASADo2VcTlTUdb0.jpg"
+    },
+    "candidate": "3-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-drama-brasileiro",
+    "title": "Drama brasileiro",
+    "title_lines": [
+      "Drama",
+      "brasileiro"
+    ],
+    "palette": [
+      169,
+      126,
+      156
+    ],
+    "source": {
+      "work": "Que Horas Ela Volta?",
+      "year": 2015,
+      "tmdb_id": 310569,
+      "media_type": "movie",
+      "backdrop_path": "/9h5BsxRmxLAvASADo2VcTlTUdb0.jpg"
+    },
+    "candidate": "3-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-crime-e-suspense-brasileiro",
+    "title": "Crime e suspense brasileiro",
+    "title_lines": [
+      "Crime e",
+      "suspense",
+      "brasileiro"
+    ],
+    "palette": [
+      158,
+      101,
+      98
+    ],
+    "source": {
+      "work": "Cidade de Deus",
+      "year": 2002,
+      "tmdb_id": 598,
+      "media_type": "movie",
+      "backdrop_path": "/uvitbjFU4JqvMwIkMWHp69bmUzG.jpg"
+    },
+    "candidate": "1-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-crime-e-suspense-brasileiro",
+    "title": "Crime e suspense brasileiro",
+    "title_lines": [
+      "Crime e",
+      "suspense",
+      "brasileiro"
+    ],
+    "palette": [
+      158,
+      101,
+      98
+    ],
+    "source": {
+      "work": "Cidade de Deus",
+      "year": 2002,
+      "tmdb_id": 598,
+      "media_type": "movie",
+      "backdrop_path": "/uvitbjFU4JqvMwIkMWHp69bmUzG.jpg"
+    },
+    "candidate": "1-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-crime-e-suspense-brasileiro",
+    "title": "Crime e suspense brasileiro",
+    "title_lines": [
+      "Crime e",
+      "suspense",
+      "brasileiro"
+    ],
+    "palette": [
+      158,
+      101,
+      98
+    ],
+    "source": {
+      "work": "Cidade de Deus",
+      "year": 2002,
+      "tmdb_id": 598,
+      "media_type": "movie",
+      "backdrop_path": "/uvitbjFU4JqvMwIkMWHp69bmUzG.jpg"
+    },
+    "candidate": "1-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-crime-e-suspense-brasileiro",
+    "title": "Crime e suspense brasileiro",
+    "title_lines": [
+      "Crime e",
+      "suspense",
+      "brasileiro"
+    ],
+    "palette": [
+      158,
+      101,
+      98
+    ],
+    "source": {
+      "work": "Cidade de Deus",
+      "year": 2002,
+      "tmdb_id": 598,
+      "media_type": "movie",
+      "backdrop_path": "/5p3aTxtUtZHCHwYsuycutmxIhND.jpg"
+    },
+    "candidate": "2-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-crime-e-suspense-brasileiro",
+    "title": "Crime e suspense brasileiro",
+    "title_lines": [
+      "Crime e",
+      "suspense",
+      "brasileiro"
+    ],
+    "palette": [
+      158,
+      101,
+      98
+    ],
+    "source": {
+      "work": "Cidade de Deus",
+      "year": 2002,
+      "tmdb_id": 598,
+      "media_type": "movie",
+      "backdrop_path": "/5p3aTxtUtZHCHwYsuycutmxIhND.jpg"
+    },
+    "candidate": "2-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-crime-e-suspense-brasileiro",
+    "title": "Crime e suspense brasileiro",
+    "title_lines": [
+      "Crime e",
+      "suspense",
+      "brasileiro"
+    ],
+    "palette": [
+      158,
+      101,
+      98
+    ],
+    "source": {
+      "work": "Cidade de Deus",
+      "year": 2002,
+      "tmdb_id": 598,
+      "media_type": "movie",
+      "backdrop_path": "/5p3aTxtUtZHCHwYsuycutmxIhND.jpg"
+    },
+    "candidate": "2-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-crime-e-suspense-brasileiro",
+    "title": "Crime e suspense brasileiro",
+    "title_lines": [
+      "Crime e",
+      "suspense",
+      "brasileiro"
+    ],
+    "palette": [
+      158,
+      101,
+      98
+    ],
+    "source": {
+      "work": "Cidade de Deus",
+      "year": 2002,
+      "tmdb_id": 598,
+      "media_type": "movie",
+      "backdrop_path": "/rr0vFvjbAU7zaLjSRtUAxavH2bv.jpg"
+    },
+    "candidate": "3-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-crime-e-suspense-brasileiro",
+    "title": "Crime e suspense brasileiro",
+    "title_lines": [
+      "Crime e",
+      "suspense",
+      "brasileiro"
+    ],
+    "palette": [
+      158,
+      101,
+      98
+    ],
+    "source": {
+      "work": "Cidade de Deus",
+      "year": 2002,
+      "tmdb_id": 598,
+      "media_type": "movie",
+      "backdrop_path": "/rr0vFvjbAU7zaLjSRtUAxavH2bv.jpg"
+    },
+    "candidate": "3-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-crime-e-suspense-brasileiro",
+    "title": "Crime e suspense brasileiro",
+    "title_lines": [
+      "Crime e",
+      "suspense",
+      "brasileiro"
+    ],
+    "palette": [
+      158,
+      101,
+      98
+    ],
+    "source": {
+      "work": "Cidade de Deus",
+      "year": 2002,
+      "tmdb_id": 598,
+      "media_type": "movie",
+      "backdrop_path": "/rr0vFvjbAU7zaLjSRtUAxavH2bv.jpg"
+    },
+    "candidate": "3-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-documentarios-brasileiros",
+    "title": "Documentários brasileiros",
+    "title_lines": [
+      "Documentários",
+      "brasileiros"
+    ],
+    "palette": [
+      126,
+      159,
+      125
+    ],
+    "source": {
+      "work": "Democracia em Vertigem",
+      "year": 2019,
+      "tmdb_id": 566221,
+      "media_type": "movie",
+      "backdrop_path": "/b8LjR8NjRjrWs6uIfGfrDn0OeI6.jpg"
+    },
+    "candidate": "1-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-documentarios-brasileiros",
+    "title": "Documentários brasileiros",
+    "title_lines": [
+      "Documentários",
+      "brasileiros"
+    ],
+    "palette": [
+      126,
+      159,
+      125
+    ],
+    "source": {
+      "work": "Democracia em Vertigem",
+      "year": 2019,
+      "tmdb_id": 566221,
+      "media_type": "movie",
+      "backdrop_path": "/b8LjR8NjRjrWs6uIfGfrDn0OeI6.jpg"
+    },
+    "candidate": "1-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-documentarios-brasileiros",
+    "title": "Documentários brasileiros",
+    "title_lines": [
+      "Documentários",
+      "brasileiros"
+    ],
+    "palette": [
+      126,
+      159,
+      125
+    ],
+    "source": {
+      "work": "Democracia em Vertigem",
+      "year": 2019,
+      "tmdb_id": 566221,
+      "media_type": "movie",
+      "backdrop_path": "/b8LjR8NjRjrWs6uIfGfrDn0OeI6.jpg"
+    },
+    "candidate": "1-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-documentarios-brasileiros",
+    "title": "Documentários brasileiros",
+    "title_lines": [
+      "Documentários",
+      "brasileiros"
+    ],
+    "palette": [
+      126,
+      159,
+      125
+    ],
+    "source": {
+      "work": "Democracia em Vertigem",
+      "year": 2019,
+      "tmdb_id": 566221,
+      "media_type": "movie",
+      "backdrop_path": "/j3ijMwyhRoKpJafCf5jTQYesJJ8.jpg"
+    },
+    "candidate": "2-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-documentarios-brasileiros",
+    "title": "Documentários brasileiros",
+    "title_lines": [
+      "Documentários",
+      "brasileiros"
+    ],
+    "palette": [
+      126,
+      159,
+      125
+    ],
+    "source": {
+      "work": "Democracia em Vertigem",
+      "year": 2019,
+      "tmdb_id": 566221,
+      "media_type": "movie",
+      "backdrop_path": "/j3ijMwyhRoKpJafCf5jTQYesJJ8.jpg"
+    },
+    "candidate": "2-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-documentarios-brasileiros",
+    "title": "Documentários brasileiros",
+    "title_lines": [
+      "Documentários",
+      "brasileiros"
+    ],
+    "palette": [
+      126,
+      159,
+      125
+    ],
+    "source": {
+      "work": "Democracia em Vertigem",
+      "year": 2019,
+      "tmdb_id": 566221,
+      "media_type": "movie",
+      "backdrop_path": "/j3ijMwyhRoKpJafCf5jTQYesJJ8.jpg"
+    },
+    "candidate": "2-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-documentarios-brasileiros",
+    "title": "Documentários brasileiros",
+    "title_lines": [
+      "Documentários",
+      "brasileiros"
+    ],
+    "palette": [
+      126,
+      159,
+      125
+    ],
+    "source": {
+      "work": "Democracia em Vertigem",
+      "year": 2019,
+      "tmdb_id": 566221,
+      "media_type": "movie",
+      "backdrop_path": "/oPko1GVkCbl0PJmhGPNZmNCHsKR.jpg"
+    },
+    "candidate": "3-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-documentarios-brasileiros",
+    "title": "Documentários brasileiros",
+    "title_lines": [
+      "Documentários",
+      "brasileiros"
+    ],
+    "palette": [
+      126,
+      159,
+      125
+    ],
+    "source": {
+      "work": "Democracia em Vertigem",
+      "year": 2019,
+      "tmdb_id": 566221,
+      "media_type": "movie",
+      "backdrop_path": "/oPko1GVkCbl0PJmhGPNZmNCHsKR.jpg"
+    },
+    "candidate": "3-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-documentarios-brasileiros",
+    "title": "Documentários brasileiros",
+    "title_lines": [
+      "Documentários",
+      "brasileiros"
+    ],
+    "palette": [
+      126,
+      159,
+      125
+    ],
+    "source": {
+      "work": "Democracia em Vertigem",
+      "year": 2019,
+      "tmdb_id": 566221,
+      "media_type": "movie",
+      "backdrop_path": "/oPko1GVkCbl0PJmhGPNZmNCHsKR.jpg"
+    },
+    "candidate": "3-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-series-brasileiras",
+    "title": "Séries brasileiras",
+    "title_lines": [
+      "Séries",
+      "brasileiras"
+    ],
+    "palette": [
+      103,
+      145,
+      180
+    ],
+    "source": {
+      "work": "3%",
+      "year": 2016,
+      "tmdb_id": 68467,
+      "media_type": "tv",
+      "backdrop_path": "/4RCJIZMy65KyjOPkNcM22D78u9k.jpg"
+    },
+    "candidate": "1-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-series-brasileiras",
+    "title": "Séries brasileiras",
+    "title_lines": [
+      "Séries",
+      "brasileiras"
+    ],
+    "palette": [
+      103,
+      145,
+      180
+    ],
+    "source": {
+      "work": "3%",
+      "year": 2016,
+      "tmdb_id": 68467,
+      "media_type": "tv",
+      "backdrop_path": "/4RCJIZMy65KyjOPkNcM22D78u9k.jpg"
+    },
+    "candidate": "1-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-series-brasileiras",
+    "title": "Séries brasileiras",
+    "title_lines": [
+      "Séries",
+      "brasileiras"
+    ],
+    "palette": [
+      103,
+      145,
+      180
+    ],
+    "source": {
+      "work": "3%",
+      "year": 2016,
+      "tmdb_id": 68467,
+      "media_type": "tv",
+      "backdrop_path": "/4RCJIZMy65KyjOPkNcM22D78u9k.jpg"
+    },
+    "candidate": "1-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-series-brasileiras",
+    "title": "Séries brasileiras",
+    "title_lines": [
+      "Séries",
+      "brasileiras"
+    ],
+    "palette": [
+      103,
+      145,
+      180
+    ],
+    "source": {
+      "work": "3%",
+      "year": 2016,
+      "tmdb_id": 68467,
+      "media_type": "tv",
+      "backdrop_path": "/sdKJeeu0uiOD7oBxCiSRe23Mocy.jpg"
+    },
+    "candidate": "2-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-series-brasileiras",
+    "title": "Séries brasileiras",
+    "title_lines": [
+      "Séries",
+      "brasileiras"
+    ],
+    "palette": [
+      103,
+      145,
+      180
+    ],
+    "source": {
+      "work": "3%",
+      "year": 2016,
+      "tmdb_id": 68467,
+      "media_type": "tv",
+      "backdrop_path": "/sdKJeeu0uiOD7oBxCiSRe23Mocy.jpg"
+    },
+    "candidate": "2-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-series-brasileiras",
+    "title": "Séries brasileiras",
+    "title_lines": [
+      "Séries",
+      "brasileiras"
+    ],
+    "palette": [
+      103,
+      145,
+      180
+    ],
+    "source": {
+      "work": "3%",
+      "year": 2016,
+      "tmdb_id": 68467,
+      "media_type": "tv",
+      "backdrop_path": "/sdKJeeu0uiOD7oBxCiSRe23Mocy.jpg"
+    },
+    "candidate": "2-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-series-brasileiras",
+    "title": "Séries brasileiras",
+    "title_lines": [
+      "Séries",
+      "brasileiras"
+    ],
+    "palette": [
+      103,
+      145,
+      180
+    ],
+    "source": {
+      "work": "3%",
+      "year": 2016,
+      "tmdb_id": 68467,
+      "media_type": "tv",
+      "backdrop_path": "/13fAhlv2BCqHek8VrDNi7cZMuG3.jpg"
+    },
+    "candidate": "3-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-series-brasileiras",
+    "title": "Séries brasileiras",
+    "title_lines": [
+      "Séries",
+      "brasileiras"
+    ],
+    "palette": [
+      103,
+      145,
+      180
+    ],
+    "source": {
+      "work": "3%",
+      "year": 2016,
+      "tmdb_id": 68467,
+      "media_type": "tv",
+      "backdrop_path": "/13fAhlv2BCqHek8VrDNi7cZMuG3.jpg"
+    },
+    "candidate": "3-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-series-brasileiras",
+    "title": "Séries brasileiras",
+    "title_lines": [
+      "Séries",
+      "brasileiras"
+    ],
+    "palette": [
+      103,
+      145,
+      180
+    ],
+    "source": {
+      "work": "3%",
+      "year": 2016,
+      "tmdb_id": 68467,
+      "media_type": "tv",
+      "backdrop_path": "/13fAhlv2BCqHek8VrDNi7cZMuG3.jpg"
+    },
+    "candidate": "3-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-novelas-brasileiras",
+    "title": "Novelas brasileiras",
+    "title_lines": [
+      "Novelas",
+      "brasileiras"
+    ],
+    "palette": [
+      189,
+      127,
+      143
+    ],
+    "source": {
+      "work": "O Clone",
+      "year": 2001,
+      "tmdb_id": 14853,
+      "media_type": "tv",
+      "backdrop_path": "/jdzd5rTeUi1njP4SPJf43SpDSUf.jpg"
+    },
+    "candidate": "1-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-novelas-brasileiras",
+    "title": "Novelas brasileiras",
+    "title_lines": [
+      "Novelas",
+      "brasileiras"
+    ],
+    "palette": [
+      189,
+      127,
+      143
+    ],
+    "source": {
+      "work": "O Clone",
+      "year": 2001,
+      "tmdb_id": 14853,
+      "media_type": "tv",
+      "backdrop_path": "/jdzd5rTeUi1njP4SPJf43SpDSUf.jpg"
+    },
+    "candidate": "1-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-novelas-brasileiras",
+    "title": "Novelas brasileiras",
+    "title_lines": [
+      "Novelas",
+      "brasileiras"
+    ],
+    "palette": [
+      189,
+      127,
+      143
+    ],
+    "source": {
+      "work": "O Clone",
+      "year": 2001,
+      "tmdb_id": 14853,
+      "media_type": "tv",
+      "backdrop_path": "/jdzd5rTeUi1njP4SPJf43SpDSUf.jpg"
+    },
+    "candidate": "1-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-novelas-brasileiras",
+    "title": "Novelas brasileiras",
+    "title_lines": [
+      "Novelas",
+      "brasileiras"
+    ],
+    "palette": [
+      189,
+      127,
+      143
+    ],
+    "source": {
+      "work": "O Clone",
+      "year": 2001,
+      "tmdb_id": 14853,
+      "media_type": "tv",
+      "backdrop_path": "/7FCw6qSwkz9IJ1o3mQthRbVAGOA.jpg"
+    },
+    "candidate": "2-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-novelas-brasileiras",
+    "title": "Novelas brasileiras",
+    "title_lines": [
+      "Novelas",
+      "brasileiras"
+    ],
+    "palette": [
+      189,
+      127,
+      143
+    ],
+    "source": {
+      "work": "O Clone",
+      "year": 2001,
+      "tmdb_id": 14853,
+      "media_type": "tv",
+      "backdrop_path": "/7FCw6qSwkz9IJ1o3mQthRbVAGOA.jpg"
+    },
+    "candidate": "2-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-novelas-brasileiras",
+    "title": "Novelas brasileiras",
+    "title_lines": [
+      "Novelas",
+      "brasileiras"
+    ],
+    "palette": [
+      189,
+      127,
+      143
+    ],
+    "source": {
+      "work": "O Clone",
+      "year": 2001,
+      "tmdb_id": 14853,
+      "media_type": "tv",
+      "backdrop_path": "/7FCw6qSwkz9IJ1o3mQthRbVAGOA.jpg"
+    },
+    "candidate": "2-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-novelas-brasileiras",
+    "title": "Novelas brasileiras",
+    "title_lines": [
+      "Novelas",
+      "brasileiras"
+    ],
+    "palette": [
+      189,
+      127,
+      143
+    ],
+    "source": {
+      "work": "O Clone",
+      "year": 2001,
+      "tmdb_id": 14853,
+      "media_type": "tv",
+      "backdrop_path": "/qVqqKEFxWNNda9U6xaCe1Ioo7mD.jpg"
+    },
+    "candidate": "3-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-novelas-brasileiras",
+    "title": "Novelas brasileiras",
+    "title_lines": [
+      "Novelas",
+      "brasileiras"
+    ],
+    "palette": [
+      189,
+      127,
+      143
+    ],
+    "source": {
+      "work": "O Clone",
+      "year": 2001,
+      "tmdb_id": 14853,
+      "media_type": "tv",
+      "backdrop_path": "/qVqqKEFxWNNda9U6xaCe1Ioo7mD.jpg"
+    },
+    "candidate": "3-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-novelas-brasileiras",
+    "title": "Novelas brasileiras",
+    "title_lines": [
+      "Novelas",
+      "brasileiras"
+    ],
+    "palette": [
+      189,
+      127,
+      143
+    ],
+    "source": {
+      "work": "O Clone",
+      "year": 2001,
+      "tmdb_id": 14853,
+      "media_type": "tv",
+      "backdrop_path": "/qVqqKEFxWNNda9U6xaCe1Ioo7mD.jpg"
+    },
+    "candidate": "3-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-animacao-brasileira",
+    "title": "Animação brasileira",
+    "title_lines": [
+      "Animação",
+      "brasileira"
+    ],
+    "palette": [
+      105,
+      160,
+      174
+    ],
+    "source": {
+      "work": "O Menino e o Mundo",
+      "year": 2014,
+      "tmdb_id": 223706,
+      "media_type": "movie",
+      "backdrop_path": "/zmIFeh3xutkIFZBKYatzWF1XDu0.jpg"
+    },
+    "candidate": "1-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-animacao-brasileira",
+    "title": "Animação brasileira",
+    "title_lines": [
+      "Animação",
+      "brasileira"
+    ],
+    "palette": [
+      105,
+      160,
+      174
+    ],
+    "source": {
+      "work": "O Menino e o Mundo",
+      "year": 2014,
+      "tmdb_id": 223706,
+      "media_type": "movie",
+      "backdrop_path": "/zmIFeh3xutkIFZBKYatzWF1XDu0.jpg"
+    },
+    "candidate": "1-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-animacao-brasileira",
+    "title": "Animação brasileira",
+    "title_lines": [
+      "Animação",
+      "brasileira"
+    ],
+    "palette": [
+      105,
+      160,
+      174
+    ],
+    "source": {
+      "work": "O Menino e o Mundo",
+      "year": 2014,
+      "tmdb_id": 223706,
+      "media_type": "movie",
+      "backdrop_path": "/zmIFeh3xutkIFZBKYatzWF1XDu0.jpg"
+    },
+    "candidate": "1-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-programas-brasileiros",
+    "title": "Programas brasileiros",
+    "title_lines": [
+      "Programas",
+      "brasileiros"
+    ],
+    "palette": [
+      162,
+      151,
+      193
+    ],
+    "source": {
+      "work": "MasterChef Brasil",
+      "year": 2014,
+      "tmdb_id": 64203,
+      "media_type": "tv",
+      "backdrop_path": "/alC5secofShjuB75PtofLnyT9d8.jpg"
+    },
+    "candidate": "1-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-programas-brasileiros",
+    "title": "Programas brasileiros",
+    "title_lines": [
+      "Programas",
+      "brasileiros"
+    ],
+    "palette": [
+      162,
+      151,
+      193
+    ],
+    "source": {
+      "work": "MasterChef Brasil",
+      "year": 2014,
+      "tmdb_id": 64203,
+      "media_type": "tv",
+      "backdrop_path": "/alC5secofShjuB75PtofLnyT9d8.jpg"
+    },
+    "candidate": "1-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-programas-brasileiros",
+    "title": "Programas brasileiros",
+    "title_lines": [
+      "Programas",
+      "brasileiros"
+    ],
+    "palette": [
+      162,
+      151,
+      193
+    ],
+    "source": {
+      "work": "MasterChef Brasil",
+      "year": 2014,
+      "tmdb_id": 64203,
+      "media_type": "tv",
+      "backdrop_path": "/alC5secofShjuB75PtofLnyT9d8.jpg"
+    },
+    "candidate": "1-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-programas-brasileiros",
+    "title": "Programas brasileiros",
+    "title_lines": [
+      "Programas",
+      "brasileiros"
+    ],
+    "palette": [
+      162,
+      151,
+      193
+    ],
+    "source": {
+      "work": "MasterChef Brasil",
+      "year": 2014,
+      "tmdb_id": 64203,
+      "media_type": "tv",
+      "backdrop_path": "/6QHV7xdcUgU53uWBx8BfUfsUl3C.jpg"
+    },
+    "candidate": "2-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-programas-brasileiros",
+    "title": "Programas brasileiros",
+    "title_lines": [
+      "Programas",
+      "brasileiros"
+    ],
+    "palette": [
+      162,
+      151,
+      193
+    ],
+    "source": {
+      "work": "MasterChef Brasil",
+      "year": 2014,
+      "tmdb_id": 64203,
+      "media_type": "tv",
+      "backdrop_path": "/6QHV7xdcUgU53uWBx8BfUfsUl3C.jpg"
+    },
+    "candidate": "2-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-programas-brasileiros",
+    "title": "Programas brasileiros",
+    "title_lines": [
+      "Programas",
+      "brasileiros"
+    ],
+    "palette": [
+      162,
+      151,
+      193
+    ],
+    "source": {
+      "work": "MasterChef Brasil",
+      "year": 2014,
+      "tmdb_id": 64203,
+      "media_type": "tv",
+      "backdrop_path": "/6QHV7xdcUgU53uWBx8BfUfsUl3C.jpg"
+    },
+    "candidate": "2-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-programas-brasileiros",
+    "title": "Programas brasileiros",
+    "title_lines": [
+      "Programas",
+      "brasileiros"
+    ],
+    "palette": [
+      162,
+      151,
+      193
+    ],
+    "source": {
+      "work": "MasterChef Brasil",
+      "year": 2014,
+      "tmdb_id": 64203,
+      "media_type": "tv",
+      "backdrop_path": "/2IewSkNz3nj8xQgzrBKmcWQMqQo.jpg"
+    },
+    "candidate": "3-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-programas-brasileiros",
+    "title": "Programas brasileiros",
+    "title_lines": [
+      "Programas",
+      "brasileiros"
+    ],
+    "palette": [
+      162,
+      151,
+      193
+    ],
+    "source": {
+      "work": "MasterChef Brasil",
+      "year": 2014,
+      "tmdb_id": 64203,
+      "media_type": "tv",
+      "backdrop_path": "/2IewSkNz3nj8xQgzrBKmcWQMqQo.jpg"
+    },
+    "candidate": "3-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-programas-brasileiros",
+    "title": "Programas brasileiros",
+    "title_lines": [
+      "Programas",
+      "brasileiros"
+    ],
+    "palette": [
+      162,
+      151,
+      193
+    ],
+    "source": {
+      "work": "MasterChef Brasil",
+      "year": 2014,
+      "tmdb_id": 64203,
+      "media_type": "tv",
+      "backdrop_path": "/2IewSkNz3nj8xQgzrBKmcWQMqQo.jpg"
+    },
+    "candidate": "3-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-cinema-de-outros-tempos",
+    "title": "Cinema brasileiro de 1990–2009",
+    "title_lines": [
+      "Cinema",
+      "brasileiro de",
+      "1990–2009"
+    ],
+    "palette": [
+      184,
+      142,
+      99
+    ],
+    "source": {
+      "work": "O Auto da Compadecida",
+      "year": 2000,
+      "tmdb_id": 40096,
+      "media_type": "movie",
+      "backdrop_path": "/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg"
+    },
+    "candidate": "1-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-cinema-de-outros-tempos",
+    "title": "Cinema brasileiro de 1990–2009",
+    "title_lines": [
+      "Cinema",
+      "brasileiro de",
+      "1990–2009"
+    ],
+    "palette": [
+      184,
+      142,
+      99
+    ],
+    "source": {
+      "work": "O Auto da Compadecida",
+      "year": 2000,
+      "tmdb_id": 40096,
+      "media_type": "movie",
+      "backdrop_path": "/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg"
+    },
+    "candidate": "1-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-cinema-de-outros-tempos",
+    "title": "Cinema brasileiro de 1990–2009",
+    "title_lines": [
+      "Cinema",
+      "brasileiro de",
+      "1990–2009"
+    ],
+    "palette": [
+      184,
+      142,
+      99
+    ],
+    "source": {
+      "work": "O Auto da Compadecida",
+      "year": 2000,
+      "tmdb_id": 40096,
+      "media_type": "movie",
+      "backdrop_path": "/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg"
+    },
+    "candidate": "1-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-cinema-de-outros-tempos",
+    "title": "Cinema brasileiro de 1990–2009",
+    "title_lines": [
+      "Cinema",
+      "brasileiro de",
+      "1990–2009"
+    ],
+    "palette": [
+      184,
+      142,
+      99
+    ],
+    "source": {
+      "work": "O Auto da Compadecida",
+      "year": 2000,
+      "tmdb_id": 40096,
+      "media_type": "movie",
+      "backdrop_path": "/xw1gA0lm0AEhGLoR6sE8IYCQAV4.jpg"
+    },
+    "candidate": "2-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-cinema-de-outros-tempos",
+    "title": "Cinema brasileiro de 1990–2009",
+    "title_lines": [
+      "Cinema",
+      "brasileiro de",
+      "1990–2009"
+    ],
+    "palette": [
+      184,
+      142,
+      99
+    ],
+    "source": {
+      "work": "O Auto da Compadecida",
+      "year": 2000,
+      "tmdb_id": 40096,
+      "media_type": "movie",
+      "backdrop_path": "/xw1gA0lm0AEhGLoR6sE8IYCQAV4.jpg"
+    },
+    "candidate": "2-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-cinema-de-outros-tempos",
+    "title": "Cinema brasileiro de 1990–2009",
+    "title_lines": [
+      "Cinema",
+      "brasileiro de",
+      "1990–2009"
+    ],
+    "palette": [
+      184,
+      142,
+      99
+    ],
+    "source": {
+      "work": "O Auto da Compadecida",
+      "year": 2000,
+      "tmdb_id": 40096,
+      "media_type": "movie",
+      "backdrop_path": "/xw1gA0lm0AEhGLoR6sE8IYCQAV4.jpg"
+    },
+    "candidate": "2-3",
+    "centering_x": 0.78
+  },
+  {
+    "id": "brazil-cinema-de-outros-tempos",
+    "title": "Cinema brasileiro de 1990–2009",
+    "title_lines": [
+      "Cinema",
+      "brasileiro de",
+      "1990–2009"
+    ],
+    "palette": [
+      184,
+      142,
+      99
+    ],
+    "source": {
+      "work": "O Auto da Compadecida",
+      "year": 2000,
+      "tmdb_id": 40096,
+      "media_type": "movie",
+      "backdrop_path": "/xf5LitErZM7DEDd3nz72D7mtRXR.jpg"
+    },
+    "candidate": "3-1",
+    "centering_x": 0.5
+  },
+  {
+    "id": "brazil-cinema-de-outros-tempos",
+    "title": "Cinema brasileiro de 1990–2009",
+    "title_lines": [
+      "Cinema",
+      "brasileiro de",
+      "1990–2009"
+    ],
+    "palette": [
+      184,
+      142,
+      99
+    ],
+    "source": {
+      "work": "O Auto da Compadecida",
+      "year": 2000,
+      "tmdb_id": 40096,
+      "media_type": "movie",
+      "backdrop_path": "/xf5LitErZM7DEDd3nz72D7mtRXR.jpg"
+    },
+    "candidate": "3-2",
+    "centering_x": 0.22
+  },
+  {
+    "id": "brazil-cinema-de-outros-tempos",
+    "title": "Cinema brasileiro de 1990–2009",
+    "title_lines": [
+      "Cinema",
+      "brasileiro de",
+      "1990–2009"
+    ],
+    "palette": [
+      184,
+      142,
+      99
+    ],
+    "source": {
+      "work": "O Auto da Compadecida",
+      "year": 2000,
+      "tmdb_id": 40096,
+      "media_type": "movie",
+      "backdrop_path": "/xf5LitErZM7DEDd3nz72D7mtRXR.jpg"
+    },
+    "candidate": "3-3",
+    "centering_x": 0.78
+  }
+]
