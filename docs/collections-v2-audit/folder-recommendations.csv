@@ -1,0 +1,376 @@
+section,folder_id,folder,action,proposed_owner,reason,sources
+Destaques,spotlight-em-destaque,Em destaque,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Destaques,spotlight-diretor-em-destaque,Diretor em destaque,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Destaques,spotlight-artista-em-destaque,Artista em destaque,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Destaques,spotlight-saga-em-destaque,Saga em destaque,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Destaques,spotlight-pulso-cultural,Pulso cultural,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Destaques,spotlight-cinema-de-prestigio,Cinema de prestígio,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Destaques,spotlight-lendas-do-cinema,Lendas do cinema,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Destaques,spotlight-sessao-nostalgia,Sessão nostalgia,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Descobrir,discover-trending,Em alta agora,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Descobrir,discover-weekly-top,Seleções em destaque,validar,Descobrir / Em alta agora; Destaques,Separar seleção editorial de ranking; uma consulta igual a Em alta agora.,2
+Descobrir,discover-new-releases,Lançamentos recentes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Descobrir,discover-streaming-new,Novidades no streaming,reformular,Streaming e Redes,"Sete consultas idênticas a pastas de plataformas; valor seria a visão transversal de novidades, sem prometer data de entrada no streaming por data de lançamento.",8
+Descobrir,discover-top-rated,Melhores avaliados,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Descobrir,discover-anticipated,Grandes produções em evidência,reformular,Descobrir,Gêneros populares não demonstram grandes produções aguardadas; definir sinal temporal/editorial real.,4
+Descobrir,discover-hidden-gems,Cinema fora do circuito,reformular,Filmes / Cinema independente,2 de 3 consultas idênticas às de Cinema independente; manter seleção editorial rotativa e não repetir MUBI/Criterion estáticos.,3
+Descobrir,discover-cult-favorites,Cult e favoritos,validar,Descobrir / Cinema fora do circuito,Consulta Criterion compartilhada; manter cult como curadoria distinta de cinema independente.,4
+Descobrir,discover-binge,Para maratonar,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Descobrir,discover-community,Curadoria da comunidade,reformular,"Épocas, Países e Autores / Prêmios e festivais","As quatro fontes são Trakt de premiações, todas presentes na pasta de prêmios; substituir por curadoria comunitária de verdade ou fundir.",4
+Descobrir,discover-rediscovered,Redescobertos,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Descobrir,discover-cinema-mundial-em-alta,Cinema mundial em alta,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Descobrir,discover-animacao-em-evidencia,Animação em evidência,reformular,Animação e Família,Quatro consultas compartilhadas com dois catálogos de animação em Filmes/Séries; manter somente um recorte de descoberta dinâmico.,6
+Descobrir,discover-classicos-para-redescobrir,Clássicos para redescobrir,consolidar,Descobrir / Redescobertos,Janelas temporais fortemente sobrepostas; unir consultas úteis e preservar os recortes por década em Épocas.,6
+Climas e Temas,mood-romance,Romance,manter_distinto,Climas e Temas,Âncora ou subtema próprio; diferenciar palavras-chave e preservar formatos de ficção sem cópia de filtros.,6
+Climas e Temas,mood-school-romance,Romance escolar,manter_distinto,Climas e Temas,Âncora ou subtema próprio; diferenciar palavras-chave e preservar formatos de ficção sem cópia de filtros.,5
+Climas e Temas,mood-apocalypse,Apocalipse e fim do mundo,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Climas e Temas,mood-post-apocalypse,Pós-apocalipse,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,mood-zombies,Zumbis e infectados,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,mood-survival,Sobrevivência,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,mood-disasters,Desastres,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,mood-space,Espaço,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,mood-aliens,Alienígenas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,mood-monsters,Monstros e criaturas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,mood-magic-witchcraft,Magia e bruxaria,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Climas e Temas,mood-gods-mythology,Deuses e mitologia,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Climas e Temas,mood-demons-occult,Demônios e ocultismo,manter_distinto,Climas e Temas,Âncora ou subtema próprio; diferenciar palavras-chave e preservar formatos de ficção sem cópia de filtros.,5
+Climas e Temas,mood-vampires,Vampiros,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,2
+Climas e Temas,mood-fantasy,Fantasia,manter_distinto,Climas e Temas,Âncora ou subtema próprio; diferenciar palavras-chave e preservar formatos de ficção sem cópia de filtros.,3
+Climas e Temas,mood-time-travel,Viagem no tempo,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,mood-revenge,Vingança,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Climas e Temas,mood-organized-crime,Máfia e crime organizado,manter_distinto,Climas e Temas,Âncora ou subtema próprio; diferenciar palavras-chave e preservar formatos de ficção sem cópia de filtros.,5
+Climas e Temas,mood-vigilantes-antiheroes,Anti-heróis e vigilantes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,mood-teens-school,Adolescentes e escola,manter_distinto,Climas e Temas,Âncora ou subtema próprio; diferenciar palavras-chave e preservar formatos de ficção sem cópia de filtros.,6
+Climas e Temas,mood-war,Guerra,manter_distinto,Climas e Temas,Âncora ou subtema próprio; diferenciar palavras-chave e preservar formatos de ficção sem cópia de filtros.,4
+Climas e Temas,mood-mystery-investigation,Mistério e investigação,manter_distinto,Climas e Temas,Âncora ou subtema próprio; diferenciar palavras-chave e preservar formatos de ficção sem cópia de filtros.,5
+Climas e Temas,mood-supernatural-horror,Terror sobrenatural,manter_distinto,Climas e Temas,Âncora ou subtema próprio; diferenciar palavras-chave e preservar formatos de ficção sem cópia de filtros.,5
+Climas e Temas,mood-comedy,Comédia,manter_distinto,Climas e Temas,Âncora ou subtema próprio; diferenciar palavras-chave e preservar formatos de ficção sem cópia de filtros.,3
+Climas e Temas,moods-themes-cyberpunk-e-distopias,Cyberpunk e distopias,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Climas e Temas,moods-themes-inteligencia-artificial-e-robos,Inteligência artificial e robôs,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Climas e Temas,moods-themes-multiverso-e-mundos-paralelos,Multiverso e mundos paralelos,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Climas e Temas,moods-themes-assaltos-e-golpes,Assaltos e golpes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-quem-e-o-culpado,Quem é o culpado?,manter_distinto,Climas e Temas,Âncora ou subtema próprio; diferenciar palavras-chave e preservar formatos de ficção sem cópia de filtros.,5
+Climas e Temas,moods-themes-espionagem-e-agentes-secretos,Espionagem e agentes secretos,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Climas e Temas,moods-themes-assassinos-profissionais-ficcao,Assassinos profissionais (ficção),manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-intrigas-politicas-e-conspiracoes,Intrigas políticas e conspirações,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Climas e Temas,moods-themes-tribunais-e-dramas-juridicos,Tribunais e dramas jurídicos,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Climas e Temas,moods-themes-amadurecimento,Amadurecimento,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Climas e Temas,moods-themes-viagens-de-estrada,Viagens de estrada,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-terror-slasher,Terror slasher,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Climas e Temas,moods-themes-terror-folclorico-e-seitas,Terror folclórico e seitas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Climas e Temas,moods-themes-found-footage,Found footage,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Climas e Temas,moods-themes-oceanos-e-profundezas,Oceanos e profundezas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-neve-e-regioes-geladas,Neve e regiões geladas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Climas e Temas,moods-themes-desertos-e-terras-aridas,Desertos e terras áridas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Climas e Temas,moods-themes-selvas-e-ilhas,Selvas e ilhas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-prisoes-e-confinamento,Prisões e confinamento,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-trens-e-avioes,Trens e aviões,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-reinos-medievais,Reinos medievais,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-civilizacoes-antigas,Civilizações antigas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-pequenas-cidades,Pequenas cidades,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Climas e Temas,moods-themes-leves-e-aconchegantes,Leves e aconchegantes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-quebra-cabecas-mentais,Quebra-cabeças mentais,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-suspense-de-ritmo-lento,Suspense de ritmo lento,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-para-se-emocionar,Para se emocionar,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-sombrios-e-intensos,Sombrios e intensos,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-epicos-e-grandiosos,Épicos e grandiosos,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Climas e Temas,moods-themes-baseados-em-historias-reais,Baseados em histórias reais,manter_distinto,Climas e Temas,Âncora ou subtema próprio; diferenciar palavras-chave e preservar formatos de ficção sem cópia de filtros.,6
+Climas e Temas,moods-themes-adaptacoes-de-jogos,Adaptações de jogos,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Climas e Temas,moods-themes-adaptacoes-literarias,Adaptações literárias,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Climas e Temas,moods-themes-adaptacoes-de-quadrinhos,Adaptações de quadrinhos,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Climas e Temas,moods-themes-contos-de-fadas,Contos de fadas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Climas e Temas,moods-themes-adaptacoes-de-anime-e-manga,Adaptações de anime e mangá,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Climas e Temas,moods-themes-terror-psicologico,Terror psicológico,manter_distinto,Climas e Temas,Âncora ou subtema próprio; diferenciar palavras-chave e preservar formatos de ficção sem cópia de filtros.,4
+Climas e Temas,moods-themes-terror-corporal,Terror corporal,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Climas e Temas,moods-themes-terror-cosmico-e-ficcao-cientifica,Terror cósmico e ficção científica,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Climas e Temas,moods-themes-comedia-de-terror,Comédia de terror,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Climas e Temas,moods-themes-terror-gotico-e-de-epoca,Terror gótico e de época,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Climas e Temas,moods-themes-terror-asiatico,Terror asiático,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Filmes,movies-action-adventure,Ação e aventura,consolidar,Climas e Temas / nova âncora Ação e aventura,Aventura em Filmes é subconjunto conceitual de ação OR aventura; mover filtros de ambos e evitar três atalhos.,4
+Filmes,movies-scifi,Ficção científica,consolidar,Climas e Temas / nova âncora Ficção científica,"Preservar cobertura geral de ficção científica, que hoje aparece apenas em subtemas.",4
+Filmes,movies-fantasy,Fantasia,consolidar,Climas e Temas / Fantasia e nova âncora Ficção científica,Fantasia existe; separar ficção científica de fantasia sem perder fontes gerais ainda ausentes.,4
+Filmes,movies-horror,Terror,consolidar,Climas e Temas / âncora Terror e subtemas,"Preservar terror geral, inclusive horror sem subgênero; não substituir todo o gênero apenas por terror sobrenatural.",4
+Filmes,movies-thriller-mystery,Suspense e mistério,consolidar,Climas e Temas / Mistério e investigação + âncora Suspense,Filmes repete thriller/mistério; duas pastas de Séries usam exclusivamente 9648 como gênero base. Preservar suspense e mistério como conceitos distintos.,4
+Filmes,movies-crime-mafia,Crime e máfia,consolidar,Climas e Temas / âncora Crime e investigação,"Não reduzir crime genérico à máfia: preservar investigação, crime e subtema crime organizado.",4
+Filmes,movies-drama,Drama,consolidar,Climas e Temas / nova âncora Drama,Drama não tem âncora geral ainda; transferir fontes antes de esconder pastas.,4
+Filmes,movies-comedy,Comédia,consolidar,Climas e Temas / Comédia,"Mesmo gênero transversal; conservar consulta temporal, avaliação e formatos.",4
+Filmes,movies-romance,Romance,consolidar,Climas e Temas / Romance,"Mesmo interesse editorial; transferir fontes úteis de filmes e séries, corrigir exclusões de formato e etiquetas Anime/Doramas.",4
+Filmes,movies-war-history,Guerra e história,consolidar,Climas e Temas / Guerra + nova âncora História,"Separar guerra, ficção histórica e documentário histórico; não descartar consultas de história.",4
+Filmes,movies-western,Faroeste,manter_distinto,Filmes / Faroeste,"Tradição cinematográfica própria, sem pasta temática equivalente agora.",4
+Filmes,movies-music,Música e musicais,manter_distinto,Filmes / Música e musicais,Musicais e ficção musical não são documentários sobre música; recorte de linguagem cinematográfica.,4
+Filmes,movies-sports,Esportes,validar,Climas e Temas / Esportes (ficção),"Documentários esportivos são outro formato. Se ampliar âncoras temáticas, mover a ficção esportiva; manter até existir destino equivalente.",4
+Filmes,movies-independent,Cinema independente,manter_distinto,Filmes / Cinema independente,Proprietário da curadoria fixa de estúdios e listas independentes; diferenciar Descobrir.,5
+Filmes,movies-aventura,Aventura,consolidar,Climas e Temas / nova âncora Ação e aventura,Aventura em Filmes é subconjunto conceitual de ação OR aventura; mover filtros de ambos e evitar três atalhos.,4
+Filmes,movies-historia-e-biografias,História e biografias,validar,"Climas e Temas / História, Baseados em histórias reais",Avaliar migração de ficção biográfica e histórica sem misturar com documentários biográficos.,4
+Filmes,movies-misterio,Mistério,consolidar,Climas e Temas / Mistério e investigação + âncora Suspense,Filmes repete thriller/mistério; duas pastas de Séries usam exclusivamente 9648 como gênero base. Preservar suspense e mistério como conceitos distintos.,4
+Filmes,movies-thriller,Thriller,consolidar,Climas e Temas / Mistério e investigação + âncora Suspense,Filmes repete thriller/mistério; duas pastas de Séries usam exclusivamente 9648 como gênero base. Preservar suspense e mistério como conceitos distintos.,4
+Filmes,movies-romance-e-comedia,Romance e comédia,consolidar,Climas e Temas / Romance (subrecorte comédia romântica),"A interseção é um subrecorte válido; preservar a consulta romance AND comédia, não outra entrada de gênero em Filmes.",4
+Filmes,movies-cinema-de-animacao,Cinema de animação,consolidar,Animação e Família,O meio de animação já possui seção própria; incorporar fontes de filmes e séries (incluindo navegação por formato).,4
+Filmes,movies-cinema-familiar,Cinema familiar,consolidar,Animação e Família / Para toda a família,A pasta já tem consultas de filmes e séries familiares; incorporar ordenações restantes.,4
+Séries,series-airing,Séries atuais,reformular,Séries / Séries atuais,"Popularidade e mais votadas não têm data mínima, e 2020 é um limite fixo; estabelecer janela recente e status se suportado.",4
+Séries,series-completed,Séries consagradas,reformular,Séries / Séries consagradas,Separar catálogo de séries atuais por janela e aclamação; fixar se a intenção é encerradas ou clássicas (não são sinônimos).,4
+Séries,series-miniseries,Minisséries e telefilmes premiados,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Séries,series-action-adventure,Ação e aventura,consolidar,Climas e Temas / nova âncora Ação e aventura,Aventura em Filmes é subconjunto conceitual de ação OR aventura; mover filtros de ambos e evitar três atalhos.,4
+Séries,series-scifi-fantasy,Ficção científica e fantasia,consolidar,Climas e Temas / Fantasia e nova âncora Ficção científica,Fantasia existe; separar ficção científica de fantasia sem perder fontes gerais ainda ausentes.,4
+Séries,series-horror-supernatural,Terror e sobrenatural,consolidar,Climas e Temas / âncora Terror e subtemas,"Preservar terror geral, inclusive horror sem subgênero; não substituir todo o gênero apenas por terror sobrenatural.",4
+Séries,series-crime-investigation,Crime e investigação,consolidar,Climas e Temas / âncora Crime e investigação,"Não reduzir crime genérico à máfia: preservar investigação, crime e subtema crime organizado.",4
+Séries,series-drama,Drama,consolidar,Climas e Temas / nova âncora Drama,Drama não tem âncora geral ainda; transferir fontes antes de esconder pastas.,4
+Séries,series-comedy,Comédia,consolidar,Climas e Temas / Comédia,"Mesmo gênero transversal; conservar consulta temporal, avaliação e formatos.",4
+Séries,series-romance,Romance,consolidar,Climas e Temas / Romance,"Mesmo interesse editorial; transferir fontes úteis de filmes e séries, corrigir exclusões de formato e etiquetas Anime/Doramas.",4
+Séries,series-mystery-thriller,Mistério e suspense,consolidar,Climas e Temas / Mistério e investigação + âncora Suspense,Filmes repete thriller/mistério; duas pastas de Séries usam exclusivamente 9648 como gênero base. Preservar suspense e mistério como conceitos distintos.,4
+Séries,series-telenovelas,Novelas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Séries,series-series-de-animacao,Séries de animação,consolidar,Animação e Família,O meio de animação já possui seção própria; incorporar fontes de filmes e séries (incluindo navegação por formato).,3
+Séries,series-series-historicas-e-de-guerra,Séries históricas e de guerra,consolidar,Climas e Temas / Guerra + nova âncora História,"Separar guerra, ficção histórica e documentário histórico; não descartar consultas de história.",3
+Séries,series-series-familiares,Séries familiares,consolidar,Animação e Família / Para toda a família,A pasta já tem consultas de filmes e séries familiares; incorporar ordenações restantes.,3
+Séries,series-series-de-misterio,Séries de mistério,consolidar,Climas e Temas / Mistério e investigação + âncora Suspense,Filmes repete thriller/mistério; duas pastas de Séries usam exclusivamente 9648 como gênero base. Preservar suspense e mistério como conceitos distintos.,3
+Anime,anime-current-season,Animes recentes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,2
+Anime,anime-upcoming,Anime · lançamentos em evidência,consolidar,Anime / Animes recentes,"Só ordena por primeira exibição nos gêneros ação, fantasia e drama; não consulta lançamentos futuros.",3
+Anime,anime-popular,Mais populares,validar,Anime / Mais populares,"Consultas compartilhadas com battle, action, filmes e temas: garantir ranking geral em vez de misturar subgêneros arbitrários.",4
+Anime,anime-top-rated,Melhores avaliados,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Anime,anime-shounen,Animes de batalha e aventura,consolidar,Anime / Ação e aventura,2 de 3 consultas presentes na outra pasta; manter a terceira de fantasia só quando distinta.,3
+Anime,anime-seinen,Drama e mistério em anime,validar,Anime / Drama e mistério; Climas e Temas,Uma fonte compartilhada com romance/drama e terror; verificar que o filtro realmente representa o rótulo e não um anime genérico.,4
+Anime,anime-shoujo-josei,Romance e drama em anime,reformular,Anime / Romance e cotidiano (ou recorte shoujo/josei validado),Candidata proprietária da fusão. Não chamar de demografia shoujo/josei sem filtro de demografia.,4
+Anime,anime-isekai-fantasy,Isekai e fantasia,validar,Anime / Isekai e mundos de jogo,Separar fantasia geral de isekai verificável ou fundir os dois recortes.,4
+Anime,anime-romance-slice,Romance e slice of life,consolidar,Anime / Romance e drama em anime,"4 de 4 consultas idênticas; manter apenas uma pasta, e criar Slice of life realmente específico se houver filtro verificável.",4
+Anime,anime-action-adventure,Ação e aventura,reformular,Anime / Ação e aventura,Unificar fontes do recorte de batalha e aventura; preservar filmes japoneses de ação.,4
+Anime,anime-horror-psychological,Terror e psicológico,validar,Climas e Temas + Anime,Manter só se há intenção de navegação anime específica; restrições japonesas e animação devem ser reais.,4
+Anime,anime-films,Filmes de anime,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Anime,anime-studios,Estúdios de anime,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Anime,anime-classics,Clássicos de anime,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Anime,anime-mecha-e-cyberpunk,Mecha e cyberpunk,manter_distinto,Anime,"Recorte de tradição/tema próprio da navegação anime; verificar palavras-chave específicas, sem eliminar por coincidência de gênero.",5
+Anime,anime-esportes-e-competicao,Esportes e competição,manter_distinto,Anime,"Recorte de tradição/tema próprio da navegação anime; verificar palavras-chave específicas, sem eliminar por coincidência de gênero.",5
+Anime,anime-vida-cotidiana,Vida cotidiana,manter_distinto,Anime,"Recorte de tradição/tema próprio da navegação anime; verificar palavras-chave específicas, sem eliminar por coincidência de gênero.",5
+Anime,anime-isekai-e-mundos-de-jogo,Isekai e mundos de jogo,manter_distinto,Anime,"Recorte de tradição/tema próprio da navegação anime; verificar palavras-chave específicas, sem eliminar por coincidência de gênero.",5
+Anime,anime-artes-marciais-e-torneios,Artes marciais e torneios,manter_distinto,Anime,"Recorte de tradição/tema próprio da navegação anime; verificar palavras-chave específicas, sem eliminar por coincidência de gênero.",5
+Anime,anime-amadurecimento-e-juventude,Amadurecimento e juventude,validar,Climas e Temas + Anime,Manter só se há intenção de navegação anime específica; restrições japonesas e animação devem ser reais.,5
+Anime,anime-vida-escolar,Vida escolar,validar,Climas e Temas + Anime,Manter só se há intenção de navegação anime específica; restrições japonesas e animação devem ser reais.,5
+Anime,anime-donghua,Donghua,manter_distinto,Anime,"Animações chinesa/coreana: mídia e origem, diferentes dos doramas live-action.",6
+Anime,anime-animacao-coreana,Animação coreana,manter_distinto,Anime,"Animações chinesa/coreana: mídia e origem, diferentes dos doramas live-action.",6
+Ásia e Doramas,asia-kdramas,K-dramas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Ásia e Doramas,asia-jdramas,J-dramas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Ásia e Doramas,asia-cdramas,C-dramas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Ásia e Doramas,asia-historical,Doramas históricos,reformular,Ásia e Doramas / Doramas históricos,18|10768 inclui drama geral; curadoria histórica/sageuk precisa filtro histórico verificável.,4
+Ásia e Doramas,asia-romance,Romance asiático,consolidar,Climas e Temas / Romance,Coreia e China consultam drama 18 sem keyword romance: fontes idênticas a K/C-dramas; corrigir antes de migrar.,4
+Ásia e Doramas,asia-crime-thriller,Suspense e crime asiático,validar,"Climas e Temas / Crime, Suspense e Fantasia",Recortes regionais só valem se a navegação por cultura for intencional; preferir subfontes regionais na temática se forem mera repetição.,5
+Ásia e Doramas,asia-fantasy,Fantasia asiática,validar,"Climas e Temas / Crime, Suspense e Fantasia",Recortes regionais só valem se a navegação por cultura for intencional; preferir subfontes regionais na temática se forem mera repetição.,4
+Ásia e Doramas,asia-korean-films,Filmes coreanos,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Ásia e Doramas,asia-cinema,Cinema asiático,reformular,Ásia e Doramas / Cinema asiático,"5 de 6 consultas idênticas a Épocas, Países e Autores; será o único agregador; incorporar Indonésia e Hong Kong.",6
+Ásia e Doramas,asia-doramas-tailandeses,Doramas tailandeses,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Ásia e Doramas,asia-doramas-taiwaneses,Doramas taiwaneses,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Ásia e Doramas,asia-doramas-de-hong-kong,Doramas de Hong Kong,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Ásia e Doramas,asia-series-indianas,Séries indianas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Ásia e Doramas,asia-series-filipinas,Séries filipinas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Ásia e Doramas,asia-series-indonesias,Séries indonésias,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Ásia e Doramas,asia-cinema-japones,Cinema japonês,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Ásia e Doramas,asia-cinema-chines-e-de-hong-kong,Cinema chinês e de Hong Kong,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Ásia e Doramas,asia-cinema-indiano,Cinema indiano,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Ásia e Doramas,asia-cinema-do-sudeste-asiatico,Cinema do Sudeste Asiático,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Desenhos e Nostalgia,cartoons-warner-looney,Warner e Looney Tunes,validar,Desenhos e Nostalgia vs Animação e Família,"Manter se a regra for televisão clássica/acervo histórico, diferente de estúdios gerais e filmes.",3
+Desenhos e Nostalgia,cartoons-hanna-barbera,Hanna-Barbera,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Desenhos e Nostalgia,cartoons-mgm-tex-avery,MGM e Tex Avery,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Desenhos e Nostalgia,cartoons-lantz-depatie,Walter Lantz e DePatie-Freleng,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Desenhos e Nostalgia,cartoons-disney-classics,Disney clássicos,validar,Desenhos e Nostalgia vs Animação e Família,"Manter se a regra for televisão clássica/acervo histórico, diferente de estúdios gerais e filmes.",3
+Desenhos e Nostalgia,cartoons-disney-tv,Disney Television Animation,validar,Desenhos e Nostalgia vs Animação e Família,"Manter se a regra for televisão clássica/acervo histórico, diferente de estúdios gerais e filmes.",3
+Desenhos e Nostalgia,cartoons-cartoon-network,Cartoon Network,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Desenhos e Nostalgia,cartoons-nickelodeon,Nickelodeon,reformular,Desenhos e Nostalgia / Nickelodeon,A pasta por rede inclui séries sem filtro de animação; limitar a cartoons e manter recorte histórico.,3
+Desenhos e Nostalgia,cartoons-fox-kids-jetix,Fox Kids e Jetix,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Desenhos e Nostalgia,cartoons-dreamworks-tv,DreamWorks Television,validar,Desenhos e Nostalgia vs Animação e Família,"Manter se a regra for televisão clássica/acervo histórico, diferente de estúdios gerais e filmes.",3
+Desenhos e Nostalgia,cartoons-action-1980s,Heróis e ação dos anos 1980,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,2
+Desenhos e Nostalgia,cartoons-classics-1990s,Clássicos dos anos 1990,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,2
+Desenhos e Nostalgia,cartoons-classics-2000s,Clássicos dos anos 2000,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,2
+Desenhos e Nostalgia,cartoons-brazilian,Desenhos brasileiros,validar,Cinema Brasileiro / Animação brasileira,Manter apenas se for acervo televisivo clássico nacional; caso contrário unir à pasta brasileira.,2
+Desenhos e Nostalgia,classic-cartoons-adult-swim,Adult Swim,validar,Desenhos e Nostalgia,"Redes/segmentos de público, não necessariamente nostálgicos; delimitar animação clássica ou mover para Animação e Família.",3
+Desenhos e Nostalgia,classic-cartoons-disney-junior,Disney Junior,validar,Desenhos e Nostalgia,"Redes/segmentos de público, não necessariamente nostálgicos; delimitar animação clássica ou mover para Animação e Família.",3
+Desenhos e Nostalgia,classic-cartoons-nickelodeon-acervo-classico,Nickelodeon · acervo clássico,consolidar,Desenhos e Nostalgia / Nickelodeon,Rede 13 e recorte anterior a 2010: unir e garantir animação; preservar as fontes novas se forem de fato cartoons.,3
+Desenhos e Nostalgia,classic-cartoons-pbs-animacoes,PBS · animações,validar,Desenhos e Nostalgia,"Redes/segmentos de público, não necessariamente nostálgicos; delimitar animação clássica ou mover para Animação e Família.",3
+Animação e Família,animation-recent,Animações recentes,reformular,Animação e Família,"Mesma base genérica de animação com ordenação/datas/avaliação distintas; manter como recortes temporais e de qualidade, não replicar no catálogo Anime sem distinção.",4
+Animação e Família,animation-great,Grandes animações,reformular,Animação e Família,"Mesma base genérica de animação com ordenação/datas/avaliação distintas; manter como recortes temporais e de qualidade, não replicar no catálogo Anime sem distinção.",4
+Animação e Família,animation-disney,Disney,reformular,Animação e Família / Disney,Companhia 2 (Walt Disney Pictures) abrange live-action; identificar animação e separar filmes familiares live-action.,4
+Animação e Família,animation-pixar,Pixar,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Animação e Família,animation-dreamworks,DreamWorks,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Animação e Família,animation-ghibli,Studio Ghibli,manter_distinto,Animação e Família / Studio Ghibli,Estúdio autoral; manter uma única entrada de estúdio e linkar/consultar pelo recorte Anime sem replicar pasta.,4
+Animação e Família,animation-family,Para toda a família,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Animação e Família,animation-kids,Para crianças,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Animação e Família,animation-adult,Animação adulta,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Animação e Família,animation-family-illumination,Illumination,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Animação e Família,animation-family-walt-disney-studios,Walt Disney Studios,consolidar,Animação e Família / Disney,Companhia 6125 aparece em ambas; incorporar consultas MOVIE/TV de animação sem perder recortes úteis.,6
+Animação e Família,animation-family-warner-bros-animacoes,Warner Bros. · animações,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Animação e Família,animation-family-aventura-em-familia,Aventura em família,validar,Animação e Família / Para toda a família,"Subgêneros familiares úteis apenas se os filtros exigirem família, não mera cópia de aventura/comédia/fantasia.",3
+Animação e Família,animation-family-comedia-para-toda-a-familia,Comédia para toda a família,validar,Animação e Família / Para toda a família,"Subgêneros familiares úteis apenas se os filtros exigirem família, não mera cópia de aventura/comédia/fantasia.",3
+Animação e Família,animation-family-fantasia-para-toda-a-familia,Fantasia para toda a família,validar,Animação e Família / Para toda a família,"Subgêneros familiares úteis apenas se os filtros exigirem família, não mera cópia de aventura/comédia/fantasia.",3
+Animação e Família,animation-family-animacao-musical,Animação musical,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Programas de TV,tv-food-network,Culinária e Food Network,reformular,Programas de TV temáticos,"Manter pasta temática; rede deve ser uma fonte interna, não misturar critérios de marca e tema no nome.",4
+Programas de TV,tv-history-channel,History Channel,validar,Documentários ou Programas de TV temáticos,"Separar documentários de realities/reportagens; se for só canal, preferir Redes.",4
+Programas de TV,tv-discovery-science,Discovery e ciência,reformular,Programas de TV temáticos,"Manter pasta temática; rede deve ser uma fonte interna, não misturar critérios de marca e tema no nome.",4
+Programas de TV,tv-national-geographic,National Geographic,validar,Documentários ou Programas de TV temáticos,"Separar documentários de realities/reportagens; se for só canal, preferir Redes.",4
+Programas de TV,tv-animal-planet,Animal Planet,validar,Documentários ou Programas de TV temáticos,"Separar documentários de realities/reportagens; se for só canal, preferir Redes.",4
+Programas de TV,tv-tlc-lifestyle,TLC e estilo de vida,reformular,Programas de TV temáticos,"Manter pasta temática; rede deve ser uma fonte interna, não misturar critérios de marca e tema no nome.",4
+Programas de TV,tv-hgtv-homes,"HGTV, casas e reformas",reformular,Programas de TV temáticos,"Manter pasta temática; rede deve ser uma fonte interna, não misturar critérios de marca e tema no nome.",4
+Programas de TV,tv-travel-cultures,Viagens e culturas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Programas de TV,tv-investigation-id,Investigação e true crime,validar,Documentários / Crime real e Escândalos e investigações,As fontes de gênero documentário/crime são de não ficção; separar série factual de reality/investigação televisiva ou migrar.,4
+Programas de TV,tv-survival-adventure,Sobrevivência e aventura,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Programas de TV,tv-cars-machines,"Carros, oficinas e máquinas",manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Programas de TV,tv-auctions-restoration,"Leilões, antiguidades e restauração",manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Programas de TV,tv-competitions-talents,Competições e talentos,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Programas de TV,tv-game-shows,Game shows,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Programas de TV,tv-talk-late-night,Talk shows e programas brasileiros,reformular,Programas de TV / Talk shows,Já existe Programas brasileiros: manter talk show/entrevistas gerais; recorte nacional como fonte única de Brasil.,4
+Programas de TV,tv-standup-live-comedy,Stand-up e comédia ao vivo,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Programas de TV,tv-programs-a-e,A&E,mover,Streaming e Redes,"Marca/rede, não formato ou tema de programa; manter fontes e mover para catálogo por rede.",3
+Programas de TV,tv-programs-mtv,MTV,mover,Streaming e Redes,"Marca/rede, não formato ou tema de programa; manter fontes e mover para catálogo por rede.",3
+Programas de TV,tv-programs-travel-channel,Travel Channel,validar,Programas de TV temáticos ou Streaming e Redes,"Rede pura pode duplicar temática correspondente (viagens, ciência, carros, história, crime, culinária, game show). Decidir dono e incorporar fontes.",3
+Programas de TV,tv-programs-science-channel,Science Channel,validar,Programas de TV temáticos ou Streaming e Redes,"Rede pura pode duplicar temática correspondente (viagens, ciência, carros, história, crime, culinária, game show). Decidir dono e incorporar fontes.",3
+Programas de TV,tv-programs-motortrend,MotorTrend,validar,Programas de TV temáticos ou Streaming e Redes,"Rede pura pode duplicar temática correspondente (viagens, ciência, carros, história, crime, culinária, game show). Decidir dono e incorporar fontes.",3
+Programas de TV,tv-programs-smithsonian-channel,Smithsonian Channel,validar,Programas de TV temáticos ou Streaming e Redes,"Rede pura pode duplicar temática correspondente (viagens, ciência, carros, história, crime, culinária, game show). Decidir dono e incorporar fontes.",3
+Programas de TV,tv-programs-oxygen,Oxygen,validar,Programas de TV temáticos ou Streaming e Redes,"Rede pura pode duplicar temática correspondente (viagens, ciência, carros, história, crime, culinária, game show). Decidir dono e incorporar fontes.",3
+Programas de TV,tv-programs-bravo,Bravo,mover,Streaming e Redes,"Marca/rede, não formato ou tema de programa; manter fontes e mover para catálogo por rede.",3
+Programas de TV,tv-programs-cooking-channel,Cooking Channel,validar,Programas de TV temáticos ou Streaming e Redes,"Rede pura pode duplicar temática correspondente (viagens, ciência, carros, história, crime, culinária, game show). Decidir dono e incorporar fontes.",3
+Programas de TV,tv-programs-game-show-network,Game Show Network,validar,Programas de TV temáticos ou Streaming e Redes,"Rede pura pode duplicar temática correspondente (viagens, ciência, carros, história, crime, culinária, game show). Decidir dono e incorporar fontes.",3
+Programas de TV,tv-programs-reality-shows,Reality shows,manter_distinto,Programas de TV / Reality shows,"Guarda-chuva de formato; segmentos de competição, relacionamento etc podem ser subrecortes legítimos.",4
+Programas de TV,tv-programs-relacionamentos-e-encontros,Relacionamentos e encontros,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Programas de TV,tv-programs-imoveis-e-estilo-de-vida,Imóveis e estilo de vida,consolidar,"Programas de TV / HGTV, casas e reformas; TLC e estilo de vida",Mesma intenção casa/estilo de vida; escolher proprietária temática e preservar filtros de imóveis.,2
+Programas de TV,tv-programs-talentos-e-conhecimentos,Talentos e conhecimentos,validar,Programas de TV / Competições e talentos; Game shows,Talentos/quiz requer recorte específico; classificação de reality e keywords deve diferenciar.,3
+Documentários,docs-trending,Documentários em alta,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Documentários,docs-nature,Natureza e planeta,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Documentários,docs-science,Ciência e tecnologia,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Documentários,docs-history,História,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Documentários,docs-true-crime,Crime real,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Documentários,docs-music,Música,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Documentários,docs-sports,Esportes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Documentários,docs-biographies,Biografias,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Documentários,docs-society-politics,Sociedade e política,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Documentários,docs-war-conflicts,Guerra e conflitos,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Documentários,docs-culture-travel,Cultura e viagens,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Documentários,documentaries-escandalos-e-investigacoes,Escândalos e investigações,validar,Documentários / Crime real; Sociedade e política,Manter se escândalos políticos/financeiros tiverem definição própria; não duplicar investigação criminal genérica.,5
+Documentários,documentaries-espaco-e-astronomia,Espaço e astronomia,manter_distinto,Documentários,"Subtema documental específico, mesmo tema em ficção não é duplicata de experiência.",6
+Documentários,documentaries-oceanos-e-vida-marinha,Oceanos e vida marinha,manter_distinto,Documentários,"Subtema documental específico, mesmo tema em ficção não é duplicata de experiência.",6
+Documentários,documentaries-civilizacoes-antigas,Civilizações antigas,manter_distinto,Documentários,"Subtema documental específico, mesmo tema em ficção não é duplicata de experiência.",6
+Documentários,documentaries-segunda-guerra-mundial,Segunda Guerra Mundial,manter_distinto,Documentários,"Subtema documental específico, mesmo tema em ficção não é duplicata de experiência.",6
+Documentários,documentaries-biografias-e-historias-reais,Biografias e histórias reais,consolidar,Documentários / Biografias,"Filtros 9672 vs 5565 são diferentes, portanto fundir fontes preservando biografias e histórias reais; não declarar consulta idêntica.",6
+Streaming e Redes,streaming-netflix,Netflix,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Streaming e Redes,streaming-prime,Prime Video,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Streaming e Redes,streaming-disney,Disney+,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Streaming e Redes,streaming-max,Max e HBO,reformular,Streaming e Redes / Max,Serviço disponível não é a mesma consulta que HBO rede (network 49); nomear Max e HBO rede separadamente.,6
+Streaming e Redes,streaming-apple,Apple TV+,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Streaming e Redes,streaming-paramount,Paramount+,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Streaming e Redes,streaming-globoplay,Globoplay,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Streaming e Redes,streaming-crunchyroll,Crunchyroll,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Streaming e Redes,streaming-hulu-fx,FX · rede,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Streaming e Redes,streaming-peacock-nbc,NBC · rede,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Streaming e Redes,streaming-amc,AMC · rede,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Streaming e Redes,streaming-bbc,BBC One · rede,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Streaming e Redes,streaming-mubi,MUBI,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Streaming e Redes,streaming-telecine,Telecine,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Streaming e Redes,streaming-pluto-tv,Pluto TV,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Streaming e Redes,streaming-discovery,Discovery+,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Streaming e Redes,streaming-curiosity-stream,Curiosity Stream,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+Streaming e Redes,streaming-hbo-rede,HBO · rede,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Streaming e Redes,streaming-cbs,CBS,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Streaming e Redes,streaming-abc,ABC,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Streaming e Redes,streaming-the-cw,The CW,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Streaming e Redes,streaming-showtime,Showtime,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Streaming e Redes,streaming-syfy,Syfy,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Streaming e Redes,streaming-tvn,tvN,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Streaming e Redes,streaming-jtbc,JTBC,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Streaming e Redes,streaming-tv-tokyo,TV Tokyo,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Streaming e Redes,streaming-tokyo-mx,Tokyo MX,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Franquias e Universos,franchise-marvel,Marvel,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,7
+Franquias e Universos,franchise-dc,DC,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Franquias e Universos,franchise-star-wars,Star Wars,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,4
+Franquias e Universos,franchise-star-trek,Star Trek,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,2
+Franquias e Universos,franchise-middle-earth,Terra-média,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,2
+Franquias e Universos,franchise-wizarding-world,Mundo Bruxo,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,2
+Franquias e Universos,franchise-jurassic,Jurassic Park e Jurassic World,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchise-alien-predator,Alien e Predator,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,2
+Franquias e Universos,franchise-monsterverse,Godzilla e MonsterVerse,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Franquias e Universos,franchise-spy,Espionagem: 007 e Missão Impossível,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,2
+Franquias e Universos,franchise-indiana-jones,Indiana Jones,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-avatar,Avatar,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-de-volta-para-o-futuro,De Volta para o Futuro,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-blade-runner,Blade Runner,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-duna,Duna,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-velozes-e-furiosos,Velozes e Furiosos,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-john-wick,John Wick,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-matrix,Matrix,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-transformers,Transformers,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-o-poderoso-chefao,O Poderoso Chefão,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-jogos-vorazes,Jogos Vorazes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-maze-runner,Maze Runner,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-piratas-do-caribe,Piratas do Caribe,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-as-cronicas-de-narnia,As Crônicas de Nárnia,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-invocacao-do-mal,Invocação do Mal,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-jogos-mortais,Jogos Mortais,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-panico,Pânico,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-halloween,Halloween,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-premonicao,Premonição,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-mad-max,Mad Max,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-o-exterminador-do-futuro,O Exterminador do Futuro,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-rocky,Rocky,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-creed,Creed,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-jason-bourne,Jason Bourne,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-kingsman,Kingsman,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-planeta-dos-macacos-reinicio,Planeta dos Macacos · reinício,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-shrek,Shrek,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-toy-story,Toy Story,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-como-treinar-o-seu-dragao,Como Treinar o Seu Dragão,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-kung-fu-panda,Kung Fu Panda,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-a-era-do-gelo,A Era do Gelo,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-meu-malvado-favorito,Meu Malvado Favorito,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-sonic,Sonic,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-dragon-ball-filmes,Dragon Ball · filmes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-naruto-filmes,Naruto · filmes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-one-piece-filmes,One Piece · filmes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-demon-slayer-filmes,Demon Slayer · filmes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-evangelion-filmes,Evangelion · filmes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-pokemon-filmes,Pokémon · filmes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-detective-conan-filmes,Detective Conan · filmes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Franquias e Universos,franchises-my-hero-academia-filmes,My Hero Academia · filmes,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,1
+Cinema Brasileiro,special-brazil,Cinema brasileiro,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+Cinema Brasileiro,brazil-cinema-contemporaneo,Cinema contemporâneo,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Cinema Brasileiro,brazil-classicos-brasileiros,Clássicos brasileiros,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Cinema Brasileiro,brazil-comedia-brasileira,Comédia brasileira,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Cinema Brasileiro,brazil-drama-brasileiro,Drama brasileiro,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Cinema Brasileiro,brazil-crime-e-suspense-brasileiro,Crime e suspense brasileiro,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Cinema Brasileiro,brazil-documentarios-brasileiros,Documentários brasileiros,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Cinema Brasileiro,brazil-series-brasileiras,Séries brasileiras,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Cinema Brasileiro,brazil-novelas-brasileiras,Novelas brasileiras,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Cinema Brasileiro,brazil-animacao-brasileira,Animação brasileira,validar,Cinema Brasileiro / Desenhos e Nostalgia,Manter recorte nacional amplo; distinguir acervo televisivo nostálgico.,3
+Cinema Brasileiro,brazil-programas-brasileiros,Programas brasileiros,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+Cinema Brasileiro,brazil-cinema-de-outros-tempos,Cinema de outros tempos,reformular,Cinema Brasileiro / Cinema brasileiro de 1990–2009,Janela não sobrepõe clássicos até 1989 ou contemporâneo desde 2010; explicitar datas.,3
+Cinema Brasileiro,brazil-globoplay-brasil,Globoplay · Brasil,consolidar,Streaming e Redes / Globoplay,"6 de 6 consultas idênticas, inclusive ordenações; a disponibilidade do serviço não equivale a origem brasileira.",6
+"Épocas, Países e Autores",special-2020s,Anos 2020,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+"Épocas, Países e Autores",special-2010s,Anos 2010,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+"Épocas, Países e Autores",special-2000s,Anos 2000,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+"Épocas, Países e Autores",special-1990s,Anos 1990,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+"Épocas, Países e Autores",special-1980s,Anos 1980,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,5
+"Épocas, Países e Autores",special-classics,Clássicos dos anos 1970 e anteriores,validar,"Épocas, Países e Autores / décadas antigas; Descobrir / Redescobertos","Agregador anterior a 1980 pode ser útil; calendário por décadas é disjunto. Se simplificar, preservar fonte era de ouro e ficção antiga em Redescobertos.",5
+"Épocas, Países e Autores",special-latin-america,Cinema latino-americano,manter_distinto,"Épocas, Países e Autores","Agregador regional + países específicos pode ser navegação hierárquica legítima: escopos diferentes, manter só se agrega países sem pasta.",6
+"Épocas, Países e Autores",special-europe,Cinema europeu,manter_distinto,"Épocas, Países e Autores","Agregador regional + países específicos pode ser navegação hierárquica legítima: escopos diferentes, manter só se agrega países sem pasta.",7
+"Épocas, Países e Autores",special-asia,Cinema asiático,consolidar,Ásia e Doramas / Cinema asiático,"5/6 consultas iguais; incorporar a fonte Indonésia, sem perder Hong Kong.",6
+"Épocas, Países e Autores",special-directors,Diretores essenciais,manter_distinto,"Épocas, Países e Autores","Listas de nomes distintos e estáveis; Destaques deve ter função editorial rotativa, não catálogo completo.",10
+"Épocas, Países e Autores",special-actors,Atores em destaque,manter_distinto,"Épocas, Países e Autores","Listas de nomes distintos e estáveis; Destaques deve ter função editorial rotativa, não catálogo completo.",8
+"Épocas, Países e Autores",special-studios,Grandes estúdios,validar,Filmes / Cinema independente; Animação e Família,"Searchlight e Focus têm consultas idênticas; A24 possui a mesma condição com ordenação diferente; manter como índice de estúdios distintos, sem duplicar seleção independente/estúdios de animação.",10
+"Épocas, Países e Autores",special-awards,Prêmios e festivais,manter_distinto,"Épocas, Países e Autores / Prêmios e festivais",Proprietário de premiações; não duplicar a curadoria de comunidade.,7
+"Épocas, Países e Autores",specials-cinema-argentino,Cinema argentino,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-cinema-mexicano,Cinema mexicano,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-cinema-frances,Cinema francês,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-cinema-italiano,Cinema italiano,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-cinema-alemao,Cinema alemão,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-cinema-espanhol,Cinema espanhol,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-cinema-britanico,Cinema britânico,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-cinema-nordico,Cinema nórdico,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-cinema-do-leste-europeu,Cinema do Leste Europeu,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-cinema-africano,Cinema africano,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-cinema-do-oriente-medio,Cinema do Oriente Médio,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-cinema-canadense,Cinema canadense,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-cinema-australiano-e-neozelandes,Cinema australiano e neozelandês,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-cinema-portugues,Cinema português,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,3
+"Épocas, Países e Autores",specials-anos-1970,Anos 1970,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+"Épocas, Países e Autores",specials-anos-1960,Anos 1960,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+"Épocas, Países e Autores",specials-anos-1950,Anos 1950,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+"Épocas, Países e Autores",specials-antes-de-1950,Antes de 1950,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+"Épocas, Países e Autores",specials-diretores-grandes-mestres,Diretores · grandes mestres,manter_distinto,"Épocas, Países e Autores","Listas de nomes distintos e estáveis; Destaques deve ter função editorial rotativa, não catálogo completo.",8
+"Épocas, Países e Autores",specials-diretores-cinema-contemporaneo,Diretores · cinema contemporâneo,manter_distinto,"Épocas, Países e Autores","Listas de nomes distintos e estáveis; Destaques deve ter função editorial rotativa, não catálogo completo.",10
+"Épocas, Países e Autores",specials-atores-grandes-nomes,Atores · grandes nomes,manter_distinto,"Épocas, Países e Autores","Listas de nomes distintos e estáveis; Destaques deve ter função editorial rotativa, não catálogo completo.",10
+"Épocas, Países e Autores",specials-direcao-de-fotografia,Direção de fotografia,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+"Épocas, Países e Autores",specials-compositores-de-cinema,Compositores de cinema,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
+"Épocas, Países e Autores",specials-roteiristas,Roteiristas,manter,Seção atual,Nenhuma consolidação prioritária identificada nesta auditoria estática; manter e validar cobertura.,6
