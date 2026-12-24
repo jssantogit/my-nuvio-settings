@@ -1,0 +1,122 @@
+{
+  "total": 325,
+  "counts": {
+    "approved": 127,
+    "legacy": 68,
+    "pending": 130
+  },
+  "sections": [
+    {
+      "id": "hub-spotlight",
+      "title": "Destaques",
+      "counts": {
+        "approved": 8
+      }
+    },
+    {
+      "id": "hub-discover",
+      "title": "Descobrir",
+      "counts": {
+        "approved": 9
+      }
+    },
+    {
+      "id": "hub-moods-themes",
+      "title": "Climas e Temas",
+      "counts": {
+        "approved": 73
+      }
+    },
+    {
+      "id": "hub-movies",
+      "title": "Filmes",
+      "counts": {
+        "approved": 3
+      }
+    },
+    {
+      "id": "hub-series",
+      "title": "Séries",
+      "counts": {
+        "approved": 4
+      }
+    },
+    {
+      "id": "hub-anime",
+      "title": "Anime",
+      "counts": {
+        "approved": 15
+      }
+    },
+    {
+      "id": "hub-asia",
+      "title": "Ásia e Doramas",
+      "counts": {
+        "approved": 15
+      }
+    },
+    {
+      "id": "hub-classic-cartoons",
+      "title": "Desenhos e Nostalgia",
+      "counts": {
+        "legacy": 13
+      }
+    },
+    {
+      "id": "hub-animation-family",
+      "title": "Animação e Família",
+      "counts": {
+        "pending": 7,
+        "legacy": 8
+      }
+    },
+    {
+      "id": "hub-tv-programs",
+      "title": "Programas de TV",
+      "counts": {
+        "pending": 5,
+        "legacy": 7
+      }
+    },
+    {
+      "id": "hub-documentaries",
+      "title": "Documentários",
+      "counts": {
+        "legacy": 11,
+        "pending": 5
+      }
+    },
+    {
+      "id": "hub-streaming",
+      "title": "Streaming e Redes",
+      "counts": {
+        "pending": 38,
+        "legacy": 6
+      }
+    },
+    {
+      "id": "hub-franchises",
+      "title": "Franquias e Universos",
+      "counts": {
+        "legacy": 11,
+        "pending": 40
+      }
+    },
+    {
+      "id": "hub-brazil",
+      "title": "Cinema Brasileiro",
+      "counts": {
+        "legacy": 1,
+        "pending": 11
+      }
+    },
+    {
+      "id": "hub-specials",
+      "title": "Épocas, Países e Autores",
+      "counts": {
+        "legacy": 11,
+        "pending": 24
+      }
+    }
+  ]
+}

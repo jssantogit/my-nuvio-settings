@@ -754,13 +754,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-streaming-new-v2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-discover-v1.webp"
@@ -990,13 +990,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-anticipated-v2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-discover-v1.webp"
@@ -2357,13 +2357,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-action-adventure-v3.3-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -2543,13 +2543,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-science-fiction-v3.3-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -2899,13 +2899,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-drama-v3.3-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -3119,13 +3119,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-horror-v3.3-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -3339,13 +3339,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-suspense-v3.3-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -3797,13 +3797,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-crime-v3.3-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -4187,13 +4187,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-history-v3.3-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -4373,13 +4373,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-sports-v3.3-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null

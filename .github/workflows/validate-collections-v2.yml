@@ -6,6 +6,8 @@ on:
       - config/collections-v2.json
       - config/collections-v2-original.json
       - config/collections-v2-cover-status.json
+      - config/collections-v2-cover-summary.json
+      - docs/cover-backfill/artwork.json
       - docs/collections-v2-consolidation/**
       - scripts/consolidate-collections-v2.py
       - scripts/refresh-collections-v2-windows.py
@@ -24,5 +26,16 @@ jobs:
       - run: python tests/validate-collections-v2.py
       - run: |
           python scripts/consolidate-collections-v2.py config/collections-v2-original.json config/cover-typography-manifest.json /tmp/consolidated --as-of 2026-12-24
-          cmp /tmp/consolidated/collections-v2.json config/collections-v2.json
+          cmp /tmp/consolidated/collections-v2.json docs/collections-v2-consolidation/collections-v2-at-consolidation.json
+          python - <<'PY'
+          import json
+          a=json.load(open('/tmp/consolidated/collections-v2.json'))
+          b=json.load(open('config/collections-v2.json'))
+          for data in (a,b):
+              for h in data:
+                  for f in h['folders']:
+                      for key in ('coverImageUrl','hideTitle','tileShape'):
+                          f.pop(key,None)
+          assert a==b, 'Structural changes must be audited separately'
+          PY
           python scripts/refresh-collections-v2-windows.py config/collections-v2.json --date 2026-12-25 --output /tmp/refreshed.json

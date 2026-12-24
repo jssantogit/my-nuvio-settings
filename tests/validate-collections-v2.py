@@ -53,7 +53,7 @@ with (ROOT/'docs/collections-v2-audit/folder-recommendations.csv').open(encoding
 assert len(rows)==375
 assert all(r['folder_id'] not in F for r in rows if r['action']=='consolidar')
 assert len(covers)==len(F) and {c['folder_id'] for c in covers}==set(F)
-CM={x['id']:x for x in manifest}
+CM={x['id']:x for x in manifest}; backfill={r['id']:r for r in read('docs/cover-backfill/artwork.json')} if (ROOT/'docs/cover-backfill/artwork.json').exists() else {}; CM.update(backfill)
 prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
 for c in covers:
  h,f=F[c['folder_id']]
@@ -61,7 +61,10 @@ for c in covers:
  if c['status']=='approved':
   r=CM[f['id']];assert r['title']==f['title'] and c['url']==prefix+r['path'] and f['hideTitle']
   assert (ROOT/r['path']).is_file(),r['path']
+  if 'sha256' in r:assert hashlib.sha256((ROOT/r['path']).read_bytes()).hexdigest()==r['sha256'] and r['font_px']==68
  elif c['status']=='pending':assert not f['coverImageUrl'] and not f['hideTitle']
  else:assert c['status']=='legacy' and f['coverImageUrl']
-assert dict(collections.Counter(c['status'] for c in covers))==summary['covers']
+current_cover_summary=read('config/collections-v2-cover-summary.json') if (ROOT/'config/collections-v2-cover-summary.json').exists() else {'counts':summary['covers'],'total':len(F)}
+assert current_cover_summary['total']==len(F)
+assert dict(collections.Counter(c['status'] for c in covers))==current_cover_summary['counts']
 print(f"15 sections, {len(F)} folders, {len(all_signatures)} distinct queries, 1407 tracked origins; all 39 prior consolidation targets resolved.")

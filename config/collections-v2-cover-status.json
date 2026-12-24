@@ -80,8 +80,8 @@
     "section_id": "hub-discover",
     "folder_id": "discover-streaming-new",
     "title": "Lançamentos disponíveis no streaming",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-streaming-new-v2-type68.webp"
   },
   {
     "section_id": "hub-discover",
@@ -94,8 +94,8 @@
     "section_id": "hub-discover",
     "folder_id": "discover-anticipated",
     "title": "Próximas estreias",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-anticipated-v2-type68.webp"
   },
   {
     "section_id": "hub-discover",
@@ -2187,57 +2187,57 @@
     "section_id": "hub-moods-themes",
     "folder_id": "mood-action-adventure",
     "title": "Ação e aventura",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-action-adventure-v3.3-type68.webp"
   },
   {
     "section_id": "hub-moods-themes",
     "folder_id": "mood-science-fiction",
     "title": "Ficção científica",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-science-fiction-v3.3-type68.webp"
   },
   {
     "section_id": "hub-moods-themes",
     "folder_id": "mood-drama",
     "title": "Drama",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-drama-v3.3-type68.webp"
   },
   {
     "section_id": "hub-moods-themes",
     "folder_id": "mood-horror",
     "title": "Terror",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-horror-v3.3-type68.webp"
   },
   {
     "section_id": "hub-moods-themes",
     "folder_id": "mood-suspense",
     "title": "Suspense",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-suspense-v3.3-type68.webp"
   },
   {
     "section_id": "hub-moods-themes",
     "folder_id": "mood-crime",
     "title": "Crime e investigação",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-crime-v3.3-type68.webp"
   },
   {
     "section_id": "hub-moods-themes",
     "folder_id": "mood-history",
     "title": "História e política",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-history-v3.3-type68.webp"
   },
   {
     "section_id": "hub-moods-themes",
     "folder_id": "mood-sports",
     "title": "Esportes",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-sports-v3.3-type68.webp"
   },
   {
     "section_id": "hub-streaming",
