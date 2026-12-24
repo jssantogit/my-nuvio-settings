@@ -1,0 +1,2180 @@
+[
+  {
+    "id": "docs-trending",
+    "title": "Documentários em alta",
+    "candidate": "1-1",
+    "source": {
+      "work": "Tudo Pode Ser Visto",
+      "year": "2026",
+      "tmdb_id": 1765072,
+      "media_type": "movie",
+      "backdrop_path": "/nhIL3O4W9h5V5JbNQm7yjoDk3So.jpg",
+      "selection": "Descoberta da fonte: Filmes"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      147,
+      145,
+      156
+    ],
+    "title_lines": [
+      "Documentários",
+      "em alta"
+    ]
+  },
+  {
+    "id": "docs-trending",
+    "title": "Documentários em alta",
+    "candidate": "1-2",
+    "source": {
+      "work": "Tudo Pode Ser Visto",
+      "year": "2026",
+      "tmdb_id": 1765072,
+      "media_type": "movie",
+      "backdrop_path": "/nhIL3O4W9h5V5JbNQm7yjoDk3So.jpg",
+      "selection": "Descoberta da fonte: Filmes"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      147,
+      145,
+      156
+    ],
+    "title_lines": [
+      "Documentários",
+      "em alta"
+    ]
+  },
+  {
+    "id": "docs-trending",
+    "title": "Documentários em alta",
+    "candidate": "2-1",
+    "source": {
+      "work": "Tudo Pode Ser Visto",
+      "year": "2026",
+      "tmdb_id": 1765072,
+      "media_type": "movie",
+      "backdrop_path": "/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
+      "selection": "Descoberta da fonte: Filmes"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      147,
+      145,
+      156
+    ],
+    "title_lines": [
+      "Documentários",
+      "em alta"
+    ]
+  },
+  {
+    "id": "docs-trending",
+    "title": "Documentários em alta",
+    "candidate": "2-2",
+    "source": {
+      "work": "Tudo Pode Ser Visto",
+      "year": "2026",
+      "tmdb_id": 1765072,
+      "media_type": "movie",
+      "backdrop_path": "/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
+      "selection": "Descoberta da fonte: Filmes"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      147,
+      145,
+      156
+    ],
+    "title_lines": [
+      "Documentários",
+      "em alta"
+    ]
+  },
+  {
+    "id": "docs-trending",
+    "title": "Documentários em alta",
+    "candidate": "3-1",
+    "source": {
+      "work": "Tudo Pode Ser Visto",
+      "year": "2026",
+      "tmdb_id": 1765072,
+      "media_type": "movie",
+      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "selection": "Descoberta da fonte: Filmes"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      147,
+      145,
+      156
+    ],
+    "title_lines": [
+      "Documentários",
+      "em alta"
+    ]
+  },
+  {
+    "id": "docs-trending",
+    "title": "Documentários em alta",
+    "candidate": "3-2",
+    "source": {
+      "work": "Tudo Pode Ser Visto",
+      "year": "2026",
+      "tmdb_id": 1765072,
+      "media_type": "movie",
+      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "selection": "Descoberta da fonte: Filmes"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      147,
+      145,
+      156
+    ],
+    "title_lines": [
+      "Documentários",
+      "em alta"
+    ]
+  },
+  {
+    "id": "docs-nature",
+    "title": "Natureza e planeta",
+    "candidate": "1-1",
+    "source": {
+      "work": "Planet Earth II",
+      "year": "2016",
+      "tmdb_id": 68595,
+      "media_type": "tv",
+      "backdrop_path": "/pzkuv68GcI2PIYLLdPuKxFbT81H.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      112,
+      159,
+      118
+    ],
+    "title_lines": [
+      "Natureza e",
+      "planeta"
+    ]
+  },
+  {
+    "id": "docs-nature",
+    "title": "Natureza e planeta",
+    "candidate": "1-2",
+    "source": {
+      "work": "Planet Earth II",
+      "year": "2016",
+      "tmdb_id": 68595,
+      "media_type": "tv",
+      "backdrop_path": "/pzkuv68GcI2PIYLLdPuKxFbT81H.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      112,
+      159,
+      118
+    ],
+    "title_lines": [
+      "Natureza e",
+      "planeta"
+    ]
+  },
+  {
+    "id": "docs-nature",
+    "title": "Natureza e planeta",
+    "candidate": "2-1",
+    "source": {
+      "work": "Planet Earth II",
+      "year": "2016",
+      "tmdb_id": 68595,
+      "media_type": "tv",
+      "backdrop_path": "/1DYpBOVdb7Mzc9DgMCdIBTN1JEC.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      112,
+      159,
+      118
+    ],
+    "title_lines": [
+      "Natureza e",
+      "planeta"
+    ]
+  },
+  {
+    "id": "docs-nature",
+    "title": "Natureza e planeta",
+    "candidate": "2-2",
+    "source": {
+      "work": "Planet Earth II",
+      "year": "2016",
+      "tmdb_id": 68595,
+      "media_type": "tv",
+      "backdrop_path": "/1DYpBOVdb7Mzc9DgMCdIBTN1JEC.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      112,
+      159,
+      118
+    ],
+    "title_lines": [
+      "Natureza e",
+      "planeta"
+    ]
+  },
+  {
+    "id": "docs-nature",
+    "title": "Natureza e planeta",
+    "candidate": "3-1",
+    "source": {
+      "work": "Planet Earth II",
+      "year": "2016",
+      "tmdb_id": 68595,
+      "media_type": "tv",
+      "backdrop_path": "/4Fpd9DuTdVTBt4gI6NQFBFcEsL4.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      112,
+      159,
+      118
+    ],
+    "title_lines": [
+      "Natureza e",
+      "planeta"
+    ]
+  },
+  {
+    "id": "docs-nature",
+    "title": "Natureza e planeta",
+    "candidate": "3-2",
+    "source": {
+      "work": "Planet Earth II",
+      "year": "2016",
+      "tmdb_id": 68595,
+      "media_type": "tv",
+      "backdrop_path": "/4Fpd9DuTdVTBt4gI6NQFBFcEsL4.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      112,
+      159,
+      118
+    ],
+    "title_lines": [
+      "Natureza e",
+      "planeta"
+    ]
+  },
+  {
+    "id": "docs-science",
+    "title": "Ciência e tecnologia",
+    "candidate": "1-1",
+    "source": {
+      "work": "The Most Unknown",
+      "year": "2018",
+      "tmdb_id": 519672,
+      "media_type": "movie",
+      "backdrop_path": "/fj6ssdXesl2rsEKshTnNOG1XTBY.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      103,
+      157,
+      174
+    ],
+    "title_lines": [
+      "Ciência e",
+      "tecnologia"
+    ]
+  },
+  {
+    "id": "docs-science",
+    "title": "Ciência e tecnologia",
+    "candidate": "1-2",
+    "source": {
+      "work": "The Most Unknown",
+      "year": "2018",
+      "tmdb_id": 519672,
+      "media_type": "movie",
+      "backdrop_path": "/fj6ssdXesl2rsEKshTnNOG1XTBY.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      103,
+      157,
+      174
+    ],
+    "title_lines": [
+      "Ciência e",
+      "tecnologia"
+    ]
+  },
+  {
+    "id": "docs-science",
+    "title": "Ciência e tecnologia",
+    "candidate": "2-1",
+    "source": {
+      "work": "The Most Unknown",
+      "year": "2018",
+      "tmdb_id": 519672,
+      "media_type": "movie",
+      "backdrop_path": "/8yevXuquijFceq4ppdpHuQBUhOv.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      103,
+      157,
+      174
+    ],
+    "title_lines": [
+      "Ciência e",
+      "tecnologia"
+    ]
+  },
+  {
+    "id": "docs-science",
+    "title": "Ciência e tecnologia",
+    "candidate": "2-2",
+    "source": {
+      "work": "The Most Unknown",
+      "year": "2018",
+      "tmdb_id": 519672,
+      "media_type": "movie",
+      "backdrop_path": "/8yevXuquijFceq4ppdpHuQBUhOv.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      103,
+      157,
+      174
+    ],
+    "title_lines": [
+      "Ciência e",
+      "tecnologia"
+    ]
+  },
+  {
+    "id": "docs-science",
+    "title": "Ciência e tecnologia",
+    "candidate": "3-1",
+    "source": {
+      "work": "The Most Unknown",
+      "year": "2018",
+      "tmdb_id": 519672,
+      "media_type": "movie",
+      "backdrop_path": "/8IfYeA5OEkdJhAqh0aAXhnJ3VGe.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      103,
+      157,
+      174
+    ],
+    "title_lines": [
+      "Ciência e",
+      "tecnologia"
+    ]
+  },
+  {
+    "id": "docs-science",
+    "title": "Ciência e tecnologia",
+    "candidate": "3-2",
+    "source": {
+      "work": "The Most Unknown",
+      "year": "2018",
+      "tmdb_id": 519672,
+      "media_type": "movie",
+      "backdrop_path": "/8IfYeA5OEkdJhAqh0aAXhnJ3VGe.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      103,
+      157,
+      174
+    ],
+    "title_lines": [
+      "Ciência e",
+      "tecnologia"
+    ]
+  },
+  {
+    "id": "docs-history",
+    "title": "História",
+    "candidate": "1-1",
+    "source": {
+      "work": "Civilisations",
+      "year": "2018",
+      "tmdb_id": 78012,
+      "media_type": "tv",
+      "backdrop_path": "/j6VEWGDPc3psgesbWqZKCTZbJEJ.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      171,
+      148,
+      112
+    ],
+    "title_lines": [
+      "História"
+    ]
+  },
+  {
+    "id": "docs-history",
+    "title": "História",
+    "candidate": "1-2",
+    "source": {
+      "work": "Civilisations",
+      "year": "2018",
+      "tmdb_id": 78012,
+      "media_type": "tv",
+      "backdrop_path": "/j6VEWGDPc3psgesbWqZKCTZbJEJ.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      171,
+      148,
+      112
+    ],
+    "title_lines": [
+      "História"
+    ]
+  },
+  {
+    "id": "docs-history",
+    "title": "História",
+    "candidate": "2-1",
+    "source": {
+      "work": "Civilisations",
+      "year": "2018",
+      "tmdb_id": 78012,
+      "media_type": "tv",
+      "backdrop_path": "/hGQRIMVK5IM5piovipZLPhxfPcw.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      171,
+      148,
+      112
+    ],
+    "title_lines": [
+      "História"
+    ]
+  },
+  {
+    "id": "docs-history",
+    "title": "História",
+    "candidate": "2-2",
+    "source": {
+      "work": "Civilisations",
+      "year": "2018",
+      "tmdb_id": 78012,
+      "media_type": "tv",
+      "backdrop_path": "/hGQRIMVK5IM5piovipZLPhxfPcw.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      171,
+      148,
+      112
+    ],
+    "title_lines": [
+      "História"
+    ]
+  },
+  {
+    "id": "docs-history",
+    "title": "História",
+    "candidate": "3-1",
+    "source": {
+      "work": "Civilisations",
+      "year": "2018",
+      "tmdb_id": 78012,
+      "media_type": "tv",
+      "backdrop_path": "/3QjpKMFm1uLnlXSUbg3QFxSp0tF.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      171,
+      148,
+      112
+    ],
+    "title_lines": [
+      "História"
+    ]
+  },
+  {
+    "id": "docs-history",
+    "title": "História",
+    "candidate": "3-2",
+    "source": {
+      "work": "Civilisations",
+      "year": "2018",
+      "tmdb_id": 78012,
+      "media_type": "tv",
+      "backdrop_path": "/3QjpKMFm1uLnlXSUbg3QFxSp0tF.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      171,
+      148,
+      112
+    ],
+    "title_lines": [
+      "História"
+    ]
+  },
+  {
+    "id": "docs-true-crime",
+    "title": "Crime real",
+    "candidate": "1-1",
+    "source": {
+      "work": "Making a Murderer",
+      "year": "2015",
+      "tmdb_id": 64439,
+      "media_type": "tv",
+      "backdrop_path": "/h5TxDcKdU7oejuY6F53k5aT9IRj.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      153,
+      112,
+      116
+    ],
+    "title_lines": [
+      "Crime real"
+    ]
+  },
+  {
+    "id": "docs-true-crime",
+    "title": "Crime real",
+    "candidate": "1-2",
+    "source": {
+      "work": "Making a Murderer",
+      "year": "2015",
+      "tmdb_id": 64439,
+      "media_type": "tv",
+      "backdrop_path": "/h5TxDcKdU7oejuY6F53k5aT9IRj.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      153,
+      112,
+      116
+    ],
+    "title_lines": [
+      "Crime real"
+    ]
+  },
+  {
+    "id": "docs-true-crime",
+    "title": "Crime real",
+    "candidate": "2-1",
+    "source": {
+      "work": "Making a Murderer",
+      "year": "2015",
+      "tmdb_id": 64439,
+      "media_type": "tv",
+      "backdrop_path": "/clmdHJpw3NuUCZveyTTwB83wmRH.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      153,
+      112,
+      116
+    ],
+    "title_lines": [
+      "Crime real"
+    ]
+  },
+  {
+    "id": "docs-true-crime",
+    "title": "Crime real",
+    "candidate": "2-2",
+    "source": {
+      "work": "Making a Murderer",
+      "year": "2015",
+      "tmdb_id": 64439,
+      "media_type": "tv",
+      "backdrop_path": "/clmdHJpw3NuUCZveyTTwB83wmRH.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      153,
+      112,
+      116
+    ],
+    "title_lines": [
+      "Crime real"
+    ]
+  },
+  {
+    "id": "docs-true-crime",
+    "title": "Crime real",
+    "candidate": "3-1",
+    "source": {
+      "work": "Making a Murderer",
+      "year": "2015",
+      "tmdb_id": 64439,
+      "media_type": "tv",
+      "backdrop_path": "/4EQJ3ORBfkQiD023KaRWwcFfGwe.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      153,
+      112,
+      116
+    ],
+    "title_lines": [
+      "Crime real"
+    ]
+  },
+  {
+    "id": "docs-true-crime",
+    "title": "Crime real",
+    "candidate": "3-2",
+    "source": {
+      "work": "Making a Murderer",
+      "year": "2015",
+      "tmdb_id": 64439,
+      "media_type": "tv",
+      "backdrop_path": "/4EQJ3ORBfkQiD023KaRWwcFfGwe.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      153,
+      112,
+      116
+    ],
+    "title_lines": [
+      "Crime real"
+    ]
+  },
+  {
+    "id": "docs-music",
+    "title": "Música",
+    "candidate": "1-1",
+    "source": {
+      "work": "The Beatles: Get Back",
+      "year": "2021",
+      "tmdb_id": 128876,
+      "media_type": "tv",
+      "backdrop_path": "/bCKlJ0yCpbKTT7BcMvlcVSofJwg.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      171,
+      126,
+      176
+    ],
+    "title_lines": [
+      "Música"
+    ]
+  },
+  {
+    "id": "docs-music",
+    "title": "Música",
+    "candidate": "1-2",
+    "source": {
+      "work": "The Beatles: Get Back",
+      "year": "2021",
+      "tmdb_id": 128876,
+      "media_type": "tv",
+      "backdrop_path": "/bCKlJ0yCpbKTT7BcMvlcVSofJwg.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      171,
+      126,
+      176
+    ],
+    "title_lines": [
+      "Música"
+    ]
+  },
+  {
+    "id": "docs-music",
+    "title": "Música",
+    "candidate": "2-1",
+    "source": {
+      "work": "The Beatles: Get Back",
+      "year": "2021",
+      "tmdb_id": 128876,
+      "media_type": "tv",
+      "backdrop_path": "/4ILR1s7X1vpD8ZzP7XGIMOc4H0Z.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      171,
+      126,
+      176
+    ],
+    "title_lines": [
+      "Música"
+    ]
+  },
+  {
+    "id": "docs-music",
+    "title": "Música",
+    "candidate": "2-2",
+    "source": {
+      "work": "The Beatles: Get Back",
+      "year": "2021",
+      "tmdb_id": 128876,
+      "media_type": "tv",
+      "backdrop_path": "/4ILR1s7X1vpD8ZzP7XGIMOc4H0Z.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      171,
+      126,
+      176
+    ],
+    "title_lines": [
+      "Música"
+    ]
+  },
+  {
+    "id": "docs-music",
+    "title": "Música",
+    "candidate": "3-1",
+    "source": {
+      "work": "The Beatles: Get Back",
+      "year": "2021",
+      "tmdb_id": 128876,
+      "media_type": "tv",
+      "backdrop_path": "/yjBEqByxh3sw4ixqoXxYB2VNyru.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      171,
+      126,
+      176
+    ],
+    "title_lines": [
+      "Música"
+    ]
+  },
+  {
+    "id": "docs-music",
+    "title": "Música",
+    "candidate": "3-2",
+    "source": {
+      "work": "The Beatles: Get Back",
+      "year": "2021",
+      "tmdb_id": 128876,
+      "media_type": "tv",
+      "backdrop_path": "/yjBEqByxh3sw4ixqoXxYB2VNyru.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      171,
+      126,
+      176
+    ],
+    "title_lines": [
+      "Música"
+    ]
+  },
+  {
+    "id": "docs-sports",
+    "title": "Esportes",
+    "candidate": "1-1",
+    "source": {
+      "work": "The Last Dance",
+      "year": "2020",
+      "tmdb_id": 79525,
+      "media_type": "tv",
+      "backdrop_path": "/kY0h95L73t7a6ev6Rv0aHSCtN7y.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      171,
+      153,
+      91
+    ],
+    "title_lines": [
+      "Esportes"
+    ]
+  },
+  {
+    "id": "docs-sports",
+    "title": "Esportes",
+    "candidate": "1-2",
+    "source": {
+      "work": "The Last Dance",
+      "year": "2020",
+      "tmdb_id": 79525,
+      "media_type": "tv",
+      "backdrop_path": "/kY0h95L73t7a6ev6Rv0aHSCtN7y.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      171,
+      153,
+      91
+    ],
+    "title_lines": [
+      "Esportes"
+    ]
+  },
+  {
+    "id": "docs-sports",
+    "title": "Esportes",
+    "candidate": "2-1",
+    "source": {
+      "work": "The Last Dance",
+      "year": "2020",
+      "tmdb_id": 79525,
+      "media_type": "tv",
+      "backdrop_path": "/z53wSzxPTqgDXbPXAYNIBprLCo4.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      171,
+      153,
+      91
+    ],
+    "title_lines": [
+      "Esportes"
+    ]
+  },
+  {
+    "id": "docs-sports",
+    "title": "Esportes",
+    "candidate": "2-2",
+    "source": {
+      "work": "The Last Dance",
+      "year": "2020",
+      "tmdb_id": 79525,
+      "media_type": "tv",
+      "backdrop_path": "/z53wSzxPTqgDXbPXAYNIBprLCo4.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      171,
+      153,
+      91
+    ],
+    "title_lines": [
+      "Esportes"
+    ]
+  },
+  {
+    "id": "docs-sports",
+    "title": "Esportes",
+    "candidate": "3-1",
+    "source": {
+      "work": "The Last Dance",
+      "year": "2020",
+      "tmdb_id": 79525,
+      "media_type": "tv",
+      "backdrop_path": "/vlKRrwuIVNC1khKDCnN4cSjeyUg.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      171,
+      153,
+      91
+    ],
+    "title_lines": [
+      "Esportes"
+    ]
+  },
+  {
+    "id": "docs-sports",
+    "title": "Esportes",
+    "candidate": "3-2",
+    "source": {
+      "work": "The Last Dance",
+      "year": "2020",
+      "tmdb_id": 79525,
+      "media_type": "tv",
+      "backdrop_path": "/vlKRrwuIVNC1khKDCnN4cSjeyUg.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      171,
+      153,
+      91
+    ],
+    "title_lines": [
+      "Esportes"
+    ]
+  },
+  {
+    "id": "docs-biographies",
+    "title": "Biografias",
+    "candidate": "1-1",
+    "source": {
+      "work": "Becoming",
+      "year": "2020",
+      "tmdb_id": 699280,
+      "media_type": "movie",
+      "backdrop_path": "/dPBoyjIj8Hl8HnEVOVDk8hyl1OZ.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      183,
+      138,
+      107
+    ],
+    "title_lines": [
+      "Biografias"
+    ]
+  },
+  {
+    "id": "docs-biographies",
+    "title": "Biografias",
+    "candidate": "1-2",
+    "source": {
+      "work": "Becoming",
+      "year": "2020",
+      "tmdb_id": 699280,
+      "media_type": "movie",
+      "backdrop_path": "/dPBoyjIj8Hl8HnEVOVDk8hyl1OZ.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      183,
+      138,
+      107
+    ],
+    "title_lines": [
+      "Biografias"
+    ]
+  },
+  {
+    "id": "docs-biographies",
+    "title": "Biografias",
+    "candidate": "2-1",
+    "source": {
+      "work": "Becoming",
+      "year": "2020",
+      "tmdb_id": 699280,
+      "media_type": "movie",
+      "backdrop_path": "/l6trIrFvJbQIvHYpaFCKuwqLUbS.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      183,
+      138,
+      107
+    ],
+    "title_lines": [
+      "Biografias"
+    ]
+  },
+  {
+    "id": "docs-biographies",
+    "title": "Biografias",
+    "candidate": "2-2",
+    "source": {
+      "work": "Becoming",
+      "year": "2020",
+      "tmdb_id": 699280,
+      "media_type": "movie",
+      "backdrop_path": "/l6trIrFvJbQIvHYpaFCKuwqLUbS.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      183,
+      138,
+      107
+    ],
+    "title_lines": [
+      "Biografias"
+    ]
+  },
+  {
+    "id": "docs-biographies",
+    "title": "Biografias",
+    "candidate": "3-1",
+    "source": {
+      "work": "Becoming",
+      "year": "2020",
+      "tmdb_id": 699280,
+      "media_type": "movie",
+      "backdrop_path": "/sZPXCvj2wLibQFINwoiLUYZf7Zc.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      183,
+      138,
+      107
+    ],
+    "title_lines": [
+      "Biografias"
+    ]
+  },
+  {
+    "id": "docs-biographies",
+    "title": "Biografias",
+    "candidate": "3-2",
+    "source": {
+      "work": "Becoming",
+      "year": "2020",
+      "tmdb_id": 699280,
+      "media_type": "movie",
+      "backdrop_path": "/sZPXCvj2wLibQFINwoiLUYZf7Zc.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      183,
+      138,
+      107
+    ],
+    "title_lines": [
+      "Biografias"
+    ]
+  },
+  {
+    "id": "docs-society-politics",
+    "title": "Sociedade e política",
+    "candidate": "1-1",
+    "source": {
+      "work": "13th",
+      "year": "2016",
+      "tmdb_id": 407806,
+      "media_type": "movie",
+      "backdrop_path": "/yLGeoh6HJEdA2qYmIPJ4Q2vPHdy.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      152,
+      133,
+      158
+    ],
+    "title_lines": [
+      "Sociedade",
+      "e política"
+    ]
+  },
+  {
+    "id": "docs-society-politics",
+    "title": "Sociedade e política",
+    "candidate": "1-2",
+    "source": {
+      "work": "13th",
+      "year": "2016",
+      "tmdb_id": 407806,
+      "media_type": "movie",
+      "backdrop_path": "/yLGeoh6HJEdA2qYmIPJ4Q2vPHdy.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      152,
+      133,
+      158
+    ],
+    "title_lines": [
+      "Sociedade",
+      "e política"
+    ]
+  },
+  {
+    "id": "docs-society-politics",
+    "title": "Sociedade e política",
+    "candidate": "2-1",
+    "source": {
+      "work": "13th",
+      "year": "2016",
+      "tmdb_id": 407806,
+      "media_type": "movie",
+      "backdrop_path": "/hwn9CN2x5Qhm3laLRvZlXttL6LU.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      152,
+      133,
+      158
+    ],
+    "title_lines": [
+      "Sociedade",
+      "e política"
+    ]
+  },
+  {
+    "id": "docs-society-politics",
+    "title": "Sociedade e política",
+    "candidate": "2-2",
+    "source": {
+      "work": "13th",
+      "year": "2016",
+      "tmdb_id": 407806,
+      "media_type": "movie",
+      "backdrop_path": "/hwn9CN2x5Qhm3laLRvZlXttL6LU.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      152,
+      133,
+      158
+    ],
+    "title_lines": [
+      "Sociedade",
+      "e política"
+    ]
+  },
+  {
+    "id": "docs-society-politics",
+    "title": "Sociedade e política",
+    "candidate": "3-1",
+    "source": {
+      "work": "13th",
+      "year": "2016",
+      "tmdb_id": 407806,
+      "media_type": "movie",
+      "backdrop_path": "/tNkt275DV4sodBItzP2NcXqFwp2.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      152,
+      133,
+      158
+    ],
+    "title_lines": [
+      "Sociedade",
+      "e política"
+    ]
+  },
+  {
+    "id": "docs-society-politics",
+    "title": "Sociedade e política",
+    "candidate": "3-2",
+    "source": {
+      "work": "13th",
+      "year": "2016",
+      "tmdb_id": 407806,
+      "media_type": "movie",
+      "backdrop_path": "/tNkt275DV4sodBItzP2NcXqFwp2.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      152,
+      133,
+      158
+    ],
+    "title_lines": [
+      "Sociedade",
+      "e política"
+    ]
+  },
+  {
+    "id": "docs-war-conflicts",
+    "title": "Guerra e conflitos",
+    "candidate": "1-1",
+    "source": {
+      "work": "The Vietnam War",
+      "year": "2017",
+      "tmdb_id": 46434,
+      "media_type": "tv",
+      "backdrop_path": "/xxxcjcIoK4OuVjchnnpUuSSE8Ks.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      140,
+      145,
+      118
+    ],
+    "title_lines": [
+      "Guerra e",
+      "conflitos"
+    ]
+  },
+  {
+    "id": "docs-war-conflicts",
+    "title": "Guerra e conflitos",
+    "candidate": "1-2",
+    "source": {
+      "work": "The Vietnam War",
+      "year": "2017",
+      "tmdb_id": 46434,
+      "media_type": "tv",
+      "backdrop_path": "/xxxcjcIoK4OuVjchnnpUuSSE8Ks.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      140,
+      145,
+      118
+    ],
+    "title_lines": [
+      "Guerra e",
+      "conflitos"
+    ]
+  },
+  {
+    "id": "docs-war-conflicts",
+    "title": "Guerra e conflitos",
+    "candidate": "2-1",
+    "source": {
+      "work": "The Vietnam War",
+      "year": "2017",
+      "tmdb_id": 46434,
+      "media_type": "tv",
+      "backdrop_path": "/1xjN7xg3OURERMy94YkuvYRdNSn.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      140,
+      145,
+      118
+    ],
+    "title_lines": [
+      "Guerra e",
+      "conflitos"
+    ]
+  },
+  {
+    "id": "docs-war-conflicts",
+    "title": "Guerra e conflitos",
+    "candidate": "2-2",
+    "source": {
+      "work": "The Vietnam War",
+      "year": "2017",
+      "tmdb_id": 46434,
+      "media_type": "tv",
+      "backdrop_path": "/1xjN7xg3OURERMy94YkuvYRdNSn.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      140,
+      145,
+      118
+    ],
+    "title_lines": [
+      "Guerra e",
+      "conflitos"
+    ]
+  },
+  {
+    "id": "docs-war-conflicts",
+    "title": "Guerra e conflitos",
+    "candidate": "3-1",
+    "source": {
+      "work": "The Vietnam War",
+      "year": "2017",
+      "tmdb_id": 46434,
+      "media_type": "tv",
+      "backdrop_path": "/jlnesyut7DeBQw3bAjxIbXgs6ir.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      140,
+      145,
+      118
+    ],
+    "title_lines": [
+      "Guerra e",
+      "conflitos"
+    ]
+  },
+  {
+    "id": "docs-war-conflicts",
+    "title": "Guerra e conflitos",
+    "candidate": "3-2",
+    "source": {
+      "work": "The Vietnam War",
+      "year": "2017",
+      "tmdb_id": 46434,
+      "media_type": "tv",
+      "backdrop_path": "/jlnesyut7DeBQw3bAjxIbXgs6ir.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      140,
+      145,
+      118
+    ],
+    "title_lines": [
+      "Guerra e",
+      "conflitos"
+    ]
+  },
+  {
+    "id": "docs-culture-travel",
+    "title": "Cultura e viagens",
+    "candidate": "1-1",
+    "source": {
+      "work": "Anthony Bourdain: Parts Unknown",
+      "year": "2013",
+      "tmdb_id": 56305,
+      "media_type": "tv",
+      "backdrop_path": "/nr3Tiis14Cha1XFZiF7lOb7R2KX.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      195,
+      143,
+      92
+    ],
+    "title_lines": [
+      "Cultura e",
+      "viagens"
+    ]
+  },
+  {
+    "id": "docs-culture-travel",
+    "title": "Cultura e viagens",
+    "candidate": "1-2",
+    "source": {
+      "work": "Anthony Bourdain: Parts Unknown",
+      "year": "2013",
+      "tmdb_id": 56305,
+      "media_type": "tv",
+      "backdrop_path": "/nr3Tiis14Cha1XFZiF7lOb7R2KX.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      195,
+      143,
+      92
+    ],
+    "title_lines": [
+      "Cultura e",
+      "viagens"
+    ]
+  },
+  {
+    "id": "docs-culture-travel",
+    "title": "Cultura e viagens",
+    "candidate": "2-1",
+    "source": {
+      "work": "Anthony Bourdain: Parts Unknown",
+      "year": "2013",
+      "tmdb_id": 56305,
+      "media_type": "tv",
+      "backdrop_path": "/w7JcIZb8g01OZnPwx6gM5IMeLaJ.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      195,
+      143,
+      92
+    ],
+    "title_lines": [
+      "Cultura e",
+      "viagens"
+    ]
+  },
+  {
+    "id": "docs-culture-travel",
+    "title": "Cultura e viagens",
+    "candidate": "2-2",
+    "source": {
+      "work": "Anthony Bourdain: Parts Unknown",
+      "year": "2013",
+      "tmdb_id": 56305,
+      "media_type": "tv",
+      "backdrop_path": "/w7JcIZb8g01OZnPwx6gM5IMeLaJ.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      195,
+      143,
+      92
+    ],
+    "title_lines": [
+      "Cultura e",
+      "viagens"
+    ]
+  },
+  {
+    "id": "docs-culture-travel",
+    "title": "Cultura e viagens",
+    "candidate": "3-1",
+    "source": {
+      "work": "Anthony Bourdain: Parts Unknown",
+      "year": "2013",
+      "tmdb_id": 56305,
+      "media_type": "tv",
+      "backdrop_path": "/2YEpLskkMH3ps95U3I9flmE16Hl.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      195,
+      143,
+      92
+    ],
+    "title_lines": [
+      "Cultura e",
+      "viagens"
+    ]
+  },
+  {
+    "id": "docs-culture-travel",
+    "title": "Cultura e viagens",
+    "candidate": "3-2",
+    "source": {
+      "work": "Anthony Bourdain: Parts Unknown",
+      "year": "2013",
+      "tmdb_id": 56305,
+      "media_type": "tv",
+      "backdrop_path": "/2YEpLskkMH3ps95U3I9flmE16Hl.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      195,
+      143,
+      92
+    ],
+    "title_lines": [
+      "Cultura e",
+      "viagens"
+    ]
+  },
+  {
+    "id": "documentaries-escandalos-e-investigacoes",
+    "title": "Escândalos e investigações",
+    "candidate": "1-1",
+    "source": {
+      "work": "Enron: The Smartest Guys in the Room",
+      "year": "2005",
+      "tmdb_id": 13020,
+      "media_type": "movie",
+      "backdrop_path": "/bsdpMfoMqc5qOI8R1OrDhFYidKw.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      163,
+      117,
+      98
+    ],
+    "title_lines": [
+      "Escândalos e",
+      "investigações"
+    ]
+  },
+  {
+    "id": "documentaries-escandalos-e-investigacoes",
+    "title": "Escândalos e investigações",
+    "candidate": "1-2",
+    "source": {
+      "work": "Enron: The Smartest Guys in the Room",
+      "year": "2005",
+      "tmdb_id": 13020,
+      "media_type": "movie",
+      "backdrop_path": "/bsdpMfoMqc5qOI8R1OrDhFYidKw.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      163,
+      117,
+      98
+    ],
+    "title_lines": [
+      "Escândalos e",
+      "investigações"
+    ]
+  },
+  {
+    "id": "documentaries-escandalos-e-investigacoes",
+    "title": "Escândalos e investigações",
+    "candidate": "2-1",
+    "source": {
+      "work": "Enron: The Smartest Guys in the Room",
+      "year": "2005",
+      "tmdb_id": 13020,
+      "media_type": "movie",
+      "backdrop_path": "/4enh5oCykgbpNiLTEYsnjZJhYVb.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      163,
+      117,
+      98
+    ],
+    "title_lines": [
+      "Escândalos e",
+      "investigações"
+    ]
+  },
+  {
+    "id": "documentaries-escandalos-e-investigacoes",
+    "title": "Escândalos e investigações",
+    "candidate": "2-2",
+    "source": {
+      "work": "Enron: The Smartest Guys in the Room",
+      "year": "2005",
+      "tmdb_id": 13020,
+      "media_type": "movie",
+      "backdrop_path": "/4enh5oCykgbpNiLTEYsnjZJhYVb.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      163,
+      117,
+      98
+    ],
+    "title_lines": [
+      "Escândalos e",
+      "investigações"
+    ]
+  },
+  {
+    "id": "documentaries-escandalos-e-investigacoes",
+    "title": "Escândalos e investigações",
+    "candidate": "3-1",
+    "source": {
+      "work": "The Inventor: Out for Blood in Silicon Valley",
+      "year": "2019",
+      "tmdb_id": 566228,
+      "media_type": "movie",
+      "backdrop_path": "/f2XX8QtuTPtmGery8a0oXk5OhAx.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      163,
+      117,
+      98
+    ],
+    "title_lines": [
+      "Escândalos e",
+      "investigações"
+    ]
+  },
+  {
+    "id": "documentaries-escandalos-e-investigacoes",
+    "title": "Escândalos e investigações",
+    "candidate": "3-2",
+    "source": {
+      "work": "The Inventor: Out for Blood in Silicon Valley",
+      "year": "2019",
+      "tmdb_id": 566228,
+      "media_type": "movie",
+      "backdrop_path": "/f2XX8QtuTPtmGery8a0oXk5OhAx.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      163,
+      117,
+      98
+    ],
+    "title_lines": [
+      "Escândalos e",
+      "investigações"
+    ]
+  },
+  {
+    "id": "documentaries-espaco-e-astronomia",
+    "title": "Espaço e astronomia",
+    "candidate": "1-1",
+    "source": {
+      "work": "Apollo 11",
+      "year": "2019",
+      "tmdb_id": 549559,
+      "media_type": "movie",
+      "backdrop_path": "/7KuGLqB3NcK0WPiDsfrUwrOqzDe.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      110,
+      141,
+      196
+    ],
+    "title_lines": [
+      "Espaço e",
+      "astronomia"
+    ]
+  },
+  {
+    "id": "documentaries-espaco-e-astronomia",
+    "title": "Espaço e astronomia",
+    "candidate": "1-2",
+    "source": {
+      "work": "Apollo 11",
+      "year": "2019",
+      "tmdb_id": 549559,
+      "media_type": "movie",
+      "backdrop_path": "/7KuGLqB3NcK0WPiDsfrUwrOqzDe.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      110,
+      141,
+      196
+    ],
+    "title_lines": [
+      "Espaço e",
+      "astronomia"
+    ]
+  },
+  {
+    "id": "documentaries-espaco-e-astronomia",
+    "title": "Espaço e astronomia",
+    "candidate": "2-1",
+    "source": {
+      "work": "Apollo 11",
+      "year": "2019",
+      "tmdb_id": 549559,
+      "media_type": "movie",
+      "backdrop_path": "/hmdZwfNwO2tdC7ypa33Q6cEJsy0.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      110,
+      141,
+      196
+    ],
+    "title_lines": [
+      "Espaço e",
+      "astronomia"
+    ]
+  },
+  {
+    "id": "documentaries-espaco-e-astronomia",
+    "title": "Espaço e astronomia",
+    "candidate": "2-2",
+    "source": {
+      "work": "Apollo 11",
+      "year": "2019",
+      "tmdb_id": 549559,
+      "media_type": "movie",
+      "backdrop_path": "/hmdZwfNwO2tdC7ypa33Q6cEJsy0.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      110,
+      141,
+      196
+    ],
+    "title_lines": [
+      "Espaço e",
+      "astronomia"
+    ]
+  },
+  {
+    "id": "documentaries-espaco-e-astronomia",
+    "title": "Espaço e astronomia",
+    "candidate": "3-1",
+    "source": {
+      "work": "Apollo 11",
+      "year": "2019",
+      "tmdb_id": 549559,
+      "media_type": "movie",
+      "backdrop_path": "/u3ooq3WMazd3fNQOYk45qM27HKK.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      110,
+      141,
+      196
+    ],
+    "title_lines": [
+      "Espaço e",
+      "astronomia"
+    ]
+  },
+  {
+    "id": "documentaries-espaco-e-astronomia",
+    "title": "Espaço e astronomia",
+    "candidate": "3-2",
+    "source": {
+      "work": "Apollo 11",
+      "year": "2019",
+      "tmdb_id": 549559,
+      "media_type": "movie",
+      "backdrop_path": "/u3ooq3WMazd3fNQOYk45qM27HKK.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      110,
+      141,
+      196
+    ],
+    "title_lines": [
+      "Espaço e",
+      "astronomia"
+    ]
+  },
+  {
+    "id": "documentaries-oceanos-e-vida-marinha",
+    "title": "Oceanos e vida marinha",
+    "candidate": "1-1",
+    "source": {
+      "work": "Blue Planet II",
+      "year": "2017",
+      "tmdb_id": 74313,
+      "media_type": "tv",
+      "backdrop_path": "/c7t4tidzOw8E88puHlGsqizViOw.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      74,
+      152,
+      181
+    ],
+    "title_lines": [
+      "Oceanos e",
+      "vida marinha"
+    ]
+  },
+  {
+    "id": "documentaries-oceanos-e-vida-marinha",
+    "title": "Oceanos e vida marinha",
+    "candidate": "1-2",
+    "source": {
+      "work": "Blue Planet II",
+      "year": "2017",
+      "tmdb_id": 74313,
+      "media_type": "tv",
+      "backdrop_path": "/c7t4tidzOw8E88puHlGsqizViOw.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      74,
+      152,
+      181
+    ],
+    "title_lines": [
+      "Oceanos e",
+      "vida marinha"
+    ]
+  },
+  {
+    "id": "documentaries-oceanos-e-vida-marinha",
+    "title": "Oceanos e vida marinha",
+    "candidate": "2-1",
+    "source": {
+      "work": "Blue Planet II",
+      "year": "2017",
+      "tmdb_id": 74313,
+      "media_type": "tv",
+      "backdrop_path": "/1nfIEJu02Zhv9omTKkzwHnK8Dji.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      74,
+      152,
+      181
+    ],
+    "title_lines": [
+      "Oceanos e",
+      "vida marinha"
+    ]
+  },
+  {
+    "id": "documentaries-oceanos-e-vida-marinha",
+    "title": "Oceanos e vida marinha",
+    "candidate": "2-2",
+    "source": {
+      "work": "Blue Planet II",
+      "year": "2017",
+      "tmdb_id": 74313,
+      "media_type": "tv",
+      "backdrop_path": "/1nfIEJu02Zhv9omTKkzwHnK8Dji.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      74,
+      152,
+      181
+    ],
+    "title_lines": [
+      "Oceanos e",
+      "vida marinha"
+    ]
+  },
+  {
+    "id": "documentaries-oceanos-e-vida-marinha",
+    "title": "Oceanos e vida marinha",
+    "candidate": "3-1",
+    "source": {
+      "work": "Blue Planet II",
+      "year": "2017",
+      "tmdb_id": 74313,
+      "media_type": "tv",
+      "backdrop_path": "/bkdDZUNRjyj66J3MR8VPZgWo7b1.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      74,
+      152,
+      181
+    ],
+    "title_lines": [
+      "Oceanos e",
+      "vida marinha"
+    ]
+  },
+  {
+    "id": "documentaries-oceanos-e-vida-marinha",
+    "title": "Oceanos e vida marinha",
+    "candidate": "3-2",
+    "source": {
+      "work": "Blue Planet II",
+      "year": "2017",
+      "tmdb_id": 74313,
+      "media_type": "tv",
+      "backdrop_path": "/bkdDZUNRjyj66J3MR8VPZgWo7b1.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      74,
+      152,
+      181
+    ],
+    "title_lines": [
+      "Oceanos e",
+      "vida marinha"
+    ]
+  },
+  {
+    "id": "documentaries-civilizacoes-antigas",
+    "title": "Civilizações antigas",
+    "candidate": "1-1",
+    "source": {
+      "work": "Secrets of the Saqqara Tomb",
+      "year": "2020",
+      "tmdb_id": 753583,
+      "media_type": "movie",
+      "backdrop_path": "/grSMLUNcNBbRf8b4sQTGLMAe6wZ.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      174,
+      147,
+      97
+    ],
+    "title_lines": [
+      "Civilizações",
+      "antigas"
+    ]
+  },
+  {
+    "id": "documentaries-civilizacoes-antigas",
+    "title": "Civilizações antigas",
+    "candidate": "1-2",
+    "source": {
+      "work": "Secrets of the Saqqara Tomb",
+      "year": "2020",
+      "tmdb_id": 753583,
+      "media_type": "movie",
+      "backdrop_path": "/grSMLUNcNBbRf8b4sQTGLMAe6wZ.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      174,
+      147,
+      97
+    ],
+    "title_lines": [
+      "Civilizações",
+      "antigas"
+    ]
+  },
+  {
+    "id": "documentaries-civilizacoes-antigas",
+    "title": "Civilizações antigas",
+    "candidate": "2-1",
+    "source": {
+      "work": "Secrets of the Saqqara Tomb",
+      "year": "2020",
+      "tmdb_id": 753583,
+      "media_type": "movie",
+      "backdrop_path": "/vndezy5bBAva4HBbKfPqYRzvZ0X.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      174,
+      147,
+      97
+    ],
+    "title_lines": [
+      "Civilizações",
+      "antigas"
+    ]
+  },
+  {
+    "id": "documentaries-civilizacoes-antigas",
+    "title": "Civilizações antigas",
+    "candidate": "2-2",
+    "source": {
+      "work": "Secrets of the Saqqara Tomb",
+      "year": "2020",
+      "tmdb_id": 753583,
+      "media_type": "movie",
+      "backdrop_path": "/vndezy5bBAva4HBbKfPqYRzvZ0X.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      174,
+      147,
+      97
+    ],
+    "title_lines": [
+      "Civilizações",
+      "antigas"
+    ]
+  },
+  {
+    "id": "documentaries-civilizacoes-antigas",
+    "title": "Civilizações antigas",
+    "candidate": "3-1",
+    "source": {
+      "work": "Secrets of the Saqqara Tomb",
+      "year": "2020",
+      "tmdb_id": 753583,
+      "media_type": "movie",
+      "backdrop_path": "/pZApEbwrwlv4OTbqWlLhgX2Cyll.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      174,
+      147,
+      97
+    ],
+    "title_lines": [
+      "Civilizações",
+      "antigas"
+    ]
+  },
+  {
+    "id": "documentaries-civilizacoes-antigas",
+    "title": "Civilizações antigas",
+    "candidate": "3-2",
+    "source": {
+      "work": "Secrets of the Saqqara Tomb",
+      "year": "2020",
+      "tmdb_id": 753583,
+      "media_type": "movie",
+      "backdrop_path": "/pZApEbwrwlv4OTbqWlLhgX2Cyll.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      174,
+      147,
+      97
+    ],
+    "title_lines": [
+      "Civilizações",
+      "antigas"
+    ]
+  },
+  {
+    "id": "documentaries-segunda-guerra-mundial",
+    "title": "Segunda Guerra Mundial",
+    "candidate": "1-1",
+    "source": {
+      "work": "World War II: From the Frontlines",
+      "year": "2023",
+      "tmdb_id": 233237,
+      "media_type": "tv",
+      "backdrop_path": "/cw3S08Eh5LxnegXTQ8M2RVFNEa0.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      142,
+      142,
+      136
+    ],
+    "title_lines": [
+      "Segunda",
+      "Guerra Mundial"
+    ]
+  },
+  {
+    "id": "documentaries-segunda-guerra-mundial",
+    "title": "Segunda Guerra Mundial",
+    "candidate": "1-2",
+    "source": {
+      "work": "World War II: From the Frontlines",
+      "year": "2023",
+      "tmdb_id": 233237,
+      "media_type": "tv",
+      "backdrop_path": "/cw3S08Eh5LxnegXTQ8M2RVFNEa0.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      142,
+      142,
+      136
+    ],
+    "title_lines": [
+      "Segunda",
+      "Guerra Mundial"
+    ]
+  },
+  {
+    "id": "documentaries-segunda-guerra-mundial",
+    "title": "Segunda Guerra Mundial",
+    "candidate": "2-1",
+    "source": {
+      "work": "World War II: From the Frontlines",
+      "year": "2023",
+      "tmdb_id": 233237,
+      "media_type": "tv",
+      "backdrop_path": "/4wjZ35fKOF77r2dqPiURC5bfWEU.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      142,
+      142,
+      136
+    ],
+    "title_lines": [
+      "Segunda",
+      "Guerra Mundial"
+    ]
+  },
+  {
+    "id": "documentaries-segunda-guerra-mundial",
+    "title": "Segunda Guerra Mundial",
+    "candidate": "2-2",
+    "source": {
+      "work": "World War II: From the Frontlines",
+      "year": "2023",
+      "tmdb_id": 233237,
+      "media_type": "tv",
+      "backdrop_path": "/4wjZ35fKOF77r2dqPiURC5bfWEU.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      142,
+      142,
+      136
+    ],
+    "title_lines": [
+      "Segunda",
+      "Guerra Mundial"
+    ]
+  },
+  {
+    "id": "documentaries-segunda-guerra-mundial",
+    "title": "Segunda Guerra Mundial",
+    "candidate": "3-1",
+    "source": {
+      "work": "World War II: From the Frontlines",
+      "year": "2023",
+      "tmdb_id": 233237,
+      "media_type": "tv",
+      "backdrop_path": "/7P2djvaQoCSwxOy5EnXXpqs1BH2.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.1,
+    "palette": [
+      142,
+      142,
+      136
+    ],
+    "title_lines": [
+      "Segunda",
+      "Guerra Mundial"
+    ]
+  },
+  {
+    "id": "documentaries-segunda-guerra-mundial",
+    "title": "Segunda Guerra Mundial",
+    "candidate": "3-2",
+    "source": {
+      "work": "World War II: From the Frontlines",
+      "year": "2023",
+      "tmdb_id": 233237,
+      "media_type": "tv",
+      "backdrop_path": "/7P2djvaQoCSwxOy5EnXXpqs1BH2.jpg",
+      "selection": "Curadoria representativa"
+    },
+    "centering_y": 0.48,
+    "palette": [
+      142,
+      142,
+      136
+    ],
+    "title_lines": [
+      "Segunda",
+      "Guerra Mundial"
+    ]
+  }
+]
