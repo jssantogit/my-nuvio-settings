@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location("moods",ROOT/"scripts/render-moods-tmdb.py");m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 api=m.TMDB(os.environ["TMDB_API_KEY"])
 out={}
-for q,kind in [("directorial debut","movie"),("director debut","movie"),("feature film debut","movie"),("hidden gem","movie"),("underrated","movie"),("miniseries","tv"),("limited series","tv"),("independent film","movie"),("cult film","movie")]:
+for q,kind in [("directorial debut","movie"),("director debut","movie"),("feature film debut","movie"),("hidden gem","movie"),("underrated","movie"),("miniseries","tv"),("limited series","tv"),("independent film","movie"),("cult film","movie"),("low budget","movie"),("microbudget","movie"),("art house","movie"),("arthouse","movie"),("experimental film","movie"),("obscure","movie"),("first feature","movie"),("debut film","movie"),("independent cinema","movie"),("film noir","movie")]:
  candidates=api.get("search/keyword",query=q).get("results",[])[:8]
  rows=[]
  for k in candidates:
