@@ -1,9 +1,7 @@
 {
   "total": 337,
   "counts": {
-    "approved": 303,
-    "legacy": 10,
-    "pending": 24
+    "approved": 337
   },
   "sections": [
     {
@@ -108,8 +106,7 @@
       "id": "hub-specials",
       "title": "Épocas, Países e Autores",
       "counts": {
-        "legacy": 10,
-        "pending": 24
+        "approved": 34
       }
     }
   ]

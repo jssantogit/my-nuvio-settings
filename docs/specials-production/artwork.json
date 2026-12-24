@@ -1,0 +1,2083 @@
+[
+  {
+    "id": "special-2020s",
+    "title": "Anos 2020",
+    "layout": "central-decade-numerals",
+    "title_rendered": false,
+    "font_px": null,
+    "number": "2020",
+    "number_box": [
+      95,
+      211,
+      1185,
+      508
+    ],
+    "source": {
+      "work": "Dune: Part Two",
+      "year": 2024,
+      "tmdb_id": 693134,
+      "media_type": "movie",
+      "backdrop_path": "/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg"
+    },
+    "palette": [
+      118,
+      157,
+      192
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "dcd6740a8bc2c776235a370027b9d30cb4e6916c2d060035d0daaebecccb69f0",
+    "path": "covers/v2/epocas-paises-autores/special-2020s-v2-central-decade-numerals.webp",
+    "reviewed_candidate_sha256": "dcd6740a8bc2c776235a370027b9d30cb4e6916c2d060035d0daaebecccb69f0"
+  },
+  {
+    "id": "special-2010s",
+    "title": "Anos 2010",
+    "layout": "central-decade-numerals",
+    "title_rendered": false,
+    "font_px": null,
+    "number": "2010",
+    "number_box": [
+      95,
+      211,
+      1185,
+      508
+    ],
+    "source": {
+      "work": "Interstellar",
+      "year": 2014,
+      "tmdb_id": 157336,
+      "media_type": "movie",
+      "backdrop_path": "/vgnoBSVzWAV9sNQUORaDGvDp7wx.jpg"
+    },
+    "palette": [
+      108,
+      164,
+      160
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "55665a29a077acc0646d6aafcd47e2e02b36bc5abae7915c39f9701805eaef53",
+    "path": "covers/v2/epocas-paises-autores/special-2010s-v2-central-decade-numerals.webp",
+    "reviewed_candidate_sha256": "55665a29a077acc0646d6aafcd47e2e02b36bc5abae7915c39f9701805eaef53"
+  },
+  {
+    "id": "special-2000s",
+    "title": "Anos 2000",
+    "layout": "central-decade-numerals",
+    "title_rendered": false,
+    "font_px": null,
+    "number": "2000",
+    "number_box": [
+      95,
+      211,
+      1185,
+      508
+    ],
+    "source": {
+      "work": "The Dark Knight",
+      "year": 2008,
+      "tmdb_id": 155,
+      "media_type": "movie",
+      "backdrop_path": "/nMKdUUepR0i5zn0y1T4CsSB5chy.jpg"
+    },
+    "palette": [
+      160,
+      144,
+      193
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "b526750a99b3ca11f37518bd4aa9238941011cd511df1fc868754442053e411f",
+    "path": "covers/v2/epocas-paises-autores/special-2000s-v2-central-decade-numerals.webp",
+    "reviewed_candidate_sha256": "b526750a99b3ca11f37518bd4aa9238941011cd511df1fc868754442053e411f"
+  },
+  {
+    "id": "special-1990s",
+    "title": "Anos 1990",
+    "layout": "central-decade-numerals",
+    "title_rendered": false,
+    "font_px": null,
+    "number": "1990",
+    "number_box": [
+      95,
+      211,
+      1185,
+      508
+    ],
+    "source": {
+      "work": "The Matrix",
+      "year": 1999,
+      "tmdb_id": 603,
+      "media_type": "movie",
+      "backdrop_path": "/icmmSD4vTTDKOq2vvdulafOGw93.jpg"
+    },
+    "palette": [
+      135,
+      174,
+      115
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "f2ae594eee1f164192c8fa9bcbab5a29039fadd949053ce7a01517f02c40402a",
+    "path": "covers/v2/epocas-paises-autores/special-1990s-v2-central-decade-numerals.webp",
+    "reviewed_candidate_sha256": "f2ae594eee1f164192c8fa9bcbab5a29039fadd949053ce7a01517f02c40402a"
+  },
+  {
+    "id": "special-1980s",
+    "title": "Anos 1980",
+    "layout": "central-decade-numerals",
+    "title_rendered": false,
+    "font_px": null,
+    "number": "1980",
+    "number_box": [
+      95,
+      211,
+      1185,
+      508
+    ],
+    "source": {
+      "work": "Back to the Future",
+      "year": 1985,
+      "tmdb_id": 105,
+      "media_type": "movie",
+      "backdrop_path": "/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg"
+    },
+    "palette": [
+      188,
+      131,
+      110
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "73b2d6b78e7324d528c0bb7c0ecf8eda42361d59ecae6abff5c7fe5513e0ff9d",
+    "path": "covers/v2/epocas-paises-autores/special-1980s-v2-central-decade-numerals.webp",
+    "reviewed_candidate_sha256": "73b2d6b78e7324d528c0bb7c0ecf8eda42361d59ecae6abff5c7fe5513e0ff9d"
+  },
+  {
+    "id": "specials-anos-1970",
+    "title": "Anos 1970",
+    "layout": "central-decade-numerals",
+    "title_rendered": false,
+    "font_px": null,
+    "number": "1970",
+    "number_box": [
+      95,
+      211,
+      1185,
+      508
+    ],
+    "source": {
+      "work": "The Godfather",
+      "year": 1972,
+      "tmdb_id": 238,
+      "media_type": "movie",
+      "backdrop_path": "/tmU7GeKVybMWFButWEGl2M4GeiP.jpg"
+    },
+    "palette": [
+      183,
+      151,
+      98
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "525a393180b4225ddc900d4f0629d4800032832583329f16a9fa678c75f6aa38",
+    "path": "covers/v2/epocas-paises-autores/specials-anos-1970-v2-central-decade-numerals.webp",
+    "reviewed_candidate_sha256": "525a393180b4225ddc900d4f0629d4800032832583329f16a9fa678c75f6aa38"
+  },
+  {
+    "id": "specials-anos-1960",
+    "title": "Anos 1960",
+    "layout": "central-decade-numerals",
+    "title_rendered": false,
+    "font_px": null,
+    "number": "1960",
+    "number_box": [
+      95,
+      211,
+      1185,
+      508
+    ],
+    "source": {
+      "work": "2001: A Space Odyssey",
+      "year": 1968,
+      "tmdb_id": 62,
+      "media_type": "movie",
+      "backdrop_path": "/6gyZF4SeifiUUYDELkCS8nOqsu2.jpg"
+    },
+    "palette": [
+      126,
+      150,
+      188
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "3b99cef3cff01a1bdd448238b60e8838ef0e3731edbdfed712cdc202d5365910",
+    "path": "covers/v2/epocas-paises-autores/specials-anos-1960-v2-central-decade-numerals.webp",
+    "reviewed_candidate_sha256": "3b99cef3cff01a1bdd448238b60e8838ef0e3731edbdfed712cdc202d5365910"
+  },
+  {
+    "id": "specials-anos-1950",
+    "title": "Anos 1950",
+    "layout": "central-decade-numerals",
+    "title_rendered": false,
+    "font_px": null,
+    "number": "1950",
+    "number_box": [
+      95,
+      211,
+      1185,
+      508
+    ],
+    "source": {
+      "work": "Rear Window",
+      "year": 1954,
+      "tmdb_id": 567,
+      "media_type": "movie",
+      "backdrop_path": "/qt01wUC460FCWfogDqe3UO00T3g.jpg"
+    },
+    "palette": [
+      182,
+      128,
+      151
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "75e422cb1463f57db279e260bb30b5430ef0f9cf5bc8c09b3f3febcf3ba6cffa",
+    "path": "covers/v2/epocas-paises-autores/specials-anos-1950-v2-central-decade-numerals.webp",
+    "reviewed_candidate_sha256": "75e422cb1463f57db279e260bb30b5430ef0f9cf5bc8c09b3f3febcf3ba6cffa"
+  },
+  {
+    "id": "specials-antes-de-1950",
+    "title": "Antes de 1950",
+    "layout": "central-decade-numerals",
+    "title_rendered": false,
+    "font_px": null,
+    "number": "<1950",
+    "number_box": [
+      95,
+      246,
+      1185,
+      474
+    ],
+    "source": {
+      "work": "Casablanca",
+      "year": 1943,
+      "tmdb_id": 289,
+      "media_type": "movie",
+      "backdrop_path": "/bln0pnieTax3KrEpG5ZjN3fi1sw.jpg"
+    },
+    "palette": [
+      157,
+      150,
+      129
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "7b309362632542902fe21dcb039a0374b76107b8fd7e0cc4ae088b9fee2c42e4",
+    "path": "covers/v2/epocas-paises-autores/specials-antes-de-1950-v2-central-decade-numerals.webp",
+    "reviewed_candidate_sha256": "7b309362632542902fe21dcb039a0374b76107b8fd7e0cc4ae088b9fee2c42e4"
+  },
+  {
+    "id": "special-latin-america",
+    "title": "Cinema latino-americano",
+    "layout": "regional-real-flags",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      424,
+      481,
+      625
+    ],
+    "flag_boxes": [
+      [
+        750,
+        186,
+        961,
+        334
+      ],
+      [
+        988,
+        186,
+        1210,
+        334
+      ],
+      [
+        744,
+        346,
+        966,
+        494
+      ],
+      [
+        988,
+        346,
+        1210,
+        494
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 263,
+    "countries": [
+      "BR",
+      "CL",
+      "CO",
+      "UY"
+    ],
+    "flags": [
+      {
+        "code": "BR",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/br.svg",
+        "svg_sha256": "f3ec9e5b04044212720816960b6d269be2bc1cd127ccadf4cefb131036c78e6e",
+        "native_size": [
+          1000,
+          700
+        ]
+      },
+      {
+        "code": "CL",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/cl.svg",
+        "svg_sha256": "bac827bc619f621335f34ebdd4ecb5c9d6fddae8a980eb108aa9e22a446c9be3",
+        "native_size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "code": "CO",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/co.svg",
+        "svg_sha256": "6de08e626dc2dfe251b8e2a149b6c4dea90e283f9a08edc9509fc33a4347fc73",
+        "native_size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "code": "UY",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/uy.svg",
+        "svg_sha256": "70a7ec0a17d0d950de791f23e550175d1265fb120dcc66ec691ad40410508717",
+        "native_size": [
+          1000,
+          667
+        ]
+      }
+    ],
+    "map_source": null,
+    "palette": [
+      161,
+      146,
+      89
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "0bc1a60421670ea852d0f3c5cc78cb10d2f4cdf062fc01d32c523a1c70dce938",
+    "path": "covers/v2/epocas-paises-autores/special-latin-america-v2-regional-real-flags.webp",
+    "reviewed_candidate_sha256": "0bc1a60421670ea852d0f3c5cc78cb10d2f4cdf062fc01d32c523a1c70dce938"
+  },
+  {
+    "id": "special-europe",
+    "title": "Cinema europeu",
+    "layout": "regional-real-flags",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      485,
+      398,
+      625
+    ],
+    "flag_boxes": [
+      [
+        741,
+        160,
+        889,
+        259
+      ],
+      [
+        903,
+        160,
+        1051,
+        259
+      ],
+      [
+        1065,
+        166,
+        1213,
+        255
+      ],
+      [
+        767,
+        281,
+        944,
+        399
+      ],
+      [
+        984,
+        283,
+        1213,
+        397
+      ],
+      [
+        761,
+        411,
+        950,
+        529
+      ],
+      [
+        1020,
+        411,
+        1176,
+        529
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 343,
+    "countries": [
+      "FR",
+      "IT",
+      "DE",
+      "ES",
+      "GB",
+      "SE",
+      "DK"
+    ],
+    "flags": [
+      {
+        "code": "FR",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/fr.svg",
+        "svg_sha256": "7504bdf1bc9b381f89b44828e048e3d2aaa3c89e68aafbac13fe30998ad121f2",
+        "native_size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "code": "IT",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/it.svg",
+        "svg_sha256": "15777a0dc5a5dd8af5d75deacec27d2d6dab190aa7295d61db601a28a71b5c6f",
+        "native_size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "code": "DE",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/de.svg",
+        "svg_sha256": "2a4fa7f09552fdb73936549ee0e77c22f16594dd1a370245ce34132e6bb483d5",
+        "native_size": [
+          1000,
+          600
+        ]
+      },
+      {
+        "code": "ES",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/es.svg",
+        "svg_sha256": "e6ce1922eba61c4ac26f70845b8c54ff8f29e33ef64aa35a150c719c07f76ef3",
+        "native_size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "code": "GB",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/gb.svg",
+        "svg_sha256": "910e4fa63fb7a23d30d59dee2feb08da51a405eb06b38a7e12d18d9b504d13b5",
+        "native_size": [
+          1000,
+          500
+        ]
+      },
+      {
+        "code": "SE",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/se.svg",
+        "svg_sha256": "1d7c3fc0594c8fb856d9fd0a13a752dfaf8643c8b073582909c88be24e7e416f",
+        "native_size": [
+          1000,
+          625
+        ]
+      },
+      {
+        "code": "DK",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/dk.svg",
+        "svg_sha256": "dc4827058fb343b6fa6383fb5e3471f4ab744a82d0f6ec9d895e8ce5d2a969ff",
+        "native_size": [
+          1000,
+          757
+        ]
+      }
+    ],
+    "map_source": null,
+    "palette": [
+      126,
+      143,
+      184
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "c7fa9baf59162b2f8787546a2c968af75c9c899de0dc2c96ef000a557f8a0489",
+    "path": "covers/v2/epocas-paises-autores/special-europe-v2-regional-real-flags.webp",
+    "reviewed_candidate_sha256": "c7fa9baf59162b2f8787546a2c968af75c9c899de0dc2c96ef000a557f8a0489"
+  },
+  {
+    "id": "specials-cinema-argentino",
+    "title": "Cinema argentino",
+    "layout": "national-flag-atlas",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      484,
+      454,
+      625
+    ],
+    "flag_boxes": [
+      [
+        863,
+        95,
+        1090,
+        586
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 409,
+    "countries": [
+      "AR"
+    ],
+    "flags": [
+      {
+        "code": "AR",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/ar.svg",
+        "svg_sha256": "ecdd45e5a779592f59b4f833b20bc2c5979d480edf70ff3ed4d941b36866a7f9",
+        "native_size": [
+          1000,
+          625
+        ]
+      }
+    ],
+    "map_source": {
+      "dataset": "Natural Earth 1:110m admin 0 countries",
+      "blob_sha": "1e6ab74c7042f97013be69ceec798be8e1aff27d",
+      "url": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson"
+    },
+    "palette": [
+      106,
+      167,
+      195
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "ce4075cbb055d05f7f96513f913fcfd9f9d1bcebd3e06cbd9db38992529d0248",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-argentino-v2-national-flag-atlas.webp",
+    "reviewed_candidate_sha256": "ce4075cbb055d05f7f96513f913fcfd9f9d1bcebd3e06cbd9db38992529d0248"
+  },
+  {
+    "id": "specials-cinema-mexicano",
+    "title": "Cinema mexicano",
+    "layout": "national-flag-atlas",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      498,
+      445,
+      625
+    ],
+    "flag_boxes": [
+      [
+        731,
+        179,
+        1222,
+        502
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 286,
+    "countries": [
+      "MX"
+    ],
+    "flags": [
+      {
+        "code": "MX",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/mx.svg",
+        "svg_sha256": "0c57c70b48c496060fdf81230870a860011901720c0788f1e838b320c8f13f47",
+        "native_size": [
+          1000,
+          571
+        ]
+      }
+    ],
+    "map_source": {
+      "dataset": "Natural Earth 1:110m admin 0 countries",
+      "blob_sha": "1e6ab74c7042f97013be69ceec798be8e1aff27d",
+      "url": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson"
+    },
+    "palette": [
+      125,
+      165,
+      132
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "24543bf65f48cee5b22fe96cea0a3374e5a2faaafcc9baf9ae7a6da30c12fb98",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-mexicano-v2-national-flag-atlas.webp",
+    "reviewed_candidate_sha256": "24543bf65f48cee5b22fe96cea0a3374e5a2faaafcc9baf9ae7a6da30c12fb98"
+  },
+  {
+    "id": "specials-cinema-frances",
+    "title": "Cinema francês",
+    "layout": "national-flag-atlas",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      498,
+      365,
+      625
+    ],
+    "flag_boxes": [
+      [
+        731,
+        95,
+        1222,
+        586
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 366,
+    "countries": [
+      "FR"
+    ],
+    "flags": [
+      {
+        "code": "FR",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/fr.svg",
+        "svg_sha256": "7504bdf1bc9b381f89b44828e048e3d2aaa3c89e68aafbac13fe30998ad121f2",
+        "native_size": [
+          1000,
+          667
+        ]
+      }
+    ],
+    "map_source": {
+      "dataset": "Natural Earth 1:110m admin 0 countries",
+      "blob_sha": "1e6ab74c7042f97013be69ceec798be8e1aff27d",
+      "url": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson"
+    },
+    "palette": [
+      136,
+      125,
+      177
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "45e6d948b3da2095b9808330955c4a85c5d14f1db7d6b2f2e2f445cca920b68a",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-frances-v2-national-flag-atlas.webp",
+    "reviewed_candidate_sha256": "45e6d948b3da2095b9808330955c4a85c5d14f1db7d6b2f2e2f445cca920b68a"
+  },
+  {
+    "id": "specials-cinema-italiano",
+    "title": "Cinema italiano",
+    "layout": "national-flag-atlas",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      498,
+      369,
+      625
+    ],
+    "flag_boxes": [
+      [
+        773,
+        95,
+        1180,
+        586
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 404,
+    "countries": [
+      "IT"
+    ],
+    "flags": [
+      {
+        "code": "IT",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/it.svg",
+        "svg_sha256": "15777a0dc5a5dd8af5d75deacec27d2d6dab190aa7295d61db601a28a71b5c6f",
+        "native_size": [
+          1000,
+          667
+        ]
+      }
+    ],
+    "map_source": {
+      "dataset": "Natural Earth 1:110m admin 0 countries",
+      "blob_sha": "1e6ab74c7042f97013be69ceec798be8e1aff27d",
+      "url": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson"
+    },
+    "palette": [
+      125,
+      164,
+      100
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "5a57687ac0756886a998100b96236cfd0356893410e0008019fd94ccb67d7ccb",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-italiano-v2-national-flag-atlas.webp",
+    "reviewed_candidate_sha256": "5a57687ac0756886a998100b96236cfd0356893410e0008019fd94ccb67d7ccb"
+  },
+  {
+    "id": "specials-cinema-alemao",
+    "title": "Cinema alemão",
+    "layout": "national-flag-atlas",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      498,
+      365,
+      625
+    ],
+    "flag_boxes": [
+      [
+        795,
+        95,
+        1158,
+        586
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 430,
+    "countries": [
+      "DE"
+    ],
+    "flags": [
+      {
+        "code": "DE",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/de.svg",
+        "svg_sha256": "2a4fa7f09552fdb73936549ee0e77c22f16594dd1a370245ce34132e6bb483d5",
+        "native_size": [
+          1000,
+          600
+        ]
+      }
+    ],
+    "map_source": {
+      "dataset": "Natural Earth 1:110m admin 0 countries",
+      "blob_sha": "1e6ab74c7042f97013be69ceec798be8e1aff27d",
+      "url": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson"
+    },
+    "palette": [
+      183,
+      142,
+      94
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "aa4547c1f9bac76262f18586d79061049b6c372c32b157378a9902f78c7b0a6f",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-alemao-v2-national-flag-atlas.webp",
+    "reviewed_candidate_sha256": "aa4547c1f9bac76262f18586d79061049b6c372c32b157378a9902f78c7b0a6f"
+  },
+  {
+    "id": "specials-cinema-espanhol",
+    "title": "Cinema espanhol",
+    "layout": "national-flag-atlas",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      485,
+      428,
+      625
+    ],
+    "flag_boxes": [
+      [
+        731,
+        139,
+        1222,
+        542
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 303,
+    "countries": [
+      "ES"
+    ],
+    "flags": [
+      {
+        "code": "ES",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/es.svg",
+        "svg_sha256": "e6ce1922eba61c4ac26f70845b8c54ff8f29e33ef64aa35a150c719c07f76ef3",
+        "native_size": [
+          1000,
+          667
+        ]
+      }
+    ],
+    "map_source": {
+      "dataset": "Natural Earth 1:110m admin 0 countries",
+      "blob_sha": "1e6ab74c7042f97013be69ceec798be8e1aff27d",
+      "url": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson"
+    },
+    "palette": [
+      179,
+      106,
+      87
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "4e22b401cd2f63a00636ec2023646405e487fc46629086280c3fc99395747ea5",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-espanhol-v2-national-flag-atlas.webp",
+    "reviewed_candidate_sha256": "4e22b401cd2f63a00636ec2023646405e487fc46629086280c3fc99395747ea5"
+  },
+  {
+    "id": "specials-cinema-britanico",
+    "title": "Cinema britânico",
+    "layout": "national-flag-atlas",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      498,
+      423,
+      625
+    ],
+    "flag_boxes": [
+      [
+        822,
+        95,
+        1131,
+        586
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 399,
+    "countries": [
+      "GB"
+    ],
+    "flags": [
+      {
+        "code": "GB",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/gb.svg",
+        "svg_sha256": "910e4fa63fb7a23d30d59dee2feb08da51a405eb06b38a7e12d18d9b504d13b5",
+        "native_size": [
+          1000,
+          500
+        ]
+      }
+    ],
+    "map_source": {
+      "dataset": "Natural Earth 1:110m admin 0 countries",
+      "blob_sha": "1e6ab74c7042f97013be69ceec798be8e1aff27d",
+      "url": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson"
+    },
+    "palette": [
+      128,
+      124,
+      175
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "8d71e1e1268861170b94218188462efa7110783dc42633883582be8b5b12208f",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-britanico-v2-national-flag-atlas.webp",
+    "reviewed_candidate_sha256": "8d71e1e1268861170b94218188462efa7110783dc42633883582be8b5b12208f"
+  },
+  {
+    "id": "specials-cinema-nordico",
+    "title": "Cinema nórdico",
+    "layout": "regional-real-flags",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      498,
+      368,
+      625
+    ],
+    "flag_boxes": [
+      [
+        741,
+        214,
+        889,
+        306
+      ],
+      [
+        903,
+        206,
+        1051,
+        314
+      ],
+      [
+        1065,
+        204,
+        1213,
+        316
+      ],
+      [
+        741,
+        350,
+        970,
+        490
+      ],
+      [
+        996,
+        346,
+        1202,
+        494
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 373,
+    "countries": [
+      "SE",
+      "NO",
+      "DK",
+      "FI",
+      "IS"
+    ],
+    "flags": [
+      {
+        "code": "SE",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/se.svg",
+        "svg_sha256": "1d7c3fc0594c8fb856d9fd0a13a752dfaf8643c8b073582909c88be24e7e416f",
+        "native_size": [
+          1000,
+          625
+        ]
+      },
+      {
+        "code": "NO",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/no.svg",
+        "svg_sha256": "24aea913a6dee250a7d34a85ecc449169ebb51b7bca3e93e8c7d0484ee5dedb8",
+        "native_size": [
+          1000,
+          727
+        ]
+      },
+      {
+        "code": "DK",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/dk.svg",
+        "svg_sha256": "dc4827058fb343b6fa6383fb5e3471f4ab744a82d0f6ec9d895e8ce5d2a969ff",
+        "native_size": [
+          1000,
+          757
+        ]
+      },
+      {
+        "code": "FI",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/fi.svg",
+        "svg_sha256": "2f57f5b4ec3968d3127d25c1ba8973b593df0bfa8171a12d7c9f399a038ca071",
+        "native_size": [
+          1000,
+          611
+        ]
+      },
+      {
+        "code": "IS",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/is.svg",
+        "svg_sha256": "2f4de4153dd44e63cc532733fe16c36410302f00faf2a5edda2dca6c19d42107",
+        "native_size": [
+          1000,
+          720
+        ]
+      }
+    ],
+    "map_source": null,
+    "palette": [
+      112,
+      160,
+      190
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "e3736d5f8f4f9980fbdc8c85fb11c574c96e99fcb079e0fd6e983d9a43a050e4",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-nordico-v2-regional-real-flags.webp",
+    "reviewed_candidate_sha256": "e3736d5f8f4f9980fbdc8c85fb11c574c96e99fcb079e0fd6e983d9a43a050e4"
+  },
+  {
+    "id": "specials-cinema-do-leste-europeu",
+    "title": "Cinema do Leste Europeu",
+    "layout": "regional-real-flags",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      485,
+      631,
+      625
+    ],
+    "flag_boxes": [
+      [
+        741,
+        214,
+        889,
+        306
+      ],
+      [
+        903,
+        210,
+        1051,
+        309
+      ],
+      [
+        1065,
+        210,
+        1213,
+        309
+      ],
+      [
+        741,
+        363,
+        970,
+        477
+      ],
+      [
+        988,
+        346,
+        1210,
+        494
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 110,
+    "countries": [
+      "PL",
+      "CZ",
+      "RO",
+      "HU",
+      "UA"
+    ],
+    "flags": [
+      {
+        "code": "PL",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/pl.svg",
+        "svg_sha256": "608e5ed6a0820b02ac00e5ee7457a9822b5e5c1be9cba69d17c5a3e9ca4a4377",
+        "native_size": [
+          1000,
+          625
+        ]
+      },
+      {
+        "code": "CZ",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/cz.svg",
+        "svg_sha256": "a71bcb7e97223bdca2ff6105c4e261e96eaed1009d6326c404abe20011ed7dad",
+        "native_size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "code": "RO",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/ro.svg",
+        "svg_sha256": "ea3e3c17cfd414a403313ddc73a62a264cbc205d962214e272321566e0d78ce8",
+        "native_size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "code": "HU",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/hu.svg",
+        "svg_sha256": "1c231bfcc2251da4ef6cd785ee4f67f602ce64a2a46c0b54539f0b8a16f3e5ab",
+        "native_size": [
+          1000,
+          500
+        ]
+      },
+      {
+        "code": "UA",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/ua.svg",
+        "svg_sha256": "8b72b27e5bb712f269e28182fd85175175b65ebf8fd31fbff8e255a0058c54b9",
+        "native_size": [
+          1000,
+          667
+        ]
+      }
+    ],
+    "map_source": null,
+    "palette": [
+      175,
+      131,
+      145
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "7cc371f98f4ae9ff09d51de6e11f7453e0393007480105361a8b9c9cb780e77b",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-do-leste-europeu-v2-regional-real-flags.webp",
+    "reviewed_candidate_sha256": "7cc371f98f4ae9ff09d51de6e11f7453e0393007480105361a8b9c9cb780e77b"
+  },
+  {
+    "id": "specials-cinema-africano",
+    "title": "Cinema africano",
+    "layout": "regional-real-flags",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      498,
+      394,
+      625
+    ],
+    "flag_boxes": [
+      [
+        741,
+        223,
+        889,
+        297
+      ],
+      [
+        903,
+        210,
+        1051,
+        309
+      ],
+      [
+        1065,
+        210,
+        1213,
+        309
+      ],
+      [
+        741,
+        370,
+        889,
+        469
+      ],
+      [
+        903,
+        370,
+        1051,
+        469
+      ],
+      [
+        1065,
+        370,
+        1213,
+        469
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 347,
+    "countries": [
+      "NG",
+      "ZA",
+      "EG",
+      "MA",
+      "KE",
+      "SN"
+    ],
+    "flags": [
+      {
+        "code": "NG",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/ng.svg",
+        "svg_sha256": "e57d72a09cc42bfe39a62df27be30e1455701fc84955e36be5166ff1e8ced0f1",
+        "native_size": [
+          1000,
+          500
+        ]
+      },
+      {
+        "code": "ZA",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/za.svg",
+        "svg_sha256": "4d0b6e3bec69cd3387c0c7518c06074768797650581614c59f084104d96a204e",
+        "native_size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "code": "EG",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/eg.svg",
+        "svg_sha256": "f157fdd22af1847ce1751c94bcb952ceb48e85ff459c922300ca28a6e633ce79",
+        "native_size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "code": "MA",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/ma.svg",
+        "svg_sha256": "bde8b96d19af8ffbe3d5e861f019385b728233cb0e43a7880cf55d72416e29b6",
+        "native_size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "code": "KE",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/ke.svg",
+        "svg_sha256": "fa900bbceccac751433239fdc3ab3cd2d177b02b7a4dc10e601764cd8519eacf",
+        "native_size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "code": "SN",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/sn.svg",
+        "svg_sha256": "703cc723bb89d12763271eaf19d3b927d12ebded09ee9408bf4b5704ab946117",
+        "native_size": [
+          1000,
+          667
+        ]
+      }
+    ],
+    "map_source": null,
+    "palette": [
+      173,
+      154,
+      87
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "666b0414bf54689ca7f0a8aebe223b58f8cb71e52025f69881bc146de563d4cc",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-africano-v2-regional-real-flags.webp",
+    "reviewed_candidate_sha256": "666b0414bf54689ca7f0a8aebe223b58f8cb71e52025f69881bc146de563d4cc"
+  },
+  {
+    "id": "specials-cinema-do-oriente-medio",
+    "title": "Cinema do Oriente Médio",
+    "layout": "regional-real-flags",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      498,
+      624,
+      625
+    ],
+    "flag_boxes": [
+      [
+        741,
+        218,
+        889,
+        303
+      ],
+      [
+        903,
+        210,
+        1051,
+        309
+      ],
+      [
+        1065,
+        206,
+        1213,
+        314
+      ],
+      [
+        744,
+        346,
+        966,
+        494
+      ],
+      [
+        988,
+        346,
+        1210,
+        494
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 117,
+    "countries": [
+      "IR",
+      "TR",
+      "IL",
+      "LB",
+      "SA"
+    ],
+    "flags": [
+      {
+        "code": "IR",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/ir.svg",
+        "svg_sha256": "0f20ddf15daaccc9aa70d4d636dfcab7d0215175b7eb009e18474ac3fe6765bb",
+        "native_size": [
+          1000,
+          571
+        ]
+      },
+      {
+        "code": "TR",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/tr.svg",
+        "svg_sha256": "03054d924491c213d26b12f6663d33481b1b4018caaa0c86e07d72846ce980d2",
+        "native_size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "code": "IL",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/il.svg",
+        "svg_sha256": "14a4df274e784e760d44219b813e1b2849b16d373b5d945fb169d27cccc47dc7",
+        "native_size": [
+          1000,
+          727
+        ]
+      },
+      {
+        "code": "LB",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/lb.svg",
+        "svg_sha256": "2068513eca86222ad8ad63231cdaf8831f6b6b04d57f7095bd0919d21a58aa9e",
+        "native_size": [
+          1000,
+          667
+        ]
+      },
+      {
+        "code": "SA",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/sa.svg",
+        "svg_sha256": "e07786f2d467b66cae6e9bc096ebd887fa35daa4bc5a8dced89f0f6d7a2efaf3",
+        "native_size": [
+          1000,
+          667
+        ]
+      }
+    ],
+    "map_source": null,
+    "palette": [
+      155,
+      163,
+      106
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "709c12e86bb45c2f1842d3c5106d0207dba90ead9868901bac244c1534986373",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-do-oriente-medio-v2-regional-real-flags.webp",
+    "reviewed_candidate_sha256": "709c12e86bb45c2f1842d3c5106d0207dba90ead9868901bac244c1534986373"
+  },
+  {
+    "id": "specials-cinema-canadense",
+    "title": "Cinema canadense",
+    "layout": "national-flag-atlas",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      498,
+      490,
+      625
+    ],
+    "flag_boxes": [
+      [
+        758,
+        95,
+        1195,
+        586
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 268,
+    "countries": [
+      "CA"
+    ],
+    "flags": [
+      {
+        "code": "CA",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/ca.svg",
+        "svg_sha256": "5e20d135da10da02888954ba621c0ae58135776ab17b67c8c69d83c9dcc5b2e1",
+        "native_size": [
+          1000,
+          500
+        ]
+      }
+    ],
+    "map_source": {
+      "dataset": "Natural Earth 1:110m admin 0 countries",
+      "blob_sha": "1e6ab74c7042f97013be69ceec798be8e1aff27d",
+      "url": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson"
+    },
+    "palette": [
+      178,
+      113,
+      118
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "ae1fc94fd5599aa457c7085427b5327f25320cadc675ac5957472c034749c4f6",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-canadense-v2-national-flag-atlas.webp",
+    "reviewed_candidate_sha256": "ae1fc94fd5599aa457c7085427b5327f25320cadc675ac5957472c034749c4f6"
+  },
+  {
+    "id": "specials-cinema-australiano-e-neozelandes",
+    "title": "Cinema australiano e neozelandês",
+    "layout": "regional-real-flags",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      424,
+      584,
+      625
+    ],
+    "flag_boxes": [
+      [
+        774,
+        126,
+        1180,
+        329
+      ],
+      [
+        774,
+        341,
+        1180,
+        544
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 190,
+    "countries": [
+      "AU",
+      "NZ"
+    ],
+    "flags": [
+      {
+        "code": "AU",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/au.svg",
+        "svg_sha256": "bd6f1a9373e02ac0f0ae46622e60e752b408a2183d7ea40dd575f901e869aed5",
+        "native_size": [
+          1000,
+          500
+        ]
+      },
+      {
+        "code": "NZ",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/nz.svg",
+        "svg_sha256": "521f4614597aa9e5a292cf62aa1174645bc09ed383879169c53008ab9deb73cc",
+        "native_size": [
+          1000,
+          500
+        ]
+      }
+    ],
+    "map_source": null,
+    "palette": [
+      111,
+      145,
+      175
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "32a70945ee03ec421943a09bbae4a1445b0563b928738aecdd48553089794d47",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-australiano-e-neozelandes-v2-regional-real-flags.webp",
+    "reviewed_candidate_sha256": "32a70945ee03ec421943a09bbae4a1445b0563b928738aecdd48553089794d47"
+  },
+  {
+    "id": "specials-cinema-portugues",
+    "title": "Cinema português",
+    "layout": "national-flag-atlas",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      484,
+      474,
+      625
+    ],
+    "flag_boxes": [
+      [
+        867,
+        95,
+        1086,
+        586
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 393,
+    "countries": [
+      "PT"
+    ],
+    "flags": [
+      {
+        "code": "PT",
+        "url": "https://raw.githubusercontent.com/hampusborgos/country-flags/c09927e63705529bbf59ca6684cd9b23225dddad/svg/pt.svg",
+        "svg_sha256": "0cee5f059ba5f2c6fbdbfdd682d955f7695239a40fa9300ba99ccbe3f144565a",
+        "native_size": [
+          1000,
+          667
+        ]
+      }
+    ],
+    "map_source": {
+      "dataset": "Natural Earth 1:110m admin 0 countries",
+      "blob_sha": "1e6ab74c7042f97013be69ceec798be8e1aff27d",
+      "url": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson"
+    },
+    "palette": [
+      117,
+      153,
+      118
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "56fa661f075c4cd8697cfe61433dccd73893d71c0f2b1b999a9ae3e80af30ea1",
+    "path": "covers/v2/epocas-paises-autores/specials-cinema-portugues-v2-national-flag-atlas.webp",
+    "reviewed_candidate_sha256": "56fa661f075c4cd8697cfe61433dccd73893d71c0f2b1b999a9ae3e80af30ea1"
+  },
+  {
+    "id": "special-directors",
+    "title": "Diretores essenciais",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      498,
+      475,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        700,
+        383,
+        940,
+        720
+      ],
+      [
+        832,
+        290,
+        1122,
+        720
+      ],
+      [
+        1026,
+        394,
+        1266,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 225,
+    "sources": [
+      {
+        "person": "Christopher Nolan",
+        "tmdb_id": 525,
+        "profile_path": "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      },
+      {
+        "person": "Denis Villeneuve",
+        "tmdb_id": 137427,
+        "profile_path": "/433lXlkdMGXzrpwnKM4Ul1sln15.jpg"
+      },
+      {
+        "person": "Martin Scorsese",
+        "tmdb_id": 1032,
+        "profile_path": "/g3DjfKsgZQWZiw30I20hZVk1oMX.jpg"
+      }
+    ],
+    "matting_model": "u2netp",
+    "palette": [
+      161,
+      140,
+      107
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "357dcf4c476bd97515779c9b776a9608cd1d2f5ff3baf4d23e52c943f5c0c989",
+    "path": "covers/v2/epocas-paises-autores/special-directors-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "357dcf4c476bd97515779c9b776a9608cd1d2f5ff3baf4d23e52c943f5c0c989"
+  },
+  {
+    "id": "special-actors",
+    "title": "Atores em destaque",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      487,
+      473,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        700,
+        371,
+        940,
+        720
+      ],
+      [
+        832,
+        302,
+        1122,
+        720
+      ],
+      [
+        1026,
+        374,
+        1266,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 227,
+    "sources": [
+      {
+        "person": "Margot Robbie",
+        "tmdb_id": 234352,
+        "profile_path": "/rvkpaosyMm5tyVIs7mkmBNT0xx2.jpg"
+      },
+      {
+        "person": "Leonardo DiCaprio",
+        "tmdb_id": 6193,
+        "profile_path": "/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
+      },
+      {
+        "person": "Denzel Washington",
+        "tmdb_id": 5292,
+        "profile_path": "/jj2Gcobpopokal0YstuCQW0ldJ4.jpg"
+      }
+    ],
+    "matting_model": "u2netp",
+    "palette": [
+      164,
+      119,
+      147
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "2675c2d04092c538251751df84ce687f25337861502201a63b2e0d491ea70f19",
+    "path": "covers/v2/epocas-paises-autores/special-actors-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "2675c2d04092c538251751df84ce687f25337861502201a63b2e0d491ea70f19"
+  },
+  {
+    "id": "specials-diretores-grandes-mestres",
+    "title": "Diretores · grandes mestres",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      424,
+      488,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        700,
+        370,
+        940,
+        720
+      ],
+      [
+        832,
+        248,
+        1122,
+        720
+      ],
+      [
+        1026,
+        316,
+        1266,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 212,
+    "sources": [
+      {
+        "person": "Alfred Hitchcock",
+        "tmdb_id": 2636,
+        "profile_path": "/osE39XteDT85B6sML8uTXFFv1sb.jpg"
+      },
+      {
+        "person": "Stanley Kubrick",
+        "tmdb_id": 240,
+        "profile_path": "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg"
+      },
+      {
+        "person": "Akira Kurosawa",
+        "tmdb_id": 5026,
+        "profile_path": "/ca8fRqLDfTJTCamLKHp70up23ET.jpg"
+      }
+    ],
+    "matting_model": "u2netp",
+    "palette": [
+      179,
+      152,
+      120
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "19239f5edde7afef416f835436bd2fc70487e4c724b8fb99a1dd6f31d1a94915",
+    "path": "covers/v2/epocas-paises-autores/specials-diretores-grandes-mestres-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "19239f5edde7afef416f835436bd2fc70487e4c724b8fb99a1dd6f31d1a94915"
+  },
+  {
+    "id": "specials-diretores-cinema-contemporaneo",
+    "title": "Diretores · cinema contemporâneo",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      411,
+      681,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        721,
+        387,
+        961,
+        720
+      ],
+      [
+        832,
+        293,
+        1122,
+        720
+      ],
+      [
+        1026,
+        383,
+        1266,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 40,
+    "sources": [
+      {
+        "person": "Guillermo del Toro",
+        "tmdb_id": 10828,
+        "profile_path": "/gldeyCtKcaqnK1v4Vu9vqayhzUQ.jpg"
+      },
+      {
+        "person": "Wes Anderson",
+        "tmdb_id": 5655,
+        "profile_path": "/s03CeUeC5yAXyB1acqP0zGNo2SC.jpg"
+      },
+      {
+        "person": "Alfonso Cuarón",
+        "tmdb_id": 11218,
+        "profile_path": "/gaHhrzPfxfc3cbQLkDt54gtP3n1.jpg"
+      }
+    ],
+    "matting_model": "u2netp",
+    "palette": [
+      119,
+      159,
+      152
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "65c49eb17c144351657281be691dfacd81db488f3319cc2079cae84b49734e91",
+    "path": "covers/v2/epocas-paises-autores/specials-diretores-cinema-contemporaneo-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "65c49eb17c144351657281be691dfacd81db488f3319cc2079cae84b49734e91"
+  },
+  {
+    "id": "specials-atores-grandes-nomes",
+    "title": "Atores · grandes nomes",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      426,
+      392,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        700,
+        376,
+        940,
+        720
+      ],
+      [
+        832,
+        200,
+        1122,
+        720
+      ],
+      [
+        1026,
+        385,
+        1266,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 308,
+    "sources": [
+      {
+        "person": "Meryl Streep",
+        "tmdb_id": 5064,
+        "profile_path": "/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
+      },
+      {
+        "person": "Al Pacino",
+        "tmdb_id": 1158,
+        "profile_path": "/m8HAAjq1T75JypKk0v1FFQn4ysZ.jpg"
+      },
+      {
+        "person": "Robert De Niro",
+        "tmdb_id": 380,
+        "profile_path": "/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg"
+      }
+    ],
+    "matting_model": "u2netp",
+    "palette": [
+      114,
+      152,
+      177
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "8a6f471907e0f3572b48898ed3c82d1289dae8bbe78d3e43955bce728ca09142",
+    "path": "covers/v2/epocas-paises-autores/specials-atores-grandes-nomes-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "8a6f471907e0f3572b48898ed3c82d1289dae8bbe78d3e43955bce728ca09142"
+  },
+  {
+    "id": "specials-direcao-de-fotografia",
+    "title": "Direção de fotografia",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      482,
+      491,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        700,
+        360,
+        940,
+        720
+      ],
+      [
+        832,
+        294,
+        1122,
+        720
+      ],
+      [
+        1026,
+        372,
+        1266,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 209,
+    "sources": [
+      {
+        "person": "Emmanuel Lubezki",
+        "tmdb_id": 4185,
+        "profile_path": "/v5reoqVqGobAVAq4RploSoWD3DZ.jpg"
+      },
+      {
+        "person": "Roger Deakins",
+        "tmdb_id": 151,
+        "profile_path": "/y6tSqoDvl705BnLELyCuUqQujfv.jpg"
+      },
+      {
+        "person": "Hoyte van Hoytema",
+        "tmdb_id": 74401,
+        "profile_path": "/y2HXvac1oPzciwxfdyWc5syThRk.jpg"
+      }
+    ],
+    "matting_model": "u2netp",
+    "palette": [
+      151,
+      128,
+      177
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "2003207ebf76d752b5dad6e6b1d0584c99bdcfde015363c1c853dcc1c344fc6b",
+    "path": "covers/v2/epocas-paises-autores/specials-direcao-de-fotografia-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "2003207ebf76d752b5dad6e6b1d0584c99bdcfde015363c1c853dcc1c344fc6b"
+  },
+  {
+    "id": "specials-compositores-de-cinema",
+    "title": "Compositores de cinema",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      498,
+      606,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        700,
+        378,
+        940,
+        720
+      ],
+      [
+        832,
+        285,
+        1122,
+        720
+      ],
+      [
+        1026,
+        362,
+        1266,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 94,
+    "sources": [
+      {
+        "person": "Hans Zimmer",
+        "tmdb_id": 947,
+        "profile_path": "/tpQnDeHY15szIXvpnhlprufz4d.jpg"
+      },
+      {
+        "person": "John Williams",
+        "tmdb_id": 491,
+        "profile_path": "/wswitHP5jQNvsIxd6Yypa1Crmn1.jpg"
+      },
+      {
+        "person": "Ennio Morricone",
+        "tmdb_id": 1259,
+        "profile_path": "/lMID2Ovs2PUPLfHhA4YgBbiQJEW.jpg"
+      }
+    ],
+    "matting_model": "u2netp",
+    "palette": [
+      122,
+      152,
+      181
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "63881a6b02e22f304f3b0e94a0100ffa2dff59d8854c44c56fef6e65c347db75",
+    "path": "covers/v2/epocas-paises-autores/specials-compositores-de-cinema-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "63881a6b02e22f304f3b0e94a0100ffa2dff59d8854c44c56fef6e65c347db75"
+  },
+  {
+    "id": "specials-roteiristas",
+    "title": "Roteiristas",
+    "layout": "editorial-cutout-portraits",
+    "font_px": 68,
+    "title_rendered": true,
+    "title_box": [
+      80,
+      572,
+      497,
+      625
+    ],
+    "portrait_boxes": [
+      [
+        700,
+        379,
+        940,
+        720
+      ],
+      [
+        832,
+        290,
+        1122,
+        720
+      ],
+      [
+        1026,
+        348,
+        1266,
+        720
+      ]
+    ],
+    "title_to_art_horizontal_gap_px": 203,
+    "sources": [
+      {
+        "person": "Nora Ephron",
+        "tmdb_id": 9248,
+        "profile_path": "/5m0iu8lT0TVu0nKk5eWOR7w2K0a.jpg"
+      },
+      {
+        "person": "Aaron Sorkin",
+        "tmdb_id": 13520,
+        "profile_path": "/rcRPzHLGQIKZ6BWu5EVeDFDy75Y.jpg"
+      },
+      {
+        "person": "Charlie Kaufman",
+        "tmdb_id": 202,
+        "profile_path": "/75aOpLBpvdtQM3BkWGFUvMs6LvH.jpg"
+      }
+    ],
+    "matting_model": "u2netp",
+    "palette": [
+      175,
+      128,
+      131
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "67d064d0373a9b9753eb6270ac58ce92ff3e754e0641afbbaa2a7e47a1066507",
+    "path": "covers/v2/epocas-paises-autores/specials-roteiristas-v2-editorial-cutout-portraits.webp",
+    "reviewed_candidate_sha256": "67d064d0373a9b9753eb6270ac58ce92ff3e754e0641afbbaa2a7e47a1066507"
+  },
+  {
+    "id": "special-awards",
+    "title": "Prêmios e festivais",
+    "layout": "awards-laurel",
+    "font_px": 68,
+    "title_rendered": true,
+    "palette": [
+      187,
+      154,
+      93
+    ],
+    "symbol": "original graphic laurels and star",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "5df0c2d984382d863cc9afa4e14bd9d247a97cb0ea6212d7a8051a83a47708cd",
+    "path": "covers/v2/epocas-paises-autores/special-awards-v2-awards-laurel.webp",
+    "reviewed_candidate_sha256": "5df0c2d984382d863cc9afa4e14bd9d247a97cb0ea6212d7a8051a83a47708cd"
+  }
+]
