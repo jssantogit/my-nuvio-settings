@@ -1,0 +1,28 @@
+name: Inspect final artwork and subtitle refinement candidates
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - scripts/review-franchise-final-art.py
+      - .github/workflows/review-franchise-final-art.yml
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0 numpy scipy
+      - run: python scripts/review-franchise-final-art.py
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - run: |
+          git add docs/franchise-final-review/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Review final franchise visual details"
+          git push origin HEAD
