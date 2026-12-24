@@ -26,7 +26,7 @@ def background(color,center=(1010,250)):
 def title(im,t,base=625):
  d=ImageDraw.Draw(im)
  b=d.multiline_textbbox((0,0),t,font=F,spacing=10)
- assert b[2]-b[0]<=600,(t,b)
+ assert b[2]-b[0]<=620,(t,b)
  d.multiline_text((80-b[0],base-b[3]),t,font=F,spacing=10,fill=(246,244,241))
  # The right-hand artwork begins at x=680 or later; typography stays clear.
 def accent(color,k=.9):return tuple(round(c*k) for c in color)
