@@ -1,0 +1,40 @@
+name: Repartition approved Collections V2 hubs
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - scripts/repartition-collections-v2-hubs.py
+      - docs/collections-v2-hub-split/plan.json
+      - .github/workflows/repartition-collections-v2-hubs.yml
+permissions:
+  contents: write
+jobs:
+  repartition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/repartition-collections-v2-hubs.py config/collections-v2.json --output config/collections-v2.json --status config/collections-v2-cover-status.json --summary config/collections-v2-cover-summary.json --audit-dir docs/collections-v2-hub-split
+      - run: python tests/validate-collections-v2.py
+      - run: |
+          python scripts/consolidate-brand-hub.py docs/brand-hub-consolidation/pre-v2.json docs/collections-v2-consolidation/source-ledger.json docs/brand-hub-consolidation/pre-cover-status.json /tmp/brand-consolidated
+          python scripts/repartition-collections-v2-hubs.py /tmp/brand-consolidated/collections-v2.json --output /tmp/repartitioned.json
+          python - <<'PY'
+          import json
+          a=json.load(open('/tmp/repartitioned.json'))
+          b=json.load(open('config/collections-v2.json'))
+          for data in (a,b):
+              for h in data:
+                  for f in h['folders']:
+                      for key in ('coverImageUrl','hideTitle','tileShape'):
+                          f.pop(key,None)
+          assert a==b
+          PY
+          git add config/collections-v2.json config/collections-v2-cover-status.json config/collections-v2-cover-summary.json docs/collections-v2-hub-split/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Split large hubs into 19 collections; preserve 337 covers and 1318 queries"
+          git push origin HEAD

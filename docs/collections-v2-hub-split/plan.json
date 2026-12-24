@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "approved_date": "2026-12-24",
+  "parent_sections": [
+    {
+      "parent_id": "hub-streaming",
+      "groups": [
+        {
+          "id": "hub-streaming",
+          "title": "Cinema e Streaming",
+          "folder_ids": [
+            "streaming-netflix",
+            "streaming-prime",
+            "streaming-disney",
+            "streaming-max",
+            "streaming-apple",
+            "streaming-paramount",
+            "streaming-globoplay",
+            "streaming-mubi",
+            "streaming-telecine",
+            "streaming-pluto-tv",
+            "streaming-discovery",
+            "streaming-curiosity-stream",
+            "brand-20th-century",
+            "brand-a24",
+            "brand-blumhouse",
+            "animation-disney",
+            "brand-focus",
+            "cartoons-mgm-tex-avery",
+            "brand-paramount-pictures",
+            "brand-searchlight",
+            "brand-sony-pictures",
+            "brand-universal",
+            "animation-family-warner-bros-animacoes"
+          ]
+        },
+        {
+          "id": "hub-tv-networks",
+          "title": "Redes e Canais de TV",
+          "folder_ids": [
+            "streaming-hulu-fx",
+            "streaming-peacock-nbc",
+            "streaming-amc",
+            "streaming-bbc",
+            "streaming-hbo-rede",
+            "streaming-cbs",
+            "streaming-abc",
+            "streaming-the-cw",
+            "streaming-showtime",
+            "streaming-syfy",
+            "streaming-tvn",
+            "streaming-jtbc",
+            "streaming-tv-tokyo",
+            "streaming-tokyo-mx",
+            "tv-programs-a-e",
+            "tv-programs-mtv",
+            "tv-programs-bravo",
+            "tv-programs-travel-channel",
+            "tv-programs-science-channel",
+            "tv-programs-motortrend",
+            "tv-programs-smithsonian-channel",
+            "tv-programs-oxygen",
+            "tv-programs-cooking-channel",
+            "tv-programs-game-show-network",
+            "tv-history-channel",
+            "tv-national-geographic",
+            "streaming-food-network-rede",
+            "streaming-tlc-rede",
+            "streaming-hgtv-rede",
+            "streaming-discovery-rede",
+            "streaming-investigation-discovery"
+          ]
+        },
+        {
+          "id": "hub-animation-studios",
+          "title": "Estúdios e Canais de Animação",
+          "folder_ids": [
+            "streaming-crunchyroll",
+            "classic-cartoons-adult-swim",
+            "brand-bones",
+            "cartoons-cartoon-network",
+            "brand-depatie-freleng",
+            "classic-cartoons-disney-junior",
+            "cartoons-disney-tv",
+            "animation-dreamworks",
+            "cartoons-fox-kids-jetix",
+            "cartoons-hanna-barbera",
+            "animation-family-illumination",
+            "brand-kyoto-animation",
+            "brand-madhouse",
+            "brand-mappa",
+            "cartoons-nickelodeon",
+            "classic-cartoons-pbs-animacoes",
+            "animation-pixar",
+            "brand-production-ig",
+            "animation-ghibli",
+            "brand-trigger",
+            "brand-ufotable",
+            "brand-walter-lantz",
+            "brand-wit-studio"
+          ]
+        }
+      ]
+    },
+    {
+      "parent_id": "hub-specials",
+      "groups": [
+        {
+          "id": "hub-specials",
+          "title": "Épocas",
+          "folder_ids": [
+            "special-2020s",
+            "special-2010s",
+            "special-2000s",
+            "special-1990s",
+            "special-1980s",
+            "specials-anos-1970",
+            "specials-anos-1960",
+            "specials-anos-1950",
+            "specials-antes-de-1950"
+          ]
+        },
+        {
+          "id": "hub-countries",
+          "title": "Países e Regiões",
+          "folder_ids": [
+            "special-latin-america",
+            "special-europe",
+            "specials-cinema-argentino",
+            "specials-cinema-mexicano",
+            "specials-cinema-frances",
+            "specials-cinema-italiano",
+            "specials-cinema-alemao",
+            "specials-cinema-espanhol",
+            "specials-cinema-britanico",
+            "specials-cinema-nordico",
+            "specials-cinema-do-leste-europeu",
+            "specials-cinema-africano",
+            "specials-cinema-do-oriente-medio",
+            "specials-cinema-canadense",
+            "specials-cinema-australiano-e-neozelandes",
+            "specials-cinema-portugues"
+          ]
+        },
+        {
+          "id": "hub-authors",
+          "title": "Autores e Profissionais",
+          "folder_ids": [
+            "special-directors",
+            "special-actors",
+            "specials-diretores-grandes-mestres",
+            "specials-diretores-cinema-contemporaneo",
+            "specials-atores-grandes-nomes",
+            "specials-direcao-de-fotografia",
+            "specials-compositores-de-cinema",
+            "specials-roteiristas"
+          ]
+        }
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "folder_id": "special-awards",
+      "from": "hub-specials",
+      "to": "hub-discover",
+      "position": "append"
+    }
+  ],
+  "metadata_policy": "inherit parent layout and backdrop; preserve all folder objects exactly"
+}

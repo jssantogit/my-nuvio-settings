@@ -12,6 +12,8 @@ on:
       - docs/brand-animation-production/artwork.json
       - docs/centered-brand-logos/artwork.json
       - docs/brand-hub-consolidation/**
+      - docs/collections-v2-hub-split/**
+      - scripts/repartition-collections-v2-hubs.py
       - docs/tv-programs-production/**
       - docs/film-series-transmission-production/**
       - docs/documentaries-production/**
@@ -45,9 +47,14 @@ jobs:
           python scripts/consolidate-collections-v2.py config/collections-v2-original.json config/cover-typography-manifest.json /tmp/consolidated --as-of 2026-12-24
           cmp /tmp/consolidated/collections-v2.json docs/collections-v2-consolidation/collections-v2-at-consolidation.json
           python scripts/consolidate-brand-hub.py docs/brand-hub-consolidation/pre-v2.json docs/collections-v2-consolidation/source-ledger.json docs/brand-hub-consolidation/pre-cover-status.json /tmp/brand-consolidated
+          if test -f docs/collections-v2-hub-split/summary.json; then
+            python scripts/repartition-collections-v2-hubs.py /tmp/brand-consolidated/collections-v2.json --output /tmp/brand-consolidated/repartitioned.json
+          else
+            cp /tmp/brand-consolidated/collections-v2.json /tmp/brand-consolidated/repartitioned.json
+          fi
           python - <<'PY'
           import json
-          a=json.load(open('/tmp/brand-consolidated/collections-v2.json'))
+          a=json.load(open('/tmp/brand-consolidated/repartitioned.json'))
           b=json.load(open('config/collections-v2.json'))
           for data in (a,b):
               for h in data:

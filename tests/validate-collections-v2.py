@@ -22,15 +22,41 @@ def sig(s):
  d['filters']={k:c(v) for k,v in (s.get('filters') or {}).items() if v is not None}
  return hashlib.sha256(json.dumps(d,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
 assert hashlib.sha256((ROOT/'config/collections-v2-original.json').read_bytes()).hexdigest()=='53903c64e18682eb43f3b732dc5f0c8cca9bbf9ef0c88de832b40459037512f7'
-assert len(old)==len(new)==15
+split_path=ROOT/'docs/collections-v2-hub-split/summary.json'
+split_applied=split_path.exists()
+assert len(old)==15 and len(new)==(19 if split_applied else 15)
 assert len(O)==375 and len(F)==summary['final_folders']==sum(len(h['folders']) for h in new)
 def hub_metadata(h):
  r={k:v for k,v in h.items() if k!='folders'}
  if h['id']=='hub-streaming' and hub_path.exists():r['title']='Streaming, Redes e Estúdios'
  return r
-assert [hub_metadata(h) for h in old]==[hub_metadata(h) for h in new]
+brand_sections={'hub-streaming'}
+special_sections={'hub-specials'}
+if split_applied:
+ plan=read('docs/collections-v2-hub-split/plan.json');audit=read('docs/collections-v2-hub-split/summary.json')
+ groups={x['parent_id']:x['groups'] for x in plan['parent_sections']}
+ brand_sections={g['id'] for g in groups['hub-streaming']};special_sections={g['id'] for g in groups['hub-specials']}
+ expected=[]
+ for h in old:
+  meta=hub_metadata(h)
+  if h['id'] in groups:
+   for g in groups[h['id']]:expected.append(dict(meta,id=g['id'],title=g['title']))
+  else:expected.append(meta)
+ assert expected==[{k:v for k,v in h.items() if k!='folders'} for h in new]
+ for parent,parts in groups.items():
+  for g in parts:
+   actual=next(h for h in new if h['id']==g['id'])
+   assert [f['id'] for f in actual['folders']]==g['folder_ids'] and actual['title']==g['title']
+ assert audit['pre_sections']==15 and audit['post_sections']==19 and audit['folders']==337 and audit['sources']==1318
+ assert audit['pre_folder_digest']==audit['post_folder_digest']
+ assert F['special-awards'][0]['id']=='hub-discover'
+ assert len(next(h for h in new if h['id']=='hub-discover')['folders'])==10
+ assert [len(next(h for h in new if h['id']==g['id'])['folders']) for g in groups['hub-streaming']]==[23,31,23]
+ assert [len(next(h for h in new if h['id']==g['id'])['folders']) for g in groups['hub-specials']]==[9,16,8]
+else:
+ assert [hub_metadata(h) for h in old]==[hub_metadata(h) for h in new]
 if hub_path.exists():
- hub=next(h for h in new if h['id']=='hub-streaming');assert hub['title']=='Streaming, Redes e Estúdios' and len(hub['folders'])==77
+ assert sum(len(h['folders']) for h in new if h['id'] in brand_sections)==77
  assert len(next(h for h in new if h['id']=='hub-classic-cartoons')['folders'])==3
  assert len(next(h for h in new if h['id']=='hub-animation-family')['folders'])==6
  assert 'anime-studios' not in F and 'special-studios' not in F
@@ -101,7 +127,7 @@ if centered_path.exists():
 hub_artwork_path=ROOT/'docs/brand-hub-consolidation/artwork.json'
 if hub_artwork_path.exists():
  hub_art={r['id']:r for r in read('docs/brand-hub-consolidation/artwork.json')}
- assert len(hub_art)==77 and set(hub_art)=={r['id'] for r in next(h for h in new if h['id']=='hub-streaming')['folders']}
+ assert len(hub_art)==77 and set(hub_art)=={r['id'] for h in new if h['id'] in brand_sections for r in h['folders']}
  assert sum(r.get('reused_exact_asset',False) for r in hub_art.values())==15
  for r in hub_art.values():
   assert r['title_rendered'] is False and r['font_px'] is None and r['layout']=='centered-logo-only' and r['sources']
@@ -157,7 +183,7 @@ if br_path.exists():
 sp_path=ROOT/'docs/specials-production/artwork.json'
 if sp_path.exists():
  sp_art={r['id']:r for r in read('docs/specials-production/artwork.json')}
- assert len(sp_art)==34 and set(sp_art)=={f['id'] for f in next(h for h in new if h['id']=='hub-specials')['folders']}
+ assert len(sp_art)==34 and set(sp_art)==({f['id'] for h in new if h['id'] in special_sections for f in h['folders']}|({'special-awards'} if split_applied else set()))
  assert collections.Counter(r['layout'] for r in sp_art.values())=={'central-decade-numerals':9,'national-flag-atlas':9,'regional-real-flags':7,'editorial-cutout-portraits':8,'awards-laurel':1}
  assert len({tuple(r['palette']) for r in sp_art.values()})==34
  assert all(r['dimensions']==[1280,720] and r['reviewed_candidate_sha256']==r['sha256'] for r in sp_art.values())
@@ -202,4 +228,4 @@ for c in covers:
 current_cover_summary=read('config/collections-v2-cover-summary.json') if (ROOT/'config/collections-v2-cover-summary.json').exists() else {'counts':summary['covers'],'total':len(F)}
 assert current_cover_summary['total']==len(F)
 assert dict(collections.Counter(c['status'] for c in covers))==current_cover_summary['counts']
-print(f"15 sections, {len(F)} folders, {len(all_signatures)} distinct queries, 1407 tracked origins; all 39 prior consolidation targets resolved.")
+print(f"{len(new)} sections, {len(F)} folders, {len(all_signatures)} distinct queries, 1407 tracked origins; all 39 prior consolidation targets resolved.")

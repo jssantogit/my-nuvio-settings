@@ -1,0 +1,3 @@
+# Reorganização aprovada — 19 coleções
+
+Streaming, Redes e Estúdios (77) foi dividido em Cinema e Streaming (23), Redes e Canais de TV (31), Estúdios e Canais de Animação (23). Épocas, Países e Autores (34) virou Épocas (9), Países e Regiões (16), Autores e Profissionais (8); Prêmios e Festivais entra em Descobrir (10). As 337 pastas, IDs, capas aprovadas e 1.318 consultas permanecem byte-equivalentes após normalização JSON. Apenas metadados das novas seções e o vínculo section_id mudam. Novos hubs herdam layout e hero da seção anterior; nenhum asset novo. Ledger das 1.407 origens permanece intacto.
