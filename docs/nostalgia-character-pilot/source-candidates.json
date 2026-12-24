@@ -1,0 +1,164 @@
+[
+  {
+    "group": "warner",
+    "media_type": "tv",
+    "work": "The Bugs Bunny Show",
+    "year": 1960,
+    "tmdb_id": 320066,
+    "backdrop_path": "/kSBkzE1JKw7pEBcVJnDppPF02js.jpg",
+    "index": 1
+  },
+  {
+    "group": "warner",
+    "media_type": "movie",
+    "work": "The Bugs Bunny/Road Runner Movie",
+    "year": 1979,
+    "tmdb_id": 20007,
+    "backdrop_path": "/ysL5BiUTbdSaCAXtlzCU507kj6W.jpg",
+    "index": 2
+  },
+  {
+    "group": "warner",
+    "media_type": "movie",
+    "work": "The Bugs Bunny/Road Runner Movie",
+    "year": 1979,
+    "tmdb_id": 20007,
+    "backdrop_path": "/uYs1nm61ouIIYF2IRU7NaLBpDQm.jpg",
+    "index": 3
+  },
+  {
+    "group": "warner",
+    "media_type": "movie",
+    "work": "The Bugs Bunny/Road Runner Movie",
+    "year": 1979,
+    "tmdb_id": 20007,
+    "backdrop_path": "/5hoz111ZDGhHEylD0hg4L4IMvud.jpg",
+    "index": 4
+  },
+  {
+    "group": "warner",
+    "media_type": "movie",
+    "work": "The Bugs Bunny/Road Runner Movie",
+    "year": 1979,
+    "tmdb_id": 20007,
+    "backdrop_path": "/kdpCLrNH03RNxthY0UY1N52oiuh.jpg",
+    "index": 5
+  },
+  {
+    "group": "warner",
+    "media_type": "movie",
+    "work": "The Looney, Looney, Looney Bugs Bunny Movie",
+    "year": 1981,
+    "tmdb_id": 41394,
+    "backdrop_path": "/kxPhmmpe60LjuLsNXZI71w9Zg05.jpg",
+    "index": 6
+  },
+  {
+    "group": "hanna",
+    "media_type": "tv",
+    "work": "Scooby-Doo, Where Are You!",
+    "year": 1969,
+    "tmdb_id": 926,
+    "backdrop_path": "/m8xpVIsZlCVndlDxLrM8AUIg5GG.jpg",
+    "index": 1
+  },
+  {
+    "group": "hanna",
+    "media_type": "tv",
+    "work": "Scooby-Doo, Where Are You!",
+    "year": 1969,
+    "tmdb_id": 926,
+    "backdrop_path": "/cMCsvzSanJYIznfEHDGyrFxXihD.jpg",
+    "index": 2
+  },
+  {
+    "group": "hanna",
+    "media_type": "tv",
+    "work": "Scooby-Doo, Where Are You!",
+    "year": 1969,
+    "tmdb_id": 926,
+    "backdrop_path": "/gnRR5uZMIlTc3KYYhFXcmTpCm1v.jpg",
+    "index": 3
+  },
+  {
+    "group": "hanna",
+    "media_type": "tv",
+    "work": "Scooby-Doo, Where Are You!",
+    "year": 1969,
+    "tmdb_id": 926,
+    "backdrop_path": "/xi54VwBH3hHzw0Md8Z7rOqzmgf3.jpg",
+    "index": 4
+  },
+  {
+    "group": "hanna",
+    "media_type": "tv",
+    "work": "Scooby-Doo, Where Are You!",
+    "year": 1969,
+    "tmdb_id": 926,
+    "backdrop_path": "/cuGHiBCIS8cUbnsV1TecOg9Z9Nd.jpg",
+    "index": 5
+  },
+  {
+    "group": "hanna",
+    "media_type": "tv",
+    "work": "Scooby-Doo, Where Are You!",
+    "year": 1969,
+    "tmdb_id": 926,
+    "backdrop_path": "/yItbui7OwxnSF2qNYT2ASCyuABR.jpg",
+    "index": 6
+  },
+  {
+    "group": "cn",
+    "media_type": "tv",
+    "work": "The Powerpuff Girls",
+    "year": 1998,
+    "tmdb_id": 607,
+    "backdrop_path": "/7tPJfShsyTda32HLIFKbYvD0N87.jpg",
+    "index": 1
+  },
+  {
+    "group": "cn",
+    "media_type": "tv",
+    "work": "The Powerpuff Girls",
+    "year": 1998,
+    "tmdb_id": 607,
+    "backdrop_path": "/gnK2nptRXra4RnKgGqAWFSqP5aG.jpg",
+    "index": 2
+  },
+  {
+    "group": "cn",
+    "media_type": "tv",
+    "work": "The Powerpuff Girls",
+    "year": 1998,
+    "tmdb_id": 607,
+    "backdrop_path": "/lhoIOVYhFFZOI6TYoRc28h2scbT.jpg",
+    "index": 3
+  },
+  {
+    "group": "cn",
+    "media_type": "tv",
+    "work": "The Powerpuff Girls",
+    "year": 1998,
+    "tmdb_id": 607,
+    "backdrop_path": "/1PLwomtlgNpWnQ8PJkuvXg2Oh9n.jpg",
+    "index": 4
+  },
+  {
+    "group": "cn",
+    "media_type": "tv",
+    "work": "The Powerpuff Girls",
+    "year": 1998,
+    "tmdb_id": 607,
+    "backdrop_path": "/hNwcgo06myd7ei7p8A1Y1b0VabU.jpg",
+    "index": 5
+  },
+  {
+    "group": "cn",
+    "media_type": "tv",
+    "work": "The Powerpuff Girls",
+    "year": 1998,
+    "tmdb_id": 607,
+    "backdrop_path": "/vgT4Fw4WeMnYLjuuvFkUGPV7gDk.jpg",
+    "index": 6
+  }
+]
