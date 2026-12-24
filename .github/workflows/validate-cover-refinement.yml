@@ -4,6 +4,9 @@ on:
     branches: [collections-v2-spotlight-covers]
     paths:
       - config/cover-production-manifest.json
+      - config/cover-typography-manifest.json
+      - config/cover-preview-current.json
+      - tests/validate-cover-typography.py
       - .github/workflows/validate-cover-refinement.yml
       - tests/validate-cover-refinement.py
 permissions:
@@ -18,3 +21,4 @@ jobs:
           python-version: '3.12'
       - run: pip install Pillow==11.3.0
       - run: python tests/validate-cover-refinement.py
+      - run: python tests/validate-cover-typography.py

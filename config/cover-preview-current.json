@@ -1,5 +1,5 @@
 {
-  "version": "v2-refinement-2026-12-24",
+  "version": "v2-typography-68px-2026-12-24",
   "branch": "collections-v2-spotlight-covers",
   "completed": 166,
   "total": 375,
@@ -8,17 +8,17 @@
   "sections": [
     {
       "kind": "spotlight",
-      "config": "config/spotlight-preview-v3.json",
+      "config": "config/spotlight-preview-v3-type68.json",
       "count": 8
     },
     {
       "kind": "discover",
-      "config": "config/discover-preview-v1.1.json",
+      "config": "config/discover-preview-v1.1-type68.json",
       "count": 14
     },
     {
       "kind": "moods",
-      "config": "config/moods-preview-v3.2.json",
+      "config": "config/moods-preview-v3.2-type68.json",
       "count": 65
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "kind": "anime",
-      "config": "config/anime-preview-v1.5.json",
+      "config": "config/anime-preview-v1.5-type68.json",
       "count": 23
     },
     {
@@ -41,5 +41,10 @@
       "config": "config/asia-preview-v1.json",
       "count": 19
     }
-  ]
+  ],
+  "typography": {
+    "family": "DejaVu Sans Bold",
+    "basePx": 68
+  },
+  "manifest": "config/cover-typography-manifest.json"
 }

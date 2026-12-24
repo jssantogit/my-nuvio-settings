@@ -7,7 +7,7 @@ def read(path):
     return json.loads((root / path).read_text(encoding="utf-8"))
 
 manifest = read("config/cover-production-manifest.json")
-current = read("config/cover-preview-current.json")
+current = read("config/cover-preview-refinement-2026-12-24.json")
 assert len(manifest) == current["completed"] == 166
 assert len({r["id"] for r in manifest}) == len({r["path"] for r in manifest}) == 166
 assert sum(r["render"] for r in manifest) == 71
