@@ -1,0 +1,1002 @@
+[
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      486,
+      589,
+      625
+    ],
+    "title_lines": [
+      "Lançamentos",
+      "no streaming"
+    ],
+    "title_to_art_horizontal_gap_px": 110,
+    "crop_centering": 0.397514619883041,
+    "id": "movies-streaming-recent",
+    "candidate": 1,
+    "title": "Lançamentos no streaming",
+    "path": "docs/collections-v2-editorial/refinement-candidates/movies-streaming-recent-1.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      84,
+      134,
+      116
+    ],
+    "sha256": "d66fb1a97a74469f3323554aef99970f316fcf0aa91fb4edaf127d5cb335cb8a",
+    "source": {
+      "work": "Em Nome de Outro",
+      "media_type": "movie",
+      "tmdb_id": 1623160,
+      "date": "2026-12-11",
+      "backdrop_path": "/4DqrbOv2NFHh0J5W4y4e2FYN2sr.jpg",
+      "query_title": "Filmes recentes disponíveis no Brasil",
+      "page": 1
+    },
+    "face_score": 148996.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      486,
+      589,
+      625
+    ],
+    "title_lines": [
+      "Lançamentos",
+      "no streaming"
+    ],
+    "title_to_art_horizontal_gap_px": 110,
+    "crop_centering": 0.4194444444444445,
+    "id": "movies-streaming-recent",
+    "candidate": 2,
+    "title": "Lançamentos no streaming",
+    "path": "docs/collections-v2-editorial/refinement-candidates/movies-streaming-recent-2.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      84,
+      134,
+      116
+    ],
+    "sha256": "300e10a40eaa026adf28b1be64abd9e28f7149d51521915c765c3ab03a153d40",
+    "source": {
+      "work": "Uma Pitada de Açúcar",
+      "media_type": "movie",
+      "tmdb_id": 1559982,
+      "date": "2026-12-16",
+      "backdrop_path": "/9AFPyKcdrkZVnTTgbs3EnBVoGKq.jpg",
+      "query_title": "Filmes recentes disponíveis no Brasil",
+      "page": 1
+    },
+    "face_score": 56644.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      486,
+      589,
+      625
+    ],
+    "title_lines": [
+      "Lançamentos",
+      "no streaming"
+    ],
+    "title_to_art_horizontal_gap_px": 110,
+    "crop_centering": 0.881259150805271,
+    "id": "movies-streaming-recent",
+    "candidate": 3,
+    "title": "Lançamentos no streaming",
+    "path": "docs/collections-v2-editorial/refinement-candidates/movies-streaming-recent-3.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      84,
+      134,
+      116
+    ],
+    "sha256": "91a3f6ae5d0c8583d974a12cc32aa9d967292938c0694f5340ad3c27de702221",
+    "source": {
+      "work": "Il ministero dell’amore",
+      "media_type": "movie",
+      "tmdb_id": 1092934,
+      "date": "2026-12-18",
+      "backdrop_path": "/ownYx3eHljeOJcia7D4EyL1fLB4.jpg",
+      "query_title": "Filmes recentes disponíveis no Brasil",
+      "page": 1
+    },
+    "face_score": 50176.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      486,
+      589,
+      625
+    ],
+    "title_lines": [
+      "Lançamentos",
+      "no streaming"
+    ],
+    "title_to_art_horizontal_gap_px": 110,
+    "crop_centering": 0.7206140350877194,
+    "id": "movies-streaming-recent",
+    "candidate": 4,
+    "title": "Lançamentos no streaming",
+    "path": "docs/collections-v2-editorial/refinement-candidates/movies-streaming-recent-4.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      84,
+      134,
+      116
+    ],
+    "sha256": "c71c100e9df0ad2ceaa45fb585ebc704579b02f1529dd9a67aa36ab8caac724e",
+    "source": {
+      "work": "Os Campeões",
+      "media_type": "movie",
+      "tmdb_id": 1620662,
+      "date": "2026-12-15",
+      "backdrop_path": "/7GGOlClCKwAukylL4tvvdEM87lN.jpg",
+      "query_title": "Filmes recentes disponíveis no Brasil",
+      "page": 1
+    },
+    "face_score": 42025.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      498,
+      444,
+      625
+    ],
+    "title_lines": [
+      "Melhores",
+      "avaliados"
+    ],
+    "title_to_art_horizontal_gap_px": 255,
+    "crop_centering": 0.6073099415204679,
+    "id": "movies-top-rated",
+    "candidate": 1,
+    "title": "Melhores avaliados",
+    "path": "docs/collections-v2-editorial/refinement-candidates/movies-top-rated-1.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      128,
+      106,
+      156
+    ],
+    "sha256": "6bd035d29a08f42f0fc4bd35da7fc194e4194219688034d7f1577d8385c7d9d3",
+    "source": {
+      "work": "O Poderoso Chefão",
+      "media_type": "movie",
+      "tmdb_id": 238,
+      "date": "1972-03-14",
+      "backdrop_path": "/rSPw7tgCH9c6NqICZef4kZjFOQ5.jpg",
+      "query_title": "Filmes aclamados",
+      "page": 1
+    },
+    "face_score": 117649.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      498,
+      444,
+      625
+    ],
+    "title_lines": [
+      "Melhores",
+      "avaliados"
+    ],
+    "title_to_art_horizontal_gap_px": 255,
+    "crop_centering": 0.14166666666666672,
+    "id": "movies-top-rated",
+    "candidate": 2,
+    "title": "Melhores avaliados",
+    "path": "docs/collections-v2-editorial/refinement-candidates/movies-top-rated-2.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      128,
+      106,
+      156
+    ],
+    "sha256": "9b7c884d3867ce23e3a99695d1fe8dbd58a0b701ec95386611d46119eb334e8a",
+    "source": {
+      "work": "12 Homens e uma Sentença",
+      "media_type": "movie",
+      "tmdb_id": 389,
+      "date": "1957-04-10",
+      "backdrop_path": "/cBUKXPpOYwVzhEwgP36NLpQLY12.jpg",
+      "query_title": "Filmes aclamados",
+      "page": 1
+    },
+    "face_score": 94249.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      498,
+      444,
+      625
+    ],
+    "title_lines": [
+      "Melhores",
+      "avaliados"
+    ],
+    "title_to_art_horizontal_gap_px": 255,
+    "crop_centering": 1,
+    "id": "movies-top-rated",
+    "candidate": 3,
+    "title": "Melhores avaliados",
+    "path": "docs/collections-v2-editorial/refinement-candidates/movies-top-rated-3.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      128,
+      106,
+      156
+    ],
+    "sha256": "4ce90529929eefa57721397d37123672e4104903847e74f8d63649e723ee765b",
+    "source": {
+      "work": "Um Sonho de Liberdade",
+      "media_type": "movie",
+      "tmdb_id": 278,
+      "date": "1994-09-23",
+      "backdrop_path": "/zfbjgQE1uSd9wiPTX4VzsLi0rGG.jpg",
+      "query_title": "Filmes aclamados",
+      "page": 1
+    },
+    "face_score": 80089.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      498,
+      444,
+      625
+    ],
+    "title_lines": [
+      "Melhores",
+      "avaliados"
+    ],
+    "title_to_art_horizontal_gap_px": 255,
+    "crop_centering": 0.32368421052631585,
+    "id": "movies-top-rated",
+    "candidate": 4,
+    "title": "Melhores avaliados",
+    "path": "docs/collections-v2-editorial/refinement-candidates/movies-top-rated-4.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      128,
+      106,
+      156
+    ],
+    "sha256": "6cbc9071b3a2917fea0579c0a2907878ce26eff34646e3eaaf57df6f33a53557",
+    "source": {
+      "work": "O Poderoso Chefão: Parte II",
+      "media_type": "movie",
+      "tmdb_id": 240,
+      "date": "1974-12-20",
+      "backdrop_path": "/3ggZWEoa2aegF6AYyjyNRm8noM5.jpg",
+      "query_title": "Filmes aclamados",
+      "page": 1
+    },
+    "face_score": 68121.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      496,
+      434,
+      625
+    ],
+    "title_lines": [
+      "Próximas",
+      "estreias"
+    ],
+    "title_to_art_horizontal_gap_px": 265,
+    "crop_centering": 0.6986842105263158,
+    "id": "movies-upcoming",
+    "candidate": 1,
+    "title": "Próximas estreias",
+    "path": "docs/collections-v2-editorial/refinement-candidates/movies-upcoming-1.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      124,
+      145,
+      79
+    ],
+    "sha256": "1636d94c21f5a6c80cd469f11b1ab88bba7c59676d22ad2477bd9bfe7e5ced23",
+    "source": {
+      "work": "12 Encontros Antes do Natal",
+      "media_type": "movie",
+      "tmdb_id": 1600653,
+      "date": "2026-12-31",
+      "backdrop_path": "/29LNEfS7uw0fOnk5WSvx6i9E2aM.jpg",
+      "query_title": "Filmes anunciados",
+      "page": 1
+    },
+    "face_score": 166464.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      496,
+      434,
+      625
+    ],
+    "title_lines": [
+      "Próximas",
+      "estreias"
+    ],
+    "title_to_art_horizontal_gap_px": 265,
+    "crop_centering": 0.32342606149341147,
+    "id": "movies-upcoming",
+    "candidate": 2,
+    "title": "Próximas estreias",
+    "path": "docs/collections-v2-editorial/refinement-candidates/movies-upcoming-2.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      124,
+      145,
+      79
+    ],
+    "sha256": "ff063ac241082c6a415e27968f635b490d74b1df7d6e78940ca66d3992359a2b",
+    "source": {
+      "work": "Artificial",
+      "media_type": "movie",
+      "tmdb_id": 1492198,
+      "date": "2026-12-25",
+      "backdrop_path": "/sTKpFaObARrgKXU3099qbBjLLod.jpg",
+      "query_title": "Filmes anunciados",
+      "page": 1
+    },
+    "face_score": 108241.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      496,
+      434,
+      625
+    ],
+    "title_lines": [
+      "Próximas",
+      "estreias"
+    ],
+    "title_to_art_horizontal_gap_px": 265,
+    "crop_centering": 0.5400584795321638,
+    "id": "movies-upcoming",
+    "candidate": 3,
+    "title": "Próximas estreias",
+    "path": "docs/collections-v2-editorial/refinement-candidates/movies-upcoming-3.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      124,
+      145,
+      79
+    ],
+    "sha256": "f558a422c08c438c92f9efb038f3a88aa1eb7d177c84a14faea499c16a5ce096",
+    "source": {
+      "work": "Beekeeper 2: Sem Perdão",
+      "media_type": "movie",
+      "tmdb_id": 1440769,
+      "date": "2027-01-13",
+      "backdrop_path": "/tKTCTuG63KFQD82M5fvQbfO4fra.jpg",
+      "query_title": "Filmes anunciados",
+      "page": 1
+    },
+    "face_score": 66049.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      496,
+      434,
+      625
+    ],
+    "title_lines": [
+      "Próximas",
+      "estreias"
+    ],
+    "title_to_art_horizontal_gap_px": 265,
+    "crop_centering": 0.3463450292397661,
+    "id": "movies-upcoming",
+    "candidate": 4,
+    "title": "Próximas estreias",
+    "path": "docs/collections-v2-editorial/refinement-candidates/movies-upcoming-4.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      124,
+      145,
+      79
+    ],
+    "sha256": "eb3e2b16bceb3cf472546c14fdd5f26d68b8611868253b8d1aed4d8165838fdf",
+    "source": {
+      "work": "A Lenda de Zelda",
+      "media_type": "movie",
+      "tmdb_id": 1177369,
+      "date": "2027-04-28",
+      "backdrop_path": "/r7oFHcqNHbedefw5fPh9ETfTZK5.jpg",
+      "query_title": "Filmes anunciados",
+      "page": 1
+    },
+    "face_score": 32400.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      486,
+      589,
+      625
+    ],
+    "title_lines": [
+      "Lançamentos",
+      "no streaming"
+    ],
+    "title_to_art_horizontal_gap_px": 110,
+    "crop_centering": 0.6894582723279649,
+    "id": "series-streaming-recent",
+    "candidate": 1,
+    "title": "Lançamentos no streaming",
+    "path": "docs/collections-v2-editorial/refinement-candidates/series-streaming-recent-1.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      113,
+      151,
+      115
+    ],
+    "sha256": "bda9a37a8dbcac3df399599b7e440324ff1a5920413b951ae98a6a65481688fe",
+    "source": {
+      "work": "Rebelião",
+      "media_type": "tv",
+      "tmdb_id": 338215,
+      "date": "2026-12-09",
+      "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg",
+      "query_title": "Séries recentes disponíveis no Brasil",
+      "page": 1
+    },
+    "face_score": 146689.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      486,
+      589,
+      625
+    ],
+    "title_lines": [
+      "Lançamentos",
+      "no streaming"
+    ],
+    "title_to_art_horizontal_gap_px": 110,
+    "crop_centering": 0.05183016105417282,
+    "id": "series-streaming-recent",
+    "candidate": 2,
+    "title": "Lançamentos no streaming",
+    "path": "docs/collections-v2-editorial/refinement-candidates/series-streaming-recent-2.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      113,
+      151,
+      115
+    ],
+    "sha256": "71710f8fbffa527e48f1ca47a70036bc1853777bc206f7504a8f51648431f5c2",
+    "source": {
+      "work": "Terra Descansada",
+      "media_type": "tv",
+      "tmdb_id": 289729,
+      "date": "2026-12-17",
+      "backdrop_path": "/udmSKIipP994hmwmP8qxpG9O7A7.jpg",
+      "query_title": "Séries recentes disponíveis no Brasil",
+      "page": 1
+    },
+    "face_score": 103041.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      486,
+      589,
+      625
+    ],
+    "title_lines": [
+      "Lançamentos",
+      "no streaming"
+    ],
+    "title_to_art_horizontal_gap_px": 110,
+    "crop_centering": 1,
+    "id": "series-streaming-recent",
+    "candidate": 3,
+    "title": "Lançamentos no streaming",
+    "path": "docs/collections-v2-editorial/refinement-candidates/series-streaming-recent-3.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      113,
+      151,
+      115
+    ],
+    "sha256": "cee2f952c56883e50f69abd3c02778732868d8313d7adbc7a35572ed9a742cc7",
+    "source": {
+      "work": "O Espetáculo Vai Começar",
+      "media_type": "tv",
+      "tmdb_id": 256726,
+      "date": "2026-12-11",
+      "backdrop_path": "/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
+      "query_title": "Séries recentes disponíveis no Brasil",
+      "page": 1
+    },
+    "face_score": 52900.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      486,
+      589,
+      625
+    ],
+    "title_lines": [
+      "Lançamentos",
+      "no streaming"
+    ],
+    "title_to_art_horizontal_gap_px": 110,
+    "crop_centering": 0.23557833089311864,
+    "id": "series-streaming-recent",
+    "candidate": 4,
+    "title": "Lançamentos no streaming",
+    "path": "docs/collections-v2-editorial/refinement-candidates/series-streaming-recent-4.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      113,
+      151,
+      115
+    ],
+    "sha256": "8751cbc988a8b826f659dac36e935f1cb1e1c3392c5d310bc777cee9a72740d0",
+    "source": {
+      "work": "Quiztopia",
+      "media_type": "tv",
+      "tmdb_id": 283220,
+      "date": "2026-12-17",
+      "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
+      "query_title": "Séries recentes disponíveis no Brasil",
+      "page": 1
+    },
+    "face_score": 40000.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      498,
+      444,
+      625
+    ],
+    "title_lines": [
+      "Melhores",
+      "avaliadas"
+    ],
+    "title_to_art_horizontal_gap_px": 255,
+    "crop_centering": 0.6445906432748538,
+    "id": "series-top-rated",
+    "candidate": 1,
+    "title": "Melhores avaliadas",
+    "path": "docs/collections-v2-editorial/refinement-candidates/series-top-rated-1.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      108,
+      111,
+      163
+    ],
+    "sha256": "8cb88955dd5a2ff3e81392524de9e61b8acd772cf3eead152e8fb3be1e62185e",
+    "source": {
+      "work": "Chernobyl",
+      "media_type": "tv",
+      "tmdb_id": 87108,
+      "date": "2019-05-06",
+      "backdrop_path": "/cDpR6URVghK5LC7G7NgPkCP8x6E.jpg",
+      "query_title": "Séries aclamadas",
+      "page": 1
+    },
+    "face_score": 102400.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      498,
+      444,
+      625
+    ],
+    "title_lines": [
+      "Melhores",
+      "avaliadas"
+    ],
+    "title_to_art_horizontal_gap_px": 255,
+    "crop_centering": 1,
+    "id": "series-top-rated",
+    "candidate": 2,
+    "title": "Melhores avaliadas",
+    "path": "docs/collections-v2-editorial/refinement-candidates/series-top-rated-2.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      108,
+      111,
+      163
+    ],
+    "sha256": "2a13b020778917c3be6ca9fe203e94e395344713f7082dbdcc2e826c92b4603d",
+    "source": {
+      "work": "Better Call Saul",
+      "media_type": "tv",
+      "tmdb_id": 60059,
+      "date": "2015-02-08",
+      "backdrop_path": "/egcNHq9PQDprPPTDlF3rys6WVy.jpg",
+      "query_title": "Séries aclamadas",
+      "page": 1
+    },
+    "face_score": 59536.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      498,
+      444,
+      625
+    ],
+    "title_lines": [
+      "Melhores",
+      "avaliadas"
+    ],
+    "title_to_art_horizontal_gap_px": 255,
+    "crop_centering": 0.917982456140351,
+    "id": "series-top-rated",
+    "candidate": 3,
+    "title": "Melhores avaliadas",
+    "path": "docs/collections-v2-editorial/refinement-candidates/series-top-rated-3.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      108,
+      111,
+      163
+    ],
+    "sha256": "44e97bdd2f8fbaa50cc4b1ce895f323a77f537f3fe58b6efd7ef64ef7ccc0eee",
+    "source": {
+      "work": "Se a Vida Te Der Tangerinas...",
+      "media_type": "tv",
+      "tmdb_id": 219246,
+      "date": "2025-03-07",
+      "backdrop_path": "/5yk3QwnQxzwKfhU1tlDkV2PSIBz.jpg",
+      "query_title": "Séries aclamadas",
+      "page": 1
+    },
+    "face_score": 40000.0
+  },
+  {
+    "layout": "diagonal-transmission-clean",
+    "signal_icon": false,
+    "title_box": [
+      80,
+      498,
+      444,
+      625
+    ],
+    "title_lines": [
+      "Melhores",
+      "avaliadas"
+    ],
+    "title_to_art_horizontal_gap_px": 255,
+    "crop_centering": 0.3609649122807018,
+    "id": "series-top-rated",
+    "candidate": 4,
+    "title": "Melhores avaliadas",
+    "path": "docs/collections-v2-editorial/refinement-candidates/series-top-rated-4.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      108,
+      111,
+      163
+    ],
+    "sha256": "f789e67ed2f95a27e8ef5a9ab2f799b37d8cf8c88f351db97ff50c3b6b61948b",
+    "source": {
+      "work": "Breaking Bad",
+      "media_type": "tv",
+      "tmdb_id": 1396,
+      "date": "2008-01-20",
+      "backdrop_path": "/84XPpjGvxNyExjSuLQe0SzioErt.jpg",
+      "query_title": "Séries aclamadas",
+      "page": 1
+    },
+    "face_score": 13689.0
+  },
+  {
+    "layout": "documentary-panorama",
+    "title_lines": [
+      "Documentários recentes"
+    ],
+    "title_box": [
+      80,
+      570,
+      1017,
+      625
+    ],
+    "photo_box": [
+      0,
+      0,
+      1280,
+      414
+    ],
+    "title_to_art_vertical_gap_px": 156,
+    "crop_y": 0.351045751633987,
+    "id": "docs-recent",
+    "candidate": 1,
+    "title": "Documentários recentes",
+    "path": "docs/collections-v2-editorial/refinement-candidates/docs-recent-1.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      98,
+      124,
+      96
+    ],
+    "sha256": "39c7c07aa6f9390c7aa4dedb9a442bd7932a8c1a5ea1d20157f15440299c8d45",
+    "source": {
+      "work": "Um Envolvimento Fatal: A História de Pamela Smart",
+      "media_type": "movie",
+      "tmdb_id": 1831555,
+      "date": "2026-12-16",
+      "backdrop_path": "/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
+      "query_title": "Documentários recentes · Filmes",
+      "page": 1
+    },
+    "face_score": 116281.0
+  },
+  {
+    "layout": "documentary-panorama",
+    "title_lines": [
+      "Documentários recentes"
+    ],
+    "title_box": [
+      80,
+      570,
+      1017,
+      625
+    ],
+    "photo_box": [
+      0,
+      0,
+      1280,
+      414
+    ],
+    "title_to_art_vertical_gap_px": 156,
+    "crop_y": 0.18928104575163404,
+    "id": "docs-recent",
+    "candidate": 2,
+    "title": "Documentários recentes",
+    "path": "docs/collections-v2-editorial/refinement-candidates/docs-recent-2.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      98,
+      124,
+      96
+    ],
+    "sha256": "349a797dc57037166c7481f24dff2c89d77e0f1694d5d0bae08849bc2cdb97ca",
+    "source": {
+      "work": "Rob Lowe: The Outsider",
+      "media_type": "movie",
+      "tmdb_id": 1802703,
+      "date": "2026-11-24",
+      "backdrop_path": "/2sT2NlSqz7J0vyyOYkuB2ejZpRT.jpg",
+      "query_title": "Documentários recentes · Filmes",
+      "page": 1
+    },
+    "face_score": 55696.0
+  },
+  {
+    "layout": "documentary-panorama",
+    "title_lines": [
+      "Documentários recentes"
+    ],
+    "title_box": [
+      80,
+      570,
+      1017,
+      625
+    ],
+    "photo_box": [
+      0,
+      0,
+      1280,
+      414
+    ],
+    "title_to_art_vertical_gap_px": 156,
+    "crop_y": 0.4686928104575164,
+    "id": "docs-recent",
+    "candidate": 3,
+    "title": "Documentários recentes",
+    "path": "docs/collections-v2-editorial/refinement-candidates/docs-recent-3.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      98,
+      124,
+      96
+    ],
+    "sha256": "dfd21d57db6b9c6260306fca7d3fe845cbac2f91c8b12b34f35f2caf1f5a7a8a",
+    "source": {
+      "work": "Vozes da Segunda Guerra: Atrás das Linhas Inimigas",
+      "media_type": "tv",
+      "tmdb_id": 343798,
+      "date": "2026-12-02",
+      "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg",
+      "query_title": "Documentários recentes · Séries",
+      "page": 1
+    },
+    "face_score": 13225.0
+  },
+  {
+    "layout": "documentary-panorama",
+    "title_lines": [
+      "Documentários recentes"
+    ],
+    "title_box": [
+      80,
+      570,
+      1017,
+      625
+    ],
+    "photo_box": [
+      0,
+      0,
+      1280,
+      414
+    ],
+    "title_to_art_vertical_gap_px": 156,
+    "crop_y": 1,
+    "id": "docs-recent",
+    "candidate": 4,
+    "title": "Documentários recentes",
+    "path": "docs/collections-v2-editorial/refinement-candidates/docs-recent-4.webp",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "palette": [
+      98,
+      124,
+      96
+    ],
+    "sha256": "585369d9644c1bd6182f5f2c7bf0aa2d87a73a5da8def0c5ef1108b71b4c1b4a",
+    "source": {
+      "work": "Marcos: Outro Mundo É Possível",
+      "media_type": "movie",
+      "tmdb_id": 1841173,
+      "date": "2026-11-27",
+      "backdrop_path": "/8VHA4wi9XlEvWhBb80PBy8EJGvT.jpg",
+      "query_title": "Documentários recentes · Filmes",
+      "page": 1
+    },
+    "face_score": 8649.0
+  }
+]
