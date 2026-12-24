@@ -55,7 +55,7 @@
   {
     "id": "franchise-dc",
     "title": "DC",
-    "path": "covers/v2/franquias/franchise-dc-v2-cinematic-logo.webp",
+    "path": "covers/v2/franquias/franchise-dc-v3-cinematic-logo.webp",
     "layout": "franchise-cinematic-logo",
     "kind": "franchise-wordmark",
     "font_px": null,
@@ -73,10 +73,10 @@
     ],
     "logo_boxes": [
       [
-        510,
-        212,
-        770,
-        472
+        475,
+        177,
+        805,
+        507
       ]
     ],
     "logos": [
@@ -96,14 +96,14 @@
     ],
     "artworks": [
       {
-        "work": "The Dark Knight",
-        "year": 2008,
+        "work": "Justice League",
+        "year": 2017,
         "media_type": "movie",
-        "tmdb_id": 155,
-        "backdrop_path": "/nMKdUUepR0i5zn0y1T4CsSB5chy.jpg"
+        "tmdb_id": 141052,
+        "backdrop_path": "/jorgjEk6a0bed6jdR5wu4S6ZvRm.jpg"
       }
     ],
-    "sha256": "c53310a0b155a42ce3b729cb4238b0049fa618b1cb9a5a0a6bf7e998bea339b7"
+    "sha256": "fb76d38132c558f36b2199d5b3e415dbbe7950597244475906fe048c2aee122d"
   },
   {
     "id": "franchise-star-wars",
@@ -216,7 +216,7 @@
   {
     "id": "franchise-middle-earth",
     "title": "Terra-média",
-    "path": "covers/v2/franquias/franchise-middle-earth-v2-cinematic-logo.webp",
+    "path": "covers/v2/franquias/franchise-middle-earth-v3-cinematic-logo.webp",
     "layout": "franchise-cinematic-logo",
     "kind": "franchise-wordmark",
     "font_px": null,
@@ -235,9 +235,9 @@
     "logo_boxes": [
       [
         88,
-        276,
+        268,
         580,
-        363
+        371
       ],
       [
         700,
@@ -258,16 +258,13 @@
         "index": 1,
         "key": "lotr",
         "isolation": {
-          "mode": "erase",
-          "box": [
-            0.17,
-            0.68,
-            0.87,
-            1
-          ]
+          "mode": "alpha-component-subtitle-isolation",
+          "threshold": 0.52,
+          "removed_components": 3,
+          "additional_lower_mask": true
         },
         "reverse_monochrome": false,
-        "logo_sha256": "2fb937a28accd7217ef98d030df0442c1a530c9f88f81a93510f8027c4586e58"
+        "logo_sha256": "25b3f310f7c8335b7f5649f3f5d835fbc0558bf8274df17fe909da8a68e9c625"
       },
       {
         "kind": "title-logo",
@@ -280,16 +277,13 @@
         "index": 1,
         "key": "hobbit",
         "isolation": {
-          "mode": "erase",
-          "box": [
-            0.16,
-            0.76,
-            0.84,
-            1
-          ]
+          "mode": "alpha-component-subtitle-isolation",
+          "threshold": 0.52,
+          "removed_components": 19,
+          "additional_lower_mask": false
         },
         "reverse_monochrome": false,
-        "logo_sha256": "7b9677755aff4997f6d920c4b0a79b160bdcd020fc5323db296bb04a1d572743"
+        "logo_sha256": "28e89e3ae109e6fdb20549d5aca311b81527374bffac34b54203aee79f825ce6"
       }
     ],
     "artworks": [
@@ -308,7 +302,7 @@
         "backdrop_path": "/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg"
       }
     ],
-    "sha256": "54e124e9a359bce231a1db032562bb40975e9985d6acbd95285ceb999af2aa4d"
+    "sha256": "2382746f9630f30f42eb2f461a47cac90ca302b5292aa14c8a761a0650f18eec"
   },
   {
     "id": "franchise-wizarding-world",
@@ -561,7 +555,7 @@
   {
     "id": "franchise-monsterverse",
     "title": "Godzilla e MonsterVerse",
-    "path": "covers/v2/franquias/franchise-monsterverse-v2-cinematic-logo.webp",
+    "path": "covers/v2/franquias/franchise-monsterverse-v3-cinematic-logo.webp",
     "layout": "franchise-cinematic-logo",
     "kind": "franchise-wordmark",
     "font_px": null,
@@ -634,10 +628,10 @@
         "year": 2017,
         "media_type": "movie",
         "tmdb_id": 293167,
-        "backdrop_path": "/5wQDipoHvgYVC40t7odZMp57sBJ.jpg"
+        "backdrop_path": "/x0RApsCncKWEMZgkqV6l8ZpCJ80.jpg"
       }
     ],
-    "sha256": "50681a8269dbe594a451671151c1316b07e4e29f4d7c42268e492a44ba90a571"
+    "sha256": "0990369ea199a981369a08d91bbbe745903be5cff092d17981ad9541f7410662"
   },
   {
     "id": "franchise-spy",
@@ -1203,7 +1197,7 @@
   {
     "id": "franchises-o-poderoso-chefao",
     "title": "O Poderoso Chefão",
-    "path": "covers/v2/franquias/franchises-o-poderoso-chefao-v2-cinematic-logo.webp",
+    "path": "covers/v2/franquias/franchises-o-poderoso-chefao-v3-cinematic-logo.webp",
     "layout": "franchise-cinematic-logo",
     "kind": "franchise-wordmark",
     "font_px": null,
@@ -1221,10 +1215,10 @@
     ],
     "logo_boxes": [
       [
-        525,
-        212,
-        755,
-        472
+        494,
+        177,
+        786,
+        507
       ]
     ],
     "logos": [
@@ -1252,7 +1246,7 @@
         "backdrop_path": "/tmU7GeKVybMWFButWEGl2M4GeiP.jpg"
       }
     ],
-    "sha256": "5d910478762eb0f4cf34ea55a5724fbf5a2abcc5f1c348794d8f7d85f4c5010d"
+    "sha256": "c21e4500a885c15938b9a5fca2ead9c7ed0ab66543acbb77e49106b03b5cef76"
   },
   {
     "id": "franchises-jogos-vorazes",
@@ -2199,7 +2193,7 @@
   {
     "id": "franchises-toy-story",
     "title": "Toy Story",
-    "path": "covers/v2/franquias/franchises-toy-story-v2-cinematic-logo.webp",
+    "path": "covers/v2/franquias/franchises-toy-story-v3-cinematic-logo.webp",
     "layout": "franchise-cinematic-logo",
     "kind": "franchise-wordmark",
     "font_px": null,
@@ -2217,10 +2211,10 @@
     ],
     "logo_boxes": [
       [
-        468,
-        212,
-        813,
-        472
+        421,
+        177,
+        859,
+        507
       ]
     ],
     "logos": [
@@ -2248,12 +2242,12 @@
         "backdrop_path": "/3Rfvhy1Nl6sSGJwyjb0QiZzZYlB.jpg"
       }
     ],
-    "sha256": "f0ac9fe2c530206adce4e8eeb50ee5727c388aff4539570a98cd3b4f848d0a8c"
+    "sha256": "d54e9d0e6f86f7725aafaafc662afb8264a46a727f9b4dc84968e3d79a1363fb"
   },
   {
     "id": "franchises-como-treinar-o-seu-dragao",
     "title": "Como Treinar o Seu Dragão",
-    "path": "covers/v2/franquias/franchises-como-treinar-o-seu-dragao-v2-cinematic-logo.webp",
+    "path": "covers/v2/franquias/franchises-como-treinar-o-seu-dragao-v3-cinematic-logo.webp",
     "layout": "franchise-cinematic-logo",
     "kind": "franchise-wordmark",
     "font_px": null,
@@ -2299,10 +2293,10 @@
         "year": 2010,
         "media_type": "movie",
         "tmdb_id": 10191,
-        "backdrop_path": "/kxklJL1v8MYEU5xdU6W5VvmBwVz.jpg"
+        "backdrop_path": "/aH9KWmXFMamXkHMgLjnQmSYjScL.jpg"
       }
     ],
-    "sha256": "880c376f866cad77c550893b133cb48c4a701efe51dde77e2d8520634878764e"
+    "sha256": "0e45ccfa21f09f1ec4758d3a1a0608617789d4cc640a8b425c8aa19cd996e940"
   },
   {
     "id": "franchises-kung-fu-panda",
@@ -2639,7 +2633,7 @@
   {
     "id": "franchises-one-piece-filmes",
     "title": "One Piece · filmes",
-    "path": "covers/v2/franquias/franchises-one-piece-filmes-v2-cinematic-logo.webp",
+    "path": "covers/v2/franquias/franchises-one-piece-filmes-v3-cinematic-logo.webp",
     "layout": "franchise-cinematic-logo",
     "kind": "franchise-wordmark",
     "font_px": null,
@@ -2685,15 +2679,15 @@
         "year": 2022,
         "media_type": "movie",
         "tmdb_id": 900667,
-        "backdrop_path": "/Ach0puWzxuO2imh1yWEUK7CGsx.jpg"
+        "backdrop_path": "/s974GBBFZ1I4SlZHFu2XIffk1dv.jpg"
       }
     ],
-    "sha256": "e5e662cacea8fbb7594801e8b5ff38d755af08c694bab88d043d81326f49dbf2"
+    "sha256": "e1bda17ac0968d05b57ef86925d1bc7e1eccda856b8bf66156617e14a08b86ff"
   },
   {
     "id": "franchises-demon-slayer-filmes",
     "title": "Demon Slayer · filmes",
-    "path": "covers/v2/franquias/franchises-demon-slayer-filmes-v2-cinematic-logo.webp",
+    "path": "covers/v2/franquias/franchises-demon-slayer-filmes-v3-cinematic-logo.webp",
     "layout": "franchise-cinematic-logo",
     "kind": "franchise-wordmark",
     "font_px": null,
@@ -2711,10 +2705,10 @@
     ],
     "logo_boxes": [
       [
-        502,
-        212,
-        777,
-        472
+        466,
+        177,
+        814,
+        507
       ]
     ],
     "logos": [
@@ -2742,7 +2736,7 @@
         "backdrop_path": "/qjGrUmKW78MCFG8PTLDBp67S27p.jpg"
       }
     ],
-    "sha256": "60d39f0a2ed893f463aa9af8fb6452c321fb4c4288ac06adc05e0fd71bfaa6e9"
+    "sha256": "aa3d989139d13efa42e76f0c75ded70723e7eae47ec5d0c58d4e11f0d2a58937"
   },
   {
     "id": "franchises-evangelion-filmes",
