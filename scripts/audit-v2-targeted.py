@@ -87,8 +87,8 @@ def search_entity(task):
  typ,q=task;b,c,_=request("tmdb","search/"+typ,{"query":q,"page":1})
  return {"type":typ,"query":q,"http":c,"results":[{"id":i.get("id"),"name":i.get("name") or i.get("title"),"original_name":i.get("original_name"),"origin_country":i.get("origin_country"),"poster_path":i.get("poster_path")} for i in (b or {}).get("results",[])[:12]]}
 companies=["Warner Bros. Animation","Warner Bros. Cartoons","Warner Bros. Television","DreamWorks Animation","DreamWorks Animation Television","DreamWorks Television"]
-collections=["MonsterVerse","Godzilla","Godzilla vs Kong","King Kong"]
-with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:identities=list(ex.map(search_entity,[("company",x) for x in companies]+[("collection",x) for x in collections]))
+collection_queries=["MonsterVerse","Godzilla","Godzilla vs Kong","King Kong"]
+with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:identities=list(ex.map(search_entity,[("company",x) for x in companies]+[("collection",x) for x in collection_queries]))
 network,net_status,_=request("tmdb","network/91",{})
 animal=91 if net_status==200 and network.get("name","").casefold()=="animal planet" else None
 def exact_company(name):
@@ -192,5 +192,21 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:asset_results=di
 unique=list(dict.fromkeys(r["url"] for r in urls))
 with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:asset_results=dict(zip(unique,ex.map(head,unique)))
 asset_records=[dict(r,**asset_results[r["url"]]) for r in urls]
+# Read all current Spotlight list pages and compare real published cover provenance.
+spotlight=[]
+provenance=json.loads((ROOT/"docs/spotlight-artwork.json").read_text())
+for f in next(h for h in CFG if h["id"]=="hub-spotlight")["folders"]:
+ source=f["sources"][0];lid=source["tmdbId"];b,c,_=request("tmdb",f"list/{lid}",{"language":"pt-BR","page":1})
+ if c!=200:spotlight.append({"folder_id":f["id"],"http":c});continue
+ items=list(b.get("items",[]));pages=b.get("total_pages",1) or 1;complete=True
+ for page in range(2,min(pages,50)+1):
+  n,status,_=request("tmdb",f"list/{lid}",{"language":"pt-BR","page":page})
+  if status!=200:complete=False;continue
+  items+=n.get("items",[])
+ current={(i.get("media_type") or "movie",i["id"]) for i in items if i.get("id")}
+ old=[a for a in provenance[f["id"]]["assets"] if a["type"] in ("movie","tv")]
+ matches=[a["id"] for a in old if (a["type"],a["id"]) in current]
+ spotlight.append({"folder_id":f["id"],"folder":f["title"],"list_id":lid,"name":b.get("name"),"pages":pages,"complete":complete and pages<=50,"current_items":len(current),"old_work_assets":[a["id"] for a in old],"matches":matches})
+(OUT/"spotlight-freshness.json").write_text(json.dumps(spotlight,ensure_ascii=False,indent=2)+"\n")
 (OUT/"targeted-diagnostics.json").write_text(json.dumps({"checked_at_brt":TODAY,"keyword_search":kw,"entity_search":identities,"animal_planet":{"id":91,"name":(network or {}).get("name"),"http":net_status},"candidate_checks":checks,"asset_delivery":asset_records},ensure_ascii=False,indent=2)+"\n")
 print("Candidate probes",len(checks),"asset URLs",len(asset_records),"HTTP outcomes",collections.Counter(x["http"] for x in asset_records))
