@@ -17,7 +17,20 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python scripts/repair-collections-v2.py config/collections-v2.json --output config/collections-v2.json --audit-dir docs/collections-v2-functional-repair
+      - run: |
+          python scripts/consolidate-brand-hub.py docs/brand-hub-consolidation/pre-v2.json docs/collections-v2-consolidation/source-ledger.json docs/brand-hub-consolidation/pre-cover-status.json /tmp/pre-repair-brand
+          python scripts/repartition-collections-v2-hubs.py /tmp/pre-repair-brand/collections-v2.json --output /tmp/pre-repair-structure.json
+          python - <<'PY'
+          import json
+          baseline=json.load(open('/tmp/pre-repair-structure.json'))
+          current=json.load(open('config/collections-v2.json'))
+          source_by_id={f['id']:f['sources'] for h in baseline for f in h['folders']}
+          for h in current:
+              for f in h['folders']:
+                  f['sources']=source_by_id[f['id']]
+          json.dump(current,open('/tmp/pre-repair-current.json','w'),ensure_ascii=False)
+          PY
+          python scripts/repair-collections-v2.py /tmp/pre-repair-current.json --output config/collections-v2.json --audit-dir docs/collections-v2-functional-repair
       - run: python tests/validate-collections-v2.py
       - run: |
           python scripts/consolidate-brand-hub.py docs/brand-hub-consolidation/pre-v2.json docs/collections-v2-consolidation/source-ledger.json docs/brand-hub-consolidation/pre-cover-status.json /tmp/brand-consolidated
@@ -37,6 +50,7 @@ jobs:
           python scripts/refresh-collections-v2-windows.py config/collections-v2.json --date 2028-02-29 --output /tmp/refreshed-leap.json
       - run: |
           git add config/collections-v2.json docs/collections-v2-functional-repair/
+          if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Apply systemic filter, provider, studio, franchise and temporal-window fixes"

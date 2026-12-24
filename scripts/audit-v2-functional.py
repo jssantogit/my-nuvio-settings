@@ -4,7 +4,7 @@ Only metadata (no content streams), no credential or profile data is saved.
 import collections, concurrent.futures, csv, datetime, hashlib, json, os, threading, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT/"docs/collections-v2-functional-audit";OUT.mkdir(parents=True,exist_ok=True)
+OUT=ROOT/os.environ.get("AUDIT_OUTPUT_DIR","docs/collections-v2-functional-audit");OUT.mkdir(parents=True,exist_ok=True)
 CFG=json.loads((ROOT/"config/collections-v2.json").read_text())
 TODAY=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).date().isoformat()
 TMDB=os.environ.get("TMDB_API_KEY","").strip();TRAKT=os.environ.get("TRAKT_CLIENT_ID","").strip()
@@ -75,7 +75,9 @@ rows=[]
 for h in CFG:
  for f in h["folders"]:
   for i,s in enumerate(f["sources"],1):rows.append({"hub_id":h["id"],"hub":h["title"],"folder_id":f["id"],"folder":f["title"],"source_index":i,"source":s,"effective":effective(s)})
-assert len(rows)==1318
+repair_summary=ROOT/'docs/collections-v2-functional-repair/summary.json'
+expected=json.loads(repair_summary.read_text())['final_sources'] if repair_summary.exists() else 1318
+assert len(rows)==expected
 groups=collections.defaultdict(list)
 for row in rows:groups[request_key(row["effective"])].append(row)
 def compact(item,default):

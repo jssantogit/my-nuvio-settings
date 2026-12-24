@@ -1,0 +1,32 @@
+name: Reaudit all V2 sources after correction
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - scripts/audit-v2-functional.py
+      - .github/workflows/audit-v2-post-repair.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tests/validate-collections-v2.py
+      - run: python scripts/audit-v2-functional.py
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          TRAKT_CLIENT_ID: ${{ secrets.TRAKT_CLIENT_ID }}
+          AUDIT_OUTPUT_DIR: docs/collections-v2-post-repair-audit
+      - run: |
+          git add docs/collections-v2-post-repair-audit/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Reaudit all corrected V2 sources against live metadata"
+          git push origin HEAD
