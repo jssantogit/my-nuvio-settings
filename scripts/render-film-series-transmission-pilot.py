@@ -36,10 +36,10 @@ def title(im,t,base=625):
  # The right-hand artwork begins at x=680 or later; typography stays clear.
 def accent(color,k=.9):return tuple(round(c*k) for c in color)
 
-def live(title_s,photo,color):
+def live(title_s,photo,color,cx=.46):
  im=background(color,(1110,170))
  # Edge-to-edge polygonal photo, distinct from literal device and picture frame.
- art=ImageOps.fit(photo,(596,720),Image.Resampling.LANCZOS,centering=(.46,.5))
+ art=ImageOps.fit(photo,(596,720),Image.Resampling.LANCZOS,centering=(cx,.5))
  mask=Image.new("L",(596,720));ImageDraw.Draw(mask).polygon([(115,0),(595,0),(595,719),(0,719)],fill=255)
  im.paste(art,(684,0),mask)
  d=ImageDraw.Draw(im)
@@ -103,17 +103,20 @@ def choose(id,folder,works):
     if result:return result
  return exact(works)
 config=json.loads((ROOT/"config/collections-v2.json").read_text())
+prior={r["id"]:r for r in json.loads((OUT/"artwork.json").read_text())}
+SELECTED=json.loads("{\"movies-music\":{\"id\":\"movies-music\",\"candidate\":\"2-2\",\"backdrop_path\":\"/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg\",\"centering\":0.5},\"movies-independent\":{\"id\":\"movies-independent\",\"candidate\":\"2-3\",\"backdrop_path\":\"/9oYdz5gDoIl8h67e3ccv3OHtmm2.jpg\",\"centering\":0.85},\"series-completed\":{\"id\":\"series-completed\",\"candidate\":\"2-2\",\"backdrop_path\":\"/84XPpjGvxNyExjSuLQe0SzioErt.jpg\",\"centering\":0.5},\"series-telenovelas\":{\"id\":\"series-telenovelas\",\"candidate\":\"1-1\",\"backdrop_path\":\"/cQDSKcsqNQZFPXjMGvV50foXgUf.jpg\",\"centering\":0.15}}")
 manifest=[]
 for h in config:
  if h["id"] not in ("hub-movies","hub-series"):continue
  images=[]
  for f in h["folders"]:
-  key=f["id"];color,works=RULES[key];result=choose(key,f,works)
-  if not result:raise RuntimeError("No representative artwork "+key)
-  photo,record=result
+  key=f["id"];color,works=RULES[key];record=dict(prior[key]["source"]);cx=.46
+  if key in SELECTED:
+   record["backdrop_path"]=SELECTED[key]["backdrop_path"];cx=SELECTED[key]["centering"]
+  photo=api.art(record["backdrop_path"]);record["crop_centering"]=cx
   title_s=wrap(f["title"])
   # Retain the approved transmission motif and typography but keep theme title wholly on the dark side.
-  im=live(title_s,photo,color)
+  im=live(title_s,photo,color,cx)
   path=OUT/f"{key}-transmission.webp";im.save(path,quality=92,method=6)
   old=Image.open(ROOT/f["coverImageUrl"].removeprefix(PREFIX)).convert("RGB")
   images.append((old,im))
