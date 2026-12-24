@@ -513,33 +513,33 @@
     ],
     "portrait_boxes": [
       [
-        727,
-        302,
-        1013,
+        724,
+        383,
+        967,
         720
       ],
       [
-        978,
-        323,
+        979,
+        326,
         1247,
         720
       ]
     ],
-    "title_to_art_horizontal_gap_px": 236,
+    "title_to_art_horizontal_gap_px": 233,
     "sources": [
       {
         "person": "Emmanuel Lubezki",
         "tmdb_id": 4185,
-        "profile_path": "/v5reoqVqGobAVAq4RploSoWD3DZ.jpg",
-        "candidate": 1,
+        "profile_path": "/ytASwKsYbiTHOQs8FjBgmdu8P7x.jpg",
+        "candidate": 2,
         "folder_id": "specials-direcao-de-fotografia",
         "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           761,
-          373,
+          438,
           939,
-          551
+          616
         ],
         "source_size": [
           780,
@@ -556,9 +556,9 @@
         "face_detection": true,
         "face_box": [
           1015,
-          395,
+          397,
           1215,
-          595
+          597
         ],
         "source_size": [
           780,
@@ -576,21 +576,21 @@
       1280,
       720
     ],
-    "sha256": "6ca7cccd861f8a2e6ee6a92699961958c163cb674d56062710556d957f321e24",
+    "sha256": "544b401e48640f40db3a58c6e80b682f9ef2a5e5a5e5421bbc1630da53177b7d",
     "path": "covers/v2/epocas-paises-autores/specials-direcao-de-fotografia-v2-editorial-cutout-portraits.webp",
     "reviewed_candidate_sha256": "2003207ebf76d752b5dad6e6b1d0584c99bdcfde015363c1c853dcc1c344fc6b",
     "face_boxes": [
       [
         761,
-        373,
+        438,
         939,
-        551
+        616
       ],
       [
         1015,
-        395,
+        397,
         1215,
-        595
+        597
       ]
     ],
     "display_title": "Direção de fotografia",
@@ -613,19 +613,19 @@
     ],
     "portrait_boxes": [
       [
-        715,
-        318,
-        1013,
+        716,
+        321,
+        1008,
         720
       ],
       [
-        979,
-        331,
-        1239,
+        986,
+        360,
+        1255,
         720
       ]
     ],
-    "title_to_art_horizontal_gap_px": 109,
+    "title_to_art_horizontal_gap_px": 110,
     "sources": [
       {
         "person": "Hans Zimmer",
@@ -649,16 +649,16 @@
       {
         "person": "John Williams",
         "tmdb_id": 491,
-        "profile_path": "/wswitHP5jQNvsIxd6Yypa1Crmn1.jpg",
-        "candidate": 1,
+        "profile_path": "/aw3Kat8SZ8BpXNNBwni0M0XznIR.jpg",
+        "candidate": 2,
         "folder_id": "specials-compositores-de-cinema",
         "matting_model": "isnet-general-use + u2net_human_seg",
         "face_detection": true,
         "face_box": [
           1015,
-          402,
+          429,
           1215,
-          602
+          629
         ],
         "source_size": [
           780,
@@ -676,7 +676,7 @@
       1280,
       720
     ],
-    "sha256": "0b81c061c5c948369556404af0f7b13160df8a1a3d594a41b4041d511fccfeac",
+    "sha256": "bc154b3580a72cb18acdb62e0ac9c4c8f59e54d4bd097ec9223ee97aef35692c",
     "path": "covers/v2/epocas-paises-autores/specials-compositores-de-cinema-v2-editorial-cutout-portraits.webp",
     "reviewed_candidate_sha256": "63881a6b02e22f304f3b0e94a0100ffa2dff59d8854c44c56fef6e65c347db75",
     "face_boxes": [
@@ -688,9 +688,9 @@
       ],
       [
         1015,
-        402,
+        429,
         1215,
-        602
+        629
       ]
     ],
     "display_title": "Compositores de cinema",
