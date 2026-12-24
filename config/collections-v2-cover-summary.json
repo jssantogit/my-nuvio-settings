@@ -1,9 +1,9 @@
 {
   "total": 337,
   "counts": {
-    "approved": 240,
-    "legacy": 22,
-    "pending": 75
+    "approved": 291,
+    "legacy": 11,
+    "pending": 35
   },
   "sections": [
     {
@@ -94,8 +94,7 @@
       "id": "hub-franchises",
       "title": "Franquias e Universos",
       "counts": {
-        "legacy": 11,
-        "pending": 40
+        "approved": 51
       }
     },
     {

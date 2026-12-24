@@ -39298,13 +39298,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/studios.marvel.logo.webp?v=9",
-        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/studios.marvel.webp?v=7",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-marvel-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
@@ -39450,13 +39450,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/studios.dc.logo.webp?v=9",
-        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/eb3ea02f.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-dc-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
@@ -39602,13 +39602,13 @@
             "tmdbSourceType": "COMPANY"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/film_collections.star_wars.logo.webp?v=9",
-        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/2f0dac1f.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-star-wars-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
@@ -39686,13 +39686,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/film_collections.star_trek.logo.webp?v=9",
-        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/film_collections.star_trek.webp?v=7",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-star-trek-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
@@ -39770,13 +39770,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/film_collections.lord_of_the_rings.logo.webp?v=9",
-        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/film_collections.lord_of_the_rings.webp?v=7",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-middle-earth-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
@@ -39854,13 +39854,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/film_collections.harry_potter.logo.webp?v=9",
-        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/7649ef92.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-wizarding-world-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
@@ -39904,13 +39904,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/film_collections.jurassic_park.logo.webp?v=9",
-        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/8f7531dd.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-jurassic-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
@@ -39988,13 +39988,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/2c74418f.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-alien-predator-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
@@ -40106,13 +40106,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/b7a013be.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-monsterverse-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
@@ -40190,13 +40190,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/film_collections.bond.logo.webp?v=9",
-        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/b44d3a28.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-spy-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
@@ -40240,13 +40240,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/film_collections.indiana_jones.logo.webp?v=9",
-        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/film_collections.indiana_jones.webp?v=7",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-indiana-jones-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
@@ -40290,13 +40290,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-avatar-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40340,13 +40340,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-de-volta-para-o-futuro-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40390,13 +40390,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-blade-runner-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40440,13 +40440,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-duna-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40490,13 +40490,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-velozes-e-furiosos-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40540,13 +40540,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-john-wick-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40590,13 +40590,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-matrix-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40640,13 +40640,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-transformers-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40690,13 +40690,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-o-poderoso-chefao-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40740,13 +40740,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-jogos-vorazes-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40790,13 +40790,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-maze-runner-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40840,13 +40840,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-piratas-do-caribe-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40890,13 +40890,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-as-cronicas-de-narnia-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40940,13 +40940,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-invocacao-do-mal-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -40990,13 +40990,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-jogos-mortais-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41040,13 +41040,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-panico-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41090,13 +41090,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-halloween-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41140,13 +41140,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-premonicao-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41190,13 +41190,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-mad-max-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41240,13 +41240,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-o-exterminador-do-futuro-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41290,13 +41290,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-rocky-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41340,13 +41340,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-creed-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41390,13 +41390,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-jason-bourne-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41440,13 +41440,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-kingsman-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41490,13 +41490,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-planeta-dos-macacos-reinicio-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41540,13 +41540,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-shrek-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41590,13 +41590,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-toy-story-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41640,13 +41640,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-como-treinar-o-seu-dragao-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41690,13 +41690,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-kung-fu-panda-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41740,13 +41740,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-a-era-do-gelo-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41790,13 +41790,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-meu-malvado-favorito-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41840,13 +41840,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-sonic-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41890,13 +41890,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-dragon-ball-filmes-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41940,13 +41940,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-naruto-filmes-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -41990,13 +41990,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-one-piece-filmes-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -42040,13 +42040,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-demon-slayer-filmes-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -42090,13 +42090,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-evangelion-filmes-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -42140,13 +42140,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-pokemon-filmes-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -42190,13 +42190,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-detective-conan-filmes-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -42240,13 +42240,13 @@
             "tmdbSourceType": "COLLECTION"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-my-hero-academia-filmes-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null

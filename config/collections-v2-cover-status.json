@@ -1683,358 +1683,358 @@
     "section_id": "hub-franchises",
     "folder_id": "franchise-marvel",
     "title": "Marvel",
-    "status": "legacy",
-    "url": "https://cdn.xperience-app.com/covers/default/studios.marvel.webp?v=7"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-marvel-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchise-dc",
     "title": "DC",
-    "status": "legacy",
-    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/eb3ea02f.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-dc-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchise-star-wars",
     "title": "Star Wars",
-    "status": "legacy",
-    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/2f0dac1f.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-star-wars-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchise-star-trek",
     "title": "Star Trek",
-    "status": "legacy",
-    "url": "https://cdn.xperience-app.com/covers/default/film_collections.star_trek.webp?v=7"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-star-trek-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchise-middle-earth",
     "title": "Terra-média",
-    "status": "legacy",
-    "url": "https://cdn.xperience-app.com/covers/default/film_collections.lord_of_the_rings.webp?v=7"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-middle-earth-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchise-wizarding-world",
     "title": "Mundo Bruxo",
-    "status": "legacy",
-    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/7649ef92.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-wizarding-world-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchise-jurassic",
     "title": "Jurassic Park e Jurassic World",
-    "status": "legacy",
-    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/8f7531dd.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-jurassic-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchise-alien-predator",
     "title": "Alien e Predator",
-    "status": "legacy",
-    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/2c74418f.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-alien-predator-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchise-monsterverse",
     "title": "Godzilla e MonsterVerse",
-    "status": "legacy",
-    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/b7a013be.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-monsterverse-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchise-spy",
     "title": "Espionagem: 007 e Missão Impossível",
-    "status": "legacy",
-    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/b44d3a28.webp"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-spy-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchise-indiana-jones",
     "title": "Indiana Jones",
-    "status": "legacy",
-    "url": "https://cdn.xperience-app.com/covers/default/film_collections.indiana_jones.webp?v=7"
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-indiana-jones-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-avatar",
     "title": "Avatar",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-avatar-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-de-volta-para-o-futuro",
     "title": "De Volta para o Futuro",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-de-volta-para-o-futuro-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-blade-runner",
     "title": "Blade Runner",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-blade-runner-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-duna",
     "title": "Duna",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-duna-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-velozes-e-furiosos",
     "title": "Velozes e Furiosos",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-velozes-e-furiosos-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-john-wick",
     "title": "John Wick",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-john-wick-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-matrix",
     "title": "Matrix",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-matrix-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-transformers",
     "title": "Transformers",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-transformers-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-o-poderoso-chefao",
     "title": "O Poderoso Chefão",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-o-poderoso-chefao-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-jogos-vorazes",
     "title": "Jogos Vorazes",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-jogos-vorazes-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-maze-runner",
     "title": "Maze Runner",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-maze-runner-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-piratas-do-caribe",
     "title": "Piratas do Caribe",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-piratas-do-caribe-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-as-cronicas-de-narnia",
     "title": "As Crônicas de Nárnia",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-as-cronicas-de-narnia-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-invocacao-do-mal",
     "title": "Invocação do Mal",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-invocacao-do-mal-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-jogos-mortais",
     "title": "Jogos Mortais",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-jogos-mortais-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-panico",
     "title": "Pânico",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-panico-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-halloween",
     "title": "Halloween",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-halloween-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-premonicao",
     "title": "Premonição",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-premonicao-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-mad-max",
     "title": "Mad Max",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-mad-max-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-o-exterminador-do-futuro",
     "title": "O Exterminador do Futuro",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-o-exterminador-do-futuro-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-rocky",
     "title": "Rocky",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-rocky-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-creed",
     "title": "Creed",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-creed-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-jason-bourne",
     "title": "Jason Bourne",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-jason-bourne-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-kingsman",
     "title": "Kingsman",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-kingsman-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-planeta-dos-macacos-reinicio",
     "title": "Planeta dos Macacos · reinício",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-planeta-dos-macacos-reinicio-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-shrek",
     "title": "Shrek",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-shrek-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-toy-story",
     "title": "Toy Story",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-toy-story-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-como-treinar-o-seu-dragao",
     "title": "Como Treinar o Seu Dragão",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-como-treinar-o-seu-dragao-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-kung-fu-panda",
     "title": "Kung Fu Panda",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-kung-fu-panda-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-a-era-do-gelo",
     "title": "A Era do Gelo",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-a-era-do-gelo-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-meu-malvado-favorito",
     "title": "Meu Malvado Favorito",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-meu-malvado-favorito-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-sonic",
     "title": "Sonic",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-sonic-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-dragon-ball-filmes",
     "title": "Dragon Ball · filmes",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-dragon-ball-filmes-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-naruto-filmes",
     "title": "Naruto · filmes",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-naruto-filmes-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-one-piece-filmes",
     "title": "One Piece · filmes",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-one-piece-filmes-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-demon-slayer-filmes",
     "title": "Demon Slayer · filmes",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-demon-slayer-filmes-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-evangelion-filmes",
     "title": "Evangelion · filmes",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-evangelion-filmes-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-pokemon-filmes",
     "title": "Pokémon · filmes",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-pokemon-filmes-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-detective-conan-filmes",
     "title": "Detective Conan · filmes",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-detective-conan-filmes-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-franchises",
     "folder_id": "franchises-my-hero-academia-filmes",
     "title": "My Hero Academia · filmes",
-    "status": "pending",
-    "url": null
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchises-my-hero-academia-filmes-v2-cinematic-logo.webp"
   },
   {
     "section_id": "hub-brazil",
