@@ -1,0 +1,2329 @@
+{
+  "checked_at_brt": "2026-12-24",
+  "searches": [
+    {
+      "kind": "collection",
+      "query": "Star Trek",
+      "http": 200,
+      "hits": [
+        {
+          "id": 115575,
+          "name": "Star Trek: Alternate Reality Collection",
+          "original_name": "Star Trek: Alternate Reality Collection"
+        },
+        {
+          "id": 151,
+          "name": "Star Trek: The Original Series Collection",
+          "original_name": "Star Trek: The Original Series Collection"
+        },
+        {
+          "id": 115570,
+          "name": "Star Trek: The Next Generation Collection",
+          "original_name": "Star Trek: The Next Generation Collection"
+        }
+      ]
+    },
+    {
+      "kind": "collection",
+      "query": "Dragon Ball Z",
+      "http": 200,
+      "hits": [
+        {
+          "id": 425164,
+          "name": "Dragon Ball Z Collection",
+          "original_name": "ドラゴンボールZシリーズ"
+        }
+      ]
+    },
+    {
+      "kind": "collection",
+      "query": "Dragon Ball Super",
+      "http": 200,
+      "hits": [
+        {
+          "id": 620873,
+          "name": "Dragon Ball Super Collection",
+          "original_name": "ドラゴンボール超（スーパー）シリーズ"
+        }
+      ]
+    },
+    {
+      "kind": "collection",
+      "query": "Dragon Ball",
+      "http": 200,
+      "hits": [
+        {
+          "id": 386410,
+          "name": "Dragon Ball Collection",
+          "original_name": "ドラゴンボールシリーズ"
+        },
+        {
+          "id": 620873,
+          "name": "Dragon Ball Super Collection",
+          "original_name": "ドラゴンボール超（スーパー）シリーズ"
+        },
+        {
+          "id": 425164,
+          "name": "Dragon Ball Z Collection",
+          "original_name": "ドラゴンボールZシリーズ"
+        }
+      ]
+    },
+    {
+      "kind": "collection",
+      "query": "Naruto Shippuden",
+      "http": 200,
+      "hits": [
+        {
+          "id": 1775481,
+          "name": "Naruto Shippuden",
+          "original_name": "Naruto Shippuden"
+        }
+      ]
+    },
+    {
+      "kind": "collection",
+      "query": "Naruto",
+      "http": 200,
+      "hits": [
+        {
+          "id": 23616,
+          "name": "Naruto Collection",
+          "original_name": "Naruto Collection"
+        },
+        {
+          "id": 1775481,
+          "name": "Naruto Shippuden",
+          "original_name": "Naruto Shippuden"
+        },
+        {
+          "id": 1443836,
+          "name": "Naruto OVA Collection",
+          "original_name": "火影忍者OVA"
+        }
+      ]
+    },
+    {
+      "kind": "collection",
+      "query": "Pokémon",
+      "http": 200,
+      "hits": [
+        {
+          "id": 34055,
+          "name": "Pokémon Collection",
+          "original_name": "ポケットモンスター シリーズ"
+        },
+        {
+          "id": 661029,
+          "name": "Pokémon: XY Collection",
+          "original_name": "ポケットモンスターシリーズ"
+        },
+        {
+          "id": 1573696,
+          "name": "Pokémon Mystery Dungeon Collection",
+          "original_name": "ポケモン不思議のダンジョン シリーズ"
+        },
+        {
+          "id": 661025,
+          "name": "Pokémon: Advanced Generation Collection",
+          "original_name": "ポケットモンスター アドバンスジェネレーション シリーズ"
+        },
+        {
+          "id": 661031,
+          "name": "Pokémon (Alternate Continuity) Collection",
+          "original_name": "ポケットモンスター （オリジナル作品）シリーズ"
+        },
+        {
+          "id": 661028,
+          "name": "Pokémon: Best Wishes! Collection",
+          "original_name": "ポケットモンスター ベストウイッシュ シリーズ"
+        },
+        {
+          "id": 661026,
+          "name": "Pokémon: Diamond and Pearl Collection",
+          "original_name": "ポケットモンスター ダイヤモンド&パール シリーズ"
+        }
+      ]
+    },
+    {
+      "kind": "collection",
+      "query": "Pokemon",
+      "http": 200,
+      "hits": [
+        {
+          "id": 34055,
+          "name": "Pokémon Collection",
+          "original_name": "ポケットモンスター シリーズ"
+        },
+        {
+          "id": 661029,
+          "name": "Pokémon: XY Collection",
+          "original_name": "ポケットモンスターシリーズ"
+        },
+        {
+          "id": 1573696,
+          "name": "Pokémon Mystery Dungeon Collection",
+          "original_name": "ポケモン不思議のダンジョン シリーズ"
+        },
+        {
+          "id": 661025,
+          "name": "Pokémon: Advanced Generation Collection",
+          "original_name": "ポケットモンスター アドバンスジェネレーション シリーズ"
+        },
+        {
+          "id": 661031,
+          "name": "Pokémon (Alternate Continuity) Collection",
+          "original_name": "ポケットモンスター （オリジナル作品）シリーズ"
+        },
+        {
+          "id": 661028,
+          "name": "Pokémon: Best Wishes! Collection",
+          "original_name": "ポケットモンスター ベストウイッシュ シリーズ"
+        },
+        {
+          "id": 661026,
+          "name": "Pokémon: Diamond and Pearl Collection",
+          "original_name": "ポケットモンスター ダイヤモンド&パール シリーズ"
+        }
+      ]
+    },
+    {
+      "kind": "collection",
+      "query": "Transformers",
+      "http": 200,
+      "hits": [
+        {
+          "id": 8650,
+          "name": "Transformers Collection",
+          "original_name": "Transformers Collection"
+        }
+      ]
+    },
+    {
+      "kind": "collection",
+      "query": "Bumblebee",
+      "http": 200,
+      "hits": []
+    },
+    {
+      "kind": "collection",
+      "query": "Minions",
+      "http": 200,
+      "hits": [
+        {
+          "id": 544669,
+          "name": "Minions Collection",
+          "original_name": "Minions Collection"
+        },
+        {
+          "id": 1704573,
+          "name": "Minions & More Collection",
+          "original_name": "Minions & More Collection"
+        }
+      ]
+    },
+    {
+      "kind": "collection",
+      "query": "How to Train Your Dragon",
+      "http": 200,
+      "hits": [
+        {
+          "id": 89137,
+          "name": "How to Train Your Dragon Collection",
+          "original_name": "How to Train Your Dragon Collection"
+        },
+        {
+          "id": 1458864,
+          "name": "How to Train Your Dragon (Live-Action) Collection",
+          "original_name": "How to Train Your Dragon (Live-Action) Collection"
+        }
+      ]
+    },
+    {
+      "kind": "collection",
+      "query": "Alien vs Predator",
+      "http": 200,
+      "hits": [
+        {
+          "id": 115762,
+          "name": "AVP Collection",
+          "original_name": "AVP Collection"
+        }
+      ]
+    },
+    {
+      "kind": "collection",
+      "query": "Prometheus",
+      "http": 200,
+      "hits": [
+        {
+          "id": 135416,
+          "name": "Prometheus Collection",
+          "original_name": "Prometheus Collection"
+        }
+      ]
+    },
+    {
+      "kind": "collection",
+      "query": "Marvel Spider-Man",
+      "http": 200,
+      "hits": []
+    },
+    {
+      "kind": "collection",
+      "query": "Godzilla",
+      "http": 200,
+      "hits": [
+        {
+          "id": 535313,
+          "name": "Godzilla Collection",
+          "original_name": "Godzilla Collection"
+        },
+        {
+          "id": 374511,
+          "name": "Godzilla (Heisei) Collection",
+          "original_name": "Godzilla (Heisei) Collection"
+        },
+        {
+          "id": 374512,
+          "name": "Godzilla (Millennium) Collection",
+          "original_name": "Godzilla (Millennium) Collection"
+        },
+        {
+          "id": 813157,
+          "name": "Americanized Godzilla Collection",
+          "original_name": "Americanized Godzilla Collection"
+        },
+        {
+          "id": 535790,
+          "name": "Godzilla (Anime) Collection",
+          "original_name": "GODZILLA (アニメ映画) シリーズ"
+        },
+        {
+          "id": 1539140,
+          "name": "Godzilla x Kong Collection",
+          "original_name": "Godzilla x Kong Collection"
+        },
+        {
+          "id": 1474814,
+          "name": "Godzilla Minus Collection",
+          "original_name": "ゴジラ-（マイナス）シリーズ"
+        },
+        {
+          "id": 374509,
+          "name": "Godzilla (Showa) Collection",
+          "original_name": "ゴジラ（昭和）シリーズ"
+        },
+        {
+          "id": 1688332,
+          "name": "Godzilla Fest Short Film Collection",
+          "original_name": "フェス・ゴジラ短編映画集"
+        },
+        {
+          "id": 1121766,
+          "name": "Get Going! Godzilland Collection",
+          "original_name": "Get Going! Godzilland Collection"
+        }
+      ]
+    },
+    {
+      "kind": "company",
+      "query": "20th Century Fox",
+      "http": 200,
+      "hits": [
+        {
+          "id": 25,
+          "name": "20th Century Fox",
+          "original_name": null
+        },
+        {
+          "id": 89634,
+          "name": "20th Century Fox Argentina",
+          "original_name": null
+        },
+        {
+          "id": 18065,
+          "name": "20th Century Fox Russia",
+          "original_name": null
+        },
+        {
+          "id": 7485,
+          "name": "Fox International Productions",
+          "original_name": null
+        },
+        {
+          "id": 3635,
+          "name": "20th Century Fox Home Entertainment",
+          "original_name": null
+        },
+        {
+          "id": 1556,
+          "name": "20th Century Fox Television",
+          "original_name": null
+        },
+        {
+          "id": 11749,
+          "name": "20th Century Fox Animation",
+          "original_name": null
+        },
+        {
+          "id": 202328,
+          "name": "20th Century Fox Japan",
+          "original_name": null
+        },
+        {
+          "id": 89438,
+          "name": "20th Century Fox Brazil",
+          "original_name": null
+        },
+        {
+          "id": 112148,
+          "name": "20th Century Fox Korea",
+          "original_name": null
+        },
+        {
+          "id": 276266,
+          "name": "Twentieth Century-Fox Productions",
+          "original_name": null
+        },
+        {
+          "id": 89723,
+          "name": "20th Century Fox Home Entertainment Japan",
+          "original_name": null
+        },
+        {
+          "id": 9383,
+          "name": "Blue Sky Studios",
+          "original_name": null
+        },
+        {
+          "id": 49469,
+          "name": "20th Century Foss",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "company",
+      "query": "20th Century Studios",
+      "http": 200,
+      "hits": [
+        {
+          "id": 127928,
+          "name": "20th Century Studios",
+          "original_name": null
+        },
+        {
+          "id": 9383,
+          "name": "Blue Sky Studios",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "company",
+      "query": "Warner Bros. Television",
+      "http": 200,
+      "hits": [
+        {
+          "id": 1957,
+          "name": "Warner Bros. Television",
+          "original_name": null
+        },
+        {
+          "id": 320640,
+          "name": "Warner Bros. Television Studios",
+          "original_name": null
+        },
+        {
+          "id": 197829,
+          "name": "Warner Bros. International Television Production",
+          "original_name": null
+        },
+        {
+          "id": 2785,
+          "name": "Warner Bros. Animation",
+          "original_name": null
+        },
+        {
+          "id": 109758,
+          "name": "Warner Bros. International Television Production Australia",
+          "original_name": null
+        },
+        {
+          "id": 135482,
+          "name": "Warner Bros. International Television Production France",
+          "original_name": null
+        },
+        {
+          "id": 117428,
+          "name": "Warner Bros. International Television Production Finland",
+          "original_name": null
+        },
+        {
+          "id": 156180,
+          "name": "Warner Bros. International Television Production Denmark",
+          "original_name": null
+        },
+        {
+          "id": 64649,
+          "name": "Warner Bros. International Television Production Netherlands",
+          "original_name": null
+        },
+        {
+          "id": 94521,
+          "name": "Warner Bros. International Television Production Sweden",
+          "original_name": null
+        },
+        {
+          "id": 182511,
+          "name": "Warner Bros. International Television Production Belgium",
+          "original_name": null
+        },
+        {
+          "id": 104828,
+          "name": "Warner Bros. International Television Production Switzerland",
+          "original_name": null
+        },
+        {
+          "id": 187131,
+          "name": "Warner Bros. International Television Production España",
+          "original_name": null
+        },
+        {
+          "id": 109759,
+          "name": "Warner Bros. International Television Production Germany",
+          "original_name": null
+        },
+        {
+          "id": 202847,
+          "name": "Warner Bros International Television Production Japan",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "company",
+      "query": "Sony Pictures Animation",
+      "http": 200,
+      "hits": [
+        {
+          "id": 2251,
+          "name": "Sony Pictures Animation",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "star wars",
+      "http": 200,
+      "hits": [
+        {
+          "id": 375109,
+          "name": "star wars rebels",
+          "original_name": null
+        },
+        {
+          "id": 388309,
+          "name": "star wars minute",
+          "original_name": null
+        },
+        {
+          "id": 379580,
+          "name": "star wars: maul - shadow lord",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "star wars universe",
+      "http": 200,
+      "hits": []
+    },
+    {
+      "kind": "keyword",
+      "query": "monsterverse",
+      "http": 200,
+      "hits": [
+        {
+          "id": 380322,
+          "name": "monsterverse",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "godzilla",
+      "http": 200,
+      "hits": [
+        {
+          "id": 257384,
+          "name": "godzilla",
+          "original_name": null
+        },
+        {
+          "id": 343383,
+          "name": "godzilla ichor",
+          "original_name": null
+        },
+        {
+          "id": 374092,
+          "name": "godzilla fan film",
+          "original_name": null
+        },
+        {
+          "id": 344632,
+          "name": "goodzilla",
+          "original_name": null
+        },
+        {
+          "id": 690,
+          "name": "gorilla",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "king kong",
+      "http": 200,
+      "hits": [
+        {
+          "id": 293178,
+          "name": "king kong",
+          "original_name": null
+        },
+        {
+          "id": 12354,
+          "name": "hong kong",
+          "original_name": null
+        },
+        {
+          "id": 5526,
+          "name": "ping pong",
+          "original_name": null
+        },
+        {
+          "id": 357529,
+          "name": "king kora",
+          "original_name": null
+        },
+        {
+          "id": 215968,
+          "name": "donkey kong",
+          "original_name": null
+        },
+        {
+          "id": 284582,
+          "name": "hong kong citizens",
+          "original_name": null
+        },
+        {
+          "id": 281604,
+          "name": "hong kong mafia",
+          "original_name": null
+        },
+        {
+          "id": 327447,
+          "name": "hong kong drama",
+          "original_name": null
+        },
+        {
+          "id": 270719,
+          "name": "hong kong protests",
+          "original_name": null
+        },
+        {
+          "id": 357807,
+          "name": "hong kong drifter",
+          "original_name": null
+        },
+        {
+          "id": 336028,
+          "name": "hong kong tenement film",
+          "original_name": null
+        },
+        {
+          "id": 209985,
+          "name": "hong kong new wave",
+          "original_name": null
+        },
+        {
+          "id": 359604,
+          "name": "post 2019 hong kong",
+          "original_name": null
+        },
+        {
+          "id": 293126,
+          "name": "kiếm hiệp, hong kong",
+          "original_name": null
+        },
+        {
+          "id": 366615,
+          "name": "japanese occupation of hong kong",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "kaiju",
+      "http": 200,
+      "hits": [
+        {
+          "id": 161791,
+          "name": "kaiju",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "cult film",
+      "http": 200,
+      "hits": [
+        {
+          "id": 374649,
+          "name": "cult film",
+          "original_name": null
+        },
+        {
+          "id": 365278,
+          "name": "multfilm",
+          "original_name": null
+        },
+        {
+          "id": 335552,
+          "name": "film cut",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "cult classic",
+      "http": 200,
+      "hits": [
+        {
+          "id": 391007,
+          "name": "cult classic",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "machine learning",
+      "http": 200,
+      "hits": [
+        {
+          "id": 275292,
+          "name": "machine learning",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "pawnshop",
+      "http": 200,
+      "hits": [
+        {
+          "id": 163949,
+          "name": "pawnshop",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "forensic",
+      "http": 200,
+      "hits": [
+        {
+          "id": 160313,
+          "name": "forensic",
+          "original_name": null
+        },
+        {
+          "id": 157256,
+          "name": "forensic science",
+          "original_name": null
+        },
+        {
+          "id": 210598,
+          "name": "forensic archaeology",
+          "original_name": null
+        },
+        {
+          "id": 212512,
+          "name": "forensic psychology",
+          "original_name": null
+        },
+        {
+          "id": 308457,
+          "name": "forensic medicine",
+          "original_name": null
+        },
+        {
+          "id": 326293,
+          "name": "forensic evidence",
+          "original_name": null
+        },
+        {
+          "id": 11668,
+          "name": "forensic psychiatrist",
+          "original_name": null
+        },
+        {
+          "id": 343543,
+          "name": "forensic expert",
+          "original_name": null
+        },
+        {
+          "id": 307676,
+          "name": "forensic technology",
+          "original_name": null
+        },
+        {
+          "id": 211630,
+          "name": "forensic psychologist",
+          "original_name": null
+        },
+        {
+          "id": 252226,
+          "name": "forensic pathologist",
+          "original_name": null
+        },
+        {
+          "id": 339610,
+          "name": "forensic investigation",
+          "original_name": null
+        },
+        {
+          "id": 374001,
+          "name": "forensic clues",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "cold case",
+      "http": 200,
+      "hits": [
+        {
+          "id": 210662,
+          "name": "cold case",
+          "original_name": null
+        },
+        {
+          "id": 388083,
+          "name": "cold wave",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "historical documentary",
+      "http": 200,
+      "hits": [
+        {
+          "id": 321490,
+          "name": "historical documentary",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "engineering",
+      "http": 200,
+      "hits": [
+        {
+          "id": 10160,
+          "name": "engineering",
+          "original_name": null
+        },
+        {
+          "id": 163561,
+          "name": "genetic engineering",
+          "original_name": null
+        },
+        {
+          "id": 220057,
+          "name": "civil engineering",
+          "original_name": null
+        },
+        {
+          "id": 162356,
+          "name": "mechanical engineering",
+          "original_name": null
+        },
+        {
+          "id": 233254,
+          "name": "reverse engineering",
+          "original_name": null
+        },
+        {
+          "id": 243903,
+          "name": "social engineering",
+          "original_name": null
+        },
+        {
+          "id": 223541,
+          "name": "germline engineering",
+          "original_name": null
+        },
+        {
+          "id": 240538,
+          "name": "climate engineering",
+          "original_name": null
+        },
+        {
+          "id": 268274,
+          "name": "river engineering",
+          "original_name": null
+        },
+        {
+          "id": 373678,
+          "name": "bio‑engineering",
+          "original_name": null
+        },
+        {
+          "id": 382197,
+          "name": "hydraulic engineering",
+          "original_name": null
+        },
+        {
+          "id": 388617,
+          "name": "engineering students",
+          "original_name": null
+        },
+        {
+          "id": 390599,
+          "name": "software engineering",
+          "original_name": null
+        },
+        {
+          "id": 240537,
+          "name": "geo-engineering",
+          "original_name": null
+        },
+        {
+          "id": 325537,
+          "name": "radio telescope engineering",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "vehicle",
+      "http": 200,
+      "hits": [
+        {
+          "id": 293629,
+          "name": "vehicle",
+          "original_name": null
+        },
+        {
+          "id": 250125,
+          "name": "stolen vehicle",
+          "original_name": null
+        },
+        {
+          "id": 163795,
+          "name": "recreational vehicle",
+          "original_name": null
+        },
+        {
+          "id": 9779,
+          "name": "vehicle combat",
+          "original_name": null
+        },
+        {
+          "id": 245718,
+          "name": "armored vehicle",
+          "original_name": null
+        },
+        {
+          "id": 235495,
+          "name": "futuristic vehicle",
+          "original_name": null
+        },
+        {
+          "id": 251871,
+          "name": "haunted vehicle",
+          "original_name": null
+        },
+        {
+          "id": 347043,
+          "name": "vehicle team",
+          "original_name": null
+        },
+        {
+          "id": 329740,
+          "name": "modified vehicle",
+          "original_name": null
+        },
+        {
+          "id": 252729,
+          "name": "autonomous vehicle",
+          "original_name": null
+        },
+        {
+          "id": 168501,
+          "name": "amphibious vehicle",
+          "original_name": null
+        },
+        {
+          "id": 233535,
+          "name": "star vehicle",
+          "original_name": null
+        },
+        {
+          "id": 346408,
+          "name": "vehicle breakdown",
+          "original_name": null
+        },
+        {
+          "id": 359489,
+          "name": "vehicle crime",
+          "original_name": null
+        },
+        {
+          "id": 373952,
+          "name": "vehicle stunts",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "automobile",
+      "http": 200,
+      "hits": [
+        {
+          "id": 11695,
+          "name": "automobile",
+          "original_name": null
+        },
+        {
+          "id": 6134,
+          "name": "automobile industry",
+          "original_name": null
+        },
+        {
+          "id": 337234,
+          "name": "automobile company",
+          "original_name": null
+        },
+        {
+          "id": 215323,
+          "name": "automobile safety",
+          "original_name": null
+        },
+        {
+          "id": 338387,
+          "name": "automobiles",
+          "original_name": null
+        },
+        {
+          "id": 10040,
+          "name": "automotive",
+          "original_name": null
+        }
+      ]
+    },
+    {
+      "kind": "keyword",
+      "query": "car customization",
+      "http": 200,
+      "hits": []
+    }
+  ],
+  "collections": [
+    {
+      "id": 115575,
+      "http": 200,
+      "name": "Star Trek: Realidade Alternativa - Coleção",
+      "parts": [
+        {
+          "id": 13475,
+          "title": "Star Trek",
+          "original_title": "Star Trek",
+          "date": "2009-05-06"
+        },
+        {
+          "id": 54138,
+          "title": "Além da Escuridão - Star Trek",
+          "original_title": "Star Trek Into Darkness",
+          "date": "2013-05-05"
+        },
+        {
+          "id": 188927,
+          "title": "Star Trek: Sem Fronteiras",
+          "original_title": "Star Trek Beyond",
+          "date": "2016-07-07"
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "http": 200,
+      "name": "Jornada nas Estrelas: A Série Original - Coleção",
+      "parts": [
+        {
+          "id": 152,
+          "title": "Jornada nas Estrelas: O Filme",
+          "original_title": "Star Trek: The Motion Picture",
+          "date": "1979-12-07"
+        },
+        {
+          "id": 154,
+          "title": "Jornada nas Estrelas II: A Ira de Khan",
+          "original_title": "Star Trek II: The Wrath of Khan",
+          "date": "1982-06-04"
+        },
+        {
+          "id": 157,
+          "title": "Jornada nas Estrelas III: À Procura de Spock",
+          "original_title": "Star Trek III: The Search for Spock",
+          "date": "1984-06-01"
+        },
+        {
+          "id": 168,
+          "title": "Jornada nas Estrelas IV: A Volta para Casa",
+          "original_title": "Star Trek IV: The Voyage Home",
+          "date": "1986-11-26"
+        },
+        {
+          "id": 172,
+          "title": "Jornada nas Estrelas V: A Última Fronteira",
+          "original_title": "Star Trek V: The Final Frontier",
+          "date": "1989-06-09"
+        },
+        {
+          "id": 174,
+          "title": "Jornada nas Estrelas VI: A Terra Desconhecida",
+          "original_title": "Star Trek VI: The Undiscovered Country",
+          "date": "1991-12-06"
+        }
+      ]
+    },
+    {
+      "id": 115570,
+      "http": 200,
+      "name": "Jornada nas Estrelas: A Nova Geração - Coleção",
+      "parts": [
+        {
+          "id": 193,
+          "title": "Jornada nas Estrelas: Generations",
+          "original_title": "Star Trek: Generations",
+          "date": "1994-11-18"
+        },
+        {
+          "id": 199,
+          "title": "Jornada nas Estrelas: Primeiro Contato",
+          "original_title": "Star Trek: First Contact",
+          "date": "1996-11-22"
+        },
+        {
+          "id": 200,
+          "title": "Jornada nas Estrelas: Insurreição",
+          "original_title": "Star Trek: Insurrection",
+          "date": "1998-12-11"
+        },
+        {
+          "id": 201,
+          "title": "Jornada nas Estrelas: Nêmesis",
+          "original_title": "Star Trek: Nemesis",
+          "date": "2002-12-13"
+        }
+      ]
+    },
+    {
+      "id": 425164,
+      "http": 200,
+      "name": "Dragon Ball Z: Coleção",
+      "parts": [
+        {
+          "id": 28609,
+          "title": "Dragon Ball Z: Devolva-me Gohan",
+          "original_title": "ドラゴンボールＺ オラの悟飯をかえせッ!!",
+          "date": "1989-07-15"
+        },
+        {
+          "id": 39100,
+          "title": "Dragon Ball Z: O Homem Mais Forte do Mundo",
+          "original_title": "ドラゴンボールZ この世で一番強いヤツ",
+          "date": "1990-03-10"
+        },
+        {
+          "id": 39101,
+          "title": "Dragon Ball Z: A Árvore do Poder",
+          "original_title": "ドラゴンボールZ 地球まるごと超決戦",
+          "date": "1990-06-07"
+        },
+        {
+          "id": 39102,
+          "title": "Dragon Ball Z: Goku, o Super Saiyajin",
+          "original_title": "ドラゴンボールゼット 超スーパーサイヤ人じんだ孫そん悟ご空くう",
+          "date": "1991-03-19"
+        },
+        {
+          "id": 24752,
+          "title": "Dragon Ball Z: Uma Vingança Para Freeza",
+          "original_title": "ドラゴンボールZ とびっきりの最強対最強",
+          "date": "1991-07-20"
+        },
+        {
+          "id": 39103,
+          "title": "Dragon Ball Z: O Retorno de Cooler",
+          "original_title": "ドラゴンボールZ 激突!!100億パワーの戦士たち",
+          "date": "1992-03-07"
+        },
+        {
+          "id": 39104,
+          "title": "Dragon Ball Z: O Retorno dos Andróides",
+          "original_title": "ドラゴンボールＺ 極限バトル！三大超サイヤ人",
+          "date": "1992-07-11"
+        },
+        {
+          "id": 34433,
+          "title": "Dragon Ball Z: Broly – O Lendário Super Saiyajin",
+          "original_title": "ドラゴンボールＺ 燃え尽きろ!!熱戦・烈戦・超激戦",
+          "date": "1993-03-06"
+        },
+        {
+          "id": 39105,
+          "title": "Dragon Ball Z: A Batalha nos Dois Mundos",
+          "original_title": "ドラゴンボールZ 銀河ギリギリ!! ぶっちぎりの凄い奴",
+          "date": "1993-07-10"
+        },
+        {
+          "id": 44251,
+          "title": "Dragon Ball Z: O Retorno do Guerreiro Lendário",
+          "original_title": "ドラゴンボールＺ 危険なふたり！超戦士はねむれない",
+          "date": "1994-03-12"
+        },
+        {
+          "id": 39106,
+          "title": "Dragon Ball Z: O Combate Final, Bio-Broly",
+          "original_title": "ドラゴンボールＺ 超戦士撃破!!勝のはオレだ",
+          "date": "1994-07-09"
+        },
+        {
+          "id": 39107,
+          "title": "Dragon Ball Z: Uma Nova Fusão",
+          "original_title": "ドラゴンボールZ 復活のフュージョン!! 悟空とベジータ",
+          "date": "1995-03-04"
+        },
+        {
+          "id": 39108,
+          "title": "Dragon Ball Z: O Ataque do Dragão",
+          "original_title": "ドラゴンボールZ 龍拳爆発!!悟空がやらねば誰がやる",
+          "date": "1995-07-15"
+        },
+        {
+          "id": 303857,
+          "title": "Dragon Ball Z: O Renascimento de Freeza",
+          "original_title": "ドラゴンボールZ 復活の「F」",
+          "date": "2015-04-18"
+        },
+        {
+          "id": 126963,
+          "title": "Dragon Ball Z: A Batalha dos Deuses",
+          "original_title": "ドラゴンボールZ 神と神",
+          "date": "2013-03-30"
+        }
+      ]
+    },
+    {
+      "id": 620873,
+      "http": 200,
+      "name": "Dragon Ball Super: Coleção",
+      "parts": [
+        {
+          "id": 503314,
+          "title": "Dragon Ball Super: Broly",
+          "original_title": "ドラゴンボール超 ブロリー",
+          "date": "2018-12-14"
+        },
+        {
+          "id": 610150,
+          "title": "Dragon Ball Super: Super Hero",
+          "original_title": "ドラゴンボール超 スーパーヒーロー",
+          "date": "2022-06-11"
+        }
+      ]
+    },
+    {
+      "id": 386410,
+      "http": 200,
+      "name": "Dragon Ball: Coleção",
+      "parts": [
+        {
+          "id": 39145,
+          "title": "Dragon Ball: A Bela Adormecida no Castelo do Diabo",
+          "original_title": "ドラゴンボール 魔神城のねむり姫",
+          "date": "1987-07-18"
+        },
+        {
+          "id": 39148,
+          "title": "Dragon Ball: Em Busca do Poder",
+          "original_title": "ドラゴンボール 最強への道",
+          "date": "1996-03-04"
+        },
+        {
+          "id": 116776,
+          "title": "Dragon Ball: Uma Aventura Mística",
+          "original_title": "ドラゴンボール 魔訶不思議大冒険",
+          "date": "1988-07-09"
+        },
+        {
+          "id": 39144,
+          "title": "Dragon Ball: A Lenda de Shenlong",
+          "original_title": "ドラゴンボール 神龍の伝説",
+          "date": "1986-12-20"
+        }
+      ]
+    },
+    {
+      "id": 1775481,
+      "http": 200,
+      "name": "Naruto Shippuden",
+      "parts": [
+        {
+          "id": 20982,
+          "title": "Naruto Shippuden: O Filme",
+          "original_title": "劇場版 NARUTO -ナルト- 疾風伝",
+          "date": "2007-08-04"
+        },
+        {
+          "id": 17581,
+          "title": "Naruto Shippuden O Filme: Laços",
+          "original_title": "劇場版 NARUTO -ナルト- 疾風伝 絆",
+          "date": "2008-08-02"
+        },
+        {
+          "id": 36728,
+          "title": "Naruto Shippuden O Filme: Herdeiros da Vontade do Fogo",
+          "original_title": "劇場版 NARUTO -ナルト- 疾風伝 火の意志を継ぐ者",
+          "date": "2009-08-01"
+        },
+        {
+          "id": 50723,
+          "title": "Naruto Shippuden O Filme: A Torre Perdida",
+          "original_title": "劇場版 NARUTO -ナルト- 疾風伝 ザ・ロストタワー",
+          "date": "2010-07-31"
+        },
+        {
+          "id": 75624,
+          "title": "Naruto Shippuden O Filme: Prisão de Sangue",
+          "original_title": "劇場版 NARUTO -ナルト- ブラッド・プリズン",
+          "date": "2011-07-30"
+        }
+      ]
+    },
+    {
+      "id": 23616,
+      "http": 200,
+      "name": "Naruto: Coleção",
+      "parts": [
+        {
+          "id": 16907,
+          "title": "Naruto: O Confronto Ninja no País da Neve",
+          "original_title": "劇場版 NARUTO 大活劇! 雪姫忍法帖だってばよ!!",
+          "date": "2004-08-21"
+        },
+        {
+          "id": 16910,
+          "title": "Naruto: A Lenda da Pedra de Gelel",
+          "original_title": "劇場版 NARUTO -ナルト- 大激突!幻の地底遺跡だってばよ",
+          "date": "2005-08-06"
+        },
+        {
+          "id": 18861,
+          "title": "Naruto: Guardiões do Reino da Lua Crescente",
+          "original_title": "劇場版 NARUTO -ナルト- 大興奮!みかづき島のアニマル騒動だってばよ",
+          "date": "2006-08-05"
+        },
+        {
+          "id": 118406,
+          "title": "Naruto Shippuden O Filme: Caminho do Ninja",
+          "original_title": "ROAD TO NINJA -NARUTO THE MOVIE-",
+          "date": "2012-07-28"
+        },
+        {
+          "id": 317442,
+          "title": "The Last Naruto: O Filme",
+          "original_title": "THE LAST -NARUTO THE MOVIE-",
+          "date": "2014-12-06"
+        },
+        {
+          "id": 347201,
+          "title": "Boruto: Naruto O Filme",
+          "original_title": "BORUTO -NARUTO THE MOVIE-",
+          "date": "2015-08-07"
+        }
+      ]
+    },
+    {
+      "id": 1443836,
+      "http": 200,
+      "name": "火影忍者OVA",
+      "parts": [
+        {
+          "id": 619432,
+          "title": "A Grande Gincana da Vila da Folha",
+          "original_title": "劇場版 NARUTO -ナルト- 木ノ葉の里の大うん動会",
+          "date": "2004-08-21"
+        },
+        {
+          "id": 410685,
+          "title": "Naruto: OVA 2 - Batalha na Cachoeira Escondida. Eu sou o Herói!",
+          "original_title": "NARUTO -ナルト- 滝隠れの死闘 オレが英雄だってばよ!",
+          "date": "2003-12-20"
+        },
+        {
+          "id": 189349,
+          "title": "O Exame Chūnin das Chamas! Naruto vs Konohamaru!",
+          "original_title": "炎の中忍試験！ナルトvs木ノ葉丸！！",
+          "date": "2011-07-30"
+        },
+        {
+          "id": 609197,
+          "title": "Naruto: O Gênio e os Três Desejos, Acredite!",
+          "original_title": "劇場版 NARUTO -ナルト- そよ風伝 ナルトと魔神と3つのお願いだってばよ！！",
+          "date": "2010-07-31"
+        },
+        {
+          "id": 699249,
+          "title": "NARUTO -ナルト- THE CROSS ROADS",
+          "original_title": "NARUTO -ナルト- THE CROSS ROADS",
+          "date": "2009-12-19"
+        },
+        {
+          "id": 698940,
+          "title": "火影忍者 x UT",
+          "original_title": "火影忍者 x UT",
+          "date": "2011-01-01"
+        },
+        {
+          "id": 1017204,
+          "title": "ナルトが火影になった日",
+          "original_title": "ナルトが火影になった日",
+          "date": "2016-07-06"
+        },
+        {
+          "id": 699254,
+          "title": "NARUTO−ナルト− 疾風伝 OVA マダラ vs 柱間",
+          "original_title": "NARUTO−ナルト− 疾風伝 OVA マダラ vs 柱間",
+          "date": "2012-02-23"
+        },
+        {
+          "id": 1494805,
+          "title": "NARUTO 疾風伝「疾風! \"木ノ葉学園\"伝」",
+          "original_title": "NARUTO 疾風伝「疾風! \"木ノ葉学園\"伝」",
+          "date": "2008-06-08"
+        }
+      ]
+    },
+    {
+      "id": 34055,
+      "http": 200,
+      "name": "Pokémon: Coleção",
+      "parts": [
+        {
+          "id": 12599,
+          "title": "Pokémon: O Filme 2000 - O Poder de Um",
+          "original_title": "劇場版ポケットモンスター 幻のポケモン ルギア爆誕",
+          "date": "1999-07-17"
+        },
+        {
+          "id": 12600,
+          "title": "Pokémon 4: Viajantes do Tempo",
+          "original_title": "劇場版ポケットモンスター セレビィ 時を超えた遭遇",
+          "date": "2001-07-07"
+        },
+        {
+          "id": 33875,
+          "title": "Heróis Pokémon: Latios & Latias",
+          "original_title": "劇場版ポケットモンスター 水の都の護神 ラティアスとラティオス",
+          "date": "2002-07-13"
+        },
+        {
+          "id": 10228,
+          "title": "Pokémon: O Filme - Mewtwo Contra-Ataca",
+          "original_title": "劇場版ポケットモンスター ミュウツーの逆襲",
+          "date": "1998-07-18"
+        },
+        {
+          "id": 10991,
+          "title": "Pokémon 3: O Feitiço dos Unown",
+          "original_title": "劇場版ポケットモンスター 結晶塔の帝王 ENTEI",
+          "date": "2000-07-08"
+        }
+      ]
+    },
+    {
+      "id": 661029,
+      "http": 200,
+      "name": "Coleção Pokémon: XY",
+      "parts": [
+        {
+          "id": 303903,
+          "title": "Pokémon o Filme: Diancie e o Casulo da Destruição",
+          "original_title": "ポケモン・ザ・ムービーXY 破壊の繭とディアンシー",
+          "date": "2014-07-19"
+        },
+        {
+          "id": 350499,
+          "title": "Pokémon o Filme: Hoopa e o Duelo Lendário",
+          "original_title": "ポケモン・ザ・ムービーXY 光輪の超魔神 フーパ",
+          "date": "2015-07-18"
+        },
+        {
+          "id": 382190,
+          "title": "Pokémon o Filme: Volcanion e a Maravilha Mecânica",
+          "original_title": "ポケモン・ザ・ムービーXY&Z ボルケニオンと機巧のマギアナ",
+          "date": "2016-07-16"
+        }
+      ]
+    },
+    {
+      "id": 1573696,
+      "http": 200,
+      "name": "ポケモン不思議のダンジョン シリーズ",
+      "parts": [
+        {
+          "id": 613251,
+          "title": "Pokémon Mystery Dungeon: Team Go-Getters Out of the Gate!",
+          "original_title": "Pokémon Mystery Dungeon: Team Go-Getters Out of the Gate!",
+          "date": "2006-09-08"
+        },
+        {
+          "id": 456679,
+          "title": "ポケモン不思議のダンジョン　時の探検隊・闇の探検隊",
+          "original_title": "ポケモン不思議のダンジョン　時の探検隊・闇の探検隊",
+          "date": "2007-09-09"
+        },
+        {
+          "id": 697885,
+          "title": "ポケモン不思議のダンジョン 空の探検隊 〜時と闇をめぐる最後の冒険〜",
+          "original_title": "ポケモン不思議のダンジョン 空の探検隊 〜時と闇をめぐる最後の冒険〜",
+          "date": "2009-04-12"
+        }
+      ]
+    },
+    {
+      "id": 661025,
+      "http": 200,
+      "name": "Coleção Pokémon: Geração Avançada",
+      "parts": [
+        {
+          "id": 36218,
+          "title": "Pokémon 6: Jirachi - Realizador de Desejos",
+          "original_title": "劇場版ポケットモンスター アドバンスジェネレーション 七夜の願い星 ジラーチ",
+          "date": "2003-07-19"
+        },
+        {
+          "id": 34065,
+          "title": "Pokémon 7: Alma Gêmea",
+          "original_title": "劇場版ポケットモンスター アドバンスジェネレーション 裂空の訪問者 デオキシス",
+          "date": "2004-07-22"
+        },
+        {
+          "id": 34067,
+          "title": "Pokémon: Lucario e o Mistério de Mew",
+          "original_title": "劇場版ポケットモンスター アドバンスジェネレーション ミュウと波導の勇者 ルカリオ",
+          "date": "2005-07-16"
+        },
+        {
+          "id": 16808,
+          "title": "Pokémon Ranger e o Lendário Templo do Mar",
+          "original_title": "劇場版ポケットモンスター アドバンスジェネレーション ポケモンレンジャーと蒼海の王子 マナフィ",
+          "date": "2006-07-15"
+        }
+      ]
+    },
+    {
+      "id": 661031,
+      "http": 200,
+      "name": "Coleção Pokémon: Continuidade Alternativa",
+      "parts": [
+        {
+          "id": 436931,
+          "title": "Pokémon - O Filme: Eu Escolho Você!",
+          "original_title": "劇場版 ポケットモンスター キミにきめた！",
+          "date": "2017-07-15"
+        },
+        {
+          "id": 494407,
+          "title": "Pokémon, o Filme: O Poder de Todos",
+          "original_title": "劇場版ポケットモンスター みんなの物語",
+          "date": "2018-07-13"
+        },
+        {
+          "id": 662708,
+          "title": "Pokémon, o Filme: Segredos da Selva",
+          "original_title": "劇場版ポケットモンスター ココ",
+          "date": "2020-12-25"
+        }
+      ]
+    },
+    {
+      "id": 661028,
+      "http": 200,
+      "name": "Coleção Pokémon: Preto e Branco",
+      "parts": [
+        {
+          "id": 88557,
+          "title": "Pokémon o Filme: Branco - Victini e Zekrom",
+          "original_title": "劇場版ポケットモンスター ベストウイッシュ ビクティニと黒き英雄 ゼクロム",
+          "date": "2011-07-16"
+        },
+        {
+          "id": 115223,
+          "title": "Pokémon o Filme: Preto - Victini e Reshiram",
+          "original_title": "劇場版ポケットモンスター ベストウイッシュ ビクティニと白き英雄 レシラム",
+          "date": "2011-07-16"
+        },
+        {
+          "id": 150213,
+          "title": "Pokémon o Filme: Kyurem contra a Espada da Justiça",
+          "original_title": "劇場版ポケットモンスター ベストウイッシュ キュレムVS聖剣士 ケルディオ",
+          "date": "2012-07-13"
+        },
+        {
+          "id": 227679,
+          "title": "Pokémon o Filme: Genesect e a Lenda Revelada",
+          "original_title": "劇場版ポケットモンスター ベストウイッシュ 神速のゲノセクト ミュウツー覚醒",
+          "date": "2013-07-13"
+        }
+      ]
+    },
+    {
+      "id": 661026,
+      "http": 200,
+      "name": "Coleção Pokémon: Diamante e Pérola",
+      "parts": [
+        {
+          "id": 25961,
+          "title": "Pokémon: O Pesadelo de Darkrai",
+          "original_title": "劇場版ポケットモンスター ダイヤモンド&パール ディアルガVSパルキアVSダークライ",
+          "date": "2007-07-14"
+        },
+        {
+          "id": 47292,
+          "title": "Pokémon: Giratina e o Cavaleiro do Céu",
+          "original_title": "劇場版ポケットモンスター ダイヤモンド&パール ギラティナと氷空（そら）の花束 シェイミ",
+          "date": "2008-07-19"
+        },
+        {
+          "id": 39057,
+          "title": "Pokémon: Arceus e a Jóia da Vida",
+          "original_title": "劇場版ポケットモンスター ダイヤモンド&パール アルセウス 超克の時空へ",
+          "date": "2009-07-18"
+        },
+        {
+          "id": 50087,
+          "title": "Pokémon: Zoroark - Mestre das Ilusões",
+          "original_title": "劇場版ポケットモンスター ダイヤモンド&パール 幻影の覇者 ゾロアーク",
+          "date": "2010-07-10"
+        }
+      ]
+    },
+    {
+      "id": 8650,
+      "http": 200,
+      "name": "Transformers: Coleção",
+      "parts": [
+        {
+          "id": 1858,
+          "title": "Transformers",
+          "original_title": "Transformers",
+          "date": "2007-06-27"
+        },
+        {
+          "id": 8373,
+          "title": "Transformers: A Vingança dos Derrotados",
+          "original_title": "Transformers: Revenge of the Fallen",
+          "date": "2009-06-19"
+        },
+        {
+          "id": 38356,
+          "title": "Transformers: O Lado Oculto da Lua",
+          "original_title": "Transformers: Dark of the Moon",
+          "date": "2011-06-28"
+        },
+        {
+          "id": 91314,
+          "title": "Transformers: A Era da Extinção",
+          "original_title": "Transformers: Age of Extinction",
+          "date": "2014-06-25"
+        },
+        {
+          "id": 335988,
+          "title": "Transformers: O Último Cavaleiro",
+          "original_title": "Transformers: The Last Knight",
+          "date": "2017-06-16"
+        }
+      ]
+    },
+    {
+      "id": 544669,
+      "http": 200,
+      "name": "Minions: Coleção",
+      "parts": [
+        {
+          "id": 211672,
+          "title": "Minions",
+          "original_title": "Minions",
+          "date": "2015-06-17"
+        },
+        {
+          "id": 438148,
+          "title": "Minions 2: A Origem de Gru",
+          "original_title": "Minions: The Rise of Gru",
+          "date": "2022-06-29"
+        },
+        {
+          "id": 1315772,
+          "title": "Minions & Monstros",
+          "original_title": "Minions & Monsters",
+          "date": "2026-06-24"
+        }
+      ]
+    },
+    {
+      "id": 1704573,
+      "http": 200,
+      "name": "Minions & More Collection",
+      "parts": [
+        {
+          "id": 1029119,
+          "title": "Curtas dos Minions 1",
+          "original_title": "Minions & More Volume 1",
+          "date": "2022-09-27"
+        },
+        {
+          "id": 1045644,
+          "title": "Curtas dos Minions 2",
+          "original_title": "Minions & More Volume 2",
+          "date": "2022-11-08"
+        }
+      ]
+    },
+    {
+      "id": 89137,
+      "http": 200,
+      "name": "Como Treinar o Seu Dragão: Coleção",
+      "parts": [
+        {
+          "id": 10191,
+          "title": "Como Treinar o Seu Dragão",
+          "original_title": "How to Train Your Dragon",
+          "date": "2010-03-18"
+        },
+        {
+          "id": 82702,
+          "title": "Como Treinar o seu Dragão 2",
+          "original_title": "How to Train Your Dragon 2",
+          "date": "2014-06-05"
+        },
+        {
+          "id": 166428,
+          "title": "Como Treinar o Seu Dragão 3",
+          "original_title": "How to Train Your Dragon: The Hidden World",
+          "date": "2019-01-03"
+        }
+      ]
+    },
+    {
+      "id": 1458864,
+      "http": 200,
+      "name": "Como Treinar o Seu Dragão (Live-Action) Coleção",
+      "parts": [
+        {
+          "id": 1087192,
+          "title": "Como Treinar o Seu Dragão",
+          "original_title": "How to Train Your Dragon",
+          "date": "2025-06-06"
+        },
+        {
+          "id": 1458319,
+          "title": "Como Treinar o Seu Dragão 2",
+          "original_title": "How to Train Your Dragon 2",
+          "date": "2027-05-20"
+        }
+      ]
+    },
+    {
+      "id": 115762,
+      "http": 200,
+      "name": "Alien vs. Predador: Coleção",
+      "parts": [
+        {
+          "id": 395,
+          "title": "Alien vs. Predador",
+          "original_title": "AVP: Alien vs. Predator",
+          "date": "2004-08-12"
+        },
+        {
+          "id": 440,
+          "title": "Alien vs. Predador 2",
+          "original_title": "Aliens vs Predator: Requiem",
+          "date": "2007-12-25"
+        }
+      ]
+    },
+    {
+      "id": 135416,
+      "http": 200,
+      "name": "Prometheus: Coleção",
+      "parts": [
+        {
+          "id": 70981,
+          "title": "Prometheus",
+          "original_title": "Prometheus",
+          "date": "2012-05-30"
+        },
+        {
+          "id": 126889,
+          "title": "Alien: Covenant",
+          "original_title": "Alien: Covenant",
+          "date": "2017-05-09"
+        }
+      ]
+    },
+    {
+      "id": 535313,
+      "http": 200,
+      "name": "Godzilla: Coleção",
+      "parts": [
+        {
+          "id": 373571,
+          "title": "Godzilla II: Rei dos Monstros",
+          "original_title": "Godzilla: King of the Monsters",
+          "date": "2019-05-29"
+        },
+        {
+          "id": 124905,
+          "title": "Godzilla",
+          "original_title": "Godzilla",
+          "date": "2014-05-14"
+        }
+      ]
+    },
+    {
+      "id": 374511,
+      "http": 200,
+      "name": "Godzilla Era Heisei: Coleção",
+      "parts": [
+        {
+          "id": 18289,
+          "title": "Godzilla VS Biollante",
+          "original_title": "ゴジラvsビオランテ",
+          "date": "1989-12-16"
+        },
+        {
+          "id": 36679,
+          "title": "Godzilla Contra o Monstro do Mal",
+          "original_title": "ゴジラvsキングギドラ",
+          "date": "1991-12-14"
+        },
+        {
+          "id": 39465,
+          "title": "Godzilla: A Batalha do Século",
+          "original_title": "ゴジラvsモスラ",
+          "date": "1992-12-12"
+        },
+        {
+          "id": 6593,
+          "title": "Godzilla vs. Mechagodzilla II",
+          "original_title": "ゴジラvsメカゴジラ",
+          "date": "1993-12-11"
+        },
+        {
+          "id": 39466,
+          "title": "Godzilla vs. SpaceGodzilla",
+          "original_title": "ゴジラvsスペースゴジラ",
+          "date": "1994-12-10"
+        },
+        {
+          "id": 12561,
+          "title": "Godzilla VS. Destoroyah",
+          "original_title": "ゴジラvsデストロイア",
+          "date": "1995-12-09"
+        },
+        {
+          "id": 421467,
+          "title": "O Retorno de Godzilla",
+          "original_title": "ゴジラ",
+          "date": "1984-12-15"
+        }
+      ]
+    },
+    {
+      "id": 374512,
+      "http": 200,
+      "name": "Godzilla Era Millennium: Coleção",
+      "parts": [
+        {
+          "id": 10643,
+          "title": "Godzilla 2000",
+          "original_title": "ゴジラ2000 ミレニアム",
+          "date": "1999-12-11"
+        },
+        {
+          "id": 39468,
+          "title": "Godzilla vs Megaguirus",
+          "original_title": "ゴジラ×メガギラス G消滅作戦",
+          "date": "2000-12-16"
+        },
+        {
+          "id": 36243,
+          "title": "Godzilla, Mothra e King Ghidorah: Ataque Total de Monstros Gigantes (GMK)",
+          "original_title": "ゴジラ・モスラ・キングギドラ大怪獣総進撃",
+          "date": "2001-12-15"
+        },
+        {
+          "id": 12636,
+          "title": "Godzilla vs Mechagodzilla",
+          "original_title": "ゴジラ×メカゴジラ",
+          "date": "2002-11-02"
+        },
+        {
+          "id": 39469,
+          "title": "Godzilla: Tokyo S.O.S",
+          "original_title": "ゴジラ×モスラ×メカゴジラ／東京SOS",
+          "date": "2003-12-13"
+        },
+        {
+          "id": 15767,
+          "title": "Godzilla: Batalha final",
+          "original_title": "ゴジラ ファイナルウォーズ",
+          "date": "2004-12-04"
+        }
+      ]
+    },
+    {
+      "id": 813157,
+      "http": 200,
+      "name": "Godzilla Americanizado: Coleção",
+      "parts": [
+        {
+          "id": 18983,
+          "title": "Godzilla: O Rei dos Monstros",
+          "original_title": "Godzilla, King of the Monsters!",
+          "date": "1956-04-27"
+        },
+        {
+          "id": 329237,
+          "title": "Gigantis, the Fire Monster",
+          "original_title": "Gigantis, the Fire Monster",
+          "date": "1959-05-21"
+        },
+        {
+          "id": 686487,
+          "title": "King Kong vs. Godzilla",
+          "original_title": "King Kong vs. Godzilla",
+          "date": "1963-06-26"
+        },
+        {
+          "id": 39256,
+          "title": "Godzilla 1985",
+          "original_title": "Godzilla 1985",
+          "date": "1985-08-23"
+        }
+      ]
+    },
+    {
+      "id": 535790,
+      "http": 200,
+      "name": "Godzilla (Animação): Coleção",
+      "parts": [
+        {
+          "id": 449574,
+          "title": "Godzilla: Planeta dos Monstros",
+          "original_title": "GODZILLA 怪獣惑星",
+          "date": "2017-11-17"
+        },
+        {
+          "id": 492719,
+          "title": "Godzilla: Cidade no Limiar da Batalha",
+          "original_title": "GODZILLA 決戦機動増殖都市",
+          "date": "2018-05-18"
+        },
+        {
+          "id": 536115,
+          "title": "Godzilla: O Devorador de Planetas",
+          "original_title": "GODZILLA 星を喰う者",
+          "date": "2018-11-09"
+        }
+      ]
+    },
+    {
+      "id": 1539140,
+      "http": 200,
+      "name": "Godzilla x Kong Collection",
+      "parts": [
+        {
+          "id": 823464,
+          "title": "Godzilla e Kong: O Novo Império",
+          "original_title": "Godzilla x Kong: The New Empire",
+          "date": "2024-03-27"
+        },
+        {
+          "id": 1288438,
+          "title": "Godzilla e Kong: Supernova",
+          "original_title": "Godzilla x Kong: Supernova",
+          "date": "2027-03-24"
+        },
+        {
+          "id": 399566,
+          "title": "Godzilla vs. Kong",
+          "original_title": "Godzilla vs. Kong",
+          "date": "2021-03-24"
+        }
+      ]
+    },
+    {
+      "id": 1474814,
+      "http": 200,
+      "name": "Godzilla (Reiwa): Coleção",
+      "parts": [
+        {
+          "id": 940721,
+          "title": "Godzilla Minus One",
+          "original_title": "ゴジラ-1.0",
+          "date": "2023-11-03"
+        },
+        {
+          "id": 1381071,
+          "title": "Godzilla Minus Zero",
+          "original_title": "ゴジラ-0.0",
+          "date": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "id": 374509,
+      "http": 200,
+      "name": "Godzilla Era Showa: Coleção",
+      "parts": [
+        {
+          "id": 1678,
+          "title": "Godzilla",
+          "original_title": "ゴジラ",
+          "date": "1954-11-03"
+        },
+        {
+          "id": 1679,
+          "title": "Godzilla Contra-Ataca",
+          "original_title": "ゴジラの逆襲",
+          "date": "1955-04-24"
+        },
+        {
+          "id": 1680,
+          "title": "King Kong Contra Godzilla",
+          "original_title": "キングコング対ゴジラ",
+          "date": "1962-08-11"
+        },
+        {
+          "id": 1682,
+          "title": "Godzilla Contra a Ilha Sagrada",
+          "original_title": "モスラ対ゴジラ",
+          "date": "1964-04-29"
+        },
+        {
+          "id": 15766,
+          "title": "Ghidrah: O Monstro Tricéfalo",
+          "original_title": "三大怪獣　地球最大の決戦",
+          "date": "1964-12-20"
+        },
+        {
+          "id": 19545,
+          "title": "A Guerra dos Monstros",
+          "original_title": "怪獣大戦争",
+          "date": "1965-12-19"
+        },
+        {
+          "id": 3115,
+          "title": "Ebirah, O Terror dos Abismos",
+          "original_title": "ゴジラ・エビラ・モスラ　南海の大決闘",
+          "date": "1966-12-17"
+        },
+        {
+          "id": 18627,
+          "title": "O Filho de Godzilla",
+          "original_title": "怪獣島の決戦 ゴジラの息子",
+          "date": "1967-12-16"
+        },
+        {
+          "id": 3107,
+          "title": "O Despertar dos Monstros",
+          "original_title": "怪獣総進撃",
+          "date": "1968-08-01"
+        },
+        {
+          "id": 39462,
+          "title": "Monstrolândia",
+          "original_title": "ゴジラ・ミニラ・ガバラ オール怪獣大進撃",
+          "date": "1969-12-20"
+        },
+        {
+          "id": 39464,
+          "title": "Os Monstros Invadem A Terra",
+          "original_title": "ゴジラ対ヘドラ",
+          "date": "1971-07-24"
+        },
+        {
+          "id": 19336,
+          "title": "Godzilla, O Rei Dos Monstros",
+          "original_title": "地球攻撃命令 ゴジラ対ガイガン",
+          "date": "1972-03-12"
+        },
+        {
+          "id": 39264,
+          "title": "Monstros De Outros Espaços",
+          "original_title": "ゴジラ対メガロ",
+          "date": "1973-03-17"
+        },
+        {
+          "id": 38582,
+          "title": "A Odisséia Dos Monstros",
+          "original_title": "ゴジラ対メカゴジラ",
+          "date": "1974-03-21"
+        },
+        {
+          "id": 19333,
+          "title": "A Fúria Dos Monstros",
+          "original_title": "メカゴジラの逆襲",
+          "date": "1975-03-15"
+        }
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "case": "MonsterVerse",
+      "media": "movie",
+      "params": {
+        "with_keywords": "380322",
+        "sort_by": "popularity.desc"
+      },
+      "http": 200,
+      "total": 6,
+      "sample": [
+        {
+          "id": 823464,
+          "title": "Godzilla e Kong: O Novo Império",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ]
+        },
+        {
+          "id": 124905,
+          "title": "Godzilla",
+          "genre_ids": [
+            28,
+            18,
+            878
+          ]
+        },
+        {
+          "id": 373571,
+          "title": "Godzilla II: Rei dos Monstros",
+          "genre_ids": [
+            878,
+            28
+          ]
+        },
+        {
+          "id": 399566,
+          "title": "Godzilla vs. Kong",
+          "genre_ids": [
+            28,
+            878,
+            12
+          ]
+        },
+        {
+          "id": 293167,
+          "title": "Kong: A Ilha da Caveira",
+          "genre_ids": [
+            28,
+            12,
+            14
+          ]
+        },
+        {
+          "id": 1288438,
+          "title": "Godzilla e Kong: Supernova",
+          "genre_ids": [
+            878,
+            28,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Godzilla",
+      "media": "movie",
+      "params": {
+        "with_keywords": "257384",
+        "sort_by": "popularity.desc"
+      },
+      "http": 200,
+      "total": 73,
+      "sample": [
+        {
+          "id": 1381071,
+          "title": "Godzilla Minus Zero",
+          "genre_ids": [
+            878,
+            27,
+            28
+          ]
+        },
+        {
+          "id": 940721,
+          "title": "Godzilla Minus One",
+          "genre_ids": [
+            878,
+            27,
+            28
+          ]
+        },
+        {
+          "id": 823464,
+          "title": "Godzilla e Kong: O Novo Império",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ]
+        },
+        {
+          "id": 124905,
+          "title": "Godzilla",
+          "genre_ids": [
+            28,
+            18,
+            878
+          ]
+        },
+        {
+          "id": 373571,
+          "title": "Godzilla II: Rei dos Monstros",
+          "genre_ids": [
+            878,
+            28
+          ]
+        },
+        {
+          "id": 399566,
+          "title": "Godzilla vs. Kong",
+          "genre_ids": [
+            28,
+            878,
+            12
+          ]
+        },
+        {
+          "id": 315011,
+          "title": "Shin Godzilla",
+          "genre_ids": [
+            28,
+            878,
+            27
+          ]
+        },
+        {
+          "id": 929,
+          "title": "Godzilla",
+          "genre_ids": [
+            878,
+            28,
+            53
+          ]
+        },
+        {
+          "id": 1678,
+          "title": "Godzilla",
+          "genre_ids": [
+            53,
+            27,
+            878
+          ]
+        },
+        {
+          "id": 1680,
+          "title": "King Kong Contra Godzilla",
+          "genre_ids": [
+            878,
+            14,
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Cinema cult",
+      "media": "movie",
+      "params": {
+        "with_keywords": "374649|391007",
+        "sort_by": "popularity.desc",
+        "vote_count.gte": 10,
+        "without_genres": "99"
+      },
+      "http": 200,
+      "total": 4,
+      "sample": [
+        {
+          "id": 540,
+          "title": "D.E.B.S. - As Super Espiãs",
+          "genre_ids": [
+            28,
+            35,
+            10749
+          ]
+        },
+        {
+          "id": 24018,
+          "title": "Glen ou Glenda",
+          "genre_ids": [
+            18
+          ]
+        },
+        {
+          "id": 83957,
+          "title": "Rapture",
+          "genre_ids": [
+            18,
+            10749
+          ]
+        },
+        {
+          "id": 68334,
+          "title": "Doctor in Love",
+          "genre_ids": [
+            35,
+            10749
+          ]
+        }
+      ]
+    }
+  ]
+}
