@@ -233,6 +233,15 @@ if sp_path.exists():
  CM.update(sp_art)
  assert all(c['status']=='approved' for c in covers)
 
+live_path=ROOT/'docs/spotlight-live/artwork.json'
+if live_path.exists():
+ live={r['id']:r for r in read('docs/spotlight-live/artwork.json')}
+ assert len(live)==8 and set(live)=={f['id'] for f in next(h for h in new if h['id']=='hub-spotlight')['folders']}
+ for id,r in live.items():
+  f=F[id][1];assert r['list_id']==f['sources'][0]['tmdbId'] and r['font_px']==68 and r['dimensions']==[1280,720]
+  assert r['source']['path'] and r['list_count']>0 and r['list_fingerprint']
+ CM.update(live)
+
 prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
 for c in covers:
  h,f=F[c['folder_id']]

@@ -1,0 +1,41 @@
+name: Refresh V2 Spotlight and rolling distribution candidate
+on:
+  schedule:
+    - cron: '15 9 * * *'
+  workflow_dispatch:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - scripts/render-spotlight-live.py
+      - scripts/export-collections-v2.py
+      - docs/spotlight-live/refresh-request.json
+      - .github/workflows/refresh-collections-v2-live.yml
+permissions:
+  contents: write
+concurrency:
+  group: v2-live-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: collections-v2-spotlight-covers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0 opencv-python-headless==4.12.0.88
+      - run: python scripts/render-spotlight-live.py
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - run: python tests/validate-collections-v2.py
+      - run: python scripts/export-collections-v2.py
+      - run: |
+          git add covers/destaques/*-v4-type68-live.webp docs/spotlight-live/artwork.json docs/spotlight-live/preview.jpg config/collections-v2.json config/collections-v2-cover-status.json exports/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh actual Spotlight lists and dated V2 export"
+          git push origin HEAD
