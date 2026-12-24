@@ -10,7 +10,8 @@
       "media_type": "movie",
       "tmdb_id": 429,
       "backdrop_path": "/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
-      "selection": "Obra representativa selecionada"
+      "selection": "Obra representativa selecionada",
+      "crop_centering": 0.46
     },
     "palette": [
       187,
@@ -31,8 +32,9 @@
       "year": "2016",
       "media_type": "movie",
       "tmdb_id": 313369,
-      "backdrop_path": "/qJeU7KM4nT2C1WpOrwPcSDGFUWE.jpg",
-      "selection": "Obra representativa selecionada"
+      "backdrop_path": "/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+      "selection": "Obra representativa selecionada",
+      "crop_centering": 0.5
     },
     "palette": [
       167,
@@ -54,8 +56,9 @@
       "year": "2024",
       "media_type": "movie",
       "tmdb_id": 933260,
-      "backdrop_path": "/7h6TqPB3ESmjuVbxCxAeB1c9OB1.jpg",
-      "selection": "Lista de curadoria TMDB 8658982"
+      "backdrop_path": "/9oYdz5gDoIl8h67e3ccv3OHtmm2.jpg",
+      "selection": "Lista de curadoria TMDB 8658982",
+      "crop_centering": 0.85
     },
     "palette": [
       95,
@@ -78,7 +81,8 @@
       "media_type": "tv",
       "tmdb_id": 337372,
       "backdrop_path": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
-      "selection": "Descoberta TMDB dentro da janela atual"
+      "selection": "Descoberta TMDB dentro da janela atual",
+      "crop_centering": 0.46
     },
     "palette": [
       99,
@@ -99,8 +103,9 @@
       "year": "2008",
       "media_type": "tv",
       "tmdb_id": 1396,
-      "backdrop_path": "/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
-      "selection": "Obra representativa selecionada"
+      "backdrop_path": "/84XPpjGvxNyExjSuLQe0SzioErt.jpg",
+      "selection": "Obra representativa selecionada",
+      "crop_centering": 0.5
     },
     "palette": [
       162,
@@ -123,7 +128,8 @@
       "media_type": "tv",
       "tmdb_id": 87108,
       "backdrop_path": "/900tHlUYUkp7Ol04XFSoAaEIXcT.jpg",
-      "selection": "Obra representativa selecionada"
+      "selection": "Obra representativa selecionada",
+      "crop_centering": 0.46
     },
     "palette": [
       153,
@@ -147,7 +153,8 @@
       "media_type": "tv",
       "tmdb_id": 45815,
       "backdrop_path": "/cQDSKcsqNQZFPXjMGvV50foXgUf.jpg",
-      "selection": "Obra representativa selecionada"
+      "selection": "Obra representativa selecionada",
+      "crop_centering": 0.15
     },
     "palette": [
       183,
