@@ -29,7 +29,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/special-2020s.webp",
-    "sha256": "1d05fd6b285e8b6816563d70f4aaea26eee545e9650b8b459ecb90c6c4eb1af4"
+    "sha256": "dcd6740a8bc2c776235a370027b9d30cb4e6916c2d060035d0daaebecccb69f0"
   },
   {
     "id": "special-2010s",
@@ -61,7 +61,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/special-2010s.webp",
-    "sha256": "3e2bff399e6f7f557dc576115fae023ed3c6a6f6beb3537b3b3fb18fc5c6b82f"
+    "sha256": "55665a29a077acc0646d6aafcd47e2e02b36bc5abae7915c39f9701805eaef53"
   },
   {
     "id": "special-2000s",
@@ -93,7 +93,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/special-2000s.webp",
-    "sha256": "d14414d97f75baf531b6b9b3ff8d812576dfa0197cd35f476e2e4986e337236e"
+    "sha256": "b526750a99b3ca11f37518bd4aa9238941011cd511df1fc868754442053e411f"
   },
   {
     "id": "special-1990s",
@@ -125,7 +125,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/special-1990s.webp",
-    "sha256": "64beeed10b8ed4782aa9a88f850c8e25100e66dc9cf9babaf75aea6382755c99"
+    "sha256": "f2ae594eee1f164192c8fa9bcbab5a29039fadd949053ce7a01517f02c40402a"
   },
   {
     "id": "special-1980s",
@@ -157,7 +157,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/special-1980s.webp",
-    "sha256": "f650dedc7c41f136c3cd471efe1c4899abb07d41bbc5ed5853405347dfbed192"
+    "sha256": "73b2d6b78e7324d528c0bb7c0ecf8eda42361d59ecae6abff5c7fe5513e0ff9d"
   },
   {
     "id": "specials-anos-1970",
@@ -189,7 +189,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-anos-1970.webp",
-    "sha256": "7fd4607d08008ab9579991f41cd51e38cf4ab7d84b097cad22e886f34d27f875"
+    "sha256": "525a393180b4225ddc900d4f0629d4800032832583329f16a9fa678c75f6aa38"
   },
   {
     "id": "specials-anos-1960",
@@ -221,7 +221,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-anos-1960.webp",
-    "sha256": "188127851aebae40473c152cbc6947b3cd7220884794284dc0022057d1278fb7"
+    "sha256": "3b99cef3cff01a1bdd448238b60e8838ef0e3731edbdfed712cdc202d5365910"
   },
   {
     "id": "specials-anos-1950",
@@ -253,7 +253,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-anos-1950.webp",
-    "sha256": "bc2fdc4e1d1555c8c8a21c6d698bfc118b0343b56878e1250d928b8e42bbe2f4"
+    "sha256": "75e422cb1463f57db279e260bb30b5430ef0f9cf5bc8c09b3f3febcf3ba6cffa"
   },
   {
     "id": "specials-antes-de-1950",
@@ -285,7 +285,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-antes-de-1950.webp",
-    "sha256": "c3f5305a5da284a8652c1963a45e5a0f9d5fb48ff537a683caa5658bb9eb080a"
+    "sha256": "7b309362632542902fe21dcb039a0374b76107b8fd7e0cc4ae088b9fee2c42e4"
   },
   {
     "id": "special-latin-america",
@@ -577,7 +577,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-cinema-argentino.webp",
-    "sha256": "a46a5577e4bcab3217438ddbdb2900595330ef7582b227d5fac2229ffb93bc50"
+    "sha256": "ce4075cbb055d05f7f96513f913fcfd9f9d1bcebd3e06cbd9db38992529d0248"
   },
   {
     "id": "specials-cinema-mexicano",
@@ -1405,7 +1405,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-cinema-canadense.webp",
-    "sha256": "de866c85cbf10d3ce4111fd37c73726b94732d132c67b1f345db7460403ad951"
+    "sha256": "ae1fc94fd5599aa457c7085427b5327f25320cadc675ac5957472c034749c4f6"
   },
   {
     "id": "specials-cinema-australiano-e-neozelandes",
@@ -1421,19 +1421,19 @@
     ],
     "flag_boxes": [
       [
-        741,
-        288,
-        970,
-        402
+        774,
+        126,
+        1180,
+        329
       ],
       [
-        984,
-        288,
-        1213,
-        402
+        774,
+        341,
+        1180,
+        544
       ]
     ],
-    "title_to_art_horizontal_gap_px": 157,
+    "title_to_art_horizontal_gap_px": 190,
     "countries": [
       "AU",
       "NZ"
@@ -1469,7 +1469,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-cinema-australiano-e-neozelandes.webp",
-    "sha256": "772f65e8aa6c3ecebe821ca5f0e042124daccbd16960ebdc6d081e2a5896a2d8"
+    "sha256": "32a70945ee03ec421943a09bbae4a1445b0563b928738aecdd48553089794d47"
   },
   {
     "id": "specials-cinema-portugues",
@@ -1521,7 +1521,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-cinema-portugues.webp",
-    "sha256": "622cbee5ab6098a38a8877c81bbfc10cd8bcc3ff56bdbf62d88c640fb1fd5495"
+    "sha256": "56fa661f075c4cd8697cfe61433dccd73893d71c0f2b1b999a9ae3e80af30ea1"
   },
   {
     "id": "special-directors",
@@ -1538,21 +1538,21 @@
     "portrait_boxes": [
       [
         700,
-        341,
-        924,
-        655
+        383,
+        940,
+        720
       ],
       [
-        837,
-        275,
-        1117,
-        690
+        832,
+        290,
+        1122,
+        720
       ],
       [
-        1040,
-        351,
-        1264,
-        655
+        1026,
+        394,
+        1266,
+        720
       ]
     ],
     "title_to_art_horizontal_gap_px": 225,
@@ -1584,7 +1584,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/special-directors.webp",
-    "sha256": "bff7d8055f6c499b3d8c54b00946424c80c2ffd5e9a2733c0ef4f4dcb2c04c87"
+    "sha256": "357dcf4c476bd97515779c9b776a9608cd1d2f5ff3baf4d23e52c943f5c0c989"
   },
   {
     "id": "special-actors",
@@ -1601,21 +1601,21 @@
     "portrait_boxes": [
       [
         700,
-        329,
-        924,
-        655
+        371,
+        940,
+        720
       ],
       [
-        837,
-        287,
-        1117,
-        690
+        832,
+        302,
+        1122,
+        720
       ],
       [
-        1040,
-        332,
-        1264,
-        655
+        1026,
+        374,
+        1266,
+        720
       ]
     ],
     "title_to_art_horizontal_gap_px": 227,
@@ -1647,7 +1647,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/special-actors.webp",
-    "sha256": "af6d645ba06d8a8cdf48c1a13e340bbcbee5c305e6c29b09ac475a18190f9dfe"
+    "sha256": "2675c2d04092c538251751df84ce687f25337861502201a63b2e0d491ea70f19"
   },
   {
     "id": "specials-diretores-grandes-mestres",
@@ -1664,21 +1664,21 @@
     "portrait_boxes": [
       [
         700,
-        329,
-        924,
-        655
+        370,
+        940,
+        720
       ],
       [
-        837,
-        235,
-        1117,
-        690
+        832,
+        248,
+        1122,
+        720
       ],
       [
-        1040,
-        277,
-        1264,
-        655
+        1026,
+        316,
+        1266,
+        720
       ]
     ],
     "title_to_art_horizontal_gap_px": 212,
@@ -1710,7 +1710,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-diretores-grandes-mestres.webp",
-    "sha256": "719f29003c730c9430c7ed08573dc4e2c1432548bf474d27cb5a4c6a0e9fb25b"
+    "sha256": "19239f5edde7afef416f835436bd2fc70487e4c724b8fb99a1dd6f31d1a94915"
   },
   {
     "id": "specials-diretores-cinema-contemporaneo",
@@ -1727,21 +1727,21 @@
     "portrait_boxes": [
       [
         721,
-        344,
-        945,
-        655
+        387,
+        961,
+        720
       ],
       [
-        837,
-        277,
-        1117,
-        690
+        832,
+        293,
+        1122,
+        720
       ],
       [
-        1040,
-        341,
-        1264,
-        655
+        1026,
+        383,
+        1266,
+        720
       ]
     ],
     "title_to_art_horizontal_gap_px": 40,
@@ -1773,7 +1773,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-diretores-cinema-contemporaneo.webp",
-    "sha256": "1f3aaa8971f503db6a8a21e6dbfbd85678f9cc08470700051d9d4478c4f1dc14"
+    "sha256": "65c49eb17c144351657281be691dfacd81db488f3319cc2079cae84b49734e91"
   },
   {
     "id": "specials-atores-grandes-nomes",
@@ -1790,21 +1790,21 @@
     "portrait_boxes": [
       [
         700,
-        334,
-        924,
-        655
+        376,
+        940,
+        720
       ],
       [
-        837,
-        188,
-        1117,
-        690
+        832,
+        200,
+        1122,
+        720
       ],
       [
-        1040,
-        342,
-        1264,
-        655
+        1026,
+        385,
+        1266,
+        720
       ]
     ],
     "title_to_art_horizontal_gap_px": 308,
@@ -1836,7 +1836,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-atores-grandes-nomes.webp",
-    "sha256": "6393efcfdeb258ab9a9ecae6360b9aef4e4ad0429e5a896ed24168a17d63dec7"
+    "sha256": "8a6f471907e0f3572b48898ed3c82d1289dae8bbe78d3e43955bce728ca09142"
   },
   {
     "id": "specials-direcao-de-fotografia",
@@ -1853,21 +1853,21 @@
     "portrait_boxes": [
       [
         700,
-        319,
-        924,
-        655
+        360,
+        940,
+        720
       ],
       [
-        837,
-        278,
-        1117,
-        690
+        832,
+        294,
+        1122,
+        720
       ],
       [
-        1040,
-        330,
-        1264,
-        655
+        1026,
+        372,
+        1266,
+        720
       ]
     ],
     "title_to_art_horizontal_gap_px": 209,
@@ -1899,7 +1899,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-direcao-de-fotografia.webp",
-    "sha256": "0f97ea4e9d63aa7b4e2d009f8a459bf12ff142a02c1606cb45e1ecc431659699"
+    "sha256": "2003207ebf76d752b5dad6e6b1d0584c99bdcfde015363c1c853dcc1c344fc6b"
   },
   {
     "id": "specials-compositores-de-cinema",
@@ -1916,21 +1916,21 @@
     "portrait_boxes": [
       [
         700,
-        335,
-        924,
-        655
+        378,
+        940,
+        720
       ],
       [
-        837,
-        270,
-        1117,
-        690
+        832,
+        285,
+        1122,
+        720
       ],
       [
-        1040,
-        321,
-        1264,
-        655
+        1026,
+        362,
+        1266,
+        720
       ]
     ],
     "title_to_art_horizontal_gap_px": 94,
@@ -1962,7 +1962,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-compositores-de-cinema.webp",
-    "sha256": "95bc82b7d461f747c9c57c5e32aeb3022d3a12fefc67123604ad19c2976ee4de"
+    "sha256": "63881a6b02e22f304f3b0e94a0100ffa2dff59d8854c44c56fef6e65c347db75"
   },
   {
     "id": "specials-roteiristas",
@@ -1979,21 +1979,21 @@
     "portrait_boxes": [
       [
         700,
-        337,
-        924,
-        655
+        379,
+        940,
+        720
       ],
       [
-        837,
-        275,
-        1117,
-        690
+        832,
+        290,
+        1122,
+        720
       ],
       [
-        1040,
-        308,
-        1264,
-        655
+        1026,
+        348,
+        1266,
+        720
       ]
     ],
     "title_to_art_horizontal_gap_px": 203,
@@ -2025,7 +2025,7 @@
       720
     ],
     "candidate_path": "docs/specials-final-candidates/specials-roteiristas.webp",
-    "sha256": "6934dc176f9379918bedb3f4b8bfc689d2a054955e0bd88f8bda3c3c2982395e"
+    "sha256": "67d064d0373a9b9753eb6270ac58ce92ff3e754e0641afbbaa2a7e47a1066507"
   },
   {
     "id": "special-awards",
