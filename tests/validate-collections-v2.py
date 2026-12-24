@@ -4,8 +4,13 @@ from pathlib import Path
 ROOT=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parents[1]
 def read(path):return json.loads((ROOT/path).read_text())
 old=read('config/collections-v2-original.json');new=read('config/collections-v2.json')
-ledger=read('docs/collections-v2-consolidation/source-ledger.json');events=read('docs/collections-v2-consolidation/migration-events.json')
-summary=read('docs/collections-v2-consolidation/summary.json');covers=read('config/collections-v2-cover-status.json');manifest=read('config/cover-typography-manifest.json')
+old_ledger=read('docs/collections-v2-consolidation/source-ledger.json');ledger=old_ledger;events=read('docs/collections-v2-consolidation/migration-events.json')
+summary=read('docs/collections-v2-consolidation/summary.json')
+hub_path=ROOT/'docs/brand-hub-consolidation/summary.json'
+hub_events=[]
+if hub_path.exists():
+ summary=read('docs/brand-hub-consolidation/summary.json');ledger=read('docs/brand-hub-consolidation/source-ledger.json');hub_events=read('docs/brand-hub-consolidation/migration-events.json')
+covers=read('config/collections-v2-cover-status.json');manifest=read('config/cover-typography-manifest.json')
 F={f['id']:(h,f) for h in new for f in h['folders']};O={f['id']:(h,f) for h in old for f in h['folders']}
 def sig(s):
  def c(v):
@@ -19,7 +24,16 @@ def sig(s):
 assert hashlib.sha256((ROOT/'config/collections-v2-original.json').read_bytes()).hexdigest()=='53903c64e18682eb43f3b732dc5f0c8cca9bbf9ef0c88de832b40459037512f7'
 assert len(old)==len(new)==15
 assert len(O)==375 and len(F)==summary['final_folders']==sum(len(h['folders']) for h in new)
-assert [{k:v for k,v in h.items() if k!='folders'} for h in old]==[{k:v for k,v in h.items() if k!='folders'} for h in new]
+def hub_metadata(h):
+ r={k:v for k,v in h.items() if k!='folders'}
+ if h['id']=='hub-streaming' and hub_path.exists():r['title']='Streaming, Redes e Estúdios'
+ return r
+assert [hub_metadata(h) for h in old]==[hub_metadata(h) for h in new]
+if hub_path.exists():
+ hub=next(h for h in new if h['id']=='hub-streaming');assert hub['title']=='Streaming, Redes e Estúdios' and len(hub['folders'])==77
+ assert len(next(h for h in new if h['id']=='hub-classic-cartoons')['folders'])==3
+ assert len(next(h for h in new if h['id']=='hub-animation-family')['folders'])==6
+ assert 'anime-studios' not in F and 'special-studios' not in F
 assert all(h['folders'] for h in new) and all(f['sources'] for h,f in F.values())
 keys={k for h,f in O.values() for s in f['sources'] for k in s}
 filterkeys={k for h,f in O.values() for s in f['sources'] for k in (s['filters'] or {})}
@@ -40,6 +54,9 @@ original={f'{id}:{i+1}':s for id,(_,f) in O.items() for i,s in enumerate(f['sour
 assert len(original)==1407==len(ledger)==summary['original_source_origins_accounted']
 assert set(original)==set(ledger)
 changed=set(oid for e in events if e['kind'] in ('filter','dedup_within') for oid in e.get('origins',[]))
+split_prior={tuple(v) for e in hub_events if e['kind']=='split_company_union' for v in e.get('prior',[])}
+for oid,ts in old_ledger.items():
+ if any((t['folder'],t['source_index']) in split_prior for t in ts):changed.add(oid)
 for oid,targets in ledger.items():
  assert targets
  mapped=[]
@@ -81,6 +98,17 @@ if centered_path.exists():
   assert 0<x<x2<1280 and 0<y<y2<720
   assert 1<=len(r['palette'])<=2 and all(re.fullmatch('#[0-9a-f]{6}',v) for v in r['palette'])
  CM.update(centered)
+hub_artwork_path=ROOT/'docs/brand-hub-consolidation/artwork.json'
+if hub_artwork_path.exists():
+ hub_art={r['id']:r for r in read('docs/brand-hub-consolidation/artwork.json')}
+ assert len(hub_art)==77 and set(hub_art)=={r['id'] for r in next(h for h in new if h['id']=='hub-streaming')['folders']}
+ assert sum(r.get('reused_exact_asset',False) for r in hub_art.values())==15
+ for r in hub_art.values():
+  assert r['title_rendered'] is False and r['font_px'] is None and r['layout']=='centered-logo-only' and r['sources']
+  x,y,x2,y2=r['logo_box'];assert abs((x+x2)/2-640)<=1 and abs((y+y2)/2-360)<=1
+  assert 0<x<x2<1280 and 0<y<y2<720
+  assert 1<=len(r['palette'])<=2
+ CM.update(hub_art)
 
 prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
 for c in covers:

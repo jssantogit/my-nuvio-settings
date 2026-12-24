@@ -1,0 +1,2277 @@
+[
+  {
+    "section_id": "hub-spotlight",
+    "folder_id": "spotlight-em-destaque",
+    "title": "Em destaque",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/destaques/spotlight-em-destaque-v3-type68.webp"
+  },
+  {
+    "section_id": "hub-spotlight",
+    "folder_id": "spotlight-diretor-em-destaque",
+    "title": "Diretor em destaque",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/destaques/spotlight-diretor-em-destaque-v3-type68.webp"
+  },
+  {
+    "section_id": "hub-spotlight",
+    "folder_id": "spotlight-artista-em-destaque",
+    "title": "Artista em destaque",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/destaques/spotlight-artista-em-destaque-v3-type68.webp"
+  },
+  {
+    "section_id": "hub-spotlight",
+    "folder_id": "spotlight-saga-em-destaque",
+    "title": "Saga em destaque",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/destaques/spotlight-saga-em-destaque-v3-type68.webp"
+  },
+  {
+    "section_id": "hub-spotlight",
+    "folder_id": "spotlight-pulso-cultural",
+    "title": "Pulso cultural",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/destaques/spotlight-pulso-cultural-v3-type68.webp"
+  },
+  {
+    "section_id": "hub-spotlight",
+    "folder_id": "spotlight-cinema-de-prestigio",
+    "title": "Cinema de prestígio",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/destaques/spotlight-cinema-de-prestigio-v3-type68.webp"
+  },
+  {
+    "section_id": "hub-spotlight",
+    "folder_id": "spotlight-lendas-do-cinema",
+    "title": "Lendas do cinema",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/destaques/spotlight-lendas-do-cinema-v3-type68.webp"
+  },
+  {
+    "section_id": "hub-spotlight",
+    "folder_id": "spotlight-sessao-nostalgia",
+    "title": "Sessão nostalgia",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/destaques/spotlight-sessao-nostalgia-v3-type68.webp"
+  },
+  {
+    "section_id": "hub-discover",
+    "folder_id": "discover-trending",
+    "title": "Em alta agora",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-trending-v1.1-type68.webp"
+  },
+  {
+    "section_id": "hub-discover",
+    "folder_id": "discover-weekly-top",
+    "title": "Seleções em destaque",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-weekly-top-v1.1-type68.webp"
+  },
+  {
+    "section_id": "hub-discover",
+    "folder_id": "discover-new-releases",
+    "title": "Lançamentos recentes",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-new-releases-v1.1-type68.webp"
+  },
+  {
+    "section_id": "hub-discover",
+    "folder_id": "discover-streaming-new",
+    "title": "Lançamentos disponíveis no streaming",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-streaming-new-v2-type68.webp"
+  },
+  {
+    "section_id": "hub-discover",
+    "folder_id": "discover-top-rated",
+    "title": "Melhores avaliados",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-top-rated-v1.1-type68.webp"
+  },
+  {
+    "section_id": "hub-discover",
+    "folder_id": "discover-anticipated",
+    "title": "Próximas estreias",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-anticipated-v2-type68.webp"
+  },
+  {
+    "section_id": "hub-discover",
+    "folder_id": "discover-cult-favorites",
+    "title": "Cult e favoritos",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-cult-favorites-v1.1-type68.webp"
+  },
+  {
+    "section_id": "hub-discover",
+    "folder_id": "discover-rediscovered",
+    "title": "Redescobertos",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-rediscovered-v1.1-type68.webp"
+  },
+  {
+    "section_id": "hub-discover",
+    "folder_id": "discover-cinema-mundial-em-alta",
+    "title": "Cinema mundial em alta",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-cinema-mundial-em-alta-v1.1-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-romance",
+    "title": "Romance",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-romance-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-school-romance",
+    "title": "Romance escolar",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-school-romance-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-apocalypse",
+    "title": "Apocalipse e fim do mundo",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-apocalypse-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-post-apocalypse",
+    "title": "Pós-apocalipse",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-post-apocalypse-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-zombies",
+    "title": "Zumbis e infectados",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-zombies-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-survival",
+    "title": "Sobrevivência",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-survival-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-disasters",
+    "title": "Desastres",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-disasters-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-space",
+    "title": "Espaço",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-space-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-aliens",
+    "title": "Alienígenas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-aliens-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-monsters",
+    "title": "Monstros e criaturas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-monsters-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-magic-witchcraft",
+    "title": "Magia e bruxaria",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-magic-witchcraft-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-gods-mythology",
+    "title": "Deuses e mitologia",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-gods-mythology-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-demons-occult",
+    "title": "Demônios e ocultismo",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-demons-occult-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-vampires",
+    "title": "Vampiros",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-vampires-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-fantasy",
+    "title": "Fantasia",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-fantasy-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-time-travel",
+    "title": "Viagem no tempo",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-time-travel-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-revenge",
+    "title": "Vingança",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-revenge-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-organized-crime",
+    "title": "Máfia e crime organizado",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-organized-crime-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-vigilantes-antiheroes",
+    "title": "Anti-heróis e vigilantes",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-vigilantes-antiheroes-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-teens-school",
+    "title": "Adolescentes e escola",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-teens-school-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-war",
+    "title": "Guerra",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-war-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-mystery-investigation",
+    "title": "Mistério e investigação",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-mystery-investigation-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-supernatural-horror",
+    "title": "Terror sobrenatural",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-supernatural-horror-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-comedy",
+    "title": "Comédia",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-comedy-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-cyberpunk-e-distopias",
+    "title": "Cyberpunk e distopias",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-cyberpunk-e-distopias-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-inteligencia-artificial-e-robos",
+    "title": "Inteligência artificial e robôs",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-inteligencia-artificial-e-robos-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-multiverso-e-mundos-paralelos",
+    "title": "Multiverso e mundos paralelos",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-multiverso-e-mundos-paralelos-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-assaltos-e-golpes",
+    "title": "Assaltos e golpes",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-assaltos-e-golpes-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-quem-e-o-culpado",
+    "title": "Quem é o culpado?",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-quem-e-o-culpado-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-espionagem-e-agentes-secretos",
+    "title": "Espionagem e agentes secretos",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-espionagem-e-agentes-secretos-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-assassinos-profissionais-ficcao",
+    "title": "Assassinos profissionais (ficção)",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-assassinos-profissionais-ficcao-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-intrigas-politicas-e-conspiracoes",
+    "title": "Intrigas políticas e conspirações",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-intrigas-politicas-e-conspiracoes-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-tribunais-e-dramas-juridicos",
+    "title": "Tribunais e dramas jurídicos",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-tribunais-e-dramas-juridicos-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-amadurecimento",
+    "title": "Amadurecimento",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-amadurecimento-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-viagens-de-estrada",
+    "title": "Viagens de estrada",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-viagens-de-estrada-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-terror-slasher",
+    "title": "Terror slasher",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-terror-slasher-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-terror-folclorico-e-seitas",
+    "title": "Terror folclórico e seitas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-terror-folclorico-e-seitas-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-found-footage",
+    "title": "Found footage",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-found-footage-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-oceanos-e-profundezas",
+    "title": "Oceanos e profundezas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-oceanos-e-profundezas-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-neve-e-regioes-geladas",
+    "title": "Neve e regiões geladas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-neve-e-regioes-geladas-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-desertos-e-terras-aridas",
+    "title": "Desertos e terras áridas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-desertos-e-terras-aridas-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-selvas-e-ilhas",
+    "title": "Selvas e ilhas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-selvas-e-ilhas-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-prisoes-e-confinamento",
+    "title": "Prisões e confinamento",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-prisoes-e-confinamento-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-trens-e-avioes",
+    "title": "Trens e aviões",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-trens-e-avioes-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-reinos-medievais",
+    "title": "Reinos medievais",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-reinos-medievais-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-civilizacoes-antigas",
+    "title": "Civilizações antigas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-civilizacoes-antigas-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-pequenas-cidades",
+    "title": "Pequenas cidades",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-pequenas-cidades-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-leves-e-aconchegantes",
+    "title": "Leves e aconchegantes",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-leves-e-aconchegantes-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-quebra-cabecas-mentais",
+    "title": "Quebra-cabeças mentais",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-quebra-cabecas-mentais-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-suspense-de-ritmo-lento",
+    "title": "Suspense de ritmo lento",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-suspense-de-ritmo-lento-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-para-se-emocionar",
+    "title": "Para se emocionar",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-para-se-emocionar-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-sombrios-e-intensos",
+    "title": "Sombrios e intensos",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-sombrios-e-intensos-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-epicos-e-grandiosos",
+    "title": "Épicos e grandiosos",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-epicos-e-grandiosos-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-baseados-em-historias-reais",
+    "title": "Baseados em histórias reais",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-baseados-em-historias-reais-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-adaptacoes-de-jogos",
+    "title": "Adaptações de jogos",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-adaptacoes-de-jogos-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-adaptacoes-literarias",
+    "title": "Adaptações literárias",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-adaptacoes-literarias-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-adaptacoes-de-quadrinhos",
+    "title": "Adaptações de quadrinhos",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-adaptacoes-de-quadrinhos-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-contos-de-fadas",
+    "title": "Contos de fadas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-contos-de-fadas-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-adaptacoes-de-anime-e-manga",
+    "title": "Adaptações de anime e mangá",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-adaptacoes-de-anime-e-manga-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-terror-psicologico",
+    "title": "Terror psicológico",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-terror-psicologico-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-terror-corporal",
+    "title": "Terror corporal",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-terror-corporal-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-terror-cosmico-e-ficcao-cientifica",
+    "title": "Terror cósmico e ficção científica",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-terror-cosmico-e-ficcao-cientifica-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-comedia-de-terror",
+    "title": "Comédia de terror",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-comedia-de-terror-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-terror-gotico-e-de-epoca",
+    "title": "Terror gótico e de época",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-terror-gotico-e-de-epoca-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "moods-themes-terror-asiatico",
+    "title": "Terror asiático",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/moods-themes-terror-asiatico-v3.2-type68.webp"
+  },
+  {
+    "section_id": "hub-movies",
+    "folder_id": "movies-western",
+    "title": "Faroeste",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-western-v2.webp"
+  },
+  {
+    "section_id": "hub-movies",
+    "folder_id": "movies-music",
+    "title": "Música e musicais",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-music-v2.webp"
+  },
+  {
+    "section_id": "hub-movies",
+    "folder_id": "movies-independent",
+    "title": "Cinema independente",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-independent-v2.webp"
+  },
+  {
+    "section_id": "hub-series",
+    "folder_id": "series-airing",
+    "title": "Séries atuais",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-airing-v2.webp"
+  },
+  {
+    "section_id": "hub-series",
+    "folder_id": "series-completed",
+    "title": "Séries consagradas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-completed-v2.webp"
+  },
+  {
+    "section_id": "hub-series",
+    "folder_id": "series-miniseries",
+    "title": "Minisséries e telefilmes premiados",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-miniseries-v2.webp"
+  },
+  {
+    "section_id": "hub-series",
+    "folder_id": "series-telenovelas",
+    "title": "Novelas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-telenovelas-v2.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-current-season",
+    "title": "Animes recentes",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-current-season-v1.4-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-popular",
+    "title": "Mais populares",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-popular-v1.4-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-top-rated",
+    "title": "Melhores avaliados",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-top-rated-v1.4-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-films",
+    "title": "Filmes de anime",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-films-v1.4-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-studios",
+    "title": "Estúdios de anime",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-studios-v1.4-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-classics",
+    "title": "Clássicos de anime",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-classics-v1.4-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-mecha-e-cyberpunk",
+    "title": "Mecha e cyberpunk",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-mecha-e-cyberpunk-v1.4-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-esportes-e-competicao",
+    "title": "Esportes e competição",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-esportes-e-competicao-v1.4-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-vida-cotidiana",
+    "title": "Vida cotidiana",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-vida-cotidiana-v1.4-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-isekai-e-mundos-de-jogo",
+    "title": "Isekai e mundos de jogo",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-isekai-e-mundos-de-jogo-v1.4-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-artes-marciais-e-torneios",
+    "title": "Artes marciais e torneios",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-artes-marciais-e-torneios-v1.4-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-amadurecimento-e-juventude",
+    "title": "Amadurecimento e juventude",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-amadurecimento-e-juventude-v1.5-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-vida-escolar",
+    "title": "Vida escolar",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-vida-escolar-v1.5-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-donghua",
+    "title": "Donghua",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-donghua-v1.4-type68.webp"
+  },
+  {
+    "section_id": "hub-anime",
+    "folder_id": "anime-animacao-coreana",
+    "title": "Animação coreana",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-animacao-coreana-v1.4-type68.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-kdramas",
+    "title": "K-dramas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-kdramas-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-jdramas",
+    "title": "J-dramas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-jdramas-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-cdramas",
+    "title": "C-dramas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-cdramas-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-korean-films",
+    "title": "Filmes coreanos",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-korean-films-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-cinema",
+    "title": "Cinema asiático",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-cinema-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-doramas-tailandeses",
+    "title": "Doramas tailandeses",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-doramas-tailandeses-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-doramas-taiwaneses",
+    "title": "Doramas taiwaneses",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-doramas-taiwaneses-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-doramas-de-hong-kong",
+    "title": "Doramas de Hong Kong",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-doramas-de-hong-kong-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-series-indianas",
+    "title": "Séries indianas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-series-indianas-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-series-filipinas",
+    "title": "Séries filipinas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-series-filipinas-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-series-indonesias",
+    "title": "Séries indonésias",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-series-indonesias-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-cinema-japones",
+    "title": "Cinema japonês",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-cinema-japones-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-cinema-chines-e-de-hong-kong",
+    "title": "Cinema chinês e de Hong Kong",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-cinema-chines-e-de-hong-kong-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-cinema-indiano",
+    "title": "Cinema indiano",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-cinema-indiano-v1.webp"
+  },
+  {
+    "section_id": "hub-asia",
+    "folder_id": "asia-cinema-do-sudeste-asiatico",
+    "title": "Cinema do Sudeste Asiático",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-cinema-do-sudeste-asiatico-v1.webp"
+  },
+  {
+    "section_id": "hub-classic-cartoons",
+    "folder_id": "cartoons-warner-looney",
+    "title": "Warner e Looney Tunes",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-warner-looney-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-classic-cartoons",
+    "folder_id": "cartoons-hanna-barbera",
+    "title": "Hanna-Barbera",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-hanna-barbera-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-classic-cartoons",
+    "folder_id": "cartoons-mgm-tex-avery",
+    "title": "MGM e Tex Avery",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-mgm-tex-avery-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-classic-cartoons",
+    "folder_id": "cartoons-lantz-depatie",
+    "title": "Walter Lantz e DePatie-Freleng",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-lantz-depatie-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-classic-cartoons",
+    "folder_id": "cartoons-disney-classics",
+    "title": "Disney clássicos",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-disney-classics-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-classic-cartoons",
+    "folder_id": "cartoons-disney-tv",
+    "title": "Disney Television Animation",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-disney-tv-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-classic-cartoons",
+    "folder_id": "cartoons-cartoon-network",
+    "title": "Cartoon Network",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-cartoon-network-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-classic-cartoons",
+    "folder_id": "cartoons-nickelodeon",
+    "title": "Nickelodeon",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-nickelodeon-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-classic-cartoons",
+    "folder_id": "cartoons-fox-kids-jetix",
+    "title": "Fox Kids e Jetix",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-fox-kids-jetix-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-classic-cartoons",
+    "folder_id": "cartoons-dreamworks-tv",
+    "title": "DreamWorks Television",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-dreamworks-tv-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-classic-cartoons",
+    "folder_id": "cartoons-action-1980s",
+    "title": "Heróis e ação dos anos 1980",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-action-1980s-v2-crt.webp"
+  },
+  {
+    "section_id": "hub-classic-cartoons",
+    "folder_id": "cartoons-classics-1990s",
+    "title": "Clássicos dos anos 1990",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-classics-1990s-v2-crt.webp"
+  },
+  {
+    "section_id": "hub-classic-cartoons",
+    "folder_id": "cartoons-classics-2000s",
+    "title": "Clássicos dos anos 2000",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-classics-2000s-v2-crt.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "classic-cartoons-adult-swim",
+    "title": "Adult Swim",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/classic-cartoons-adult-swim-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "classic-cartoons-disney-junior",
+    "title": "Disney Junior",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/classic-cartoons-disney-junior-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "classic-cartoons-pbs-animacoes",
+    "title": "PBS · animações",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/classic-cartoons-pbs-animacoes-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "animation-recent",
+    "title": "Animações recentes",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-recent-v2-scene.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "animation-great",
+    "title": "Animações populares e aclamadas",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-great-v2-scene.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "animation-disney",
+    "title": "Disney",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-disney-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "animation-pixar",
+    "title": "Pixar",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-pixar-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "animation-dreamworks",
+    "title": "DreamWorks",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-dreamworks-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "animation-ghibli",
+    "title": "Studio Ghibli",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-ghibli-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "animation-family",
+    "title": "Para toda a família",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-family-v2-scene.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "animation-kids",
+    "title": "Para crianças",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-kids-v2-scene.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "animation-adult",
+    "title": "Animação adulta",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-adult-v2-scene.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "animation-family-illumination",
+    "title": "Illumination",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-family-illumination-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "animation-family-warner-bros-animacoes",
+    "title": "Warner Bros. · animações",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-family-warner-bros-animacoes-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-family",
+    "folder_id": "animation-family-animacao-musical",
+    "title": "Animação musical",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-family-animacao-musical-v2-scene.webp"
+  },
+  {
+    "section_id": "hub-tv-programs",
+    "folder_id": "tv-food-network",
+    "title": "Culinária e gastronomia",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "tv-history-channel",
+    "title": "History Channel",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "tv-national-geographic",
+    "title": "National Geographic",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-tv-programs",
+    "folder_id": "tv-hgtv-homes",
+    "title": "Casas e reformas",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-tv-programs",
+    "folder_id": "tv-travel-cultures",
+    "title": "Viagens e culturas",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-travel-cultures-v1.webp"
+  },
+  {
+    "section_id": "hub-tv-programs",
+    "folder_id": "tv-survival-adventure",
+    "title": "Sobrevivência e aventura",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-survival-adventure-v1.webp"
+  },
+  {
+    "section_id": "hub-tv-programs",
+    "folder_id": "tv-cars-machines",
+    "title": "Carros, oficinas e máquinas",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-cars-machines-v1.webp"
+  },
+  {
+    "section_id": "hub-tv-programs",
+    "folder_id": "tv-auctions-restoration",
+    "title": "Leilões, antiguidades e restauração",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-auctions-restoration-v1.webp"
+  },
+  {
+    "section_id": "hub-tv-programs",
+    "folder_id": "tv-competitions-talents",
+    "title": "Competições e talentos",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-competitions-talents-v1.webp"
+  },
+  {
+    "section_id": "hub-tv-programs",
+    "folder_id": "tv-game-shows",
+    "title": "Game shows",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-game-shows-v1.webp"
+  },
+  {
+    "section_id": "hub-tv-programs",
+    "folder_id": "tv-talk-late-night",
+    "title": "Talk shows e entrevistas",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-tv-programs",
+    "folder_id": "tv-standup-live-comedy",
+    "title": "Stand-up e comédia ao vivo",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/programas-tv/tv-standup-live-comedy-v1.webp"
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "tv-programs-a-e",
+    "title": "A&E",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "tv-programs-mtv",
+    "title": "MTV",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "tv-programs-travel-channel",
+    "title": "Travel Channel",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "tv-programs-science-channel",
+    "title": "Science Channel",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "tv-programs-motortrend",
+    "title": "MotorTrend",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "tv-programs-smithsonian-channel",
+    "title": "Smithsonian Channel",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "tv-programs-oxygen",
+    "title": "Oxygen",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "tv-programs-bravo",
+    "title": "Bravo",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "tv-programs-cooking-channel",
+    "title": "Cooking Channel",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "tv-programs-game-show-network",
+    "title": "Game Show Network",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-tv-programs",
+    "folder_id": "tv-programs-reality-shows",
+    "title": "Reality shows",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-tv-programs",
+    "folder_id": "tv-programs-relacionamentos-e-encontros",
+    "title": "Relacionamentos e encontros",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "docs-trending",
+    "title": "Documentários em alta",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-trending-v1.webp"
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "docs-nature",
+    "title": "Natureza e planeta",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-nature-v1.webp"
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "docs-science",
+    "title": "Ciência e tecnologia",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-science-v1.webp"
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "docs-history",
+    "title": "História",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-history-v1.webp"
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "docs-true-crime",
+    "title": "Crime real",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-true-crime-v1.webp"
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "docs-music",
+    "title": "Música",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-music-v1.webp"
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "docs-sports",
+    "title": "Esportes",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-sports-v1.webp"
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "docs-biographies",
+    "title": "Biografias",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-biographies-v1.webp"
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "docs-society-politics",
+    "title": "Sociedade e política",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-society-politics-v1.webp"
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "docs-war-conflicts",
+    "title": "Guerra e conflitos",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-war-conflicts-v1.webp"
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "docs-culture-travel",
+    "title": "Cultura e viagens",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/documentarios/docs-culture-travel-v1.webp"
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "documentaries-escandalos-e-investigacoes",
+    "title": "Escândalos e investigações",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "documentaries-espaco-e-astronomia",
+    "title": "Espaço e astronomia",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "documentaries-oceanos-e-vida-marinha",
+    "title": "Oceanos e vida marinha",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "documentaries-civilizacoes-antigas",
+    "title": "Civilizações antigas",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-documentaries",
+    "folder_id": "documentaries-segunda-guerra-mundial",
+    "title": "Segunda Guerra Mundial",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-netflix",
+    "title": "Netflix",
+    "status": "legacy",
+    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/49571953.webp"
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-prime",
+    "title": "Prime Video",
+    "status": "legacy",
+    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/5c86c888.webp"
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-disney",
+    "title": "Disney+",
+    "status": "legacy",
+    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/b8c0d25b.webp"
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-max",
+    "title": "Max",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-apple",
+    "title": "Apple TV+",
+    "status": "legacy",
+    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/4d8f0a8f.webp"
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-paramount",
+    "title": "Paramount+",
+    "status": "legacy",
+    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/3b626b1a.webp"
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-globoplay",
+    "title": "Globoplay",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-crunchyroll",
+    "title": "Crunchyroll",
+    "status": "legacy",
+    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/129a4038.webp"
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-hulu-fx",
+    "title": "FX · rede",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-peacock-nbc",
+    "title": "NBC · rede",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-amc",
+    "title": "AMC · rede",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-bbc",
+    "title": "BBC One · rede",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-mubi",
+    "title": "MUBI",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-telecine",
+    "title": "Telecine",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-pluto-tv",
+    "title": "Pluto TV",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-discovery",
+    "title": "Discovery+",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-curiosity-stream",
+    "title": "Curiosity Stream",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-hbo-rede",
+    "title": "HBO · rede",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-cbs",
+    "title": "CBS",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-abc",
+    "title": "ABC",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-the-cw",
+    "title": "The CW",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-showtime",
+    "title": "Showtime",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-syfy",
+    "title": "Syfy",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-tvn",
+    "title": "tvN",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-jtbc",
+    "title": "JTBC",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-tv-tokyo",
+    "title": "TV Tokyo",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-tokyo-mx",
+    "title": "Tokyo MX",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchise-marvel",
+    "title": "Marvel",
+    "status": "legacy",
+    "url": "https://cdn.xperience-app.com/covers/default/studios.marvel.webp?v=7"
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchise-dc",
+    "title": "DC",
+    "status": "legacy",
+    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/eb3ea02f.webp"
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchise-star-wars",
+    "title": "Star Wars",
+    "status": "legacy",
+    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/2f0dac1f.webp"
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchise-star-trek",
+    "title": "Star Trek",
+    "status": "legacy",
+    "url": "https://cdn.xperience-app.com/covers/default/film_collections.star_trek.webp?v=7"
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchise-middle-earth",
+    "title": "Terra-média",
+    "status": "legacy",
+    "url": "https://cdn.xperience-app.com/covers/default/film_collections.lord_of_the_rings.webp?v=7"
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchise-wizarding-world",
+    "title": "Mundo Bruxo",
+    "status": "legacy",
+    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/7649ef92.webp"
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchise-jurassic",
+    "title": "Jurassic Park e Jurassic World",
+    "status": "legacy",
+    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/8f7531dd.webp"
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchise-alien-predator",
+    "title": "Alien e Predator",
+    "status": "legacy",
+    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/2c74418f.webp"
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchise-monsterverse",
+    "title": "Godzilla e MonsterVerse",
+    "status": "legacy",
+    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/b7a013be.webp"
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchise-spy",
+    "title": "Espionagem: 007 e Missão Impossível",
+    "status": "legacy",
+    "url": "https://imkaptain.github.io/nuvio-assets/assets/images/b44d3a28.webp"
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchise-indiana-jones",
+    "title": "Indiana Jones",
+    "status": "legacy",
+    "url": "https://cdn.xperience-app.com/covers/default/film_collections.indiana_jones.webp?v=7"
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-avatar",
+    "title": "Avatar",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-de-volta-para-o-futuro",
+    "title": "De Volta para o Futuro",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-blade-runner",
+    "title": "Blade Runner",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-duna",
+    "title": "Duna",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-velozes-e-furiosos",
+    "title": "Velozes e Furiosos",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-john-wick",
+    "title": "John Wick",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-matrix",
+    "title": "Matrix",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-transformers",
+    "title": "Transformers",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-o-poderoso-chefao",
+    "title": "O Poderoso Chefão",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-jogos-vorazes",
+    "title": "Jogos Vorazes",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-maze-runner",
+    "title": "Maze Runner",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-piratas-do-caribe",
+    "title": "Piratas do Caribe",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-as-cronicas-de-narnia",
+    "title": "As Crônicas de Nárnia",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-invocacao-do-mal",
+    "title": "Invocação do Mal",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-jogos-mortais",
+    "title": "Jogos Mortais",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-panico",
+    "title": "Pânico",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-halloween",
+    "title": "Halloween",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-premonicao",
+    "title": "Premonição",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-mad-max",
+    "title": "Mad Max",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-o-exterminador-do-futuro",
+    "title": "O Exterminador do Futuro",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-rocky",
+    "title": "Rocky",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-creed",
+    "title": "Creed",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-jason-bourne",
+    "title": "Jason Bourne",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-kingsman",
+    "title": "Kingsman",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-planeta-dos-macacos-reinicio",
+    "title": "Planeta dos Macacos · reinício",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-shrek",
+    "title": "Shrek",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-toy-story",
+    "title": "Toy Story",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-como-treinar-o-seu-dragao",
+    "title": "Como Treinar o Seu Dragão",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-kung-fu-panda",
+    "title": "Kung Fu Panda",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-a-era-do-gelo",
+    "title": "A Era do Gelo",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-meu-malvado-favorito",
+    "title": "Meu Malvado Favorito",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-sonic",
+    "title": "Sonic",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-dragon-ball-filmes",
+    "title": "Dragon Ball · filmes",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-naruto-filmes",
+    "title": "Naruto · filmes",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-one-piece-filmes",
+    "title": "One Piece · filmes",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-demon-slayer-filmes",
+    "title": "Demon Slayer · filmes",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-evangelion-filmes",
+    "title": "Evangelion · filmes",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-pokemon-filmes",
+    "title": "Pokémon · filmes",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-detective-conan-filmes",
+    "title": "Detective Conan · filmes",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-franchises",
+    "folder_id": "franchises-my-hero-academia-filmes",
+    "title": "My Hero Academia · filmes",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-brazil",
+    "folder_id": "special-brazil",
+    "title": "Cinema brasileiro",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/epocas-paises-autores/special-brazil-v1.webp"
+  },
+  {
+    "section_id": "hub-brazil",
+    "folder_id": "brazil-cinema-contemporaneo",
+    "title": "Cinema contemporâneo",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-brazil",
+    "folder_id": "brazil-classicos-brasileiros",
+    "title": "Clássicos brasileiros",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-brazil",
+    "folder_id": "brazil-comedia-brasileira",
+    "title": "Comédia brasileira",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-brazil",
+    "folder_id": "brazil-drama-brasileiro",
+    "title": "Drama brasileiro",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-brazil",
+    "folder_id": "brazil-crime-e-suspense-brasileiro",
+    "title": "Crime e suspense brasileiro",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-brazil",
+    "folder_id": "brazil-documentarios-brasileiros",
+    "title": "Documentários brasileiros",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-brazil",
+    "folder_id": "brazil-series-brasileiras",
+    "title": "Séries brasileiras",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-brazil",
+    "folder_id": "brazil-novelas-brasileiras",
+    "title": "Novelas brasileiras",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-brazil",
+    "folder_id": "brazil-animacao-brasileira",
+    "title": "Animação brasileira",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-brazil",
+    "folder_id": "brazil-programas-brasileiros",
+    "title": "Programas brasileiros",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-brazil",
+    "folder_id": "brazil-cinema-de-outros-tempos",
+    "title": "Cinema brasileiro de 1990–2009",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "special-2020s",
+    "title": "Anos 2020",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/epocas-paises-autores/special-2020s-v1.webp"
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "special-2010s",
+    "title": "Anos 2010",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/epocas-paises-autores/special-2010s-v1.webp"
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "special-2000s",
+    "title": "Anos 2000",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/epocas-paises-autores/special-2000s-v1.webp"
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "special-1990s",
+    "title": "Anos 1990",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/epocas-paises-autores/special-1990s-v1.webp"
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "special-1980s",
+    "title": "Anos 1980",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/epocas-paises-autores/special-1980s-v1.webp"
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "special-latin-america",
+    "title": "Cinema latino-americano",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/epocas-paises-autores/special-latin-america-v1.webp"
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "special-europe",
+    "title": "Cinema europeu",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/epocas-paises-autores/special-europe-v1.webp"
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "special-directors",
+    "title": "Diretores essenciais",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/epocas-paises-autores/special-directors-v1.webp"
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "special-actors",
+    "title": "Atores em destaque",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/epocas-paises-autores/special-actors-v1.webp"
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "special-studios",
+    "title": "Grandes estúdios",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/epocas-paises-autores/special-studios-v1.webp"
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "special-awards",
+    "title": "Prêmios e festivais",
+    "status": "legacy",
+    "url": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/epocas-paises-autores/special-awards-v1.webp"
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-argentino",
+    "title": "Cinema argentino",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-mexicano",
+    "title": "Cinema mexicano",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-frances",
+    "title": "Cinema francês",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-italiano",
+    "title": "Cinema italiano",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-alemao",
+    "title": "Cinema alemão",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-espanhol",
+    "title": "Cinema espanhol",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-britanico",
+    "title": "Cinema britânico",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-nordico",
+    "title": "Cinema nórdico",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-do-leste-europeu",
+    "title": "Cinema do Leste Europeu",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-africano",
+    "title": "Cinema africano",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-do-oriente-medio",
+    "title": "Cinema do Oriente Médio",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-canadense",
+    "title": "Cinema canadense",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-australiano-e-neozelandes",
+    "title": "Cinema australiano e neozelandês",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-cinema-portugues",
+    "title": "Cinema português",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-anos-1970",
+    "title": "Anos 1970",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-anos-1960",
+    "title": "Anos 1960",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-anos-1950",
+    "title": "Anos 1950",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-antes-de-1950",
+    "title": "Antes de 1950",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-diretores-grandes-mestres",
+    "title": "Diretores · grandes mestres",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-diretores-cinema-contemporaneo",
+    "title": "Diretores · cinema contemporâneo",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-atores-grandes-nomes",
+    "title": "Atores · grandes nomes",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-direcao-de-fotografia",
+    "title": "Direção de fotografia",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-compositores-de-cinema",
+    "title": "Compositores de cinema",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-specials",
+    "folder_id": "specials-roteiristas",
+    "title": "Roteiristas",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-action-adventure",
+    "title": "Ação e aventura",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-action-adventure-v3.3-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-science-fiction",
+    "title": "Ficção científica",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-science-fiction-v3.3-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-drama",
+    "title": "Drama",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-drama-v3.3-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-horror",
+    "title": "Terror",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-horror-v3.3-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-suspense",
+    "title": "Suspense",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-suspense-v3.3-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-crime",
+    "title": "Crime e investigação",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-crime-v3.3-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-history",
+    "title": "História e política",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-history-v3.3-type68.webp"
+  },
+  {
+    "section_id": "hub-moods-themes",
+    "folder_id": "mood-sports",
+    "title": "Esportes",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-sports-v3.3-type68.webp"
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-food-network-rede",
+    "title": "Food Network · rede",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-tlc-rede",
+    "title": "TLC · rede",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-hgtv-rede",
+    "title": "HGTV · rede",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-discovery-rede",
+    "title": "Discovery Channel · rede",
+    "status": "pending",
+    "url": null
+  },
+  {
+    "section_id": "hub-streaming",
+    "folder_id": "streaming-investigation-discovery",
+    "title": "Investigation Discovery · rede",
+    "status": "pending",
+    "url": null
+  }
+]

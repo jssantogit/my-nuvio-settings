@@ -1,0 +1,169 @@
+{
+  "original_folders": 375,
+  "original_sources": 1407,
+  "pre_brand_folders": 325,
+  "pre_brand_sources": 1315,
+  "final_folders": 337,
+  "final_sources": 1318,
+  "original_source_origins_accounted": 1407,
+  "exact_duplicate_queries_remaining": 0,
+  "covers": {
+    "approved": 150,
+    "pending": 141,
+    "legacy": 46
+  },
+  "brand_folders": 77,
+  "brand_reused": 15,
+  "sections": [
+    {
+      "id": "hub-spotlight",
+      "title": "Destaques",
+      "folders": 8,
+      "sources": 8,
+      "covers": {
+        "approved": 8
+      }
+    },
+    {
+      "id": "hub-discover",
+      "title": "Descobrir",
+      "folders": 9,
+      "sources": 39,
+      "covers": {
+        "approved": 9
+      }
+    },
+    {
+      "id": "hub-moods-themes",
+      "title": "Climas e Temas",
+      "folders": 73,
+      "sources": 394,
+      "covers": {
+        "approved": 73
+      }
+    },
+    {
+      "id": "hub-movies",
+      "title": "Filmes",
+      "folders": 3,
+      "sources": 10,
+      "covers": {
+        "approved": 3
+      }
+    },
+    {
+      "id": "hub-series",
+      "title": "Séries",
+      "folders": 4,
+      "sources": 20,
+      "covers": {
+        "approved": 4
+      }
+    },
+    {
+      "id": "hub-anime",
+      "title": "Anime",
+      "folders": 14,
+      "sources": 71,
+      "covers": {
+        "approved": 14
+      }
+    },
+    {
+      "id": "hub-asia",
+      "title": "Ásia e Doramas",
+      "folders": 15,
+      "sources": 54,
+      "covers": {
+        "approved": 15
+      }
+    },
+    {
+      "id": "hub-classic-cartoons",
+      "title": "Desenhos e Nostalgia",
+      "folders": 3,
+      "sources": 6,
+      "covers": {
+        "approved": 3
+      }
+    },
+    {
+      "id": "hub-animation-family",
+      "title": "Animação e Família",
+      "folders": 6,
+      "sources": 37,
+      "covers": {
+        "approved": 6
+      }
+    },
+    {
+      "id": "hub-tv-programs",
+      "title": "Programas de TV",
+      "folders": 12,
+      "sources": 47,
+      "covers": {
+        "pending": 5,
+        "legacy": 7
+      }
+    },
+    {
+      "id": "hub-documentaries",
+      "title": "Documentários",
+      "folders": 16,
+      "sources": 85,
+      "covers": {
+        "legacy": 11,
+        "pending": 5
+      }
+    },
+    {
+      "id": "hub-streaming",
+      "title": "Streaming, Redes e Estúdios",
+      "folders": 77,
+      "sources": 263,
+      "covers": {
+        "legacy": 6,
+        "pending": 56,
+        "approved": 15
+      }
+    },
+    {
+      "id": "hub-franchises",
+      "title": "Franquias e Universos",
+      "folders": 51,
+      "sources": 70,
+      "covers": {
+        "legacy": 11,
+        "pending": 40
+      }
+    },
+    {
+      "id": "hub-brazil",
+      "title": "Cinema Brasileiro",
+      "folders": 12,
+      "sources": 41,
+      "covers": {
+        "legacy": 1,
+        "pending": 11
+      }
+    },
+    {
+      "id": "hub-specials",
+      "title": "Épocas, Países e Autores",
+      "folders": 34,
+      "sources": 173,
+      "covers": {
+        "legacy": 10,
+        "pending": 24
+      }
+    }
+  ],
+  "events": {
+    "move": 19,
+    "route": 6,
+    "remove": 6,
+    "rename": 2,
+    "create": 18,
+    "split_company_union": 5
+  }
+}

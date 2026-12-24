@@ -1,9 +1,9 @@
 {
-  "total": 325,
+  "total": 337,
   "counts": {
-    "approved": 155,
-    "pending": 123,
-    "legacy": 47
+    "approved": 212,
+    "pending": 85,
+    "legacy": 40
   },
   "sections": [
     {
@@ -45,7 +45,7 @@
       "id": "hub-anime",
       "title": "Anime",
       "counts": {
-        "approved": 15
+        "approved": 14
       }
     },
     {
@@ -59,14 +59,14 @@
       "id": "hub-classic-cartoons",
       "title": "Desenhos e Nostalgia",
       "counts": {
-        "approved": 13
+        "approved": 3
       }
     },
     {
       "id": "hub-animation-family",
       "title": "Animação e Família",
       "counts": {
-        "approved": 15
+        "approved": 6
       }
     },
     {
@@ -87,10 +87,9 @@
     },
     {
       "id": "hub-streaming",
-      "title": "Streaming e Redes",
+      "title": "Streaming, Redes e Estúdios",
       "counts": {
-        "pending": 38,
-        "legacy": 6
+        "approved": 77
       }
     },
     {
@@ -113,7 +112,7 @@
       "id": "hub-specials",
       "title": "Épocas, Países e Autores",
       "counts": {
-        "legacy": 11,
+        "legacy": 10,
         "pending": 24
       }
     }
