@@ -1,0 +1,397 @@
+[
+  {
+    "folder_id": "streaming-crunchyroll",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "streaming-hulu-fx",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-peacock-nbc",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-amc",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-bbc",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-hbo-rede",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-cbs",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-abc",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-the-cw",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-showtime",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-syfy",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-tvn",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-jtbc",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-tv-tokyo",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-tokyo-mx",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "tv-programs-a-e",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "tv-programs-mtv",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "tv-programs-bravo",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "tv-programs-travel-channel",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "tv-programs-science-channel",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "tv-programs-motortrend",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "tv-programs-smithsonian-channel",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "tv-programs-oxygen",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "tv-programs-cooking-channel",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "tv-programs-game-show-network",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "tv-history-channel",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "tv-national-geographic",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-food-network-rede",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-tlc-rede",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-hgtv-rede",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-discovery-rede",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "streaming-investigation-discovery",
+    "from": "hub-streaming",
+    "to": "hub-tv-networks"
+  },
+  {
+    "folder_id": "classic-cartoons-adult-swim",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "brand-bones",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "cartoons-cartoon-network",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "brand-depatie-freleng",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "classic-cartoons-disney-junior",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "cartoons-disney-tv",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "animation-dreamworks",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "cartoons-fox-kids-jetix",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "cartoons-hanna-barbera",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "animation-family-illumination",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "brand-kyoto-animation",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "brand-madhouse",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "brand-mappa",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "cartoons-nickelodeon",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "classic-cartoons-pbs-animacoes",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "animation-pixar",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "brand-production-ig",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "animation-ghibli",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "brand-trigger",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "brand-ufotable",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "brand-walter-lantz",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "brand-wit-studio",
+    "from": "hub-streaming",
+    "to": "hub-animation-studios"
+  },
+  {
+    "folder_id": "special-latin-america",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "special-europe",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "special-directors",
+    "from": "hub-specials",
+    "to": "hub-authors"
+  },
+  {
+    "folder_id": "special-actors",
+    "from": "hub-specials",
+    "to": "hub-authors"
+  },
+  {
+    "folder_id": "special-awards",
+    "from": "hub-specials",
+    "to": "hub-discover"
+  },
+  {
+    "folder_id": "specials-cinema-argentino",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-cinema-mexicano",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-cinema-frances",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-cinema-italiano",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-cinema-alemao",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-cinema-espanhol",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-cinema-britanico",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-cinema-nordico",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-cinema-do-leste-europeu",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-cinema-africano",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-cinema-do-oriente-medio",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-cinema-canadense",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-cinema-australiano-e-neozelandes",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-cinema-portugues",
+    "from": "hub-specials",
+    "to": "hub-countries"
+  },
+  {
+    "folder_id": "specials-diretores-grandes-mestres",
+    "from": "hub-specials",
+    "to": "hub-authors"
+  },
+  {
+    "folder_id": "specials-diretores-cinema-contemporaneo",
+    "from": "hub-specials",
+    "to": "hub-authors"
+  },
+  {
+    "folder_id": "specials-atores-grandes-nomes",
+    "from": "hub-specials",
+    "to": "hub-authors"
+  },
+  {
+    "folder_id": "specials-direcao-de-fotografia",
+    "from": "hub-specials",
+    "to": "hub-authors"
+  },
+  {
+    "folder_id": "specials-compositores-de-cinema",
+    "from": "hub-specials",
+    "to": "hub-authors"
+  },
+  {
+    "folder_id": "specials-roteiristas",
+    "from": "hub-specials",
+    "to": "hub-authors"
+  }
+]

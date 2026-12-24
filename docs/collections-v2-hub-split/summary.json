@@ -1,0 +1,126 @@
+{
+  "pre_sections": 15,
+  "post_sections": 19,
+  "folders": 337,
+  "sources": 1318,
+  "pre_folder_digest": "48a8fd50871c4f99e73ccca1b34a95a8fc21e910f39f6cd24ce8800cd8967c61",
+  "post_folder_digest": "48a8fd50871c4f99e73ccca1b34a95a8fc21e910f39f6cd24ce8800cd8967c61",
+  "original_queries_untouched": true,
+  "cover_urls_untouched": true,
+  "sections": [
+    {
+      "id": "hub-spotlight",
+      "title": "Destaques",
+      "folders": 8,
+      "sources": 8
+    },
+    {
+      "id": "hub-discover",
+      "title": "Descobrir",
+      "folders": 10,
+      "sources": 46
+    },
+    {
+      "id": "hub-moods-themes",
+      "title": "Climas e Temas",
+      "folders": 73,
+      "sources": 394
+    },
+    {
+      "id": "hub-movies",
+      "title": "Filmes",
+      "folders": 3,
+      "sources": 10
+    },
+    {
+      "id": "hub-series",
+      "title": "Séries",
+      "folders": 4,
+      "sources": 20
+    },
+    {
+      "id": "hub-anime",
+      "title": "Anime",
+      "folders": 14,
+      "sources": 71
+    },
+    {
+      "id": "hub-asia",
+      "title": "Ásia e Doramas",
+      "folders": 15,
+      "sources": 54
+    },
+    {
+      "id": "hub-classic-cartoons",
+      "title": "Desenhos e Nostalgia",
+      "folders": 3,
+      "sources": 6
+    },
+    {
+      "id": "hub-animation-family",
+      "title": "Animação e Família",
+      "folders": 6,
+      "sources": 37
+    },
+    {
+      "id": "hub-tv-programs",
+      "title": "Programas de TV",
+      "folders": 12,
+      "sources": 47
+    },
+    {
+      "id": "hub-documentaries",
+      "title": "Documentários",
+      "folders": 16,
+      "sources": 85
+    },
+    {
+      "id": "hub-streaming",
+      "title": "Cinema e Streaming",
+      "folders": 23,
+      "sources": 106
+    },
+    {
+      "id": "hub-tv-networks",
+      "title": "Redes e Canais de TV",
+      "folders": 31,
+      "sources": 90
+    },
+    {
+      "id": "hub-animation-studios",
+      "title": "Estúdios e Canais de Animação",
+      "folders": 23,
+      "sources": 67
+    },
+    {
+      "id": "hub-franchises",
+      "title": "Franquias e Universos",
+      "folders": 51,
+      "sources": 70
+    },
+    {
+      "id": "hub-brazil",
+      "title": "Cinema Brasileiro",
+      "folders": 12,
+      "sources": 41
+    },
+    {
+      "id": "hub-specials",
+      "title": "Épocas",
+      "folders": 9,
+      "sources": 49
+    },
+    {
+      "id": "hub-countries",
+      "title": "Países e Regiões",
+      "folders": 16,
+      "sources": 53
+    },
+    {
+      "id": "hub-authors",
+      "title": "Autores e Profissionais",
+      "folders": 8,
+      "sources": 64
+    }
+  ]
+}

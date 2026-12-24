@@ -119,6 +119,13 @@
     "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-cinema-mundial-em-alta-v1.1-type68.webp"
   },
   {
+    "section_id": "hub-discover",
+    "folder_id": "special-awards",
+    "title": "Prêmios e festivais",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-awards-v2-awards-laurel.webp"
+  },
+  {
     "section_id": "hub-moods-themes",
     "folder_id": "mood-action-adventure",
     "title": "Ação e aventura",
@@ -1191,41 +1198,6 @@
   },
   {
     "section_id": "hub-streaming",
-    "folder_id": "streaming-crunchyroll",
-    "title": "Crunchyroll",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-crunchyroll-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-hulu-fx",
-    "title": "FX · rede",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-hulu-fx-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-peacock-nbc",
-    "title": "NBC · rede",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-peacock-nbc-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-amc",
-    "title": "AMC · rede",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-amc-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-bbc",
-    "title": "BBC One · rede",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-bbc-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
     "folder_id": "streaming-mubi",
     "title": "MUBI",
     "status": "approved",
@@ -1261,195 +1233,6 @@
   },
   {
     "section_id": "hub-streaming",
-    "folder_id": "streaming-hbo-rede",
-    "title": "HBO · rede",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-hbo-rede-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-cbs",
-    "title": "CBS",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-cbs-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-abc",
-    "title": "ABC",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-abc-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-the-cw",
-    "title": "The CW",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-the-cw-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-showtime",
-    "title": "Showtime",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-showtime-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-syfy",
-    "title": "Syfy",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-syfy-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-tvn",
-    "title": "tvN",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-tvn-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-jtbc",
-    "title": "JTBC",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-jtbc-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-tv-tokyo",
-    "title": "TV Tokyo",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-tv-tokyo-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-tokyo-mx",
-    "title": "Tokyo MX",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-tokyo-mx-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "tv-programs-a-e",
-    "title": "A&E",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-a-e-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "tv-programs-mtv",
-    "title": "MTV",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-mtv-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "tv-programs-bravo",
-    "title": "Bravo",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-bravo-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "tv-programs-travel-channel",
-    "title": "Travel Channel",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-travel-channel-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "tv-programs-science-channel",
-    "title": "Science Channel",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-science-channel-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "tv-programs-motortrend",
-    "title": "MotorTrend",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-motortrend-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "tv-programs-smithsonian-channel",
-    "title": "Smithsonian Channel",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-smithsonian-channel-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "tv-programs-oxygen",
-    "title": "Oxygen",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-oxygen-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "tv-programs-cooking-channel",
-    "title": "Cooking Channel",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-cooking-channel-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "tv-programs-game-show-network",
-    "title": "Game Show Network",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-game-show-network-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "tv-history-channel",
-    "title": "History Channel",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-history-channel-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "tv-national-geographic",
-    "title": "National Geographic",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-national-geographic-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-food-network-rede",
-    "title": "Food Network · rede",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-food-network-rede-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-tlc-rede",
-    "title": "TLC · rede",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-tlc-rede-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-hgtv-rede",
-    "title": "HGTV · rede",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-hgtv-rede-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-discovery-rede",
-    "title": "Discovery Channel · rede",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-discovery-rede-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "streaming-investigation-discovery",
-    "title": "Investigation Discovery · rede",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-investigation-discovery-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
     "folder_id": "brand-20th-century",
     "title": "20th Century Studios",
     "status": "approved",
@@ -1464,38 +1247,10 @@
   },
   {
     "section_id": "hub-streaming",
-    "folder_id": "classic-cartoons-adult-swim",
-    "title": "Adult Swim",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/classic-cartoons-adult-swim-v2-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
     "folder_id": "brand-blumhouse",
     "title": "Blumhouse Productions",
     "status": "approved",
     "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-blumhouse-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "brand-bones",
-    "title": "Bones",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-bones-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "cartoons-cartoon-network",
-    "title": "Cartoon Network",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-cartoon-network-v2-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "brand-depatie-freleng",
-    "title": "DePatie-Freleng",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-depatie-freleng-v1-logo-centered.webp"
   },
   {
     "section_id": "hub-streaming",
@@ -1506,73 +1261,10 @@
   },
   {
     "section_id": "hub-streaming",
-    "folder_id": "classic-cartoons-disney-junior",
-    "title": "Disney Junior",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/classic-cartoons-disney-junior-v2-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "cartoons-disney-tv",
-    "title": "Disney Television Animation",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-disney-tv-v2-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "animation-dreamworks",
-    "title": "DreamWorks",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-dreamworks-v2-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
     "folder_id": "brand-focus",
     "title": "Focus Features",
     "status": "approved",
     "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-focus-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "cartoons-fox-kids-jetix",
-    "title": "Fox Kids e Jetix",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-fox-kids-jetix-v2-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "cartoons-hanna-barbera",
-    "title": "Hanna-Barbera",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-hanna-barbera-v2-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "animation-family-illumination",
-    "title": "Illumination",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-family-illumination-v2-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "brand-kyoto-animation",
-    "title": "Kyoto Animation",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-kyoto-animation-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "brand-madhouse",
-    "title": "Madhouse",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-madhouse-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "brand-mappa",
-    "title": "MAPPA",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-mappa-v1-logo-centered.webp"
   },
   {
     "section_id": "hub-streaming",
@@ -1583,38 +1275,10 @@
   },
   {
     "section_id": "hub-streaming",
-    "folder_id": "cartoons-nickelodeon",
-    "title": "Nickelodeon",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-nickelodeon-v2-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
     "folder_id": "brand-paramount-pictures",
     "title": "Paramount Pictures",
     "status": "approved",
     "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-paramount-pictures-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "classic-cartoons-pbs-animacoes",
-    "title": "PBS · animações",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/classic-cartoons-pbs-animacoes-v2-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "animation-pixar",
-    "title": "Pixar",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-pixar-v2-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "brand-production-ig",
-    "title": "Production I.G",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-production-ig-v1-logo-centered.webp"
   },
   {
     "section_id": "hub-streaming",
@@ -1632,38 +1296,10 @@
   },
   {
     "section_id": "hub-streaming",
-    "folder_id": "animation-ghibli",
-    "title": "Studio Ghibli",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-ghibli-v2-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "brand-trigger",
-    "title": "Trigger",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-trigger-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "brand-ufotable",
-    "title": "Ufotable",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-ufotable-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
     "folder_id": "brand-universal",
     "title": "Universal Pictures",
     "status": "approved",
     "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-universal-v1-logo-centered.webp"
-  },
-  {
-    "section_id": "hub-streaming",
-    "folder_id": "brand-walter-lantz",
-    "title": "Walter Lantz Productions",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-walter-lantz-v1-logo-centered.webp"
   },
   {
     "section_id": "hub-streaming",
@@ -1673,7 +1309,378 @@
     "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-family-warner-bros-animacoes-v2-logo-centered.webp"
   },
   {
-    "section_id": "hub-streaming",
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-hulu-fx",
+    "title": "FX · rede",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-hulu-fx-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-peacock-nbc",
+    "title": "NBC · rede",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-peacock-nbc-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-amc",
+    "title": "AMC · rede",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-amc-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-bbc",
+    "title": "BBC One · rede",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-bbc-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-hbo-rede",
+    "title": "HBO · rede",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-hbo-rede-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-cbs",
+    "title": "CBS",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-cbs-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-abc",
+    "title": "ABC",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-abc-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-the-cw",
+    "title": "The CW",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-the-cw-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-showtime",
+    "title": "Showtime",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-showtime-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-syfy",
+    "title": "Syfy",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-syfy-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-tvn",
+    "title": "tvN",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-tvn-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-jtbc",
+    "title": "JTBC",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-jtbc-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-tv-tokyo",
+    "title": "TV Tokyo",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-tv-tokyo-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-tokyo-mx",
+    "title": "Tokyo MX",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-tokyo-mx-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "tv-programs-a-e",
+    "title": "A&E",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-a-e-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "tv-programs-mtv",
+    "title": "MTV",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-mtv-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "tv-programs-bravo",
+    "title": "Bravo",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-bravo-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "tv-programs-travel-channel",
+    "title": "Travel Channel",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-travel-channel-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "tv-programs-science-channel",
+    "title": "Science Channel",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-science-channel-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "tv-programs-motortrend",
+    "title": "MotorTrend",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-motortrend-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "tv-programs-smithsonian-channel",
+    "title": "Smithsonian Channel",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-smithsonian-channel-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "tv-programs-oxygen",
+    "title": "Oxygen",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-oxygen-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "tv-programs-cooking-channel",
+    "title": "Cooking Channel",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-cooking-channel-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "tv-programs-game-show-network",
+    "title": "Game Show Network",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-programs-game-show-network-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "tv-history-channel",
+    "title": "History Channel",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-history-channel-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "tv-national-geographic",
+    "title": "National Geographic",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-national-geographic-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-food-network-rede",
+    "title": "Food Network · rede",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-food-network-rede-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-tlc-rede",
+    "title": "TLC · rede",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-tlc-rede-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-hgtv-rede",
+    "title": "HGTV · rede",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-hgtv-rede-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-discovery-rede",
+    "title": "Discovery Channel · rede",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-discovery-rede-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-tv-networks",
+    "folder_id": "streaming-investigation-discovery",
+    "title": "Investigation Discovery · rede",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-investigation-discovery-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "streaming-crunchyroll",
+    "title": "Crunchyroll",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-crunchyroll-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "classic-cartoons-adult-swim",
+    "title": "Adult Swim",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/classic-cartoons-adult-swim-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "brand-bones",
+    "title": "Bones",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-bones-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "cartoons-cartoon-network",
+    "title": "Cartoon Network",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-cartoon-network-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "brand-depatie-freleng",
+    "title": "DePatie-Freleng",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-depatie-freleng-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "classic-cartoons-disney-junior",
+    "title": "Disney Junior",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/classic-cartoons-disney-junior-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "cartoons-disney-tv",
+    "title": "Disney Television Animation",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-disney-tv-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "animation-dreamworks",
+    "title": "DreamWorks",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-dreamworks-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "cartoons-fox-kids-jetix",
+    "title": "Fox Kids e Jetix",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-fox-kids-jetix-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "cartoons-hanna-barbera",
+    "title": "Hanna-Barbera",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-hanna-barbera-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "animation-family-illumination",
+    "title": "Illumination",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-family-illumination-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "brand-kyoto-animation",
+    "title": "Kyoto Animation",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-kyoto-animation-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "brand-madhouse",
+    "title": "Madhouse",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-madhouse-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "brand-mappa",
+    "title": "MAPPA",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-mappa-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "cartoons-nickelodeon",
+    "title": "Nickelodeon",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-nickelodeon-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "classic-cartoons-pbs-animacoes",
+    "title": "PBS · animações",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/classic-cartoons-pbs-animacoes-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "animation-pixar",
+    "title": "Pixar",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-pixar-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "brand-production-ig",
+    "title": "Production I.G",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-production-ig-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "animation-ghibli",
+    "title": "Studio Ghibli",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-ghibli-v2-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "brand-trigger",
+    "title": "Trigger",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-trigger-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "brand-ufotable",
+    "title": "Ufotable",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-ufotable-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
+    "folder_id": "brand-walter-lantz",
+    "title": "Walter Lantz Productions",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/brand-walter-lantz-v1-logo-centered.webp"
+  },
+  {
+    "section_id": "hub-animation-studios",
     "folder_id": "brand-wit-studio",
     "title": "WIT Studio",
     "status": "approved",
@@ -2157,139 +2164,6 @@
   },
   {
     "section_id": "hub-specials",
-    "folder_id": "special-latin-america",
-    "title": "Cinema latino-americano",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-latin-america-v2-regional-real-flags.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "special-europe",
-    "title": "Cinema europeu",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-europe-v2-regional-real-flags.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "special-directors",
-    "title": "Diretores essenciais",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-directors-v3-editorial-cutout-portraits.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "special-actors",
-    "title": "Atores em destaque",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-actors-v3-editorial-cutout-portraits.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "special-awards",
-    "title": "Prêmios e festivais",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-awards-v2-awards-laurel.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-argentino",
-    "title": "Cinema argentino",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-argentino-v2-national-flag-atlas.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-mexicano",
-    "title": "Cinema mexicano",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-mexicano-v2-national-flag-atlas.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-frances",
-    "title": "Cinema francês",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-frances-v2-national-flag-atlas.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-italiano",
-    "title": "Cinema italiano",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-italiano-v2-national-flag-atlas.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-alemao",
-    "title": "Cinema alemão",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-alemao-v2-national-flag-atlas.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-espanhol",
-    "title": "Cinema espanhol",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-espanhol-v2-national-flag-atlas.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-britanico",
-    "title": "Cinema britânico",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-britanico-v2-national-flag-atlas.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-nordico",
-    "title": "Cinema nórdico",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-nordico-v2-regional-real-flags.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-do-leste-europeu",
-    "title": "Cinema do Leste Europeu",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-do-leste-europeu-v2-regional-real-flags.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-africano",
-    "title": "Cinema africano",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-africano-v2-regional-real-flags.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-do-oriente-medio",
-    "title": "Cinema do Oriente Médio",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-do-oriente-medio-v2-regional-real-flags.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-canadense",
-    "title": "Cinema canadense",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-canadense-v2-national-flag-atlas.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-australiano-e-neozelandes",
-    "title": "Cinema australiano e neozelandês",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-australiano-e-neozelandes-v2-regional-real-flags.webp"
-  },
-  {
-    "section_id": "hub-specials",
-    "folder_id": "specials-cinema-portugues",
-    "title": "Cinema português",
-    "status": "approved",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-portugues-v2-national-flag-atlas.webp"
-  },
-  {
-    "section_id": "hub-specials",
     "folder_id": "specials-anos-1970",
     "title": "Anos 1970",
     "status": "approved",
@@ -2317,42 +2191,168 @@
     "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-antes-de-1950-v2-central-decade-numerals.webp"
   },
   {
-    "section_id": "hub-specials",
+    "section_id": "hub-countries",
+    "folder_id": "special-latin-america",
+    "title": "Cinema latino-americano",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-latin-america-v2-regional-real-flags.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "special-europe",
+    "title": "Cinema europeu",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-europe-v2-regional-real-flags.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-argentino",
+    "title": "Cinema argentino",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-argentino-v2-national-flag-atlas.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-mexicano",
+    "title": "Cinema mexicano",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-mexicano-v2-national-flag-atlas.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-frances",
+    "title": "Cinema francês",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-frances-v2-national-flag-atlas.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-italiano",
+    "title": "Cinema italiano",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-italiano-v2-national-flag-atlas.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-alemao",
+    "title": "Cinema alemão",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-alemao-v2-national-flag-atlas.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-espanhol",
+    "title": "Cinema espanhol",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-espanhol-v2-national-flag-atlas.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-britanico",
+    "title": "Cinema britânico",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-britanico-v2-national-flag-atlas.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-nordico",
+    "title": "Cinema nórdico",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-nordico-v2-regional-real-flags.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-do-leste-europeu",
+    "title": "Cinema do Leste Europeu",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-do-leste-europeu-v2-regional-real-flags.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-africano",
+    "title": "Cinema africano",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-africano-v2-regional-real-flags.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-do-oriente-medio",
+    "title": "Cinema do Oriente Médio",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-do-oriente-medio-v2-regional-real-flags.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-canadense",
+    "title": "Cinema canadense",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-canadense-v2-national-flag-atlas.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-australiano-e-neozelandes",
+    "title": "Cinema australiano e neozelandês",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-australiano-e-neozelandes-v2-regional-real-flags.webp"
+  },
+  {
+    "section_id": "hub-countries",
+    "folder_id": "specials-cinema-portugues",
+    "title": "Cinema português",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-cinema-portugues-v2-national-flag-atlas.webp"
+  },
+  {
+    "section_id": "hub-authors",
+    "folder_id": "special-directors",
+    "title": "Diretores essenciais",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-directors-v3-editorial-cutout-portraits.webp"
+  },
+  {
+    "section_id": "hub-authors",
+    "folder_id": "special-actors",
+    "title": "Atores em destaque",
+    "status": "approved",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-actors-v3-editorial-cutout-portraits.webp"
+  },
+  {
+    "section_id": "hub-authors",
     "folder_id": "specials-diretores-grandes-mestres",
     "title": "Diretores · grandes mestres",
     "status": "approved",
     "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-diretores-grandes-mestres-v3-editorial-cutout-portraits.webp"
   },
   {
-    "section_id": "hub-specials",
+    "section_id": "hub-authors",
     "folder_id": "specials-diretores-cinema-contemporaneo",
     "title": "Diretores · cinema contemporâneo",
     "status": "approved",
     "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-diretores-cinema-contemporaneo-v3-editorial-cutout-portraits.webp"
   },
   {
-    "section_id": "hub-specials",
+    "section_id": "hub-authors",
     "folder_id": "specials-atores-grandes-nomes",
     "title": "Atores · grandes nomes",
     "status": "approved",
     "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-atores-grandes-nomes-v3-editorial-cutout-portraits.webp"
   },
   {
-    "section_id": "hub-specials",
+    "section_id": "hub-authors",
     "folder_id": "specials-direcao-de-fotografia",
     "title": "Direção de fotografia",
     "status": "approved",
     "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-direcao-de-fotografia-v3-editorial-cutout-portraits.webp"
   },
   {
-    "section_id": "hub-specials",
+    "section_id": "hub-authors",
     "folder_id": "specials-compositores-de-cinema",
     "title": "Compositores de cinema",
     "status": "approved",
     "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/specials-compositores-de-cinema-v3-editorial-cutout-portraits.webp"
   },
   {
-    "section_id": "hub-specials",
+    "section_id": "hub-authors",
     "folder_id": "specials-roteiristas",
     "title": "Roteiristas",
     "status": "approved",

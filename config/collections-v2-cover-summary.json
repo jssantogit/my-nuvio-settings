@@ -15,7 +15,7 @@
       "id": "hub-discover",
       "title": "Descobrir",
       "counts": {
-        "approved": 9
+        "approved": 10
       }
     },
     {
@@ -83,9 +83,23 @@
     },
     {
       "id": "hub-streaming",
-      "title": "Streaming, Redes e Estúdios",
+      "title": "Cinema e Streaming",
       "counts": {
-        "approved": 77
+        "approved": 23
+      }
+    },
+    {
+      "id": "hub-tv-networks",
+      "title": "Redes e Canais de TV",
+      "counts": {
+        "approved": 31
+      }
+    },
+    {
+      "id": "hub-animation-studios",
+      "title": "Estúdios e Canais de Animação",
+      "counts": {
+        "approved": 23
       }
     },
     {
@@ -104,9 +118,23 @@
     },
     {
       "id": "hub-specials",
-      "title": "Épocas, Países e Autores",
+      "title": "Épocas",
       "counts": {
-        "approved": 34
+        "approved": 9
+      }
+    },
+    {
+      "id": "hub-countries",
+      "title": "Países e Regiões",
+      "counts": {
+        "approved": 16
+      }
+    },
+    {
+      "id": "hub-authors",
+      "title": "Autores e Profissionais",
+      "counts": {
+        "approved": 8
       }
     }
   ]
