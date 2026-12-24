@@ -125,6 +125,14 @@ if trans_path.exists():
  assert all(r['font_px']==68 and r['layout']=='diagonal-transmission-clean' and r['signal_icon'] is False and r['dimensions']==[1280,720] and r['title_to_art_horizontal_gap_px']>=72 and r['source']['backdrop_path'] for r in trans_art.values())
  CM.update(trans_art)
 
+doc_path=ROOT/'docs/documentaries-production/artwork.json'
+if doc_path.exists():
+ doc_art={r['id']:r for r in read('docs/documentaries-production/artwork.json')}
+ assert len(doc_art)==16 and set(doc_art)=={f['id'] for f in next(h for h in new if h['id']=='hub-documentaries')['folders']}
+ assert len({r['palette'] for r in doc_art.values()})==16 and len({r['source']['backdrop_path'] for r in doc_art.values()})==16
+ assert all(r['font_px']==68 and r['layout']=='documentary-panorama' and r['dimensions']==[1280,720] and r['photo_box']==[0,0,1280,414] and r['title_to_art_vertical_gap_px']>=50 for r in doc_art.values())
+ CM.update(doc_art)
+
 prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
 for c in covers:
  h,f=F[c['folder_id']]

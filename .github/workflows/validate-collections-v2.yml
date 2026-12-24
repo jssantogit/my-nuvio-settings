@@ -14,6 +14,7 @@ on:
       - docs/brand-hub-consolidation/**
       - docs/tv-programs-production/**
       - docs/film-series-transmission-production/**
+      - docs/documentaries-production/**
       - scripts/consolidate-brand-hub.py
       - scripts/render-brand-hub-logos.py
       - scripts/render-centered-brand-logos.py
