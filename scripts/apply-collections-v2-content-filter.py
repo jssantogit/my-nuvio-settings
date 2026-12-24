@@ -12,16 +12,20 @@ OVERBROAD={570,1817,13059,15078,195669,256466,325693,329280,337946,360629}
 def apply(prior,policy):
  d=copy.deepcopy(prior);blocked=set(policy["keyword_ids"]);sep=policy["separator"]
  assert blocked>={198385,378816,155477,284535} and not blocked&OVERBROAD
- count=0
+ count=0;replaced=0
  for h in d:
   for f in h["folders"]:
    for s in f["sources"]:
+    replacement=policy.get("external_replacement")
+    if replacement and f["id"]==replacement["folder"] and s["title"]==replacement["source"]:
+     assert (s["tmdbSourceType"],s["tmdbId"]) in (("DIRECTOR",replacement["old_tmdb_id"]),("LIST",replacement["list_id"]))
+     s["tmdbSourceType"]="LIST";s["tmdbId"]=replacement["list_id"];replaced+=1
     if s.get("provider")!="tmdb" or s.get("tmdbSourceType")!="DISCOVER":continue
     fl=s["filters"];old={int(v) for v in re.split(r"[,|]",fl.get("withoutKeywords") or "") if v}
     includes={int(v) for v in re.split(r"[,|]",fl.get("withKeywords") or "") if v}
     assert not blocked&includes,(f["id"],s["title"])
     fl["withoutKeywords"]=sep.join(map(str,sorted((old-OVERBROAD)|blocked)));count+=1
- assert count==1099
+ assert count==1099 and replaced==bool(policy.get('external_replacement'))
  assert len({repair.effective(s) for h in d for f in h["folders"] for s in f["sources"]})==1264
  return d
 def validate(d,policy):
