@@ -1,0 +1,602 @@
+[
+  {
+    "key": "lotr",
+    "variant": 1,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.6
+    ],
+    "source_size": [
+      786,
+      193
+    ]
+  },
+  {
+    "key": "lotr",
+    "variant": 2,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.68
+    ],
+    "source_size": [
+      786,
+      193
+    ]
+  },
+  {
+    "key": "lotr",
+    "variant": 3,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.76
+    ],
+    "source_size": [
+      786,
+      193
+    ]
+  },
+  {
+    "key": "lotr",
+    "variant": 4,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.84
+    ],
+    "source_size": [
+      786,
+      193
+    ]
+  },
+  {
+    "key": "hobbit",
+    "variant": 1,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.6
+    ],
+    "source_size": [
+      784,
+      257
+    ]
+  },
+  {
+    "key": "hobbit",
+    "variant": 2,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.68
+    ],
+    "source_size": [
+      784,
+      257
+    ]
+  },
+  {
+    "key": "hobbit",
+    "variant": 3,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.76
+    ],
+    "source_size": [
+      784,
+      257
+    ]
+  },
+  {
+    "key": "hobbit",
+    "variant": 4,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.84
+    ],
+    "source_size": [
+      784,
+      257
+    ]
+  },
+  {
+    "key": "harry-potter",
+    "variant": 1,
+    "mode": "erase",
+    "box": [
+      0.3,
+      0.61,
+      1,
+      1
+    ],
+    "source_size": [
+      1265,
+      540
+    ]
+  },
+  {
+    "key": "harry-potter",
+    "variant": 2,
+    "mode": "erase",
+    "box": [
+      0.35,
+      0.67,
+      1,
+      1
+    ],
+    "source_size": [
+      1265,
+      540
+    ]
+  },
+  {
+    "key": "harry-potter",
+    "variant": 3,
+    "mode": "erase",
+    "box": [
+      0.4,
+      0.73,
+      1,
+      1
+    ],
+    "source_size": [
+      1265,
+      540
+    ]
+  },
+  {
+    "key": "harry-potter",
+    "variant": 4,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.71
+    ],
+    "source_size": [
+      1265,
+      540
+    ]
+  },
+  {
+    "key": "fantastic-beasts",
+    "variant": 1,
+    "mode": "erase",
+    "box": [
+      0.3,
+      0.61,
+      1,
+      1
+    ],
+    "source_size": [
+      2817,
+      1300
+    ]
+  },
+  {
+    "key": "fantastic-beasts",
+    "variant": 2,
+    "mode": "erase",
+    "box": [
+      0.35,
+      0.67,
+      1,
+      1
+    ],
+    "source_size": [
+      2817,
+      1300
+    ]
+  },
+  {
+    "key": "fantastic-beasts",
+    "variant": 3,
+    "mode": "erase",
+    "box": [
+      0.4,
+      0.73,
+      1,
+      1
+    ],
+    "source_size": [
+      2817,
+      1300
+    ]
+  },
+  {
+    "key": "fantastic-beasts",
+    "variant": 4,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.71
+    ],
+    "source_size": [
+      2817,
+      1300
+    ]
+  },
+  {
+    "key": "007",
+    "variant": 1,
+    "mode": "crop",
+    "box": [
+      0.48,
+      0.57,
+      0.89,
+      1
+    ],
+    "source_size": [
+      915,
+      390
+    ]
+  },
+  {
+    "key": "007",
+    "variant": 2,
+    "mode": "crop",
+    "box": [
+      0.52,
+      0.63,
+      0.87,
+      1
+    ],
+    "source_size": [
+      915,
+      390
+    ]
+  },
+  {
+    "key": "007",
+    "variant": 3,
+    "mode": "crop",
+    "box": [
+      0.55,
+      0.68,
+      0.86,
+      1
+    ],
+    "source_size": [
+      915,
+      390
+    ]
+  },
+  {
+    "key": "007",
+    "variant": 4,
+    "mode": "crop",
+    "box": [
+      0.44,
+      0.53,
+      0.92,
+      1
+    ],
+    "source_size": [
+      915,
+      390
+    ]
+  },
+  {
+    "key": "indiana-jones",
+    "variant": 1,
+    "mode": "erase",
+    "box": [
+      0.3,
+      0.61,
+      1,
+      1
+    ],
+    "source_size": [
+      4056,
+      1274
+    ]
+  },
+  {
+    "key": "indiana-jones",
+    "variant": 2,
+    "mode": "erase",
+    "box": [
+      0.35,
+      0.67,
+      1,
+      1
+    ],
+    "source_size": [
+      4056,
+      1274
+    ]
+  },
+  {
+    "key": "indiana-jones",
+    "variant": 3,
+    "mode": "erase",
+    "box": [
+      0.4,
+      0.73,
+      1,
+      1
+    ],
+    "source_size": [
+      4056,
+      1274
+    ]
+  },
+  {
+    "key": "indiana-jones",
+    "variant": 4,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.71
+    ],
+    "source_size": [
+      4056,
+      1274
+    ]
+  },
+  {
+    "key": "piratas-do-caribe",
+    "variant": 1,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.68
+    ],
+    "source_size": [
+      1344,
+      537
+    ]
+  },
+  {
+    "key": "piratas-do-caribe",
+    "variant": 2,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.73
+    ],
+    "source_size": [
+      1344,
+      537
+    ]
+  },
+  {
+    "key": "piratas-do-caribe",
+    "variant": 3,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.79
+    ],
+    "source_size": [
+      1344,
+      537
+    ]
+  },
+  {
+    "key": "piratas-do-caribe",
+    "variant": 4,
+    "mode": "crop",
+    "box": [
+      0,
+      0.15,
+      1,
+      0.75
+    ],
+    "source_size": [
+      1344,
+      537
+    ]
+  },
+  {
+    "key": "as-cronicas-de-narnia",
+    "variant": 1,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.6
+    ],
+    "source_size": [
+      1344,
+      451
+    ]
+  },
+  {
+    "key": "as-cronicas-de-narnia",
+    "variant": 2,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.68
+    ],
+    "source_size": [
+      1344,
+      451
+    ]
+  },
+  {
+    "key": "as-cronicas-de-narnia",
+    "variant": 3,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.76
+    ],
+    "source_size": [
+      1344,
+      451
+    ]
+  },
+  {
+    "key": "as-cronicas-de-narnia",
+    "variant": 4,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.84
+    ],
+    "source_size": [
+      1344,
+      451
+    ]
+  },
+  {
+    "key": "kingsman",
+    "variant": 1,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.6
+    ],
+    "source_size": [
+      2000,
+      700
+    ]
+  },
+  {
+    "key": "kingsman",
+    "variant": 2,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.68
+    ],
+    "source_size": [
+      2000,
+      700
+    ]
+  },
+  {
+    "key": "kingsman",
+    "variant": 3,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.76
+    ],
+    "source_size": [
+      2000,
+      700
+    ]
+  },
+  {
+    "key": "kingsman",
+    "variant": 4,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.84
+    ],
+    "source_size": [
+      2000,
+      700
+    ]
+  },
+  {
+    "key": "sonic",
+    "variant": 1,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.6
+    ],
+    "source_size": [
+      3847,
+      1277
+    ]
+  },
+  {
+    "key": "sonic",
+    "variant": 2,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.68
+    ],
+    "source_size": [
+      3847,
+      1277
+    ]
+  },
+  {
+    "key": "sonic",
+    "variant": 3,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.76
+    ],
+    "source_size": [
+      3847,
+      1277
+    ]
+  },
+  {
+    "key": "sonic",
+    "variant": 4,
+    "mode": "crop",
+    "box": [
+      0,
+      0,
+      1,
+      0.84
+    ],
+    "source_size": [
+      3847,
+      1277
+    ]
+  }
+]
