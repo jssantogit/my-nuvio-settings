@@ -1,0 +1,8471 @@
+[
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "special-brazil",
+    "folder": "Cinema brasileiro",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_original_language": "pt",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 20001,
+    "page_items": 20,
+    "pages": 1001,
+    "sample": [
+      {
+        "id": 598,
+        "title": "Cidade de Deus",
+        "type": "movie",
+        "date": "2002-08-30",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 8770,
+        "vote_average": 8.424,
+        "job": null
+      },
+      {
+        "id": 1487852,
+        "title": "Marcha das Onças",
+        "type": "movie",
+        "date": "2026-10-16",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 7,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 1373927,
+        "title": "Pantanal Insostenible",
+        "type": "movie",
+        "date": "2024-11-01",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 1827612,
+        "title": "Reflexo Fatal",
+        "type": "movie",
+        "date": "2025-10-13",
+        "language": "pt",
+        "genres": [
+          27
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 1295368,
+        "title": "Denominador Comum",
+        "type": "movie",
+        "date": "2025-08-22",
+        "language": "pt",
+        "genres": [
+          99,
+          16
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 913919,
+        "title": "Manguebit",
+        "type": "movie",
+        "date": "2021-12-10",
+        "language": "pt",
+        "genres": [
+          99,
+          10402
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 1220564,
+        "title": "O Agente Secreto",
+        "type": "movie",
+        "date": "2025-07-23",
+        "language": "pt",
+        "genres": [
+          53,
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 1014,
+        "vote_average": 7.121,
+        "job": null
+      },
+      {
+        "id": 1858482,
+        "title": "Entre Andares",
+        "type": "movie",
+        "date": null,
+        "language": "pt",
+        "genres": [
+          18,
+          27
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 360770,
+        "title": "Rio Cigano",
+        "type": "movie",
+        "date": "2015-09-17",
+        "language": "pt",
+        "genres": [
+          28,
+          18,
+          14
+        ],
+        "country": null,
+        "vote_count": 3,
+        "vote_average": 5.0,
+        "job": null
+      },
+      {
+        "id": 1000837,
+        "title": "Ainda Estou Aqui",
+        "type": "movie",
+        "date": "2024-09-19",
+        "language": "pt",
+        "genres": [
+          18,
+          36
+        ],
+        "country": null,
+        "vote_count": 1277,
+        "vote_average": 7.906,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:598",
+      "movie:1487852",
+      "movie:1373927",
+      "movie:1827612",
+      "movie:1295368",
+      "movie:913919",
+      "movie:1220564",
+      "movie:1858482",
+      "movie:360770",
+      "movie:1000837",
+      "movie:1745323",
+      "movie:1493943",
+      "movie:40096",
+      "movie:1419806",
+      "movie:1173558",
+      "movie:604512",
+      "movie:228399",
+      "movie:1497142",
+      "movie:1487861",
+      "movie:1167561"
+    ],
+    "missing_date": 4,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "special-brazil",
+    "folder": "Cinema brasileiro",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 50,
+      "with_original_language": "pt"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 339,
+    "page_items": 20,
+    "pages": 17,
+    "sample": [
+      {
+        "id": 612304,
+        "title": "Divaldo: O Mensageiro da Paz",
+        "type": "movie",
+        "date": "2019-09-12",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 169,
+        "vote_average": 8.769,
+        "job": null
+      },
+      {
+        "id": 765613,
+        "title": "Emicida: AmarElo - É Tudo Pra Ontem",
+        "type": "movie",
+        "date": "2020-12-08",
+        "language": "pt",
+        "genres": [
+          99,
+          10402
+        ],
+        "country": null,
+        "vote_count": 60,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 598,
+        "title": "Cidade de Deus",
+        "type": "movie",
+        "date": "2002-08-30",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 8770,
+        "vote_average": 8.424,
+        "job": null
+      },
+      {
+        "id": 40096,
+        "title": "O Auto da Compadecida",
+        "type": "movie",
+        "date": "2000-09-15",
+        "language": "pt",
+        "genres": [
+          35,
+          18,
+          14,
+          10749
+        ],
+        "country": null,
+        "vote_count": 1274,
+        "vote_average": 8.398,
+        "job": null
+      },
+      {
+        "id": 86321,
+        "title": "Jogo de Cena",
+        "type": "movie",
+        "date": "2007-11-09",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 62,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 86320,
+        "title": "Cabra Marcado Para Morrer",
+        "type": "movie",
+        "date": "1984-12-03",
+        "language": "pt",
+        "genres": [
+          99,
+          36
+        ],
+        "country": null,
+        "vote_count": 79,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 1033303,
+        "title": "Racionais: Das Ruas de São Paulo Pro Mundo",
+        "type": "movie",
+        "date": "2022-10-20",
+        "language": "pt",
+        "genres": [
+          99,
+          10402
+        ],
+        "country": null,
+        "vote_count": 65,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 45318,
+        "title": "Ilha das Flores",
+        "type": "movie",
+        "date": "1989-09-06",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 249,
+        "vote_average": 8.213,
+        "job": null
+      },
+      {
+        "id": 662745,
+        "title": "Turma da Mônica: Lições",
+        "type": "movie",
+        "date": "2021-12-30",
+        "language": "pt",
+        "genres": [
+          10751,
+          35,
+          18,
+          12
+        ],
+        "country": null,
+        "vote_count": 102,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 203158,
+        "title": "Eles Não Usam Black-Tie",
+        "type": "movie",
+        "date": "1981-09-28",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 81,
+        "vote_average": 8.185,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:612304",
+      "movie:765613",
+      "movie:598",
+      "movie:40096",
+      "movie:86321",
+      "movie:86320",
+      "movie:1033303",
+      "movie:45318",
+      "movie:662745",
+      "movie:203158",
+      "movie:620683",
+      "movie:666",
+      "movie:59990",
+      "movie:363103",
+      "movie:60142",
+      "movie:7347",
+      "movie:417548",
+      "movie:74360",
+      "movie:310569",
+      "movie:1212121"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "special-brazil",
+    "folder": "Cinema brasileiro",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "primary_release_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "primary_release_date.desc",
+      "vote_count.gte": 10,
+      "with_original_language": "pt",
+      "primary_release_date.gte": "2024-01-01"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 97,
+    "page_items": 20,
+    "pages": 5,
+    "sample": [
+      {
+        "id": 1664682,
+        "title": "Suzane von Richthofen: O Que o Tempo Não Apaga",
+        "type": "movie",
+        "date": "2026-11-11",
+        "language": "pt",
+        "genres": [
+          80,
+          99
+        ],
+        "country": null,
+        "vote_count": 18,
+        "vote_average": 5.194,
+        "job": null
+      },
+      {
+        "id": 1307474,
+        "title": "Vicentina Pede Desculpas",
+        "type": "movie",
+        "date": "2026-11-05",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 14,
+        "vote_average": 7.9,
+        "job": null
+      },
+      {
+        "id": 1257147,
+        "title": "Minha Melhor Amiga",
+        "type": "movie",
+        "date": "2026-09-03",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 70,
+        "vote_average": 6.9,
+        "job": null
+      },
+      {
+        "id": 1487864,
+        "title": "Nando Entre Dois Mundos: Um Filme Sintonia",
+        "type": "movie",
+        "date": "2026-08-12",
+        "language": "pt",
+        "genres": [
+          80,
+          53,
+          18
+        ],
+        "country": null,
+        "vote_count": 32,
+        "vote_average": 6.031,
+        "job": null
+      },
+      {
+        "id": 1487861,
+        "title": "Elize: Sombras de uma Mulher",
+        "type": "movie",
+        "date": "2026-07-22",
+        "language": "pt",
+        "genres": [
+          53,
+          80,
+          18
+        ],
+        "country": null,
+        "vote_count": 254,
+        "vote_average": 7.384,
+        "job": null
+      },
+      {
+        "id": 1418582,
+        "title": "Quinze Dias",
+        "type": "movie",
+        "date": "2026-06-18",
+        "language": "pt",
+        "genres": [
+          35,
+          10749
+        ],
+        "country": null,
+        "vote_count": 108,
+        "vote_average": 7.347,
+        "job": null
+      },
+      {
+        "id": 1393615,
+        "title": "Feito Pipa",
+        "type": "movie",
+        "date": "2026-06-05",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 21,
+        "vote_average": 8.333,
+        "job": null
+      },
+      {
+        "id": 1667493,
+        "title": "Tetra: Acreditar de Novo",
+        "type": "movie",
+        "date": "2026-05-07",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 19,
+        "vote_average": 7.053,
+        "job": null
+      },
+      {
+        "id": 1315843,
+        "title": "Um Pai em Apuros",
+        "type": "movie",
+        "date": "2026-04-23",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 31,
+        "vote_average": 6.984,
+        "job": null
+      },
+      {
+        "id": 1272129,
+        "title": "O Rei da Internet",
+        "type": "movie",
+        "date": "2026-04-22",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 11,
+        "vote_average": 7.5,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1664682",
+      "movie:1307474",
+      "movie:1257147",
+      "movie:1487864",
+      "movie:1487861",
+      "movie:1418582",
+      "movie:1393615",
+      "movie:1667493",
+      "movie:1315843",
+      "movie:1272129",
+      "movie:1432241",
+      "movie:1362786",
+      "movie:1263532",
+      "movie:1426964",
+      "movie:1615284",
+      "movie:1180417",
+      "movie:1403855",
+      "movie:1564346",
+      "movie:1353066",
+      "movie:1299209"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "special-brazil",
+    "folder": "Cinema brasileiro",
+    "source_index": 4,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Drama e comédia",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "18|10749|35",
+      "with_original_language": "pt"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 14042,
+    "page_items": 20,
+    "pages": 703,
+    "sample": [
+      {
+        "id": 598,
+        "title": "Cidade de Deus",
+        "type": "movie",
+        "date": "2002-08-30",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 8770,
+        "vote_average": 8.424,
+        "job": null
+      },
+      {
+        "id": 1220564,
+        "title": "O Agente Secreto",
+        "type": "movie",
+        "date": "2025-07-23",
+        "language": "pt",
+        "genres": [
+          53,
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 1014,
+        "vote_average": 7.121,
+        "job": null
+      },
+      {
+        "id": 1858482,
+        "title": "Entre Andares",
+        "type": "movie",
+        "date": null,
+        "language": "pt",
+        "genres": [
+          18,
+          27
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 1191386,
+        "title": "UFBrothers",
+        "type": "movie",
+        "date": "2021-03-15",
+        "language": "pt",
+        "genres": [
+          35,
+          10402
+        ],
+        "country": null,
+        "vote_count": 1,
+        "vote_average": 10.0,
+        "job": null
+      },
+      {
+        "id": 360770,
+        "title": "Rio Cigano",
+        "type": "movie",
+        "date": "2015-09-17",
+        "language": "pt",
+        "genres": [
+          28,
+          18,
+          14
+        ],
+        "country": null,
+        "vote_count": 3,
+        "vote_average": 5.0,
+        "job": null
+      },
+      {
+        "id": 1000837,
+        "title": "Ainda Estou Aqui",
+        "type": "movie",
+        "date": "2024-09-19",
+        "language": "pt",
+        "genres": [
+          18,
+          36
+        ],
+        "country": null,
+        "vote_count": 1277,
+        "vote_average": 7.906,
+        "job": null
+      },
+      {
+        "id": 1745323,
+        "title": "Obsolescência Programada",
+        "type": "movie",
+        "date": "2026-03-14",
+        "language": "pt",
+        "genres": [
+          35,
+          878,
+          9648
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 40096,
+        "title": "O Auto da Compadecida",
+        "type": "movie",
+        "date": "2000-09-15",
+        "language": "pt",
+        "genres": [
+          35,
+          18,
+          14,
+          10749
+        ],
+        "country": null,
+        "vote_count": 1274,
+        "vote_average": 8.398,
+        "job": null
+      },
+      {
+        "id": 1419806,
+        "title": "Virtuosas",
+        "type": "movie",
+        "date": "2026-09-24",
+        "language": "pt",
+        "genres": [
+          27,
+          35,
+          9648
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 6.6,
+        "job": null
+      },
+      {
+        "id": 1173558,
+        "title": "O Lado Bom de Ser Traída",
+        "type": "movie",
+        "date": "2023-10-25",
+        "language": "pt",
+        "genres": [
+          18,
+          9648,
+          10749
+        ],
+        "country": null,
+        "vote_count": 262,
+        "vote_average": 6.263,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:598",
+      "movie:1220564",
+      "movie:1858482",
+      "movie:1191386",
+      "movie:360770",
+      "movie:1000837",
+      "movie:1745323",
+      "movie:40096",
+      "movie:1419806",
+      "movie:1173558",
+      "movie:604512",
+      "movie:228399",
+      "movie:1487861",
+      "movie:1167561",
+      "movie:488913",
+      "movie:961145",
+      "movie:1727503",
+      "movie:1043808",
+      "movie:1257147",
+      "movie:7347"
+    ],
+    "missing_date": 2,
+    "future": 1
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "special-brazil",
+    "folder": "Cinema brasileiro",
+    "source_index": 5,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Documentários",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "with_genres": "99",
+      "vote_count.gte": 10,
+      "with_original_language": "pt",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 144,
+    "page_items": 20,
+    "pages": 8,
+    "sample": [
+      {
+        "id": 723851,
+        "title": "Sandy & Junior: Nossa História",
+        "type": "movie",
+        "date": "2020-07-17",
+        "language": "pt",
+        "genres": [
+          10402,
+          99
+        ],
+        "country": null,
+        "vote_count": 11,
+        "vote_average": 9.5,
+        "job": null
+      },
+      {
+        "id": 324446,
+        "title": "Maioria absoluta",
+        "type": "movie",
+        "date": "1964-01-09",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 12,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 1082299,
+        "title": "Castelo Rá-Tim-Bum: Reencontro",
+        "type": "movie",
+        "date": "2023-02-25",
+        "language": "pt",
+        "genres": [
+          99,
+          10770
+        ],
+        "country": null,
+        "vote_count": 10,
+        "vote_average": 8.7,
+        "job": null
+      },
+      {
+        "id": 765613,
+        "title": "Emicida: AmarElo - É Tudo Pra Ontem",
+        "type": "movie",
+        "date": "2020-12-08",
+        "language": "pt",
+        "genres": [
+          99,
+          10402
+        ],
+        "country": null,
+        "vote_count": 60,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 76183,
+        "title": "Nós Que Aqui Estamos por Vós Esperamos",
+        "type": "movie",
+        "date": "1999-08-09",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 30,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 52550,
+        "title": "Soberano - Seis Vezes São Paulo",
+        "type": "movie",
+        "date": "2010-09-17",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 10,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 584038,
+        "title": "Anavitória: Araguaína - Las Vegas",
+        "type": "movie",
+        "date": "2019-02-22",
+        "language": "pt",
+        "genres": [
+          99,
+          10402
+        ],
+        "country": null,
+        "vote_count": 13,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 542480,
+        "title": "Excelentíssimos",
+        "type": "movie",
+        "date": "2018-11-22",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 10,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 86321,
+        "title": "Jogo de Cena",
+        "type": "movie",
+        "date": "2007-11-09",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 62,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 86320,
+        "title": "Cabra Marcado Para Morrer",
+        "type": "movie",
+        "date": "1984-12-03",
+        "language": "pt",
+        "genres": [
+          99,
+          36
+        ],
+        "country": null,
+        "vote_count": 79,
+        "vote_average": 8.4,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:723851",
+      "movie:324446",
+      "movie:1082299",
+      "movie:765613",
+      "movie:76183",
+      "movie:52550",
+      "movie:584038",
+      "movie:542480",
+      "movie:86321",
+      "movie:86320",
+      "movie:1033303",
+      "movie:341840",
+      "movie:458803",
+      "movie:45318",
+      "movie:574674",
+      "movie:393026",
+      "movie:60142",
+      "movie:632903",
+      "movie:1444695",
+      "movie:417548"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-cinema-contemporaneo",
+    "folder": "Cinema contemporâneo",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_origin_country": "BR",
+      "primary_release_date.gte": "2010-01-01"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 20001,
+    "page_items": 20,
+    "pages": 1001,
+    "sample": [
+      {
+        "id": 1487852,
+        "title": "Marcha das Onças",
+        "type": "movie",
+        "date": "2026-10-16",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 7,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 1373927,
+        "title": "Pantanal Insostenible",
+        "type": "movie",
+        "date": "2024-11-01",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 1827612,
+        "title": "Reflexo Fatal",
+        "type": "movie",
+        "date": "2025-10-13",
+        "language": "pt",
+        "genres": [
+          27
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 1295368,
+        "title": "Denominador Comum",
+        "type": "movie",
+        "date": "2025-08-22",
+        "language": "pt",
+        "genres": [
+          99,
+          16
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 913919,
+        "title": "Manguebit",
+        "type": "movie",
+        "date": "2021-12-10",
+        "language": "pt",
+        "genres": [
+          99,
+          10402
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 1220564,
+        "title": "O Agente Secreto",
+        "type": "movie",
+        "date": "2025-07-23",
+        "language": "pt",
+        "genres": [
+          53,
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 1014,
+        "vote_average": 7.121,
+        "job": null
+      },
+      {
+        "id": 360770,
+        "title": "Rio Cigano",
+        "type": "movie",
+        "date": "2015-09-17",
+        "language": "pt",
+        "genres": [
+          28,
+          18,
+          14
+        ],
+        "country": null,
+        "vote_count": 3,
+        "vote_average": 5.0,
+        "job": null
+      },
+      {
+        "id": 1000837,
+        "title": "Ainda Estou Aqui",
+        "type": "movie",
+        "date": "2024-09-19",
+        "language": "pt",
+        "genres": [
+          18,
+          36
+        ],
+        "country": null,
+        "vote_count": 1277,
+        "vote_average": 7.906,
+        "job": null
+      },
+      {
+        "id": 1745323,
+        "title": "Obsolescência Programada",
+        "type": "movie",
+        "date": "2026-03-14",
+        "language": "pt",
+        "genres": [
+          35,
+          878,
+          9648
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 1419806,
+        "title": "Virtuosas",
+        "type": "movie",
+        "date": "2026-09-24",
+        "language": "pt",
+        "genres": [
+          27,
+          35,
+          9648
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 6.6,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1487852",
+      "movie:1373927",
+      "movie:1827612",
+      "movie:1295368",
+      "movie:913919",
+      "movie:1220564",
+      "movie:360770",
+      "movie:1000837",
+      "movie:1745323",
+      "movie:1419806",
+      "movie:1173558",
+      "movie:604512",
+      "movie:1487861",
+      "movie:488913",
+      "movie:961145",
+      "movie:1727503",
+      "movie:1043808",
+      "movie:1257147",
+      "movie:770751",
+      "movie:353842"
+    ],
+    "missing_date": 0,
+    "future": 1
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-cinema-contemporaneo",
+    "folder": "Cinema contemporâneo",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 30,
+      "with_origin_country": "BR",
+      "primary_release_date.gte": "2010-01-01"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 382,
+    "page_items": 20,
+    "pages": 20,
+    "sample": [
+      {
+        "id": 612304,
+        "title": "Divaldo: O Mensageiro da Paz",
+        "type": "movie",
+        "date": "2019-09-12",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 169,
+        "vote_average": 8.769,
+        "job": null
+      },
+      {
+        "id": 765613,
+        "title": "Emicida: AmarElo - É Tudo Pra Ontem",
+        "type": "movie",
+        "date": "2020-12-08",
+        "language": "pt",
+        "genres": [
+          99,
+          10402
+        ],
+        "country": null,
+        "vote_count": 60,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 1033303,
+        "title": "Racionais: Das Ruas de São Paulo Pro Mundo",
+        "type": "movie",
+        "date": "2022-10-20",
+        "language": "pt",
+        "genres": [
+          99,
+          10402
+        ],
+        "country": null,
+        "vote_count": 65,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 662745,
+        "title": "Turma da Mônica: Lições",
+        "type": "movie",
+        "date": "2021-12-30",
+        "language": "pt",
+        "genres": [
+          10751,
+          35,
+          18,
+          12
+        ],
+        "country": null,
+        "vote_count": 102,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 672979,
+        "title": "Luccas Neto em: Acampamento de Férias 2",
+        "type": "movie",
+        "date": "2020-02-13",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 33,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 574674,
+        "title": "Estou Me Guardando para Quando o Carnaval Chegar",
+        "type": "movie",
+        "date": "2019-02-17",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 42,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 620683,
+        "title": "Minha Mãe é uma Peça 3: O Filme",
+        "type": "movie",
+        "date": "2019-12-26",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 506,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 265297,
+        "title": "O Sal da Terra",
+        "type": "movie",
+        "date": "2014-08-29",
+        "language": "fr",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 712,
+        "vote_average": 8.113,
+        "job": null
+      },
+      {
+        "id": 363103,
+        "title": "Nise: O Coração da Loucura",
+        "type": "movie",
+        "date": "2016-04-21",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 140,
+        "vote_average": 8.093,
+        "job": null
+      },
+      {
+        "id": 1256408,
+        "title": "Manas",
+        "type": "movie",
+        "date": "2025-03-26",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 46,
+        "vote_average": 8.1,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:612304",
+      "movie:765613",
+      "movie:1033303",
+      "movie:662745",
+      "movie:672979",
+      "movie:574674",
+      "movie:620683",
+      "movie:265297",
+      "movie:363103",
+      "movie:1256408",
+      "movie:417548",
+      "movie:434370",
+      "movie:310569",
+      "movie:1212121",
+      "movie:429210",
+      "movie:1112548",
+      "movie:237791",
+      "movie:1000837",
+      "movie:962232",
+      "movie:477807"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-cinema-contemporaneo",
+    "folder": "Cinema contemporâneo",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "primary_release_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "primary_release_date.desc",
+      "vote_count.gte": 5,
+      "with_origin_country": "BR",
+      "primary_release_date.gte": "2010-01-01"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 1353,
+    "page_items": 20,
+    "pages": 68,
+    "sample": [
+      {
+        "id": 1664682,
+        "title": "Suzane von Richthofen: O Que o Tempo Não Apaga",
+        "type": "movie",
+        "date": "2026-11-11",
+        "language": "pt",
+        "genres": [
+          80,
+          99
+        ],
+        "country": null,
+        "vote_count": 18,
+        "vote_average": 5.194,
+        "job": null
+      },
+      {
+        "id": 1307474,
+        "title": "Vicentina Pede Desculpas",
+        "type": "movie",
+        "date": "2026-11-05",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 14,
+        "vote_average": 7.9,
+        "job": null
+      },
+      {
+        "id": 1487852,
+        "title": "Marcha das Onças",
+        "type": "movie",
+        "date": "2026-10-16",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 7,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 1794652,
+        "title": "Raio-X Lula 3",
+        "type": "movie",
+        "date": "2026-10-10",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 6,
+        "vote_average": 6.0,
+        "job": null
+      },
+      {
+        "id": 1523898,
+        "title": "Se Eu Fosse Você 3",
+        "type": "movie",
+        "date": "2026-10-08",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 8,
+        "vote_average": 5.063,
+        "job": null
+      },
+      {
+        "id": 1615391,
+        "title": "Galinha Pintadinha: O Filme",
+        "type": "movie",
+        "date": "2026-10-01",
+        "language": "pt",
+        "genres": [
+          16,
+          10751
+        ],
+        "country": null,
+        "vote_count": 6,
+        "vote_average": 7.333,
+        "job": null
+      },
+      {
+        "id": 1419806,
+        "title": "Virtuosas",
+        "type": "movie",
+        "date": "2026-09-24",
+        "language": "pt",
+        "genres": [
+          27,
+          35,
+          9648
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 6.6,
+        "job": null
+      },
+      {
+        "id": 1597199,
+        "title": "Retorno a Buenos Aires",
+        "type": "movie",
+        "date": "2026-09-11",
+        "language": "it",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 17,
+        "vote_average": 7.1,
+        "job": null
+      },
+      {
+        "id": 1257147,
+        "title": "Minha Melhor Amiga",
+        "type": "movie",
+        "date": "2026-09-03",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 70,
+        "vote_average": 6.9,
+        "job": null
+      },
+      {
+        "id": 1487864,
+        "title": "Nando Entre Dois Mundos: Um Filme Sintonia",
+        "type": "movie",
+        "date": "2026-08-12",
+        "language": "pt",
+        "genres": [
+          80,
+          53,
+          18
+        ],
+        "country": null,
+        "vote_count": 32,
+        "vote_average": 6.031,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1664682",
+      "movie:1307474",
+      "movie:1487852",
+      "movie:1794652",
+      "movie:1523898",
+      "movie:1615391",
+      "movie:1419806",
+      "movie:1597199",
+      "movie:1257147",
+      "movie:1487864",
+      "movie:1755506",
+      "movie:1487861",
+      "movie:1418582",
+      "movie:1524236",
+      "movie:1393615",
+      "movie:1714534",
+      "movie:1699414",
+      "movie:1667493",
+      "movie:1634845",
+      "movie:1479498"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-classicos-brasileiros",
+    "folder": "Clássicos brasileiros",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_origin_country": "BR",
+      "primary_release_date.lte": "1989-12-31"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 3772,
+    "page_items": 20,
+    "pages": 189,
+    "sample": [
+      {
+        "id": 486358,
+        "title": "Inventário de um Feudalismo Cultural Nordestino",
+        "type": "movie",
+        "date": "1978-01-01",
+        "language": "pt",
+        "genres": [
+          14
+        ],
+        "country": null,
+        "vote_count": 1,
+        "vote_average": 7.0,
+        "job": null
+      },
+      {
+        "id": 54989,
+        "title": "Amor Estranho Amor",
+        "type": "movie",
+        "date": "1982-01-11",
+        "language": "pt",
+        "genres": [
+          18,
+          36
+        ],
+        "country": null,
+        "vote_count": 75,
+        "vote_average": 5.8,
+        "job": null
+      },
+      {
+        "id": 36275,
+        "title": "O Peixe Assassino",
+        "type": "movie",
+        "date": "1979-12-07",
+        "language": "en",
+        "genres": [
+          53,
+          28,
+          12,
+          27
+        ],
+        "country": null,
+        "vote_count": 75,
+        "vote_average": 4.6,
+        "job": null
+      },
+      {
+        "id": 1520972,
+        "title": "Bombonzinho",
+        "type": "movie",
+        "date": "1937-09-23",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 499512,
+        "title": "Inconfidência Mineira",
+        "type": "movie",
+        "date": "1948-01-01",
+        "language": "pt",
+        "genres": [
+          36,
+          18
+        ],
+        "country": null,
+        "vote_count": 1,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 542446,
+        "title": "Papai Fanfarrão",
+        "type": "movie",
+        "date": "1956-01-01",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 1,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 399892,
+        "title": "Pureza Proibida",
+        "type": "movie",
+        "date": "1975-04-26",
+        "language": "pt",
+        "genres": [],
+        "country": null,
+        "vote_count": 1,
+        "vote_average": 9.0,
+        "job": null
+      },
+      {
+        "id": 319997,
+        "title": "A Compadecida",
+        "type": "movie",
+        "date": "1969-01-22",
+        "language": "pt",
+        "genres": [
+          35,
+          18
+        ],
+        "country": null,
+        "vote_count": 7,
+        "vote_average": 7.0,
+        "job": null
+      },
+      {
+        "id": 680351,
+        "title": "Romance Proibido",
+        "type": "movie",
+        "date": "1944-12-14",
+        "language": "pt",
+        "genres": [
+          18,
+          10749
+        ],
+        "country": null,
+        "vote_count": 2,
+        "vote_average": 9.8,
+        "job": null
+      },
+      {
+        "id": 1786137,
+        "title": "Carioca Maravilhosa",
+        "type": "movie",
+        "date": "1936-06-11",
+        "language": "pt",
+        "genres": [
+          35,
+          10749
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:486358",
+      "movie:54989",
+      "movie:36275",
+      "movie:1520972",
+      "movie:499512",
+      "movie:542446",
+      "movie:399892",
+      "movie:319997",
+      "movie:680351",
+      "movie:1786137",
+      "movie:329055",
+      "movie:361303",
+      "movie:250520",
+      "movie:1251120",
+      "movie:351162",
+      "movie:682886",
+      "movie:1286890",
+      "movie:373496",
+      "movie:161523",
+      "movie:340961"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-classicos-brasileiros",
+    "folder": "Clássicos brasileiros",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 30,
+      "with_origin_country": "BR",
+      "primary_release_date.lte": "1989-12-31"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 58,
+    "page_items": 20,
+    "pages": 3,
+    "sample": [
+      {
+        "id": 86320,
+        "title": "Cabra Marcado Para Morrer",
+        "type": "movie",
+        "date": "1984-12-03",
+        "language": "pt",
+        "genres": [
+          99,
+          36
+        ],
+        "country": null,
+        "vote_count": 79,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 146904,
+        "title": "Rio, Zona Norte",
+        "type": "movie",
+        "date": "1957-08-26",
+        "language": "pt",
+        "genres": [
+          18,
+          10402
+        ],
+        "country": null,
+        "vote_count": 34,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 45318,
+        "title": "Ilha das Flores",
+        "type": "movie",
+        "date": "1989-09-06",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 249,
+        "vote_average": 8.213,
+        "job": null
+      },
+      {
+        "id": 203158,
+        "title": "Eles Não Usam Black-Tie",
+        "type": "movie",
+        "date": "1981-09-28",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 81,
+        "vote_average": 8.185,
+        "job": null
+      },
+      {
+        "id": 59990,
+        "title": "O Pagador de Promessas",
+        "type": "movie",
+        "date": "1962-04-17",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 135,
+        "vote_average": 8.115,
+        "job": null
+      },
+      {
+        "id": 74360,
+        "title": "São Paulo, Sociedade Anônima",
+        "type": "movie",
+        "date": "1965-01-01",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 53,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 258109,
+        "title": "O Menino e o Vento",
+        "type": "movie",
+        "date": "1967-08-21",
+        "language": "pt",
+        "genres": [
+          14,
+          18
+        ],
+        "country": null,
+        "vote_count": 39,
+        "vote_average": 7.974,
+        "job": null
+      },
+      {
+        "id": 86379,
+        "title": "O Assalto ao Trem Pagador",
+        "type": "movie",
+        "date": "1962-09-02",
+        "language": "pt",
+        "genres": [
+          80,
+          18
+        ],
+        "country": null,
+        "vote_count": 33,
+        "vote_average": 7.939,
+        "job": null
+      },
+      {
+        "id": 42148,
+        "title": "Pixote: A Lei do Mais Fraco",
+        "type": "movie",
+        "date": "1980-09-26",
+        "language": "pt",
+        "genres": [
+          80,
+          18
+        ],
+        "country": null,
+        "vote_count": 270,
+        "vote_average": 7.844,
+        "job": null
+      },
+      {
+        "id": 186738,
+        "title": "O Bandido da Luz Vermelha",
+        "type": "movie",
+        "date": "1968-12-02",
+        "language": "pt",
+        "genres": [
+          53,
+          80
+        ],
+        "country": null,
+        "vote_count": 75,
+        "vote_average": 7.62,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:86320",
+      "movie:146904",
+      "movie:45318",
+      "movie:203158",
+      "movie:59990",
+      "movie:74360",
+      "movie:258109",
+      "movie:86379",
+      "movie:42148",
+      "movie:186738",
+      "movie:194853",
+      "movie:836",
+      "movie:166184",
+      "movie:67062",
+      "movie:116146",
+      "movie:258521",
+      "movie:183855",
+      "movie:178032",
+      "movie:146075",
+      "movie:67612"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-classicos-brasileiros",
+    "folder": "Clássicos brasileiros",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "primary_release_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "primary_release_date.desc",
+      "vote_count.gte": 5,
+      "with_origin_country": "BR",
+      "primary_release_date.lte": "1989-12-31"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 587,
+    "page_items": 20,
+    "pages": 30,
+    "sample": [
+      {
+        "id": 172435,
+        "title": "Os Trapalhões na Terra dos Monstros",
+        "type": "movie",
+        "date": "1989-12-14",
+        "language": "pt",
+        "genres": [
+          12,
+          35,
+          10751
+        ],
+        "country": null,
+        "vote_count": 57,
+        "vote_average": 5.939,
+        "job": null
+      },
+      {
+        "id": 122803,
+        "title": "Missão Suicida",
+        "type": "movie",
+        "date": "1989-11-29",
+        "language": "it",
+        "genres": [
+          28,
+          35
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 6.0,
+        "job": null
+      },
+      {
+        "id": 262623,
+        "title": "Que Bom Te Ver Viva",
+        "type": "movie",
+        "date": "1989-10-19",
+        "language": "pt",
+        "genres": [
+          18,
+          99,
+          36
+        ],
+        "country": null,
+        "vote_count": 14,
+        "vote_average": 7.393,
+        "job": null
+      },
+      {
+        "id": 438789,
+        "title": "Ôrí",
+        "type": "movie",
+        "date": "1989-09-28",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 114597,
+        "title": "SuperOutro",
+        "type": "movie",
+        "date": "1989-09-27",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 9,
+        "vote_average": 7.2,
+        "job": null
+      },
+      {
+        "id": 45318,
+        "title": "Ilha das Flores",
+        "type": "movie",
+        "date": "1989-09-06",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 249,
+        "vote_average": 8.213,
+        "job": null
+      },
+      {
+        "id": 224658,
+        "title": "Festa",
+        "type": "movie",
+        "date": "1989-06-29",
+        "language": "pt",
+        "genres": [
+          18,
+          35
+        ],
+        "country": null,
+        "vote_count": 6,
+        "vote_average": 6.6,
+        "job": null
+      },
+      {
+        "id": 123571,
+        "title": "A Princesa Xuxa e os Trapalhões",
+        "type": "movie",
+        "date": "1989-06-22",
+        "language": "pt",
+        "genres": [
+          12,
+          35,
+          10751,
+          878
+        ],
+        "country": null,
+        "vote_count": 81,
+        "vote_average": 5.395,
+        "job": null
+      },
+      {
+        "id": 228609,
+        "title": "Faca de Dois Gumes",
+        "type": "movie",
+        "date": "1989-06-21",
+        "language": "pt",
+        "genres": [
+          80
+        ],
+        "country": null,
+        "vote_count": 15,
+        "vote_average": 6.0,
+        "job": null
+      },
+      {
+        "id": 198448,
+        "title": "Kuarup",
+        "type": "movie",
+        "date": "1989-06-02",
+        "language": "pt",
+        "genres": [],
+        "country": null,
+        "vote_count": 12,
+        "vote_average": 4.6,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:172435",
+      "movie:122803",
+      "movie:262623",
+      "movie:438789",
+      "movie:114597",
+      "movie:45318",
+      "movie:224658",
+      "movie:123571",
+      "movie:228609",
+      "movie:198448",
+      "movie:196677",
+      "movie:167931",
+      "movie:685723",
+      "movie:242469",
+      "movie:228113",
+      "movie:258979",
+      "movie:88697",
+      "movie:282494",
+      "movie:203989",
+      "movie:70817"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-comedia-brasileira",
+    "folder": "Comédia brasileira",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "35",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 3726,
+    "page_items": 20,
+    "pages": 187,
+    "sample": [
+      {
+        "id": 1745323,
+        "title": "Obsolescência Programada",
+        "type": "movie",
+        "date": "2026-03-14",
+        "language": "pt",
+        "genres": [
+          35,
+          878,
+          9648
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 40096,
+        "title": "O Auto da Compadecida",
+        "type": "movie",
+        "date": "2000-09-15",
+        "language": "pt",
+        "genres": [
+          35,
+          18,
+          14,
+          10749
+        ],
+        "country": null,
+        "vote_count": 1274,
+        "vote_average": 8.398,
+        "job": null
+      },
+      {
+        "id": 1419806,
+        "title": "Virtuosas",
+        "type": "movie",
+        "date": "2026-09-24",
+        "language": "pt",
+        "genres": [
+          27,
+          35,
+          9648
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 6.6,
+        "job": null
+      },
+      {
+        "id": 228399,
+        "title": "Pequenas Histórias",
+        "type": "movie",
+        "date": "2007-09-22",
+        "language": "pt",
+        "genres": [
+          35,
+          14,
+          10751
+        ],
+        "country": null,
+        "vote_count": 2,
+        "vote_average": 6.5,
+        "job": null
+      },
+      {
+        "id": 1257147,
+        "title": "Minha Melhor Amiga",
+        "type": "movie",
+        "date": "2026-09-03",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 70,
+        "vote_average": 6.9,
+        "job": null
+      },
+      {
+        "id": 1406078,
+        "title": "Invisível",
+        "type": "movie",
+        "date": "2023-12-14",
+        "language": "pt",
+        "genres": [
+          35,
+          18
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 1760714,
+        "title": "Os Crentes",
+        "type": "movie",
+        "date": "2026-12-16",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 4,
+        "vote_average": 8.25,
+        "job": null
+      },
+      {
+        "id": 1006381,
+        "title": "Acampamento Intergaláctico",
+        "type": "movie",
+        "date": "2022-09-22",
+        "language": "pt",
+        "genres": [
+          12,
+          878,
+          35
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 4.7,
+        "job": null
+      },
+      {
+        "id": 1524236,
+        "title": "Deixa Acontecer",
+        "type": "movie",
+        "date": "2026-06-11",
+        "language": "pt",
+        "genres": [
+          35,
+          10749,
+          10402
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 1520972,
+        "title": "Bombonzinho",
+        "type": "movie",
+        "date": "1937-09-23",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1745323",
+      "movie:40096",
+      "movie:1419806",
+      "movie:228399",
+      "movie:1257147",
+      "movie:1406078",
+      "movie:1760714",
+      "movie:1006381",
+      "movie:1524236",
+      "movie:1520972",
+      "movie:351938",
+      "movie:1260263",
+      "movie:542446",
+      "movie:319997",
+      "movie:1786137",
+      "movie:1380809",
+      "movie:1523898",
+      "movie:702985",
+      "movie:1128746",
+      "movie:1710759"
+    ],
+    "missing_date": 1,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-comedia-brasileira",
+    "folder": "Comédia brasileira",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "with_genres": "35",
+      "vote_count.gte": 30,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 234,
+    "page_items": 20,
+    "pages": 12,
+    "sample": [
+      {
+        "id": 40096,
+        "title": "O Auto da Compadecida",
+        "type": "movie",
+        "date": "2000-09-15",
+        "language": "pt",
+        "genres": [
+          35,
+          18,
+          14,
+          10749
+        ],
+        "country": null,
+        "vote_count": 1274,
+        "vote_average": 8.398,
+        "job": null
+      },
+      {
+        "id": 56083,
+        "title": "Cia. de Comédia Os Melhores do Mundo - Hermanoteu na Terra de Godah",
+        "type": "movie",
+        "date": "2009-11-26",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 35,
+        "vote_average": 8.286,
+        "job": null
+      },
+      {
+        "id": 662745,
+        "title": "Turma da Mônica: Lições",
+        "type": "movie",
+        "date": "2021-12-30",
+        "language": "pt",
+        "genres": [
+          10751,
+          35,
+          18,
+          12
+        ],
+        "country": null,
+        "vote_count": 102,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 672979,
+        "title": "Luccas Neto em: Acampamento de Férias 2",
+        "type": "movie",
+        "date": "2020-02-13",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 33,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 620683,
+        "title": "Minha Mãe é uma Peça 3: O Filme",
+        "type": "movie",
+        "date": "2019-12-26",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 506,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 429210,
+        "title": "Bingo: O Rei das Manhãs",
+        "type": "movie",
+        "date": "2017-08-24",
+        "language": "pt",
+        "genres": [
+          35,
+          18
+        ],
+        "country": null,
+        "vote_count": 430,
+        "vote_average": 7.981,
+        "job": null
+      },
+      {
+        "id": 69335,
+        "title": "Estômago",
+        "type": "movie",
+        "date": "2008-04-11",
+        "language": "pt",
+        "genres": [
+          18,
+          35,
+          9648,
+          80
+        ],
+        "country": null,
+        "vote_count": 318,
+        "vote_average": 7.9,
+        "job": null
+      },
+      {
+        "id": 477807,
+        "title": "Historietas Assombradas: O Filme",
+        "type": "movie",
+        "date": "2017-11-02",
+        "language": "pt",
+        "genres": [
+          35,
+          16,
+          14,
+          12,
+          27
+        ],
+        "country": null,
+        "vote_count": 41,
+        "vote_average": 7.9,
+        "job": null
+      },
+      {
+        "id": 564427,
+        "title": "Minha Vida em Marte",
+        "type": "movie",
+        "date": "2018-12-27",
+        "language": "pt",
+        "genres": [
+          35,
+          10749
+        ],
+        "country": null,
+        "vote_count": 293,
+        "vote_average": 7.857,
+        "job": null
+      },
+      {
+        "id": 52345,
+        "title": "Lisbela e o Prisioneiro",
+        "type": "movie",
+        "date": "2003-08-22",
+        "language": "pt",
+        "genres": [
+          35,
+          10749
+        ],
+        "country": null,
+        "vote_count": 415,
+        "vote_average": 7.823,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:40096",
+      "movie:56083",
+      "movie:662745",
+      "movie:672979",
+      "movie:620683",
+      "movie:429210",
+      "movie:69335",
+      "movie:477807",
+      "movie:564427",
+      "movie:52345",
+      "movie:158921",
+      "movie:623392",
+      "movie:428645",
+      "movie:203217",
+      "movie:613868",
+      "movie:36999",
+      "movie:1277988",
+      "movie:937949",
+      "movie:227932",
+      "movie:459670"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-comedia-brasileira",
+    "folder": "Comédia brasileira",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "primary_release_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "primary_release_date.desc",
+      "with_genres": "35",
+      "vote_count.gte": 5,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 741,
+    "page_items": 20,
+    "pages": 38,
+    "sample": [
+      {
+        "id": 1523898,
+        "title": "Se Eu Fosse Você 3",
+        "type": "movie",
+        "date": "2026-10-08",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 8,
+        "vote_average": 5.063,
+        "job": null
+      },
+      {
+        "id": 1419806,
+        "title": "Virtuosas",
+        "type": "movie",
+        "date": "2026-09-24",
+        "language": "pt",
+        "genres": [
+          27,
+          35,
+          9648
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 6.6,
+        "job": null
+      },
+      {
+        "id": 1257147,
+        "title": "Minha Melhor Amiga",
+        "type": "movie",
+        "date": "2026-09-03",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 70,
+        "vote_average": 6.9,
+        "job": null
+      },
+      {
+        "id": 1418582,
+        "title": "Quinze Dias",
+        "type": "movie",
+        "date": "2026-06-18",
+        "language": "pt",
+        "genres": [
+          35,
+          10749
+        ],
+        "country": null,
+        "vote_count": 108,
+        "vote_average": 7.347,
+        "job": null
+      },
+      {
+        "id": 1524236,
+        "title": "Deixa Acontecer",
+        "type": "movie",
+        "date": "2026-06-11",
+        "language": "pt",
+        "genres": [
+          35,
+          10749,
+          10402
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 1315843,
+        "title": "Um Pai em Apuros",
+        "type": "movie",
+        "date": "2026-04-23",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 31,
+        "vote_average": 6.984,
+        "job": null
+      },
+      {
+        "id": 1362786,
+        "title": "Velhos Bandidos",
+        "type": "movie",
+        "date": "2026-03-26",
+        "language": "pt",
+        "genres": [
+          35,
+          28,
+          80
+        ],
+        "country": null,
+        "vote_count": 43,
+        "vote_average": 6.872,
+        "job": null
+      },
+      {
+        "id": 1618941,
+        "title": "Mandioca Frita",
+        "type": "movie",
+        "date": "2026-02-05",
+        "language": "pt",
+        "genres": [
+          35,
+          18,
+          10770
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 5.9,
+        "job": null
+      },
+      {
+        "id": 1618943,
+        "title": "Meu Avô Stanislau",
+        "type": "movie",
+        "date": "2026-02-02",
+        "language": "pt",
+        "genres": [
+          18,
+          35,
+          10770
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 5.8,
+        "job": null
+      },
+      {
+        "id": 1296682,
+        "title": "Agentes Muito Especiais",
+        "type": "movie",
+        "date": "2026-01-08",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 8,
+        "vote_average": 4.7,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1523898",
+      "movie:1419806",
+      "movie:1257147",
+      "movie:1418582",
+      "movie:1524236",
+      "movie:1315843",
+      "movie:1362786",
+      "movie:1618941",
+      "movie:1618943",
+      "movie:1296682",
+      "movie:1386865",
+      "movie:1380809",
+      "movie:1277988",
+      "movie:1261332",
+      "movie:1272845",
+      "movie:1210089",
+      "movie:1302318",
+      "movie:1115187",
+      "movie:1429834",
+      "movie:1374709"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-drama-brasileiro",
+    "folder": "Drama brasileiro",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "18",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 8284,
+    "page_items": 20,
+    "pages": 415,
+    "sample": [
+      {
+        "id": 598,
+        "title": "Cidade de Deus",
+        "type": "movie",
+        "date": "2002-08-30",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 8770,
+        "vote_average": 8.424,
+        "job": null
+      },
+      {
+        "id": 1220564,
+        "title": "O Agente Secreto",
+        "type": "movie",
+        "date": "2025-07-23",
+        "language": "pt",
+        "genres": [
+          53,
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 1014,
+        "vote_average": 7.121,
+        "job": null
+      },
+      {
+        "id": 1858482,
+        "title": "Entre Andares",
+        "type": "movie",
+        "date": null,
+        "language": "pt",
+        "genres": [
+          18,
+          27
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 8338,
+        "title": "Ensaio Sobre a Cegueira",
+        "type": "movie",
+        "date": "2008-05-14",
+        "language": "en",
+        "genres": [
+          18,
+          9648,
+          878,
+          53
+        ],
+        "country": null,
+        "vote_count": 1458,
+        "vote_average": 6.529,
+        "job": null
+      },
+      {
+        "id": 360770,
+        "title": "Rio Cigano",
+        "type": "movie",
+        "date": "2015-09-17",
+        "language": "pt",
+        "genres": [
+          28,
+          18,
+          14
+        ],
+        "country": null,
+        "vote_count": 3,
+        "vote_average": 5.0,
+        "job": null
+      },
+      {
+        "id": 1000837,
+        "title": "Ainda Estou Aqui",
+        "type": "movie",
+        "date": "2024-09-19",
+        "language": "pt",
+        "genres": [
+          18,
+          36
+        ],
+        "country": null,
+        "vote_count": 1277,
+        "vote_average": 7.906,
+        "job": null
+      },
+      {
+        "id": 40096,
+        "title": "O Auto da Compadecida",
+        "type": "movie",
+        "date": "2000-09-15",
+        "language": "pt",
+        "genres": [
+          35,
+          18,
+          14,
+          10749
+        ],
+        "country": null,
+        "vote_count": 1274,
+        "vote_average": 8.398,
+        "job": null
+      },
+      {
+        "id": 1173558,
+        "title": "O Lado Bom de Ser Traída",
+        "type": "movie",
+        "date": "2023-10-25",
+        "language": "pt",
+        "genres": [
+          18,
+          9648,
+          10749
+        ],
+        "country": null,
+        "vote_count": 262,
+        "vote_average": 6.263,
+        "job": null
+      },
+      {
+        "id": 604512,
+        "title": "Volume Morto",
+        "type": "movie",
+        "date": "2019-11-26",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 8,
+        "vote_average": 6.5,
+        "job": null
+      },
+      {
+        "id": 1487861,
+        "title": "Elize: Sombras de uma Mulher",
+        "type": "movie",
+        "date": "2026-07-22",
+        "language": "pt",
+        "genres": [
+          53,
+          80,
+          18
+        ],
+        "country": null,
+        "vote_count": 254,
+        "vote_average": 7.384,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:598",
+      "movie:1220564",
+      "movie:1858482",
+      "movie:8338",
+      "movie:360770",
+      "movie:1000837",
+      "movie:40096",
+      "movie:1173558",
+      "movie:604512",
+      "movie:1487861",
+      "movie:1167561",
+      "movie:488913",
+      "movie:961145",
+      "movie:1727503",
+      "movie:1043808",
+      "movie:7347",
+      "movie:1870546",
+      "movie:1406078",
+      "movie:141747",
+      "movie:72701"
+    ],
+    "missing_date": 3,
+    "future": 1
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-drama-brasileiro",
+    "folder": "Drama brasileiro",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "with_genres": "18",
+      "vote_count.gte": 30,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 281,
+    "page_items": 20,
+    "pages": 15,
+    "sample": [
+      {
+        "id": 612304,
+        "title": "Divaldo: O Mensageiro da Paz",
+        "type": "movie",
+        "date": "2019-09-12",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 169,
+        "vote_average": 8.769,
+        "job": null
+      },
+      {
+        "id": 598,
+        "title": "Cidade de Deus",
+        "type": "movie",
+        "date": "2002-08-30",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 8770,
+        "vote_average": 8.424,
+        "job": null
+      },
+      {
+        "id": 40096,
+        "title": "O Auto da Compadecida",
+        "type": "movie",
+        "date": "2000-09-15",
+        "language": "pt",
+        "genres": [
+          35,
+          18,
+          14,
+          10749
+        ],
+        "country": null,
+        "vote_count": 1274,
+        "vote_average": 8.398,
+        "job": null
+      },
+      {
+        "id": 146904,
+        "title": "Rio, Zona Norte",
+        "type": "movie",
+        "date": "1957-08-26",
+        "language": "pt",
+        "genres": [
+          18,
+          10402
+        ],
+        "country": null,
+        "vote_count": 34,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 662745,
+        "title": "Turma da Mônica: Lições",
+        "type": "movie",
+        "date": "2021-12-30",
+        "language": "pt",
+        "genres": [
+          10751,
+          35,
+          18,
+          12
+        ],
+        "country": null,
+        "vote_count": 102,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 203158,
+        "title": "Eles Não Usam Black-Tie",
+        "type": "movie",
+        "date": "1981-09-28",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 81,
+        "vote_average": 8.185,
+        "job": null
+      },
+      {
+        "id": 666,
+        "title": "Central do Brasil",
+        "type": "movie",
+        "date": "1998-04-03",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 1105,
+        "vote_average": 8.121,
+        "job": null
+      },
+      {
+        "id": 59990,
+        "title": "O Pagador de Promessas",
+        "type": "movie",
+        "date": "1962-04-17",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 135,
+        "vote_average": 8.115,
+        "job": null
+      },
+      {
+        "id": 363103,
+        "title": "Nise: O Coração da Loucura",
+        "type": "movie",
+        "date": "2016-04-21",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 140,
+        "vote_average": 8.093,
+        "job": null
+      },
+      {
+        "id": 1256408,
+        "title": "Manas",
+        "type": "movie",
+        "date": "2025-03-26",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 46,
+        "vote_average": 8.1,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:612304",
+      "movie:598",
+      "movie:40096",
+      "movie:146904",
+      "movie:662745",
+      "movie:203158",
+      "movie:666",
+      "movie:59990",
+      "movie:363103",
+      "movie:1256408",
+      "movie:7347",
+      "movie:74360",
+      "movie:434370",
+      "movie:310569",
+      "movie:1212121",
+      "movie:429210",
+      "movie:258109",
+      "movie:86379",
+      "movie:237791",
+      "movie:53961"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-drama-brasileiro",
+    "folder": "Drama brasileiro",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "primary_release_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "primary_release_date.desc",
+      "with_genres": "18",
+      "vote_count.gte": 5,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 1198,
+    "page_items": 20,
+    "pages": 60,
+    "sample": [
+      {
+        "id": 1307474,
+        "title": "Vicentina Pede Desculpas",
+        "type": "movie",
+        "date": "2026-11-05",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 14,
+        "vote_average": 7.9,
+        "job": null
+      },
+      {
+        "id": 1597199,
+        "title": "Retorno a Buenos Aires",
+        "type": "movie",
+        "date": "2026-09-11",
+        "language": "it",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 17,
+        "vote_average": 7.1,
+        "job": null
+      },
+      {
+        "id": 1487864,
+        "title": "Nando Entre Dois Mundos: Um Filme Sintonia",
+        "type": "movie",
+        "date": "2026-08-12",
+        "language": "pt",
+        "genres": [
+          80,
+          53,
+          18
+        ],
+        "country": null,
+        "vote_count": 32,
+        "vote_average": 6.031,
+        "job": null
+      },
+      {
+        "id": 1487861,
+        "title": "Elize: Sombras de uma Mulher",
+        "type": "movie",
+        "date": "2026-07-22",
+        "language": "pt",
+        "genres": [
+          53,
+          80,
+          18
+        ],
+        "country": null,
+        "vote_count": 254,
+        "vote_average": 7.384,
+        "job": null
+      },
+      {
+        "id": 1393615,
+        "title": "Feito Pipa",
+        "type": "movie",
+        "date": "2026-06-05",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 21,
+        "vote_average": 8.333,
+        "job": null
+      },
+      {
+        "id": 1714534,
+        "title": "Rio Dreams",
+        "type": "movie",
+        "date": "2026-05-30",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 6,
+        "vote_average": 9.3,
+        "job": null
+      },
+      {
+        "id": 1699414,
+        "title": "El Salvador: O Dia em que o Medo Mudou de Lado",
+        "type": "movie",
+        "date": "2026-05-20",
+        "language": "pt",
+        "genres": [
+          99,
+          18
+        ],
+        "country": null,
+        "vote_count": 6,
+        "vote_average": 8.25,
+        "job": null
+      },
+      {
+        "id": 1272129,
+        "title": "O Rei da Internet",
+        "type": "movie",
+        "date": "2026-04-22",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 11,
+        "vote_average": 7.5,
+        "job": null
+      },
+      {
+        "id": 1352384,
+        "title": "Rio de Sangue",
+        "type": "movie",
+        "date": "2026-04-16",
+        "language": "pt",
+        "genres": [
+          18,
+          53,
+          28
+        ],
+        "country": null,
+        "vote_count": 8,
+        "vote_average": 6.5,
+        "job": null
+      },
+      {
+        "id": 1292079,
+        "title": "O Advogado de Deus",
+        "type": "movie",
+        "date": "2026-04-16",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 6,
+        "vote_average": 9.167,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1307474",
+      "movie:1597199",
+      "movie:1487864",
+      "movie:1487861",
+      "movie:1393615",
+      "movie:1714534",
+      "movie:1699414",
+      "movie:1272129",
+      "movie:1352384",
+      "movie:1292079",
+      "movie:1432241",
+      "movie:1426964",
+      "movie:1618941",
+      "movie:1369243",
+      "movie:1618943",
+      "movie:1615319",
+      "movie:1615284",
+      "movie:1403903",
+      "movie:1220970",
+      "movie:1403855"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-crime-e-suspense-brasileiro",
+    "folder": "Crime e suspense brasileiro",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "80|53",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 2174,
+    "page_items": 20,
+    "pages": 109,
+    "sample": [
+      {
+        "id": 598,
+        "title": "Cidade de Deus",
+        "type": "movie",
+        "date": "2002-08-30",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 8770,
+        "vote_average": 8.424,
+        "job": null
+      },
+      {
+        "id": 1220564,
+        "title": "O Agente Secreto",
+        "type": "movie",
+        "date": "2025-07-23",
+        "language": "pt",
+        "genres": [
+          53,
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 1014,
+        "vote_average": 7.121,
+        "job": null
+      },
+      {
+        "id": 8338,
+        "title": "Ensaio Sobre a Cegueira",
+        "type": "movie",
+        "date": "2008-05-14",
+        "language": "en",
+        "genres": [
+          18,
+          9648,
+          878,
+          53
+        ],
+        "country": null,
+        "vote_count": 1458,
+        "vote_average": 6.529,
+        "job": null
+      },
+      {
+        "id": 1487861,
+        "title": "Elize: Sombras de uma Mulher",
+        "type": "movie",
+        "date": "2026-07-22",
+        "language": "pt",
+        "genres": [
+          53,
+          80,
+          18
+        ],
+        "country": null,
+        "vote_count": 254,
+        "vote_average": 7.384,
+        "job": null
+      },
+      {
+        "id": 1043808,
+        "title": "Vitória",
+        "type": "movie",
+        "date": "2025-03-13",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 85,
+        "vote_average": 7.729,
+        "job": null
+      },
+      {
+        "id": 96153,
+        "title": "Bufo & Spallanzani",
+        "type": "movie",
+        "date": "2001-08-31",
+        "language": "pt",
+        "genres": [
+          80,
+          9648
+        ],
+        "country": null,
+        "vote_count": 12,
+        "vote_average": 5.25,
+        "job": null
+      },
+      {
+        "id": 7347,
+        "title": "Tropa de Elite",
+        "type": "movie",
+        "date": "2007-10-05",
+        "language": "pt",
+        "genres": [
+          18,
+          28,
+          80
+        ],
+        "country": null,
+        "vote_count": 2905,
+        "vote_average": 8.055,
+        "job": null
+      },
+      {
+        "id": 135913,
+        "title": "Disparos",
+        "type": "movie",
+        "date": "2012-11-09",
+        "language": "pt",
+        "genres": [
+          28,
+          80,
+          53
+        ],
+        "country": null,
+        "vote_count": 7,
+        "vote_average": 3.9,
+        "job": null
+      },
+      {
+        "id": 36275,
+        "title": "O Peixe Assassino",
+        "type": "movie",
+        "date": "1979-12-07",
+        "language": "en",
+        "genres": [
+          53,
+          28,
+          12,
+          27
+        ],
+        "country": null,
+        "vote_count": 75,
+        "vote_average": 4.6,
+        "job": null
+      },
+      {
+        "id": 967998,
+        "title": "Conspiração Fatal",
+        "type": "movie",
+        "date": "2022-05-26",
+        "language": "pt",
+        "genres": [
+          18,
+          53,
+          80
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 6.4,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:598",
+      "movie:1220564",
+      "movie:8338",
+      "movie:1487861",
+      "movie:1043808",
+      "movie:96153",
+      "movie:7347",
+      "movie:135913",
+      "movie:36275",
+      "movie:967998",
+      "movie:1601149",
+      "movie:837389",
+      "movie:1657261",
+      "movie:1262629",
+      "movie:911937",
+      "movie:1021877",
+      "movie:47931",
+      "movie:1270339",
+      "movie:1615319",
+      "movie:901417"
+    ],
+    "missing_date": 2,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-crime-e-suspense-brasileiro",
+    "folder": "Crime e suspense brasileiro",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "with_genres": "80|53",
+      "vote_count.gte": 30,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 101,
+    "page_items": 20,
+    "pages": 6,
+    "sample": [
+      {
+        "id": 598,
+        "title": "Cidade de Deus",
+        "type": "movie",
+        "date": "2002-08-30",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 8770,
+        "vote_average": 8.424,
+        "job": null
+      },
+      {
+        "id": 7347,
+        "title": "Tropa de Elite",
+        "type": "movie",
+        "date": "2007-10-05",
+        "language": "pt",
+        "genres": [
+          18,
+          28,
+          80
+        ],
+        "country": null,
+        "vote_count": 2905,
+        "vote_average": 8.055,
+        "job": null
+      },
+      {
+        "id": 86379,
+        "title": "O Assalto ao Trem Pagador",
+        "type": "movie",
+        "date": "1962-09-02",
+        "language": "pt",
+        "genres": [
+          80,
+          18
+        ],
+        "country": null,
+        "vote_count": 33,
+        "vote_average": 7.939,
+        "job": null
+      },
+      {
+        "id": 69335,
+        "title": "Estômago",
+        "type": "movie",
+        "date": "2008-04-11",
+        "language": "pt",
+        "genres": [
+          18,
+          35,
+          9648,
+          80
+        ],
+        "country": null,
+        "vote_count": 318,
+        "vote_average": 7.9,
+        "job": null
+      },
+      {
+        "id": 42148,
+        "title": "Pixote: A Lei do Mais Fraco",
+        "type": "movie",
+        "date": "1980-09-26",
+        "language": "pt",
+        "genres": [
+          80,
+          18
+        ],
+        "country": null,
+        "vote_count": 270,
+        "vote_average": 7.844,
+        "job": null
+      },
+      {
+        "id": 47931,
+        "title": "Tropa de Elite 2: O Inimigo Agora é Outro",
+        "type": "movie",
+        "date": "2010-10-08",
+        "language": "pt",
+        "genres": [
+          18,
+          28,
+          80
+        ],
+        "country": null,
+        "vote_count": 2178,
+        "vote_average": 7.835,
+        "job": null
+      },
+      {
+        "id": 158921,
+        "title": "Reflexões de um Liquidificador",
+        "type": "movie",
+        "date": "2010-08-19",
+        "language": "pt",
+        "genres": [
+          35,
+          53
+        ],
+        "country": null,
+        "vote_count": 85,
+        "vote_average": 7.8,
+        "job": null
+      },
+      {
+        "id": 1043808,
+        "title": "Vitória",
+        "type": "movie",
+        "date": "2025-03-13",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 85,
+        "vote_average": 7.729,
+        "job": null
+      },
+      {
+        "id": 1032795,
+        "title": "O Sequestro do Voo 375",
+        "type": "movie",
+        "date": "2023-12-07",
+        "language": "pt",
+        "genres": [
+          53,
+          18
+        ],
+        "country": null,
+        "vote_count": 61,
+        "vote_average": 7.648,
+        "job": null
+      },
+      {
+        "id": 575452,
+        "title": "O Traidor",
+        "type": "movie",
+        "date": "2019-05-23",
+        "language": "it",
+        "genres": [
+          18,
+          80,
+          53
+        ],
+        "country": null,
+        "vote_count": 1467,
+        "vote_average": 7.626,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:598",
+      "movie:7347",
+      "movie:86379",
+      "movie:69335",
+      "movie:42148",
+      "movie:47931",
+      "movie:158921",
+      "movie:1043808",
+      "movie:1032795",
+      "movie:575452",
+      "movie:186738",
+      "movie:446159",
+      "movie:1314750",
+      "movie:40823",
+      "movie:194853",
+      "movie:21253",
+      "movie:35967",
+      "movie:1487861",
+      "movie:8439",
+      "movie:57811"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-crime-e-suspense-brasileiro",
+    "folder": "Crime e suspense brasileiro",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "primary_release_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "primary_release_date.desc",
+      "with_genres": "80|53",
+      "vote_count.gte": 5,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 322,
+    "page_items": 20,
+    "pages": 17,
+    "sample": [
+      {
+        "id": 1664682,
+        "title": "Suzane von Richthofen: O Que o Tempo Não Apaga",
+        "type": "movie",
+        "date": "2026-11-11",
+        "language": "pt",
+        "genres": [
+          80,
+          99
+        ],
+        "country": null,
+        "vote_count": 18,
+        "vote_average": 5.194,
+        "job": null
+      },
+      {
+        "id": 1487864,
+        "title": "Nando Entre Dois Mundos: Um Filme Sintonia",
+        "type": "movie",
+        "date": "2026-08-12",
+        "language": "pt",
+        "genres": [
+          80,
+          53,
+          18
+        ],
+        "country": null,
+        "vote_count": 32,
+        "vote_average": 6.031,
+        "job": null
+      },
+      {
+        "id": 1487861,
+        "title": "Elize: Sombras de uma Mulher",
+        "type": "movie",
+        "date": "2026-07-22",
+        "language": "pt",
+        "genres": [
+          53,
+          80,
+          18
+        ],
+        "country": null,
+        "vote_count": 254,
+        "vote_average": 7.384,
+        "job": null
+      },
+      {
+        "id": 1513734,
+        "title": "The Dreaminess",
+        "type": "movie",
+        "date": "2026-04-23",
+        "language": "en",
+        "genres": [
+          9648,
+          10749,
+          53
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 9.2,
+        "job": null
+      },
+      {
+        "id": 1352384,
+        "title": "Rio de Sangue",
+        "type": "movie",
+        "date": "2026-04-16",
+        "language": "pt",
+        "genres": [
+          18,
+          53,
+          28
+        ],
+        "country": null,
+        "vote_count": 8,
+        "vote_average": 6.5,
+        "job": null
+      },
+      {
+        "id": 1432241,
+        "title": "Cinco Tipos de Medo",
+        "type": "movie",
+        "date": "2026-04-09",
+        "language": "pt",
+        "genres": [
+          28,
+          80,
+          18,
+          53
+        ],
+        "country": null,
+        "vote_count": 10,
+        "vote_average": 7.8,
+        "job": null
+      },
+      {
+        "id": 1078801,
+        "title": "Barba Ensopada de Sangue",
+        "type": "movie",
+        "date": "2026-04-02",
+        "language": "pt",
+        "genres": [
+          53
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 6.2,
+        "job": null
+      },
+      {
+        "id": 1362786,
+        "title": "Velhos Bandidos",
+        "type": "movie",
+        "date": "2026-03-26",
+        "language": "pt",
+        "genres": [
+          35,
+          28,
+          80
+        ],
+        "country": null,
+        "vote_count": 43,
+        "vote_average": 6.872,
+        "job": null
+      },
+      {
+        "id": 1263532,
+        "title": "Corrida dos Bichos",
+        "type": "movie",
+        "date": "2026-03-17",
+        "language": "pt",
+        "genres": [
+          28,
+          878,
+          53
+        ],
+        "country": null,
+        "vote_count": 138,
+        "vote_average": 6.935,
+        "job": null
+      },
+      {
+        "id": 1426964,
+        "title": "Salve Geral: Irmandade",
+        "type": "movie",
+        "date": "2026-02-10",
+        "language": "pt",
+        "genres": [
+          28,
+          53,
+          80,
+          18
+        ],
+        "country": null,
+        "vote_count": 82,
+        "vote_average": 5.793,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1664682",
+      "movie:1487864",
+      "movie:1487861",
+      "movie:1513734",
+      "movie:1352384",
+      "movie:1432241",
+      "movie:1078801",
+      "movie:1362786",
+      "movie:1263532",
+      "movie:1426964",
+      "movie:1615319",
+      "movie:1403903",
+      "movie:1575450",
+      "movie:1564346",
+      "movie:1280234",
+      "movie:1404023",
+      "movie:1115187",
+      "movie:1220564",
+      "movie:1314750",
+      "movie:1043808"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-documentarios-brasileiros",
+    "folder": "Documentários brasileiros",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "99",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 9385,
+    "page_items": 20,
+    "pages": 470,
+    "sample": [
+      {
+        "id": 1487852,
+        "title": "Marcha das Onças",
+        "type": "movie",
+        "date": "2026-10-16",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 7,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 1373927,
+        "title": "Pantanal Insostenible",
+        "type": "movie",
+        "date": "2024-11-01",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 1295368,
+        "title": "Denominador Comum",
+        "type": "movie",
+        "date": "2025-08-22",
+        "language": "pt",
+        "genres": [
+          99,
+          16
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 913919,
+        "title": "Manguebit",
+        "type": "movie",
+        "date": "2021-12-10",
+        "language": "pt",
+        "genres": [
+          99,
+          10402
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 835814,
+        "title": "Movimento Intrínseco",
+        "type": "movie",
+        "date": "2002-02-02",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 353842,
+        "title": "Deusa do Ébano: Rainha do Ilê Aiyê",
+        "type": "movie",
+        "date": "2010-01-21",
+        "language": "en",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 2,
+        "vote_average": 10.0,
+        "job": null
+      },
+      {
+        "id": 1589441,
+        "title": "Bruxaria Braba",
+        "type": "movie",
+        "date": null,
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 1022370,
+        "title": "Moto Contínuo",
+        "type": "movie",
+        "date": "2022-09-06",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 446225,
+        "title": "Desagradável",
+        "type": "movie",
+        "date": "2013-05-11",
+        "language": "pt",
+        "genres": [
+          10402,
+          99
+        ],
+        "country": null,
+        "vote_count": 1,
+        "vote_average": 5.0,
+        "job": null
+      },
+      {
+        "id": 432041,
+        "title": "Fisionomia Belém",
+        "type": "movie",
+        "date": "2015-10-29",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 1,
+        "vote_average": 10.0,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1487852",
+      "movie:1373927",
+      "movie:1295368",
+      "movie:913919",
+      "movie:835814",
+      "movie:353842",
+      "movie:1589441",
+      "movie:1022370",
+      "movie:446225",
+      "movie:432041",
+      "movie:1396614",
+      "movie:734447",
+      "movie:995792",
+      "movie:1174816",
+      "movie:516492",
+      "movie:268473",
+      "movie:1601149",
+      "movie:650007",
+      "movie:1402780",
+      "movie:533948"
+    ],
+    "missing_date": 2,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-documentarios-brasileiros",
+    "folder": "Documentários brasileiros",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "with_genres": "99",
+      "vote_count.gte": 30,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 34,
+    "page_items": 20,
+    "pages": 2,
+    "sample": [
+      {
+        "id": 765613,
+        "title": "Emicida: AmarElo - É Tudo Pra Ontem",
+        "type": "movie",
+        "date": "2020-12-08",
+        "language": "pt",
+        "genres": [
+          99,
+          10402
+        ],
+        "country": null,
+        "vote_count": 60,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 76183,
+        "title": "Nós Que Aqui Estamos por Vós Esperamos",
+        "type": "movie",
+        "date": "1999-08-09",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 30,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 86321,
+        "title": "Jogo de Cena",
+        "type": "movie",
+        "date": "2007-11-09",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 62,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 86320,
+        "title": "Cabra Marcado Para Morrer",
+        "type": "movie",
+        "date": "1984-12-03",
+        "language": "pt",
+        "genres": [
+          99,
+          36
+        ],
+        "country": null,
+        "vote_count": 79,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 1033303,
+        "title": "Racionais: Das Ruas de São Paulo Pro Mundo",
+        "type": "movie",
+        "date": "2022-10-20",
+        "language": "pt",
+        "genres": [
+          99,
+          10402
+        ],
+        "country": null,
+        "vote_count": 65,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 45318,
+        "title": "Ilha das Flores",
+        "type": "movie",
+        "date": "1989-09-06",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 249,
+        "vote_average": 8.213,
+        "job": null
+      },
+      {
+        "id": 574674,
+        "title": "Estou Me Guardando para Quando o Carnaval Chegar",
+        "type": "movie",
+        "date": "2019-02-17",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 42,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 265297,
+        "title": "O Sal da Terra",
+        "type": "movie",
+        "date": "2014-08-29",
+        "language": "fr",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 712,
+        "vote_average": 8.113,
+        "job": null
+      },
+      {
+        "id": 60142,
+        "title": "Edifício Master",
+        "type": "movie",
+        "date": "2002-11-22",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 61,
+        "vote_average": 8.09,
+        "job": null
+      },
+      {
+        "id": 417548,
+        "title": "Holocausto Brasileiro",
+        "type": "movie",
+        "date": "2016-10-06",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 53,
+        "vote_average": 8.047,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:765613",
+      "movie:76183",
+      "movie:86321",
+      "movie:86320",
+      "movie:1033303",
+      "movie:45318",
+      "movie:574674",
+      "movie:265297",
+      "movie:60142",
+      "movie:417548",
+      "movie:1112548",
+      "movie:566221",
+      "movie:46689",
+      "movie:994468",
+      "movie:129414",
+      "movie:500833",
+      "movie:8439",
+      "movie:637612",
+      "movie:160859",
+      "movie:785976"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-documentarios-brasileiros",
+    "folder": "Documentários brasileiros",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "primary_release_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "primary_release_date.desc",
+      "with_genres": "99",
+      "vote_count.gte": 5,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 366,
+    "page_items": 20,
+    "pages": 19,
+    "sample": [
+      {
+        "id": 1664682,
+        "title": "Suzane von Richthofen: O Que o Tempo Não Apaga",
+        "type": "movie",
+        "date": "2026-11-11",
+        "language": "pt",
+        "genres": [
+          80,
+          99
+        ],
+        "country": null,
+        "vote_count": 18,
+        "vote_average": 5.194,
+        "job": null
+      },
+      {
+        "id": 1487852,
+        "title": "Marcha das Onças",
+        "type": "movie",
+        "date": "2026-10-16",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 7,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 1794652,
+        "title": "Raio-X Lula 3",
+        "type": "movie",
+        "date": "2026-10-10",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 6,
+        "vote_average": 6.0,
+        "job": null
+      },
+      {
+        "id": 1755506,
+        "title": "Meu Nome é Enéas: Muito Além dos 15 Segundos",
+        "type": "movie",
+        "date": "2026-08-01",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 5,
+        "vote_average": 7.9,
+        "job": null
+      },
+      {
+        "id": 1699414,
+        "title": "El Salvador: O Dia em que o Medo Mudou de Lado",
+        "type": "movie",
+        "date": "2026-05-20",
+        "language": "pt",
+        "genres": [
+          99,
+          18
+        ],
+        "country": null,
+        "vote_count": 6,
+        "vote_average": 8.25,
+        "job": null
+      },
+      {
+        "id": 1667493,
+        "title": "Tetra: Acreditar de Novo",
+        "type": "movie",
+        "date": "2026-05-07",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 19,
+        "vote_average": 7.053,
+        "job": null
+      },
+      {
+        "id": 1479498,
+        "title": "Zico: O Samurai de Quintino",
+        "type": "movie",
+        "date": "2026-04-30",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 7,
+        "vote_average": 8.5,
+        "job": null
+      },
+      {
+        "id": 1575450,
+        "title": "É Pra Mudar, Muleke - Uma Vida no DEGASE",
+        "type": "movie",
+        "date": "2025-11-17",
+        "language": "pt",
+        "genres": [
+          99,
+          80,
+          18
+        ],
+        "country": null,
+        "vote_count": 6,
+        "vote_average": 7.333,
+        "job": null
+      },
+      {
+        "id": 1564346,
+        "title": "Caso Eloá: Refém Ao Vivo",
+        "type": "movie",
+        "date": "2025-11-12",
+        "language": "pt",
+        "genres": [
+          99,
+          80
+        ],
+        "country": null,
+        "vote_count": 38,
+        "vote_average": 7.197,
+        "job": null
+      },
+      {
+        "id": 1460390,
+        "title": "Cazuza: Boas Novas",
+        "type": "movie",
+        "date": "2025-07-17",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 7,
+        "vote_average": 7.6,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1664682",
+      "movie:1487852",
+      "movie:1794652",
+      "movie:1755506",
+      "movie:1699414",
+      "movie:1667493",
+      "movie:1479498",
+      "movie:1575450",
+      "movie:1564346",
+      "movie:1460390",
+      "movie:1444695",
+      "movie:1390394",
+      "movie:1378051",
+      "movie:1426408",
+      "movie:1368683",
+      "movie:1354503",
+      "movie:1294017",
+      "movie:1161394",
+      "movie:1220450",
+      "movie:887601"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-series-brasileiras",
+    "folder": "Séries brasileiras",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries · Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "without_genres": "10764,10767,10763",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 3851,
+    "page_items": 20,
+    "pages": 193,
+    "sample": [
+      {
+        "id": 14424,
+        "title": "Malhação",
+        "type": "tv",
+        "date": "1995-04-24",
+        "language": "pt",
+        "genres": [
+          10766,
+          35,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 43,
+        "vote_average": 6.291,
+        "job": null
+      },
+      {
+        "id": 42680,
+        "title": "Sítio do Picapau Amarelo",
+        "type": "tv",
+        "date": "2001-10-12",
+        "language": "pt",
+        "genres": [
+          10759,
+          35,
+          18,
+          10751,
+          10762,
+          10765
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 18,
+        "vote_average": 7.5,
+        "job": null
+      },
+      {
+        "id": 154018,
+        "title": "Sítio do Picapau Amarelo",
+        "type": "tv",
+        "date": "1977-03-07",
+        "language": "pt",
+        "genres": [
+          10759,
+          35,
+          10751,
+          10762,
+          10765
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 4,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 31581,
+        "title": "Os Trapalhões",
+        "type": "tv",
+        "date": "1977-03-13",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 19,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 16183,
+        "title": "A Grande Família",
+        "type": "tv",
+        "date": "2001-03-29",
+        "language": "pt",
+        "genres": [
+          35,
+          10751
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 48,
+        "vote_average": 8.521,
+        "job": null
+      },
+      {
+        "id": 227292,
+        "title": "Capitão Furacão",
+        "type": "tv",
+        "date": "1965-04-26",
+        "language": "pt",
+        "genres": [
+          10762
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 26440,
+        "title": "Chiquititas",
+        "type": "tv",
+        "date": "1997-07-28",
+        "language": "pt",
+        "genres": [
+          10762,
+          10751,
+          10766,
+          35
+        ],
+        "country": [
+          "AR",
+          "BR"
+        ],
+        "vote_count": 10,
+        "vote_average": 7.1,
+        "job": null
+      },
+      {
+        "id": 336108,
+        "title": "Rauls",
+        "type": "tv",
+        "date": "2026-12-09",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 21,
+        "vote_average": 6.8,
+        "job": null
+      },
+      {
+        "id": 230882,
+        "title": "Redenção",
+        "type": "tv",
+        "date": "1966-05-16",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 1,
+        "vote_average": 10.0,
+        "job": null
+      },
+      {
+        "id": 63714,
+        "title": "Porta dos Fundos",
+        "type": "tv",
+        "date": "2012-08-07",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 27,
+        "vote_average": 6.9,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:14424",
+      "tv:42680",
+      "tv:154018",
+      "tv:31581",
+      "tv:16183",
+      "tv:227292",
+      "tv:26440",
+      "tv:336108",
+      "tv:230882",
+      "tv:63714",
+      "tv:196611",
+      "tv:58566",
+      "tv:17111",
+      "tv:81742",
+      "tv:282883",
+      "tv:16120",
+      "tv:36175",
+      "tv:71171",
+      "tv:40533",
+      "tv:235630"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-series-brasileiras",
+    "folder": "Séries brasileiras",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries · Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "without_genres": "10764,10767,10763",
+      "vote_count.gte": 15,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 209,
+    "page_items": 20,
+    "pages": 11,
+    "sample": [
+      {
+        "id": 51018,
+        "title": "Reis",
+        "type": "tv",
+        "date": "2022-03-22",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 34,
+        "vote_average": 9.368,
+        "job": null
+      },
+      {
+        "id": 124407,
+        "title": "O Caso Evandro",
+        "type": "tv",
+        "date": "2021-05-13",
+        "language": "pt",
+        "genres": [
+          99,
+          80
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 20,
+        "vote_average": 9.1,
+        "job": null
+      },
+      {
+        "id": 46156,
+        "title": "Lado a Lado",
+        "type": "tv",
+        "date": "2012-09-10",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 15,
+        "vote_average": 9.1,
+        "job": null
+      },
+      {
+        "id": 91630,
+        "title": "O Auto da Compadecida",
+        "type": "tv",
+        "date": "1999-01-05",
+        "language": "pt",
+        "genres": [
+          35,
+          10765,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 99,
+        "vote_average": 9.005,
+        "job": null
+      },
+      {
+        "id": 228277,
+        "title": "Além do Guarda-Roupa",
+        "type": "tv",
+        "date": "2023-07-20",
+        "language": "pt",
+        "genres": [
+          18,
+          10765
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 46,
+        "vote_average": 9.0,
+        "job": null
+      },
+      {
+        "id": 74606,
+        "title": "Irmão do Jorel",
+        "type": "tv",
+        "date": "2014-09-22",
+        "language": "pt",
+        "genres": [
+          16,
+          35,
+          10762,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 61,
+        "vote_average": 8.926,
+        "job": null
+      },
+      {
+        "id": 46019,
+        "title": "Roque Santeiro",
+        "type": "tv",
+        "date": "1985-06-24",
+        "language": "pt",
+        "genres": [
+          10766,
+          35,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 28,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 157485,
+        "title": "Turma da Mônica - A Série",
+        "type": "tv",
+        "date": "2022-07-21",
+        "language": "pt",
+        "genres": [
+          10751,
+          10762,
+          18,
+          9648,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 27,
+        "vote_average": 8.704,
+        "job": null
+      },
+      {
+        "id": 42336,
+        "title": "A Casa das Sete Mulheres",
+        "type": "tv",
+        "date": "2003-01-07",
+        "language": "pt",
+        "genres": [
+          10759,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 29,
+        "vote_average": 8.7,
+        "job": null
+      },
+      {
+        "id": 65166,
+        "title": "José do Egito",
+        "type": "tv",
+        "date": "2013-01-30",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 92,
+        "vote_average": 8.658,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:51018",
+      "tv:124407",
+      "tv:46156",
+      "tv:91630",
+      "tv:228277",
+      "tv:74606",
+      "tv:46019",
+      "tv:157485",
+      "tv:42336",
+      "tv:65166",
+      "tv:236267",
+      "tv:16183",
+      "tv:35254",
+      "tv:20613",
+      "tv:46021",
+      "tv:42883",
+      "tv:72682",
+      "tv:46161",
+      "tv:71611",
+      "tv:20724"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-series-brasileiras",
+    "folder": "Séries brasileiras",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries · Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "first_air_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "first_air_date.desc",
+      "without_genres": "10764,10767,10763",
+      "vote_count.gte": 5,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 560,
+    "page_items": 20,
+    "pages": 28,
+    "sample": [
+      {
+        "id": 336108,
+        "title": "Rauls",
+        "type": "tv",
+        "date": "2026-12-09",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 21,
+        "vote_average": 6.8,
+        "job": null
+      },
+      {
+        "id": 318420,
+        "title": "Os 12 Signos de Valentina",
+        "type": "tv",
+        "date": "2026-11-18",
+        "language": "pt",
+        "genres": [
+          18,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 8,
+        "vote_average": 6.7,
+        "job": null
+      },
+      {
+        "id": 334700,
+        "title": "Dom de Iludir",
+        "type": "tv",
+        "date": "2026-10-28",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 16,
+        "vote_average": 6.906,
+        "job": null
+      },
+      {
+        "id": 308963,
+        "title": "Habeas Corpus",
+        "type": "tv",
+        "date": "2026-09-23",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 21,
+        "vote_average": 7.0,
+        "job": null
+      },
+      {
+        "id": 295410,
+        "title": "Emergência 53",
+        "type": "tv",
+        "date": "2026-08-20",
+        "language": "pt",
+        "genres": [
+          18,
+          10759
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 7,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 292533,
+        "title": "Fúria",
+        "type": "tv",
+        "date": "2026-07-29",
+        "language": "pt",
+        "genres": [
+          80,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 20,
+        "vote_average": 7.775,
+        "job": null
+      },
+      {
+        "id": 299188,
+        "title": "Jogada de Risco",
+        "type": "tv",
+        "date": "2026-07-23",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 6,
+        "vote_average": 7.75,
+        "job": null
+      },
+      {
+        "id": 292532,
+        "title": "Brasil 70: A Saga do Tri",
+        "type": "tv",
+        "date": "2026-05-29",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 22,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 306956,
+        "title": "Quem Ama Cuida",
+        "type": "tv",
+        "date": "2026-05-18",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 6,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 320619,
+        "title": "Sociedade da Virtude: A Série",
+        "type": "tv",
+        "date": "2026-04-24",
+        "language": "pt",
+        "genres": [
+          16,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 11,
+        "vote_average": 7.8,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:336108",
+      "tv:318420",
+      "tv:334700",
+      "tv:308963",
+      "tv:295410",
+      "tv:292533",
+      "tv:299188",
+      "tv:292532",
+      "tv:306956",
+      "tv:320619",
+      "tv:316544",
+      "tv:318555",
+      "tv:317068",
+      "tv:292474",
+      "tv:301557",
+      "tv:314973",
+      "tv:152401",
+      "tv:260637",
+      "tv:279013",
+      "tv:282440"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-novelas-brasileiras",
+    "folder": "Novelas brasileiras",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries · Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "10766",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 683,
+    "page_items": 20,
+    "pages": 35,
+    "sample": [
+      {
+        "id": 14424,
+        "title": "Malhação",
+        "type": "tv",
+        "date": "1995-04-24",
+        "language": "pt",
+        "genres": [
+          10766,
+          35,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 43,
+        "vote_average": 6.291,
+        "job": null
+      },
+      {
+        "id": 26440,
+        "title": "Chiquititas",
+        "type": "tv",
+        "date": "1997-07-28",
+        "language": "pt",
+        "genres": [
+          10762,
+          10751,
+          10766,
+          35
+        ],
+        "country": [
+          "AR",
+          "BR"
+        ],
+        "vote_count": 10,
+        "vote_average": 7.1,
+        "job": null
+      },
+      {
+        "id": 230882,
+        "title": "Redenção",
+        "type": "tv",
+        "date": "1966-05-16",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 1,
+        "vote_average": 10.0,
+        "job": null
+      },
+      {
+        "id": 58566,
+        "title": "Chiquititas",
+        "type": "tv",
+        "date": "2013-07-15",
+        "language": "pt",
+        "genres": [
+          10762,
+          10751,
+          10766
+        ],
+        "country": [
+          "AR",
+          "BR"
+        ],
+        "vote_count": 42,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 81742,
+        "title": "Caça Talentos",
+        "type": "tv",
+        "date": "1996-09-16",
+        "language": "pt",
+        "genres": [
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 4,
+        "vote_average": 9.0,
+        "job": null
+      },
+      {
+        "id": 282883,
+        "title": "Nino, o Italianinho",
+        "type": "tv",
+        "date": "1969-05-01",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 1,
+        "vote_average": 9.0,
+        "job": null
+      },
+      {
+        "id": 16120,
+        "title": "Alma Gêmea",
+        "type": "tv",
+        "date": "2005-06-20",
+        "language": "pt",
+        "genres": [
+          10766,
+          18,
+          35,
+          9648
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 31,
+        "vote_average": 6.597,
+        "job": null
+      },
+      {
+        "id": 235630,
+        "title": "Os Imigrantes",
+        "type": "tv",
+        "date": "1981-04-27",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 2,
+        "vote_average": 7.0,
+        "job": null
+      },
+      {
+        "id": 95997,
+        "title": "As Aventuras de Poliana",
+        "type": "tv",
+        "date": "2018-05-16",
+        "language": "pt",
+        "genres": [
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 11,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 158620,
+        "title": "Plumas & Paetês",
+        "type": "tv",
+        "date": "1980-09-08",
+        "language": "pt",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 5,
+        "vote_average": 7.0,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:14424",
+      "tv:26440",
+      "tv:230882",
+      "tv:58566",
+      "tv:81742",
+      "tv:282883",
+      "tv:16120",
+      "tv:235630",
+      "tv:95997",
+      "tv:158620",
+      "tv:14853",
+      "tv:41743",
+      "tv:282637",
+      "tv:46121",
+      "tv:41698",
+      "tv:46101",
+      "tv:42886",
+      "tv:64146",
+      "tv:43937",
+      "tv:42883"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-novelas-brasileiras",
+    "folder": "Novelas brasileiras",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries · Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "with_genres": "10766",
+      "vote_count.gte": 15,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 96,
+    "page_items": 20,
+    "pages": 5,
+    "sample": [
+      {
+        "id": 46156,
+        "title": "Lado a Lado",
+        "type": "tv",
+        "date": "2012-09-10",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 15,
+        "vote_average": 9.1,
+        "job": null
+      },
+      {
+        "id": 46019,
+        "title": "Roque Santeiro",
+        "type": "tv",
+        "date": "1985-06-24",
+        "language": "pt",
+        "genres": [
+          10766,
+          35,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 28,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 20613,
+        "title": "A Viagem",
+        "type": "tv",
+        "date": "1994-04-11",
+        "language": "pt",
+        "genres": [
+          10766,
+          10765,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 25,
+        "vote_average": 8.44,
+        "job": null
+      },
+      {
+        "id": 46021,
+        "title": "Tapas & Beijos",
+        "type": "tv",
+        "date": "2011-04-05",
+        "language": "pt",
+        "genres": [
+          10766,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 20,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 42883,
+        "title": "Paraíso Tropical",
+        "type": "tv",
+        "date": "2007-03-05",
+        "language": "pt",
+        "genres": [
+          10766,
+          18,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 17,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 46161,
+        "title": "Vale Tudo",
+        "type": "tv",
+        "date": "1988-05-16",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 32,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 71611,
+        "title": "O Rico e Lázaro",
+        "type": "tv",
+        "date": "2017-03-13",
+        "language": "pt",
+        "genres": [
+          10766,
+          18,
+          10751
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 66,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 46162,
+        "title": "Gabriela",
+        "type": "tv",
+        "date": "2012-06-18",
+        "language": "pt",
+        "genres": [
+          10766,
+          35,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 59,
+        "vote_average": 8.331,
+        "job": null
+      },
+      {
+        "id": 158596,
+        "title": "Beleza Fatal",
+        "type": "tv",
+        "date": "2025-01-27",
+        "language": "pt",
+        "genres": [
+          10766,
+          18,
+          9648,
+          80
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 38,
+        "vote_average": 8.276,
+        "job": null
+      },
+      {
+        "id": 58566,
+        "title": "Chiquititas",
+        "type": "tv",
+        "date": "2013-07-15",
+        "language": "pt",
+        "genres": [
+          10762,
+          10751,
+          10766
+        ],
+        "country": [
+          "AR",
+          "BR"
+        ],
+        "vote_count": 42,
+        "vote_average": 8.3,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:46156",
+      "tv:46019",
+      "tv:20613",
+      "tv:46021",
+      "tv:42883",
+      "tv:46161",
+      "tv:71611",
+      "tv:46162",
+      "tv:158596",
+      "tv:58566",
+      "tv:289996",
+      "tv:83595",
+      "tv:46018",
+      "tv:59092",
+      "tv:45815",
+      "tv:45818",
+      "tv:45865",
+      "tv:14853",
+      "tv:115645",
+      "tv:72351"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-novelas-brasileiras",
+    "folder": "Novelas brasileiras",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries · Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "first_air_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "first_air_date.desc",
+      "with_genres": "10766",
+      "vote_count.gte": 5,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 239,
+    "page_items": 20,
+    "pages": 12,
+    "sample": [
+      {
+        "id": 306956,
+        "title": "Quem Ama Cuida",
+        "type": "tv",
+        "date": "2026-05-18",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 6,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 318555,
+        "title": "Loquinha",
+        "type": "tv",
+        "date": "2026-04-06",
+        "language": "pt",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 8,
+        "vote_average": 8.063,
+        "job": null
+      },
+      {
+        "id": 301557,
+        "title": "A Nobreza do Amor",
+        "type": "tv",
+        "date": "2026-03-16",
+        "language": "pt",
+        "genres": [
+          18,
+          10765,
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 6,
+        "vote_average": 6.0,
+        "job": null
+      },
+      {
+        "id": 152401,
+        "title": "Dona Beja",
+        "type": "tv",
+        "date": "2026-02-02",
+        "language": "pt",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 19,
+        "vote_average": 7.1,
+        "job": null
+      },
+      {
+        "id": 289996,
+        "title": "Três Graças",
+        "type": "tv",
+        "date": "2025-10-20",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 18,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 215616,
+        "title": "Guerreiros do Sol",
+        "type": "tv",
+        "date": "2025-06-11",
+        "language": "pt",
+        "genres": [
+          18,
+          10766,
+          80,
+          10759
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 10,
+        "vote_average": 8.65,
+        "job": null
+      },
+      {
+        "id": 283073,
+        "title": "Paulo, o Apóstolo",
+        "type": "tv",
+        "date": "2025-05-28",
+        "language": "pt",
+        "genres": [
+          18,
+          10766
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 8,
+        "vote_average": 8.5,
+        "job": null
+      },
+      {
+        "id": 283245,
+        "title": "Dona de Mim",
+        "type": "tv",
+        "date": "2025-04-28",
+        "language": "pt",
+        "genres": [
+          10766,
+          18,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 16,
+        "vote_average": 7.6,
+        "job": null
+      },
+      {
+        "id": 233519,
+        "title": "Vale Tudo",
+        "type": "tv",
+        "date": "2025-03-31",
+        "language": "pt",
+        "genres": [
+          10766,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 15,
+        "vote_average": 5.9,
+        "job": null
+      },
+      {
+        "id": 158596,
+        "title": "Beleza Fatal",
+        "type": "tv",
+        "date": "2025-01-27",
+        "language": "pt",
+        "genres": [
+          10766,
+          18,
+          9648,
+          80
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 38,
+        "vote_average": 8.276,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:306956",
+      "tv:318555",
+      "tv:301557",
+      "tv:152401",
+      "tv:289996",
+      "tv:215616",
+      "tv:283073",
+      "tv:283245",
+      "tv:233519",
+      "tv:158596",
+      "tv:257048",
+      "tv:257064",
+      "tv:237478",
+      "tv:233526",
+      "tv:237480",
+      "tv:222289",
+      "tv:223365",
+      "tv:219109",
+      "tv:213026",
+      "tv:209265"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-animacao-brasileira",
+    "folder": "Animação brasileira",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries · Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "16",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 190,
+    "page_items": 20,
+    "pages": 10,
+    "sample": [
+      {
+        "id": 67431,
+        "title": "Turma da Mônica",
+        "type": "tv",
+        "date": "1976-12-10",
+        "language": "pt",
+        "genres": [
+          16,
+          35,
+          10751,
+          10762
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 22,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 119790,
+        "title": "Sociedade da Virtude",
+        "type": "tv",
+        "date": "2017-10-12",
+        "language": "en",
+        "genres": [
+          16,
+          35
+        ],
+        "country": [
+          "BR",
+          "US"
+        ],
+        "vote_count": 18,
+        "vote_average": 8.1,
+        "job": null
+      },
+      {
+        "id": 46759,
+        "title": "Meu AmigãoZão",
+        "type": "tv",
+        "date": "2010-08-09",
+        "language": "en",
+        "genres": [
+          16,
+          10762
+        ],
+        "country": [
+          "BR",
+          "CA"
+        ],
+        "vote_count": 10,
+        "vote_average": 6.8,
+        "job": null
+      },
+      {
+        "id": 74606,
+        "title": "Irmão do Jorel",
+        "type": "tv",
+        "date": "2014-09-22",
+        "language": "pt",
+        "genres": [
+          16,
+          35,
+          10762,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 61,
+        "vote_average": 8.926,
+        "job": null
+      },
+      {
+        "id": 59309,
+        "title": "Fudêncio e Seus Amigos",
+        "type": "tv",
+        "date": "2005-08-23",
+        "language": "pt",
+        "genres": [
+          16,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 9,
+        "vote_average": 5.056,
+        "job": null
+      },
+      {
+        "id": 81145,
+        "title": "Cupcake e Dino - Serviços Gerais",
+        "type": "tv",
+        "date": "2018-07-27",
+        "language": "en",
+        "genres": [
+          16,
+          35,
+          10762
+        ],
+        "country": [
+          "BR",
+          "CA"
+        ],
+        "vote_count": 12,
+        "vote_average": 7.0,
+        "job": null
+      },
+      {
+        "id": 215580,
+        "title": "Astronauta",
+        "type": "tv",
+        "date": "2024-10-18",
+        "language": "pt",
+        "genres": [
+          16,
+          10765,
+          10759,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 6,
+        "vote_average": 7.2,
+        "job": null
+      },
+      {
+        "id": 106154,
+        "title": "Peixonauta",
+        "type": "tv",
+        "date": "2009-04-20",
+        "language": "pt",
+        "genres": [
+          10762,
+          16,
+          10751
+        ],
+        "country": [
+          "BR",
+          "CA",
+          "US"
+        ],
+        "vote_count": 9,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 249898,
+        "title": "Girls in the House",
+        "type": "tv",
+        "date": "2014-11-19",
+        "language": "pt",
+        "genres": [
+          35,
+          16,
+          9648
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 3,
+        "vote_average": 8.333,
+        "job": null
+      },
+      {
+        "id": 217935,
+        "title": "Sítio do Picapau Amarelo",
+        "type": "tv",
+        "date": "2012-01-07",
+        "language": "pt",
+        "genres": [
+          10762,
+          10751,
+          10759,
+          16
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 2,
+        "vote_average": 7.3,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:67431",
+      "tv:119790",
+      "tv:46759",
+      "tv:74606",
+      "tv:59309",
+      "tv:81145",
+      "tv:215580",
+      "tv:106154",
+      "tv:249898",
+      "tv:217935",
+      "tv:338057",
+      "tv:67416",
+      "tv:67576",
+      "tv:195922",
+      "tv:111790",
+      "tv:101332",
+      "tv:84697",
+      "tv:90281",
+      "tv:262979",
+      "tv:84987"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-animacao-brasileira",
+    "folder": "Animação brasileira",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries · Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "with_genres": "16",
+      "vote_count.gte": 15,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 5,
+    "page_items": 5,
+    "pages": 1,
+    "sample": [
+      {
+        "id": 74606,
+        "title": "Irmão do Jorel",
+        "type": "tv",
+        "date": "2014-09-22",
+        "language": "pt",
+        "genres": [
+          16,
+          35,
+          10762,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 61,
+        "vote_average": 8.926,
+        "job": null
+      },
+      {
+        "id": 119790,
+        "title": "Sociedade da Virtude",
+        "type": "tv",
+        "date": "2017-10-12",
+        "language": "en",
+        "genres": [
+          16,
+          35
+        ],
+        "country": [
+          "BR",
+          "US"
+        ],
+        "vote_count": 18,
+        "vote_average": 8.1,
+        "job": null
+      },
+      {
+        "id": 67431,
+        "title": "Turma da Mônica",
+        "type": "tv",
+        "date": "1976-12-10",
+        "language": "pt",
+        "genres": [
+          16,
+          35,
+          10751,
+          10762
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 22,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 85658,
+        "title": "Fantasmagorias",
+        "type": "tv",
+        "date": "2017-01-01",
+        "language": "pt",
+        "genres": [
+          16
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 50,
+        "vote_average": 7.56,
+        "job": null
+      },
+      {
+        "id": 83414,
+        "title": "Super Drags",
+        "type": "tv",
+        "date": "2018-11-09",
+        "language": "pt",
+        "genres": [
+          16,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 42,
+        "vote_average": 5.7,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:74606",
+      "tv:119790",
+      "tv:67431",
+      "tv:85658",
+      "tv:83414"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-animacao-brasileira",
+    "folder": "Animação brasileira",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries · Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "first_air_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "first_air_date.desc",
+      "with_genres": "16",
+      "vote_count.gte": 5,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 20,
+    "page_items": 20,
+    "pages": 1,
+    "sample": [
+      {
+        "id": 320619,
+        "title": "Sociedade da Virtude: A Série",
+        "type": "tv",
+        "date": "2026-04-24",
+        "language": "pt",
+        "genres": [
+          16,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 11,
+        "vote_average": 7.8,
+        "job": null
+      },
+      {
+        "id": 215580,
+        "title": "Astronauta",
+        "type": "tv",
+        "date": "2024-10-18",
+        "language": "pt",
+        "genres": [
+          16,
+          10765,
+          10759,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 6,
+        "vote_average": 7.2,
+        "job": null
+      },
+      {
+        "id": 226684,
+        "title": "Acorda, Carlo!",
+        "type": "tv",
+        "date": "2023-07-06",
+        "language": "pt",
+        "genres": [
+          10759,
+          16
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 6,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 210834,
+        "title": "O Menino Maluquinho",
+        "type": "tv",
+        "date": "2022-10-12",
+        "language": "pt",
+        "genres": [
+          16,
+          10751,
+          10762
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 9,
+        "vote_average": 7.4,
+        "job": null
+      },
+      {
+        "id": 100796,
+        "title": "O Portal do Ollie",
+        "type": "tv",
+        "date": "2020-04-06",
+        "language": "en",
+        "genres": [
+          16,
+          35,
+          10759
+        ],
+        "country": [
+          "CA",
+          "BR"
+        ],
+        "vote_count": 7,
+        "vote_average": 6.1,
+        "job": null
+      },
+      {
+        "id": 95184,
+        "title": "Turma da Mônica Jovem",
+        "type": "tv",
+        "date": "2019-11-07",
+        "language": "pt",
+        "genres": [
+          16,
+          35,
+          10759,
+          10751
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 7,
+        "vote_average": 8.1,
+        "job": null
+      },
+      {
+        "id": 83414,
+        "title": "Super Drags",
+        "type": "tv",
+        "date": "2018-11-09",
+        "language": "pt",
+        "genres": [
+          16,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 42,
+        "vote_average": 5.7,
+        "job": null
+      },
+      {
+        "id": 81145,
+        "title": "Cupcake e Dino - Serviços Gerais",
+        "type": "tv",
+        "date": "2018-07-27",
+        "language": "en",
+        "genres": [
+          16,
+          35,
+          10762
+        ],
+        "country": [
+          "BR",
+          "CA"
+        ],
+        "vote_count": 12,
+        "vote_average": 7.0,
+        "job": null
+      },
+      {
+        "id": 210699,
+        "title": "Zuzubalândia",
+        "type": "tv",
+        "date": "2018-05-25",
+        "language": "pt",
+        "genres": [
+          16,
+          35,
+          10751,
+          10762,
+          10765
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 5,
+        "vote_average": 6.4,
+        "job": null
+      },
+      {
+        "id": 125706,
+        "title": "Boris e Rufus",
+        "type": "tv",
+        "date": "2018-01-01",
+        "language": "pt",
+        "genres": [
+          16
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 6,
+        "vote_average": 8.2,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:320619",
+      "tv:215580",
+      "tv:226684",
+      "tv:210834",
+      "tv:100796",
+      "tv:95184",
+      "tv:83414",
+      "tv:81145",
+      "tv:210699",
+      "tv:125706",
+      "tv:119790",
+      "tv:90281",
+      "tv:85658",
+      "tv:74606",
+      "tv:46759",
+      "tv:106154",
+      "tv:120667",
+      "tv:59309",
+      "tv:67576",
+      "tv:67431"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-animacao-brasileira",
+    "folder": "Animação brasileira",
+    "source_index": 4,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries brasileiras",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "16",
+      "with_original_language": "pt",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 171,
+    "page_items": 20,
+    "pages": 9,
+    "sample": [
+      {
+        "id": 67431,
+        "title": "Turma da Mônica",
+        "type": "tv",
+        "date": "1976-12-10",
+        "language": "pt",
+        "genres": [
+          16,
+          35,
+          10751,
+          10762
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 22,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 74606,
+        "title": "Irmão do Jorel",
+        "type": "tv",
+        "date": "2014-09-22",
+        "language": "pt",
+        "genres": [
+          16,
+          35,
+          10762,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 61,
+        "vote_average": 8.926,
+        "job": null
+      },
+      {
+        "id": 59309,
+        "title": "Fudêncio e Seus Amigos",
+        "type": "tv",
+        "date": "2005-08-23",
+        "language": "pt",
+        "genres": [
+          16,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 9,
+        "vote_average": 5.056,
+        "job": null
+      },
+      {
+        "id": 215580,
+        "title": "Astronauta",
+        "type": "tv",
+        "date": "2024-10-18",
+        "language": "pt",
+        "genres": [
+          16,
+          10765,
+          10759,
+          18
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 6,
+        "vote_average": 7.2,
+        "job": null
+      },
+      {
+        "id": 106154,
+        "title": "Peixonauta",
+        "type": "tv",
+        "date": "2009-04-20",
+        "language": "pt",
+        "genres": [
+          10762,
+          16,
+          10751
+        ],
+        "country": [
+          "BR",
+          "CA",
+          "US"
+        ],
+        "vote_count": 9,
+        "vote_average": 8.3,
+        "job": null
+      },
+      {
+        "id": 249898,
+        "title": "Girls in the House",
+        "type": "tv",
+        "date": "2014-11-19",
+        "language": "pt",
+        "genres": [
+          35,
+          16,
+          9648
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 3,
+        "vote_average": 8.333,
+        "job": null
+      },
+      {
+        "id": 217935,
+        "title": "Sítio do Picapau Amarelo",
+        "type": "tv",
+        "date": "2012-01-07",
+        "language": "pt",
+        "genres": [
+          10762,
+          10751,
+          10759,
+          16
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 2,
+        "vote_average": 7.3,
+        "job": null
+      },
+      {
+        "id": 338057,
+        "title": "TV Globinho",
+        "type": "tv",
+        "date": "2000-07-03",
+        "language": "pt",
+        "genres": [
+          10751,
+          10762,
+          16,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 67416,
+        "title": "Historietas Assombradas (Para Crianças Malcriadas)",
+        "type": "tv",
+        "date": "2013-03-04",
+        "language": "pt",
+        "genres": [
+          10759,
+          16,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 4,
+        "vote_average": 8.8,
+        "job": null
+      },
+      {
+        "id": 67576,
+        "title": "Hoje é Dia de Maria",
+        "type": "tv",
+        "date": "2005-01-11",
+        "language": "pt",
+        "genres": [
+          10765,
+          35,
+          10751,
+          18,
+          16
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 10,
+        "vote_average": 7.8,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:67431",
+      "tv:74606",
+      "tv:59309",
+      "tv:215580",
+      "tv:106154",
+      "tv:249898",
+      "tv:217935",
+      "tv:338057",
+      "tv:67416",
+      "tv:67576",
+      "tv:195922",
+      "tv:111790",
+      "tv:101332",
+      "tv:84697",
+      "tv:90281",
+      "tv:262979",
+      "tv:84987",
+      "tv:107397",
+      "tv:272266",
+      "tv:254101"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-animacao-brasileira",
+    "folder": "Animação brasileira",
+    "source_index": 5,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes brasileiros",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "16",
+      "with_original_language": "pt",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 1525,
+    "page_items": 20,
+    "pages": 77,
+    "sample": [
+      {
+        "id": 1295368,
+        "title": "Denominador Comum",
+        "type": "movie",
+        "date": "2025-08-22",
+        "language": "pt",
+        "genres": [
+          99,
+          16
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 961145,
+        "title": "Nimuendajú",
+        "type": "movie",
+        "date": "2025-06-09",
+        "language": "pt",
+        "genres": [
+          16,
+          18
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 1820819,
+        "title": "O quarto no fim do corredor",
+        "type": "movie",
+        "date": "2026-11-09",
+        "language": "pt",
+        "genres": [
+          16,
+          18
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 1661195,
+        "title": "TV Entreaberta",
+        "type": "movie",
+        "date": "2026-03-30",
+        "language": "pt",
+        "genres": [
+          16,
+          27,
+          14
+        ],
+        "country": null,
+        "vote_count": 1,
+        "vote_average": 10.0,
+        "job": null
+      },
+      {
+        "id": 530374,
+        "title": "Égun",
+        "type": "movie",
+        "date": "2015-01-01",
+        "language": "pt",
+        "genres": [
+          16
+        ],
+        "country": null,
+        "vote_count": 2,
+        "vote_average": 7.0,
+        "job": null
+      },
+      {
+        "id": 199739,
+        "title": "Ratatoing",
+        "type": "movie",
+        "date": "2014-06-13",
+        "language": "pt",
+        "genres": [
+          10751,
+          16,
+          35
+        ],
+        "country": null,
+        "vote_count": 78,
+        "vote_average": 2.59,
+        "job": null
+      },
+      {
+        "id": 207448,
+        "title": "Robozinhos",
+        "type": "movie",
+        "date": "2008-07-07",
+        "language": "pt",
+        "genres": [
+          16,
+          35,
+          10751,
+          878
+        ],
+        "country": null,
+        "vote_count": 6,
+        "vote_average": 4.5,
+        "job": null
+      },
+      {
+        "id": 499488,
+        "title": "Smilinguido em Histórias de Formiga 2",
+        "type": "movie",
+        "date": "2008-06-21",
+        "language": "pt",
+        "genres": [
+          16,
+          10751
+        ],
+        "country": null,
+        "vote_count": 3,
+        "vote_average": 7.3,
+        "job": null
+      },
+      {
+        "id": 121025,
+        "title": "Cassiopéia",
+        "type": "movie",
+        "date": "1996-02-01",
+        "language": "pt",
+        "genres": [
+          16,
+          878,
+          10751
+        ],
+        "country": null,
+        "vote_count": 8,
+        "vote_average": 7.0,
+        "job": null
+      },
+      {
+        "id": 1666994,
+        "title": "Energia Rotacional",
+        "type": "movie",
+        "date": "2025-12-11",
+        "language": "pt",
+        "genres": [
+          16
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1295368",
+      "movie:961145",
+      "movie:1820819",
+      "movie:1661195",
+      "movie:530374",
+      "movie:199739",
+      "movie:207448",
+      "movie:499488",
+      "movie:121025",
+      "movie:1666994",
+      "movie:1873133",
+      "movie:1534205",
+      "movie:205949",
+      "movie:3150",
+      "movie:1170067",
+      "movie:1192209",
+      "movie:1465013",
+      "movie:1642576",
+      "movie:815292",
+      "movie:1393272"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-programas-brasileiros",
+    "folder": "Programas brasileiros",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries · Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "10764|10767",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 852,
+    "page_items": 20,
+    "pages": 43,
+    "sample": [
+      {
+        "id": 222507,
+        "title": "Xou da Xuxa",
+        "type": "tv",
+        "date": "1986-06-30",
+        "language": "pt",
+        "genres": [
+          10762,
+          10751,
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 2,
+        "vote_average": 7.0,
+        "job": null
+      },
+      {
+        "id": 85184,
+        "title": "The Noite com Danilo Gentili",
+        "type": "tv",
+        "date": "2014-03-10",
+        "language": "pt",
+        "genres": [
+          10767,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 10,
+        "vote_average": 5.3,
+        "job": null
+      },
+      {
+        "id": 222764,
+        "title": "Pânico Jovem Pan",
+        "type": "tv",
+        "date": "2015-01-26",
+        "language": "pt",
+        "genres": [
+          10767
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 4,
+        "vote_average": 5.5,
+        "job": null
+      },
+      {
+        "id": 31342,
+        "title": "A Fazenda",
+        "type": "tv",
+        "date": "2009-05-31",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 17,
+        "vote_average": 3.118,
+        "job": null
+      },
+      {
+        "id": 94663,
+        "title": "Conversa com Bial",
+        "type": "tv",
+        "date": "2017-05-02",
+        "language": "pt",
+        "genres": [
+          10767
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 1,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 327183,
+        "title": "Diva Depressão",
+        "type": "tv",
+        "date": "2015-12-19",
+        "language": "pt",
+        "genres": [
+          35,
+          10751,
+          10763,
+          10764,
+          10767
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 43937,
+        "title": "Bebê a Bordo",
+        "type": "tv",
+        "date": "1988-06-13",
+        "language": "pt",
+        "genres": [
+          10766,
+          18,
+          35,
+          10751,
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 4,
+        "vote_average": 6.2,
+        "job": null
+      },
+      {
+        "id": 94232,
+        "title": "Que História é Essa, Porchat?",
+        "type": "tv",
+        "date": "2019-08-06",
+        "language": "pt",
+        "genres": [
+          10767
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 8,
+        "vote_average": 7.4,
+        "job": null
+      },
+      {
+        "id": 123087,
+        "title": "Altas Horas",
+        "type": "tv",
+        "date": "2000-10-14",
+        "language": "pt",
+        "genres": [
+          10767
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 2,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 80175,
+        "title": "Você Decide",
+        "type": "tv",
+        "date": "1992-04-08",
+        "language": "pt",
+        "genres": [
+          10767
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 11,
+        "vote_average": 5.3,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:222507",
+      "tv:85184",
+      "tv:222764",
+      "tv:31342",
+      "tv:94663",
+      "tv:327183",
+      "tv:43937",
+      "tv:94232",
+      "tv:123087",
+      "tv:80175",
+      "tv:64203",
+      "tv:45768",
+      "tv:11701",
+      "tv:282664",
+      "tv:71645",
+      "tv:47255",
+      "tv:282246",
+      "tv:203582",
+      "tv:279870",
+      "tv:282150"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-programas-brasileiros",
+    "folder": "Programas brasileiros",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries · Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "with_genres": "10764|10767",
+      "vote_count.gte": 15,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 10,
+    "page_items": 10,
+    "pages": 1,
+    "sample": [
+      {
+        "id": 69925,
+        "title": "Pesadelo na Cozinha",
+        "type": "tv",
+        "date": "2017-01-26",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 15,
+        "vote_average": 7.9,
+        "job": null
+      },
+      {
+        "id": 128251,
+        "title": "Brincando com Fogo: Brasil",
+        "type": "tv",
+        "date": "2021-07-21",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 61,
+        "vote_average": 7.3,
+        "job": null
+      },
+      {
+        "id": 64203,
+        "title": "MasterChef Brasil",
+        "type": "tv",
+        "date": "2014-09-02",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 23,
+        "vote_average": 6.978,
+        "job": null
+      },
+      {
+        "id": 99620,
+        "title": "The Circle Brasil",
+        "type": "tv",
+        "date": "2020-03-11",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 24,
+        "vote_average": 6.9,
+        "job": null
+      },
+      {
+        "id": 133356,
+        "title": "Casamento às Cegas: Brasil",
+        "type": "tv",
+        "date": "2021-10-06",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 38,
+        "vote_average": 6.5,
+        "job": null
+      },
+      {
+        "id": 137453,
+        "title": "LOL: Se Rir, Já Era!",
+        "type": "tv",
+        "date": "2021-12-03",
+        "language": "pt",
+        "genres": [
+          10764,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 18,
+        "vote_average": 6.4,
+        "job": null
+      },
+      {
+        "id": 68603,
+        "title": "De Férias com o Ex Brasil",
+        "type": "tv",
+        "date": "2016-10-13",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 18,
+        "vote_average": 6.361,
+        "job": null
+      },
+      {
+        "id": 129936,
+        "title": "Ilha Record",
+        "type": "tv",
+        "date": "2021-07-26",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 17,
+        "vote_average": 5.0,
+        "job": null
+      },
+      {
+        "id": 19653,
+        "title": "Big Brother Brasil",
+        "type": "tv",
+        "date": "2002-01-29",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 51,
+        "vote_average": 4.686,
+        "job": null
+      },
+      {
+        "id": 31342,
+        "title": "A Fazenda",
+        "type": "tv",
+        "date": "2009-05-31",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 17,
+        "vote_average": 3.118,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:69925",
+      "tv:128251",
+      "tv:64203",
+      "tv:99620",
+      "tv:133356",
+      "tv:137453",
+      "tv:68603",
+      "tv:129936",
+      "tv:19653",
+      "tv:31342"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-programas-brasileiros",
+    "folder": "Programas brasileiros",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Séries · Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "first_air_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "first_air_date.desc",
+      "with_genres": "10764|10767",
+      "vote_count.gte": 5,
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 45,
+    "page_items": 20,
+    "pages": 3,
+    "sample": [
+      {
+        "id": 331796,
+        "title": "Sua Mãe Te Conhece?",
+        "type": "tv",
+        "date": "2026-08-26",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 5,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 292493,
+        "title": "Meu Namorado Coreano",
+        "type": "tv",
+        "date": "2026-01-01",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 9,
+        "vote_average": 7.1,
+        "job": null
+      },
+      {
+        "id": 262306,
+        "title": "MasterChef Confeitaria",
+        "type": "tv",
+        "date": "2024-11-19",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 5,
+        "vote_average": 7.8,
+        "job": null
+      },
+      {
+        "id": 230209,
+        "title": "Ilha da Tentação: Brasil",
+        "type": "tv",
+        "date": "2024-09-20",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 5,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 224330,
+        "title": "Ilhados com a Sogra",
+        "type": "tv",
+        "date": "2023-10-09",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 11,
+        "vote_average": 7.5,
+        "job": null
+      },
+      {
+        "id": 216276,
+        "title": "Drag Race Brasil",
+        "type": "tv",
+        "date": "2023-08-30",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 13,
+        "vote_average": 6.3,
+        "job": null
+      },
+      {
+        "id": 210661,
+        "title": "Operação Fronteira Brasil",
+        "type": "tv",
+        "date": "2022-10-08",
+        "language": "pt",
+        "genres": [
+          99,
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 6,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 156658,
+        "title": "Queer Eye: Brasil",
+        "type": "tv",
+        "date": "2022-08-24",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 12,
+        "vote_average": 5.4,
+        "job": null
+      },
+      {
+        "id": 152451,
+        "title": "Queen Stars Brasil",
+        "type": "tv",
+        "date": "2022-03-24",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 10,
+        "vote_average": 5.9,
+        "job": null
+      },
+      {
+        "id": 214686,
+        "title": "De Férias com o Ex Caribe",
+        "type": "tv",
+        "date": "2022-01-13",
+        "language": "pt",
+        "genres": [
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 7,
+        "vote_average": 6.2,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:331796",
+      "tv:292493",
+      "tv:262306",
+      "tv:230209",
+      "tv:224330",
+      "tv:216276",
+      "tv:210661",
+      "tv:156658",
+      "tv:152451",
+      "tv:214686",
+      "tv:137453",
+      "tv:137209",
+      "tv:133356",
+      "tv:135371",
+      "tv:130396",
+      "tv:129936",
+      "tv:128251",
+      "tv:112917",
+      "tv:105846",
+      "tv:100895"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-programas-brasileiros",
+    "folder": "Programas brasileiros",
+    "source_index": 4,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Programas brasileiros",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "tv",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "10767,10764",
+      "vote_count.gte": 3,
+      "with_original_language": "pt",
+      "with_origin_country": "BR"
+    },
+    "endpoint": "discover/tv",
+    "http": 200,
+    "result": "ok",
+    "total": 4,
+    "page_items": 4,
+    "pages": 1,
+    "sample": [
+      {
+        "id": 45820,
+        "title": "Programa Silvio Santos com Patricia Abravanel",
+        "type": "tv",
+        "date": "1963-06-02",
+        "language": "pt",
+        "genres": [
+          10767,
+          10764,
+          35
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 7,
+        "vote_average": 7.4,
+        "job": null
+      },
+      {
+        "id": 42342,
+        "title": "Amor & Sexo",
+        "type": "tv",
+        "date": "2009-08-28",
+        "language": "pt",
+        "genres": [
+          10767,
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 6,
+        "vote_average": 5.0,
+        "job": null
+      },
+      {
+        "id": 123045,
+        "title": "Caldeirão do Huck",
+        "type": "tv",
+        "date": "2000-04-08",
+        "language": "pt",
+        "genres": [
+          10767,
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 5,
+        "vote_average": 5.9,
+        "job": null
+      },
+      {
+        "id": 17107,
+        "title": "Domingão do Faustão",
+        "type": "tv",
+        "date": "1989-03-26",
+        "language": "pt",
+        "genres": [
+          10767,
+          10764
+        ],
+        "country": [
+          "BR"
+        ],
+        "vote_count": 8,
+        "vote_average": 3.5,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "tv:45820",
+      "tv:42342",
+      "tv:123045",
+      "tv:17107"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-cinema-de-outros-tempos",
+    "folder": "Cinema brasileiro de 1990–2009",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_origin_country": "BR",
+      "primary_release_date.gte": "1990-01-01",
+      "primary_release_date.lte": "2009-12-31"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 3378,
+    "page_items": 20,
+    "pages": 169,
+    "sample": [
+      {
+        "id": 598,
+        "title": "Cidade de Deus",
+        "type": "movie",
+        "date": "2002-08-30",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 8770,
+        "vote_average": 8.424,
+        "job": null
+      },
+      {
+        "id": 8338,
+        "title": "Ensaio Sobre a Cegueira",
+        "type": "movie",
+        "date": "2008-05-14",
+        "language": "en",
+        "genres": [
+          18,
+          9648,
+          878,
+          53
+        ],
+        "country": null,
+        "vote_count": 1458,
+        "vote_average": 6.529,
+        "job": null
+      },
+      {
+        "id": 40096,
+        "title": "O Auto da Compadecida",
+        "type": "movie",
+        "date": "2000-09-15",
+        "language": "pt",
+        "genres": [
+          35,
+          18,
+          14,
+          10749
+        ],
+        "country": null,
+        "vote_count": 1274,
+        "vote_average": 8.398,
+        "job": null
+      },
+      {
+        "id": 228399,
+        "title": "Pequenas Histórias",
+        "type": "movie",
+        "date": "2007-09-22",
+        "language": "pt",
+        "genres": [
+          35,
+          14,
+          10751
+        ],
+        "country": null,
+        "vote_count": 2,
+        "vote_average": 6.5,
+        "job": null
+      },
+      {
+        "id": 835814,
+        "title": "Movimento Intrínseco",
+        "type": "movie",
+        "date": "2002-02-02",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 0,
+        "vote_average": 0.0,
+        "job": null
+      },
+      {
+        "id": 96153,
+        "title": "Bufo & Spallanzani",
+        "type": "movie",
+        "date": "2001-08-31",
+        "language": "pt",
+        "genres": [
+          80,
+          9648
+        ],
+        "country": null,
+        "vote_count": 12,
+        "vote_average": 5.25,
+        "job": null
+      },
+      {
+        "id": 7347,
+        "title": "Tropa de Elite",
+        "type": "movie",
+        "date": "2007-10-05",
+        "language": "pt",
+        "genres": [
+          18,
+          28,
+          80
+        ],
+        "country": null,
+        "vote_count": 2905,
+        "vote_average": 8.055,
+        "job": null
+      },
+      {
+        "id": 72701,
+        "title": "Nome Próprio",
+        "type": "movie",
+        "date": "2008-07-18",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 26,
+        "vote_average": 6.462,
+        "job": null
+      },
+      {
+        "id": 666,
+        "title": "Central do Brasil",
+        "type": "movie",
+        "date": "1998-04-03",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 1105,
+        "vote_average": 8.121,
+        "job": null
+      },
+      {
+        "id": 734447,
+        "title": "Ventre Livre",
+        "type": "movie",
+        "date": "1994-08-13",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 1,
+        "vote_average": 8.0,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:598",
+      "movie:8338",
+      "movie:40096",
+      "movie:228399",
+      "movie:835814",
+      "movie:96153",
+      "movie:7347",
+      "movie:72701",
+      "movie:666",
+      "movie:734447",
+      "movie:995792",
+      "movie:1161541",
+      "movie:8440",
+      "movie:533948",
+      "movie:911937",
+      "movie:84746",
+      "movie:294923",
+      "movie:1166545",
+      "movie:775337",
+      "movie:1352635"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-cinema-de-outros-tempos",
+    "folder": "Cinema brasileiro de 1990–2009",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 30,
+      "with_origin_country": "BR",
+      "primary_release_date.gte": "1990-01-01",
+      "primary_release_date.lte": "2009-12-31"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 115,
+    "page_items": 20,
+    "pages": 6,
+    "sample": [
+      {
+        "id": 76183,
+        "title": "Nós Que Aqui Estamos por Vós Esperamos",
+        "type": "movie",
+        "date": "1999-08-09",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 30,
+        "vote_average": 8.6,
+        "job": null
+      },
+      {
+        "id": 598,
+        "title": "Cidade de Deus",
+        "type": "movie",
+        "date": "2002-08-30",
+        "language": "pt",
+        "genres": [
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 8770,
+        "vote_average": 8.424,
+        "job": null
+      },
+      {
+        "id": 40096,
+        "title": "O Auto da Compadecida",
+        "type": "movie",
+        "date": "2000-09-15",
+        "language": "pt",
+        "genres": [
+          35,
+          18,
+          14,
+          10749
+        ],
+        "country": null,
+        "vote_count": 1274,
+        "vote_average": 8.398,
+        "job": null
+      },
+      {
+        "id": 86321,
+        "title": "Jogo de Cena",
+        "type": "movie",
+        "date": "2007-11-09",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 62,
+        "vote_average": 8.4,
+        "job": null
+      },
+      {
+        "id": 56083,
+        "title": "Cia. de Comédia Os Melhores do Mundo - Hermanoteu na Terra de Godah",
+        "type": "movie",
+        "date": "2009-11-26",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 35,
+        "vote_average": 8.286,
+        "job": null
+      },
+      {
+        "id": 666,
+        "title": "Central do Brasil",
+        "type": "movie",
+        "date": "1998-04-03",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 1105,
+        "vote_average": 8.121,
+        "job": null
+      },
+      {
+        "id": 60142,
+        "title": "Edifício Master",
+        "type": "movie",
+        "date": "2002-11-22",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 61,
+        "vote_average": 8.09,
+        "job": null
+      },
+      {
+        "id": 7347,
+        "title": "Tropa de Elite",
+        "type": "movie",
+        "date": "2007-10-05",
+        "language": "pt",
+        "genres": [
+          18,
+          28,
+          80
+        ],
+        "country": null,
+        "vote_count": 2905,
+        "vote_average": 8.055,
+        "job": null
+      },
+      {
+        "id": 53961,
+        "title": "Bicho de Sete Cabeças",
+        "type": "movie",
+        "date": "2001-06-22",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 248,
+        "vote_average": 7.915,
+        "job": null
+      },
+      {
+        "id": 69335,
+        "title": "Estômago",
+        "type": "movie",
+        "date": "2008-04-11",
+        "language": "pt",
+        "genres": [
+          18,
+          35,
+          9648,
+          80
+        ],
+        "country": null,
+        "vote_count": 318,
+        "vote_average": 7.9,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:76183",
+      "movie:598",
+      "movie:40096",
+      "movie:86321",
+      "movie:56083",
+      "movie:666",
+      "movie:60142",
+      "movie:7347",
+      "movie:53961",
+      "movie:69335",
+      "movie:52345",
+      "movie:36999",
+      "movie:51137",
+      "movie:8440",
+      "movie:40823",
+      "movie:21253",
+      "movie:39393",
+      "movie:95342",
+      "movie:35967",
+      "movie:8439"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-brazil",
+    "hub": "Cinema Brasileiro",
+    "folder_id": "brazil-cinema-de-outros-tempos",
+    "folder": "Cinema brasileiro de 1990–2009",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Filmes · Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "primary_release_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "primary_release_date.desc",
+      "vote_count.gte": 5,
+      "with_origin_country": "BR",
+      "primary_release_date.gte": "1990-01-01",
+      "primary_release_date.lte": "2009-12-31"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 498,
+    "page_items": 20,
+    "pages": 25,
+    "sample": [
+      {
+        "id": 45532,
+        "title": "Uns Braços",
+        "type": "movie",
+        "date": "2009-12-28",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 6,
+        "vote_average": 6.2,
+        "job": null
+      },
+      {
+        "id": 50642,
+        "title": "Xuxa em: O Mistério de Feiurinha",
+        "type": "movie",
+        "date": "2009-12-25",
+        "language": "pt",
+        "genres": [
+          10751,
+          14
+        ],
+        "country": null,
+        "vote_count": 62,
+        "vote_average": 5.105,
+        "job": null
+      },
+      {
+        "id": 81055,
+        "title": "É Proibido Fumar",
+        "type": "movie",
+        "date": "2009-12-04",
+        "language": "pt",
+        "genres": [
+          10749,
+          18,
+          35
+        ],
+        "country": null,
+        "vote_count": 31,
+        "vote_average": 6.5,
+        "job": null
+      },
+      {
+        "id": 258725,
+        "title": "A Princesa e o Sapo",
+        "type": "movie",
+        "date": "2009-12-01",
+        "language": "pt",
+        "genres": [
+          16,
+          10751,
+          14,
+          10749
+        ],
+        "country": null,
+        "vote_count": 20,
+        "vote_average": 5.4,
+        "job": null
+      },
+      {
+        "id": 47411,
+        "title": "Cidadão Boilesen",
+        "type": "movie",
+        "date": "2009-11-27",
+        "language": "pt",
+        "genres": [
+          99
+        ],
+        "country": null,
+        "vote_count": 8,
+        "vote_average": 7.5,
+        "job": null
+      },
+      {
+        "id": 56083,
+        "title": "Cia. de Comédia Os Melhores do Mundo - Hermanoteu na Terra de Godah",
+        "type": "movie",
+        "date": "2009-11-26",
+        "language": "pt",
+        "genres": [
+          35
+        ],
+        "country": null,
+        "vote_count": 35,
+        "vote_average": 8.286,
+        "job": null
+      },
+      {
+        "id": 181539,
+        "title": "Recife Frio",
+        "type": "movie",
+        "date": "2009-11-20",
+        "language": "pt",
+        "genres": [
+          35,
+          878
+        ],
+        "country": null,
+        "vote_count": 46,
+        "vote_average": 7.217,
+        "job": null
+      },
+      {
+        "id": 228323,
+        "title": "Professor Godoy",
+        "type": "movie",
+        "date": "2009-11-16",
+        "language": "pt",
+        "genres": [
+          10749,
+          18
+        ],
+        "country": null,
+        "vote_count": 10,
+        "vote_average": 5.2,
+        "job": null
+      },
+      {
+        "id": 250140,
+        "title": "Hotel Atlântico",
+        "type": "movie",
+        "date": "2009-11-13",
+        "language": "pt",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 12,
+        "vote_average": 7.1,
+        "job": null
+      },
+      {
+        "id": 44125,
+        "title": "Do Começo ao Fim",
+        "type": "movie",
+        "date": "2009-11-12",
+        "language": "pt",
+        "genres": [
+          10749,
+          18
+        ],
+        "country": null,
+        "vote_count": 196,
+        "vote_average": 6.602,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:45532",
+      "movie:50642",
+      "movie:81055",
+      "movie:258725",
+      "movie:47411",
+      "movie:56083",
+      "movie:181539",
+      "movie:228323",
+      "movie:250140",
+      "movie:44125",
+      "movie:23854",
+      "movie:174409",
+      "movie:63541",
+      "movie:50168",
+      "movie:58960",
+      "movie:362531",
+      "movie:64510",
+      "movie:32254",
+      "movie:73919",
+      "movie:64515"
+    ],
+    "missing_date": 0,
+    "future": 0
+  }
+]

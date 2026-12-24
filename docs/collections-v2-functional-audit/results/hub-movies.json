@@ -1,0 +1,2081 @@
+[
+  {
+    "hub_id": "hub-movies",
+    "hub": "Filmes",
+    "folder_id": "movies-western",
+    "folder": "Faroeste",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "primary_release_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "primary_release_date.desc",
+      "with_genres": "37",
+      "without_genres": "16,99",
+      "vote_count.gte": 20
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 1173,
+    "page_items": 20,
+    "pages": 59,
+    "sample": [
+      {
+        "id": 1669915,
+        "title": "Angel and the Badman",
+        "type": "movie",
+        "date": "2026-10-08",
+        "language": "en",
+        "genres": [
+          37,
+          28,
+          12,
+          10749
+        ],
+        "country": null,
+        "vote_count": 37,
+        "vote_average": 8.054,
+        "job": null
+      },
+      {
+        "id": 1404304,
+        "title": "A Ladra Solitária",
+        "type": "movie",
+        "date": "2026-07-10",
+        "language": "en",
+        "genres": [
+          28,
+          18,
+          37
+        ],
+        "country": null,
+        "vote_count": 51,
+        "vote_average": 7.137,
+        "job": null
+      },
+      {
+        "id": 1469164,
+        "title": "Casa Grande",
+        "type": "movie",
+        "date": "2026-05-01",
+        "language": "en",
+        "genres": [
+          18,
+          37
+        ],
+        "country": null,
+        "vote_count": 21,
+        "vote_average": 7.3,
+        "job": null
+      },
+      {
+        "id": 1214361,
+        "title": "Sem Perdão no Velho Oeste",
+        "type": "movie",
+        "date": "2026-03-12",
+        "language": "en",
+        "genres": [
+          37,
+          80,
+          53
+        ],
+        "country": null,
+        "vote_count": 20,
+        "vote_average": 7.05,
+        "job": null
+      },
+      {
+        "id": 1601243,
+        "title": "Entre a Lei e a Vingança",
+        "type": "movie",
+        "date": "2026-01-09",
+        "language": "en",
+        "genres": [
+          28,
+          80,
+          53,
+          37
+        ],
+        "country": null,
+        "vote_count": 59,
+        "vote_average": 7.127,
+        "job": null
+      },
+      {
+        "id": 1379413,
+        "title": "Frontier Crucible",
+        "type": "movie",
+        "date": "2025-12-05",
+        "language": "en",
+        "genres": [
+          37,
+          53,
+          18
+        ],
+        "country": null,
+        "vote_count": 20,
+        "vote_average": 6.6,
+        "job": null
+      },
+      {
+        "id": 1293162,
+        "title": "Na Rota do Crime",
+        "type": "movie",
+        "date": "2025-11-07",
+        "language": "en",
+        "genres": [
+          80,
+          53,
+          37,
+          28
+        ],
+        "country": null,
+        "vote_count": 95,
+        "vote_average": 7.495,
+        "job": null
+      },
+      {
+        "id": 1200320,
+        "title": "Possuída no Deserto",
+        "type": "movie",
+        "date": "2025-10-03",
+        "language": "en",
+        "genres": [
+          53,
+          37
+        ],
+        "country": null,
+        "vote_count": 84,
+        "vote_average": 6.226,
+        "job": null
+      },
+      {
+        "id": 1078822,
+        "title": "Testa o croce?",
+        "type": "movie",
+        "date": "2025-10-02",
+        "language": "it",
+        "genres": [
+          37,
+          35
+        ],
+        "country": null,
+        "vote_count": 40,
+        "vote_average": 6.088,
+        "job": null
+      },
+      {
+        "id": 1429739,
+        "title": "Ladrões de Ouro",
+        "type": "movie",
+        "date": "2025-08-19",
+        "language": "th",
+        "genres": [
+          28,
+          35,
+          18,
+          37
+        ],
+        "country": null,
+        "vote_count": 39,
+        "vote_average": 6.829,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1669915",
+      "movie:1404304",
+      "movie:1469164",
+      "movie:1214361",
+      "movie:1601243",
+      "movie:1379413",
+      "movie:1293162",
+      "movie:1200320",
+      "movie:1078822",
+      "movie:1429739",
+      "movie:1398911",
+      "movie:934456",
+      "movie:1233066",
+      "movie:648878",
+      "movie:1195518",
+      "movie:883954",
+      "movie:1126915",
+      "movie:1443894",
+      "movie:1293286",
+      "movie:1414048"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-movies",
+    "hub": "Filmes",
+    "folder_id": "movies-western",
+    "folder": "Faroeste",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "37",
+      "without_genres": "16,99"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 10629,
+    "page_items": 20,
+    "pages": 532,
+    "sample": [
+      {
+        "id": 429,
+        "title": "Três Homens em Conflito",
+        "type": "movie",
+        "date": "1966-12-23",
+        "language": "it",
+        "genres": [
+          37
+        ],
+        "country": null,
+        "vote_count": 10288,
+        "vote_average": 8.47,
+        "job": null
+      },
+      {
+        "id": 33,
+        "title": "Os Imperdoáveis",
+        "type": "movie",
+        "date": "1992-08-07",
+        "language": "en",
+        "genres": [
+          37
+        ],
+        "country": null,
+        "vote_count": 5299,
+        "vote_average": 7.9,
+        "job": null
+      },
+      {
+        "id": 68718,
+        "title": "Django Livre",
+        "type": "movie",
+        "date": "2012-12-25",
+        "language": "en",
+        "genres": [
+          18,
+          37
+        ],
+        "country": null,
+        "vote_count": 29238,
+        "vote_average": 8.195,
+        "job": null
+      },
+      {
+        "id": 391,
+        "title": "Por um Punhado de Dólares",
+        "type": "movie",
+        "date": "1964-09-12",
+        "language": "it",
+        "genres": [
+          37
+        ],
+        "country": null,
+        "vote_count": 5035,
+        "vote_average": 7.8,
+        "job": null
+      },
+      {
+        "id": 6977,
+        "title": "Onde os Fracos Não Têm Vez",
+        "type": "movie",
+        "date": "2007-11-09",
+        "language": "en",
+        "genres": [
+          80,
+          53,
+          37
+        ],
+        "country": null,
+        "vote_count": 14294,
+        "vote_average": 7.952,
+        "job": null
+      },
+      {
+        "id": 938,
+        "title": "Por uns Dólares a Mais",
+        "type": "movie",
+        "date": "1965-12-18",
+        "language": "it",
+        "genres": [
+          37
+        ],
+        "country": null,
+        "vote_count": 4767,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 281957,
+        "title": "O Regresso",
+        "type": "movie",
+        "date": "2015-12-25",
+        "language": "en",
+        "genres": [
+          37,
+          18,
+          12
+        ],
+        "country": null,
+        "vote_count": 20118,
+        "vote_average": 7.542,
+        "job": null
+      },
+      {
+        "id": 10747,
+        "title": "Josey Wales: O Fora da Lei",
+        "type": "movie",
+        "date": "1976-06-30",
+        "language": "en",
+        "genres": [
+          37
+        ],
+        "country": null,
+        "vote_count": 1383,
+        "vote_average": 7.455,
+        "job": null
+      },
+      {
+        "id": 273248,
+        "title": "Os Oito Odiados",
+        "type": "movie",
+        "date": "2015-12-25",
+        "language": "en",
+        "genres": [
+          18,
+          9648,
+          37
+        ],
+        "country": null,
+        "vote_count": 16019,
+        "vote_average": 7.757,
+        "job": null
+      },
+      {
+        "id": 335,
+        "title": "Era uma Vez no Oeste",
+        "type": "movie",
+        "date": "1968-12-21",
+        "language": "it",
+        "genres": [
+          18,
+          37
+        ],
+        "country": null,
+        "vote_count": 5203,
+        "vote_average": 8.257,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:429",
+      "movie:33",
+      "movie:68718",
+      "movie:391",
+      "movie:6977",
+      "movie:938",
+      "movie:281957",
+      "movie:10747",
+      "movie:273248",
+      "movie:335",
+      "movie:581",
+      "movie:8879",
+      "movie:11901",
+      "movie:196",
+      "movie:333484",
+      "movie:966",
+      "movie:301",
+      "movie:749274",
+      "movie:44264",
+      "movie:11969"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-movies",
+    "hub": "Filmes",
+    "folder_id": "movies-western",
+    "folder": "Faroeste",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "with_genres": "37",
+      "without_genres": "16,99",
+      "vote_count.gte": 300
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 169,
+    "page_items": 20,
+    "pages": 9,
+    "sample": [
+      {
+        "id": 429,
+        "title": "Três Homens em Conflito",
+        "type": "movie",
+        "date": "1966-12-23",
+        "language": "it",
+        "genres": [
+          37
+        ],
+        "country": null,
+        "vote_count": 10288,
+        "vote_average": 8.47,
+        "job": null
+      },
+      {
+        "id": 335,
+        "title": "Era uma Vez no Oeste",
+        "type": "movie",
+        "date": "1968-12-21",
+        "language": "it",
+        "genres": [
+          18,
+          37
+        ],
+        "country": null,
+        "vote_count": 5203,
+        "vote_average": 8.257,
+        "job": null
+      },
+      {
+        "id": 68718,
+        "title": "Django Livre",
+        "type": "movie",
+        "date": "2012-12-25",
+        "language": "en",
+        "genres": [
+          18,
+          37
+        ],
+        "country": null,
+        "vote_count": 29238,
+        "vote_average": 8.195,
+        "job": null
+      },
+      {
+        "id": 938,
+        "title": "Por uns Dólares a Mais",
+        "type": "movie",
+        "date": "1965-12-18",
+        "language": "it",
+        "genres": [
+          37
+        ],
+        "country": null,
+        "vote_count": 4767,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 52629,
+        "title": "O Inferno",
+        "type": "movie",
+        "date": "2010-09-03",
+        "language": "es",
+        "genres": [
+          28,
+          80,
+          37,
+          35,
+          18
+        ],
+        "country": null,
+        "vote_count": 846,
+        "vote_average": 7.993,
+        "job": null
+      },
+      {
+        "id": 6977,
+        "title": "Onde os Fracos Não Têm Vez",
+        "type": "movie",
+        "date": "2007-11-09",
+        "language": "en",
+        "genres": [
+          80,
+          53,
+          37
+        ],
+        "country": null,
+        "vote_count": 14294,
+        "vote_average": 7.952,
+        "job": null
+      },
+      {
+        "id": 3090,
+        "title": "O Tesouro de Sierra Madre",
+        "type": "movie",
+        "date": "1948-01-15",
+        "language": "en",
+        "genres": [
+          12,
+          18,
+          37
+        ],
+        "country": null,
+        "vote_count": 1450,
+        "vote_average": 7.951,
+        "job": null
+      },
+      {
+        "id": 33,
+        "title": "Os Imperdoáveis",
+        "type": "movie",
+        "date": "1992-08-07",
+        "language": "en",
+        "genres": [
+          37
+        ],
+        "country": null,
+        "vote_count": 5299,
+        "vote_average": 7.9,
+        "job": null
+      },
+      {
+        "id": 698508,
+        "title": "Amor de Redenção",
+        "type": "movie",
+        "date": "2022-01-21",
+        "language": "en",
+        "genres": [
+          10749,
+          18,
+          37
+        ],
+        "country": null,
+        "vote_count": 790,
+        "vote_average": 7.847,
+        "job": null
+      },
+      {
+        "id": 581,
+        "title": "Dança com Lobos",
+        "type": "movie",
+        "date": "1990-11-09",
+        "language": "en",
+        "genres": [
+          12,
+          18,
+          37
+        ],
+        "country": null,
+        "vote_count": 4978,
+        "vote_average": 7.84,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:429",
+      "movie:335",
+      "movie:68718",
+      "movie:938",
+      "movie:52629",
+      "movie:6977",
+      "movie:3090",
+      "movie:33",
+      "movie:698508",
+      "movie:581",
+      "movie:11697",
+      "movie:391",
+      "movie:301",
+      "movie:273248",
+      "movie:980",
+      "movie:3114",
+      "movie:336",
+      "movie:288",
+      "movie:446159",
+      "movie:642"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-movies",
+    "hub": "Filmes",
+    "folder_id": "movies-western",
+    "folder": "Faroeste",
+    "source_index": 4,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Clássicos",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "with_genres": "37",
+      "without_genres": "16,99",
+      "vote_count.gte": 250,
+      "primary_release_date.lte": "2009-12-31"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 138,
+    "page_items": 20,
+    "pages": 7,
+    "sample": [
+      {
+        "id": 429,
+        "title": "Três Homens em Conflito",
+        "type": "movie",
+        "date": "1966-12-23",
+        "language": "it",
+        "genres": [
+          37
+        ],
+        "country": null,
+        "vote_count": 10288,
+        "vote_average": 8.47,
+        "job": null
+      },
+      {
+        "id": 335,
+        "title": "Era uma Vez no Oeste",
+        "type": "movie",
+        "date": "1968-12-21",
+        "language": "it",
+        "genres": [
+          18,
+          37
+        ],
+        "country": null,
+        "vote_count": 5203,
+        "vote_average": 8.257,
+        "job": null
+      },
+      {
+        "id": 938,
+        "title": "Por uns Dólares a Mais",
+        "type": "movie",
+        "date": "1965-12-18",
+        "language": "it",
+        "genres": [
+          37
+        ],
+        "country": null,
+        "vote_count": 4767,
+        "vote_average": 8.0,
+        "job": null
+      },
+      {
+        "id": 6977,
+        "title": "Onde os Fracos Não Têm Vez",
+        "type": "movie",
+        "date": "2007-11-09",
+        "language": "en",
+        "genres": [
+          80,
+          53,
+          37
+        ],
+        "country": null,
+        "vote_count": 14294,
+        "vote_average": 7.952,
+        "job": null
+      },
+      {
+        "id": 3090,
+        "title": "O Tesouro de Sierra Madre",
+        "type": "movie",
+        "date": "1948-01-15",
+        "language": "en",
+        "genres": [
+          12,
+          18,
+          37
+        ],
+        "country": null,
+        "vote_count": 1450,
+        "vote_average": 7.951,
+        "job": null
+      },
+      {
+        "id": 33,
+        "title": "Os Imperdoáveis",
+        "type": "movie",
+        "date": "1992-08-07",
+        "language": "en",
+        "genres": [
+          37
+        ],
+        "country": null,
+        "vote_count": 5299,
+        "vote_average": 7.9,
+        "job": null
+      },
+      {
+        "id": 581,
+        "title": "Dança com Lobos",
+        "type": "movie",
+        "date": "1990-11-09",
+        "language": "en",
+        "genres": [
+          12,
+          18,
+          37
+        ],
+        "country": null,
+        "vote_count": 4978,
+        "vote_average": 7.84,
+        "job": null
+      },
+      {
+        "id": 11697,
+        "title": "O Homem Que Matou o Facínora",
+        "type": "movie",
+        "date": "1962-04-13",
+        "language": "en",
+        "genres": [
+          37
+        ],
+        "country": null,
+        "vote_count": 1386,
+        "vote_average": 7.829,
+        "job": null
+      },
+      {
+        "id": 391,
+        "title": "Por um Punhado de Dólares",
+        "type": "movie",
+        "date": "1964-09-12",
+        "language": "it",
+        "genres": [
+          37
+        ],
+        "country": null,
+        "vote_count": 5035,
+        "vote_average": 7.8,
+        "job": null
+      },
+      {
+        "id": 301,
+        "title": "Onde Começa o Inferno",
+        "type": "movie",
+        "date": "1959-03-08",
+        "language": "en",
+        "genres": [
+          37,
+          18
+        ],
+        "country": null,
+        "vote_count": 1337,
+        "vote_average": 7.792,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:429",
+      "movie:335",
+      "movie:938",
+      "movie:6977",
+      "movie:3090",
+      "movie:33",
+      "movie:581",
+      "movie:11697",
+      "movie:391",
+      "movie:301",
+      "movie:980",
+      "movie:3114",
+      "movie:336",
+      "movie:288",
+      "movie:642",
+      "movie:1712",
+      "movie:995",
+      "movie:12501",
+      "movie:11969",
+      "movie:576"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-movies",
+    "hub": "Filmes",
+    "folder_id": "movies-music",
+    "folder": "Música e musicais",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Recentes",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "primary_release_date.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "primary_release_date.desc",
+      "with_genres": "10402",
+      "without_genres": "16,99",
+      "vote_count.gte": 20
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 1659,
+    "page_items": 20,
+    "pages": 83,
+    "sample": [
+      {
+        "id": 1841136,
+        "title": "the eternal sunshine tour",
+        "type": "movie",
+        "date": "2026-12-12",
+        "language": "en",
+        "genres": [
+          10402
+        ],
+        "country": null,
+        "vote_count": 27,
+        "vote_average": 7.87,
+        "job": null
+      },
+      {
+        "id": 1452168,
+        "title": "Behemoth! Uma Vida Composta em Peças",
+        "type": "movie",
+        "date": "2026-12-02",
+        "language": "en",
+        "genres": [
+          10402,
+          18
+        ],
+        "country": null,
+        "vote_count": 53,
+        "vote_average": 7.009,
+        "job": null
+      },
+      {
+        "id": 1559980,
+        "title": "Gospel de Natal",
+        "type": "movie",
+        "date": "2026-11-11",
+        "language": "en",
+        "genres": [
+          10402,
+          10751,
+          18
+        ],
+        "country": null,
+        "vote_count": 36,
+        "vote_average": 7.4,
+        "job": null
+      },
+      {
+        "id": 1697911,
+        "title": "Drummer Boy",
+        "type": "movie",
+        "date": "2026-11-05",
+        "language": "en",
+        "genres": [
+          10752,
+          10749,
+          10402
+        ],
+        "country": null,
+        "vote_count": 27,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 1438966,
+        "title": "Je so’ pazzo",
+        "type": "movie",
+        "date": "2026-10-15",
+        "language": "it",
+        "genres": [
+          18,
+          10402
+        ],
+        "country": null,
+        "vote_count": 36,
+        "vote_average": 6.514,
+        "job": null
+      },
+      {
+        "id": 1742441,
+        "title": "V/H/S/MIXTAPE",
+        "type": "movie",
+        "date": "2026-10-09",
+        "language": "en",
+        "genres": [
+          27,
+          10402,
+          53
+        ],
+        "country": null,
+        "vote_count": 53,
+        "vote_average": 4.8,
+        "job": null
+      },
+      {
+        "id": 1676318,
+        "title": "De Volta Aos Anos 90",
+        "type": "movie",
+        "date": "2026-08-18",
+        "language": "de",
+        "genres": [
+          35,
+          10749,
+          10402
+        ],
+        "country": null,
+        "vote_count": 34,
+        "vote_average": 5.897,
+        "job": null
+      },
+      {
+        "id": 1504358,
+        "title": "Não Deseje Boa Sorte",
+        "type": "movie",
+        "date": "2026-08-13",
+        "language": "en",
+        "genres": [
+          35,
+          10402,
+          18
+        ],
+        "country": null,
+        "vote_count": 180,
+        "vote_average": 7.172,
+        "job": null
+      },
+      {
+        "id": 1493400,
+        "title": "Camp Rock 3",
+        "type": "movie",
+        "date": "2026-08-13",
+        "language": "en",
+        "genres": [
+          10402,
+          35,
+          18,
+          10770
+        ],
+        "country": null,
+        "vote_count": 150,
+        "vote_average": 6.4,
+        "job": null
+      },
+      {
+        "id": 1432474,
+        "title": "Nimrods: A Green Day Comedy",
+        "type": "movie",
+        "date": "2026-08-06",
+        "language": "en",
+        "genres": [
+          35,
+          10402
+        ],
+        "country": null,
+        "vote_count": 30,
+        "vote_average": 6.483,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:1841136",
+      "movie:1452168",
+      "movie:1559980",
+      "movie:1697911",
+      "movie:1438966",
+      "movie:1742441",
+      "movie:1676318",
+      "movie:1504358",
+      "movie:1493400",
+      "movie:1432474",
+      "movie:1396749",
+      "movie:1466123",
+      "movie:1340206",
+      "movie:1284016",
+      "movie:1693346",
+      "movie:936075",
+      "movie:1656489",
+      "movie:1102883",
+      "movie:1620551",
+      "movie:1628123"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-movies",
+    "hub": "Filmes",
+    "folder_id": "movies-music",
+    "folder": "Música e musicais",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Populares",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "popularity.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "popularity.desc",
+      "with_genres": "10402",
+      "without_genres": "16,99"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 20001,
+    "page_items": 20,
+    "pages": 1001,
+    "sample": [
+      {
+        "id": 244786,
+        "title": "Whiplash: Em Busca da Perfeição",
+        "type": "movie",
+        "date": "2014-10-10",
+        "language": "en",
+        "genres": [
+          18,
+          10402,
+          53
+        ],
+        "country": null,
+        "vote_count": 17648,
+        "vote_average": 8.375,
+        "job": null
+      },
+      {
+        "id": 936075,
+        "title": "Michael",
+        "type": "movie",
+        "date": "2026-04-22",
+        "language": "en",
+        "genres": [
+          10402,
+          18
+        ],
+        "country": null,
+        "vote_count": 4946,
+        "vote_average": 8.518,
+        "job": null
+      },
+      {
+        "id": 1391239,
+        "title": "A Grande Estreia",
+        "type": "movie",
+        "date": "2026-12-10",
+        "language": "en",
+        "genres": [
+          10402,
+          35,
+          18
+        ],
+        "country": null,
+        "vote_count": 13,
+        "vote_average": 6.5,
+        "job": null
+      },
+      {
+        "id": 10437,
+        "title": "O Conto de Natal dos Muppets",
+        "type": "movie",
+        "date": "1992-12-11",
+        "language": "en",
+        "genres": [
+          10402,
+          35,
+          10751,
+          14,
+          18
+        ],
+        "country": null,
+        "vote_count": 1286,
+        "vote_average": 7.5,
+        "job": null
+      },
+      {
+        "id": 1697911,
+        "title": "Drummer Boy",
+        "type": "movie",
+        "date": "2026-11-05",
+        "language": "en",
+        "genres": [
+          10752,
+          10749,
+          10402
+        ],
+        "country": null,
+        "vote_count": 27,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 1340206,
+        "title": "O Afinador",
+        "type": "movie",
+        "date": "2026-05-21",
+        "language": "en",
+        "genres": [
+          80,
+          10749,
+          10402
+        ],
+        "country": null,
+        "vote_count": 767,
+        "vote_average": 7.521,
+        "job": null
+      },
+      {
+        "id": 15121,
+        "title": "A Noviça Rebelde",
+        "type": "movie",
+        "date": "1965-03-29",
+        "language": "en",
+        "genres": [
+          18,
+          10751,
+          10402,
+          10749
+        ],
+        "country": null,
+        "vote_count": 3855,
+        "vote_average": 7.73,
+        "job": null
+      },
+      {
+        "id": 27,
+        "title": "9 Canções",
+        "type": "movie",
+        "date": "2004-07-16",
+        "language": "en",
+        "genres": [
+          18,
+          10402,
+          10749
+        ],
+        "country": null,
+        "vote_count": 623,
+        "vote_average": 5.5,
+        "job": null
+      },
+      {
+        "id": 1452168,
+        "title": "Behemoth! Uma Vida Composta em Peças",
+        "type": "movie",
+        "date": "2026-12-02",
+        "language": "en",
+        "genres": [
+          10402,
+          18
+        ],
+        "country": null,
+        "vote_count": 53,
+        "vote_average": 7.009,
+        "job": null
+      },
+      {
+        "id": 13368,
+        "title": "Natal Branco",
+        "type": "movie",
+        "date": "1954-11-15",
+        "language": "en",
+        "genres": [
+          35,
+          10402,
+          10749
+        ],
+        "country": null,
+        "vote_count": 634,
+        "vote_average": 7.178,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:244786",
+      "movie:936075",
+      "movie:1391239",
+      "movie:10437",
+      "movie:1697911",
+      "movie:1340206",
+      "movie:15121",
+      "movie:27",
+      "movie:1452168",
+      "movie:13368",
+      "movie:424694",
+      "movie:88",
+      "movie:279",
+      "movie:114150",
+      "movie:11031",
+      "movie:1841136",
+      "movie:254470",
+      "movie:776503",
+      "movie:1410812",
+      "movie:65"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-movies",
+    "hub": "Filmes",
+    "folder_id": "movies-music",
+    "folder": "Música e musicais",
+    "source_index": 3,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Melhores",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "with_genres": "10402",
+      "without_genres": "16,99",
+      "vote_count.gte": 300
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 258,
+    "page_items": 20,
+    "pages": 13,
+    "sample": [
+      {
+        "id": 936075,
+        "title": "Michael",
+        "type": "movie",
+        "date": "2026-04-22",
+        "language": "en",
+        "genres": [
+          10402,
+          18
+        ],
+        "country": null,
+        "vote_count": 4946,
+        "vote_average": 8.518,
+        "job": null
+      },
+      {
+        "id": 244786,
+        "title": "Whiplash: Em Busca da Perfeição",
+        "type": "movie",
+        "date": "2014-10-10",
+        "language": "en",
+        "genres": [
+          18,
+          10402,
+          53
+        ],
+        "country": null,
+        "vote_count": 17648,
+        "vote_average": 8.375,
+        "job": null
+      },
+      {
+        "id": 654299,
+        "title": "Como caído del cielo",
+        "type": "movie",
+        "date": "2019-12-24",
+        "language": "es",
+        "genres": [
+          35,
+          18,
+          10402
+        ],
+        "country": null,
+        "vote_count": 402,
+        "vote_average": 8.265,
+        "job": null
+      },
+      {
+        "id": 92060,
+        "title": "Michael Jackson: Thriller",
+        "type": "movie",
+        "date": "1983-11-21",
+        "language": "en",
+        "genres": [
+          27,
+          10402,
+          53
+        ],
+        "country": null,
+        "vote_count": 832,
+        "vote_average": 8.246,
+        "job": null
+      },
+      {
+        "id": 630566,
+        "title": "Clouds",
+        "type": "movie",
+        "date": "2020-10-09",
+        "language": "en",
+        "genres": [
+          10402,
+          18
+        ],
+        "country": null,
+        "vote_count": 1082,
+        "vote_average": 8.233,
+        "job": null
+      },
+      {
+        "id": 10376,
+        "title": "A Lenda do Pianista do Mar",
+        "type": "movie",
+        "date": "1998-10-28",
+        "language": "it",
+        "genres": [
+          18,
+          10402
+        ],
+        "country": null,
+        "vote_count": 2553,
+        "vote_average": 8.228,
+        "job": null
+      },
+      {
+        "id": 1160164,
+        "title": "TAYLOR SWIFT | THE ERAS TOUR",
+        "type": "movie",
+        "date": "2023-10-13",
+        "language": "en",
+        "genres": [
+          10402
+        ],
+        "country": null,
+        "vote_count": 566,
+        "vote_average": 8.169,
+        "job": null
+      },
+      {
+        "id": 568332,
+        "title": "Taylor Swift: Reputation Stadium Tour",
+        "type": "movie",
+        "date": "2018-12-31",
+        "language": "en",
+        "genres": [
+          10402
+        ],
+        "country": null,
+        "vote_count": 444,
+        "vote_average": 8.2,
+        "job": null
+      },
+      {
+        "id": 37793,
+        "title": "Ghosts",
+        "type": "movie",
+        "date": "1997-09-04",
+        "language": "en",
+        "genres": [
+          10402,
+          27
+        ],
+        "country": null,
+        "vote_count": 308,
+        "vote_average": 8.067,
+        "job": null
+      },
+      {
+        "id": 279,
+        "title": "Amadeus",
+        "type": "movie",
+        "date": "1984-09-19",
+        "language": "en",
+        "genres": [
+          18,
+          36,
+          10402
+        ],
+        "country": null,
+        "vote_count": 5102,
+        "vote_average": 8.029,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:936075",
+      "movie:244786",
+      "movie:654299",
+      "movie:92060",
+      "movie:630566",
+      "movie:10376",
+      "movie:1160164",
+      "movie:568332",
+      "movie:37793",
+      "movie:279",
+      "movie:400608",
+      "movie:897429",
+      "movie:12104",
+      "movie:424694",
+      "movie:962232",
+      "movie:920394",
+      "movie:776503",
+      "movie:369557",
+      "movie:348892",
+      "movie:277216"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-movies",
+    "hub": "Filmes",
+    "folder_id": "movies-music",
+    "folder": "Música e musicais",
+    "source_index": 4,
+    "provider": "tmdb",
+    "kind": "DISCOVER",
+    "source_title": "Clássicos",
+    "tmdb_id": null,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1,
+      "sort_by": "vote_average.desc",
+      "with_genres": "10402",
+      "without_genres": "16,99",
+      "vote_count.gte": 250,
+      "primary_release_date.lte": "2009-12-31"
+    },
+    "endpoint": "discover/movie",
+    "http": 200,
+    "result": "ok",
+    "total": 145,
+    "page_items": 20,
+    "pages": 8,
+    "sample": [
+      {
+        "id": 92060,
+        "title": "Michael Jackson: Thriller",
+        "type": "movie",
+        "date": "1983-11-21",
+        "language": "en",
+        "genres": [
+          27,
+          10402,
+          53
+        ],
+        "country": null,
+        "vote_count": 832,
+        "vote_average": 8.246,
+        "job": null
+      },
+      {
+        "id": 10376,
+        "title": "A Lenda do Pianista do Mar",
+        "type": "movie",
+        "date": "1998-10-28",
+        "language": "it",
+        "genres": [
+          18,
+          10402
+        ],
+        "country": null,
+        "vote_count": 2553,
+        "vote_average": 8.228,
+        "job": null
+      },
+      {
+        "id": 37793,
+        "title": "Ghosts",
+        "type": "movie",
+        "date": "1997-09-04",
+        "language": "en",
+        "genres": [
+          10402,
+          27
+        ],
+        "country": null,
+        "vote_count": 308,
+        "vote_average": 8.067,
+        "job": null
+      },
+      {
+        "id": 279,
+        "title": "Amadeus",
+        "type": "movie",
+        "date": "1984-09-19",
+        "language": "en",
+        "genres": [
+          18,
+          36,
+          10402
+        ],
+        "country": null,
+        "vote_count": 5102,
+        "vote_average": 8.029,
+        "job": null
+      },
+      {
+        "id": 12104,
+        "title": "Pink Floyd: The Wall",
+        "type": "movie",
+        "date": "1982-07-14",
+        "language": "en",
+        "genres": [
+          10402,
+          18
+        ],
+        "country": null,
+        "vote_count": 1756,
+        "vote_average": 7.95,
+        "job": null
+      },
+      {
+        "id": 5528,
+        "title": "A Voz do Coração",
+        "type": "movie",
+        "date": "2004-03-17",
+        "language": "fr",
+        "genres": [
+          18,
+          35,
+          10402
+        ],
+        "country": null,
+        "vote_count": 2737,
+        "vote_average": 7.74,
+        "job": null
+      },
+      {
+        "id": 15121,
+        "title": "A Noviça Rebelde",
+        "type": "movie",
+        "date": "1965-03-29",
+        "language": "en",
+        "genres": [
+          18,
+          10751,
+          10402,
+          10749
+        ],
+        "country": null,
+        "vote_count": 3855,
+        "vote_average": 7.73,
+        "job": null
+      },
+      {
+        "id": 16052,
+        "title": "Selena",
+        "type": "movie",
+        "date": "1997-03-21",
+        "language": "en",
+        "genres": [
+          18,
+          10402,
+          36
+        ],
+        "country": null,
+        "vote_count": 1357,
+        "vote_average": 7.718,
+        "job": null
+      },
+      {
+        "id": 525,
+        "title": "Os Irmãos Cara de Pau",
+        "type": "movie",
+        "date": "1980-06-16",
+        "language": "en",
+        "genres": [
+          10402,
+          35,
+          80
+        ],
+        "country": null,
+        "vote_count": 4819,
+        "vote_average": 7.714,
+        "job": null
+      },
+      {
+        "id": 71,
+        "title": "Billy Elliot",
+        "type": "movie",
+        "date": "2000-09-28",
+        "language": "en",
+        "genres": [
+          18,
+          35,
+          10402
+        ],
+        "country": null,
+        "vote_count": 4276,
+        "vote_average": 7.604,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:92060",
+      "movie:10376",
+      "movie:37793",
+      "movie:279",
+      "movie:12104",
+      "movie:5528",
+      "movie:15121",
+      "movie:16052",
+      "movie:525",
+      "movie:71",
+      "movie:824",
+      "movie:786",
+      "movie:5708",
+      "movie:69",
+      "movie:27327",
+      "movie:11113",
+      "movie:10437",
+      "movie:11854",
+      "movie:13403",
+      "movie:1677"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-movies",
+    "hub": "Filmes",
+    "folder_id": "movies-independent",
+    "folder": "Cinema independente",
+    "source_index": 1,
+    "provider": "tmdb",
+    "kind": "LIST",
+    "source_title": "Curadoria MUBI",
+    "tmdb_id": 8658982,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1
+    },
+    "endpoint": "list/8658982",
+    "http": 200,
+    "entity_name": "Mubi US - Top Rated Movies",
+    "media_counts": {
+      "movie": 13
+    },
+    "result": "ok",
+    "total": 13,
+    "page_items": 13,
+    "pages": 1,
+    "sample": [
+      {
+        "id": 975,
+        "title": "Glória Feita de Sangue",
+        "type": "movie",
+        "date": "1957-10-25",
+        "language": "en",
+        "genres": [
+          10752,
+          18
+        ],
+        "country": null,
+        "vote_count": 3492,
+        "vote_average": 8.257,
+        "job": null
+      },
+      {
+        "id": 16,
+        "title": "Dançando no Escuro",
+        "type": "movie",
+        "date": "2000-09-01",
+        "language": "en",
+        "genres": [
+          18,
+          80
+        ],
+        "country": null,
+        "vote_count": 2153,
+        "vote_average": 7.823,
+        "job": null
+      },
+      {
+        "id": 553,
+        "title": "Dogville",
+        "type": "movie",
+        "date": "2003-05-21",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          53
+        ],
+        "country": null,
+        "vote_count": 2870,
+        "vote_average": 7.7,
+        "job": null
+      },
+      {
+        "id": 247,
+        "title": "O Grande Golpe",
+        "type": "movie",
+        "date": "1956-06-06",
+        "language": "en",
+        "genres": [
+          80,
+          53,
+          18
+        ],
+        "country": null,
+        "vote_count": 1829,
+        "vote_average": 7.648,
+        "job": null
+      },
+      {
+        "id": 14784,
+        "title": "Dublê de Anjo",
+        "type": "movie",
+        "date": "2008-01-03",
+        "language": "en",
+        "genres": [
+          12,
+          14,
+          18
+        ],
+        "country": null,
+        "vote_count": 1700,
+        "vote_average": 7.622,
+        "job": null
+      },
+      {
+        "id": 71859,
+        "title": "Precisamos Falar Sobre o Kevin",
+        "type": "movie",
+        "date": "2011-09-28",
+        "language": "en",
+        "genres": [
+          18,
+          53
+        ],
+        "country": null,
+        "vote_count": 3317,
+        "vote_average": 7.52,
+        "job": null
+      },
+      {
+        "id": 34647,
+        "title": "Viagem Alucinante",
+        "type": "movie",
+        "date": "2010-05-05",
+        "language": "en",
+        "genres": [
+          14,
+          18
+        ],
+        "country": null,
+        "vote_count": 2099,
+        "vote_average": 7.27,
+        "job": null
+      },
+      {
+        "id": 933260,
+        "title": "A Substância",
+        "type": "movie",
+        "date": "2024-09-18",
+        "language": "en",
+        "genres": [
+          27,
+          878
+        ],
+        "country": null,
+        "vote_count": 6989,
+        "vote_average": 7.133,
+        "job": null
+      },
+      {
+        "id": 49009,
+        "title": "Caminho da Liberdade",
+        "type": "movie",
+        "date": "2010-11-22",
+        "language": "en",
+        "genres": [
+          18,
+          12,
+          36
+        ],
+        "country": null,
+        "vote_count": 1871,
+        "vote_average": 7.015,
+        "job": null
+      },
+      {
+        "id": 244506,
+        "title": "Marcados Pela Guerra",
+        "type": "movie",
+        "date": "2014-10-17",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 1151,
+        "vote_average": 6.715,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:975",
+      "movie:16",
+      "movie:553",
+      "movie:247",
+      "movie:14784",
+      "movie:71859",
+      "movie:34647",
+      "movie:933260",
+      "movie:49009",
+      "movie:244506",
+      "movie:17609",
+      "movie:92591",
+      "movie:242224"
+    ],
+    "missing_date": 0,
+    "future": 0
+  },
+  {
+    "hub_id": "hub-movies",
+    "hub": "Filmes",
+    "folder_id": "movies-independent",
+    "folder": "Cinema independente",
+    "source_index": 2,
+    "provider": "tmdb",
+    "kind": "LIST",
+    "source_title": "Criterion",
+    "tmdb_id": 8658958,
+    "trakt_id": null,
+    "media": "movie",
+    "sort": "vote_average.desc",
+    "params": {
+      "language": "pt-BR",
+      "page": 1
+    },
+    "endpoint": "list/8658958",
+    "http": 200,
+    "entity_name": "Criterion US - Top Rated Movies",
+    "media_counts": {
+      "movie": 20
+    },
+    "result": "ok",
+    "total": 55,
+    "page_items": 20,
+    "pages": 3,
+    "sample": [
+      {
+        "id": 274,
+        "title": "O Silêncio dos Inocentes",
+        "type": "movie",
+        "date": "1991-02-14",
+        "language": "en",
+        "genres": [
+          80,
+          53,
+          18
+        ],
+        "country": null,
+        "vote_count": 19095,
+        "vote_average": 8.346,
+        "job": null
+      },
+      {
+        "id": 914,
+        "title": "O Grande Ditador",
+        "type": "movie",
+        "date": "1940-10-15",
+        "language": "en",
+        "genres": [
+          35,
+          10752
+        ],
+        "country": null,
+        "vote_count": 3932,
+        "vote_average": 8.278,
+        "job": null
+      },
+      {
+        "id": 3082,
+        "title": "Tempos Modernos",
+        "type": "movie",
+        "date": "1936-02-05",
+        "language": "en",
+        "genres": [
+          35,
+          18,
+          10749
+        ],
+        "country": null,
+        "vote_count": 4326,
+        "vote_average": 8.283,
+        "job": null
+      },
+      {
+        "id": 901,
+        "title": "Luzes da Cidade",
+        "type": "movie",
+        "date": "1931-02-06",
+        "language": "en",
+        "genres": [
+          35,
+          18,
+          10749
+        ],
+        "country": null,
+        "vote_count": 2632,
+        "vote_average": 8.245,
+        "job": null
+      },
+      {
+        "id": 10098,
+        "title": "O Garoto",
+        "type": "movie",
+        "date": "1921-01-21",
+        "language": "en",
+        "genres": [
+          35,
+          18
+        ],
+        "country": null,
+        "vote_count": 2522,
+        "vote_average": 8.13,
+        "job": null
+      },
+      {
+        "id": 655,
+        "title": "Paris, Texas",
+        "type": "movie",
+        "date": "1984-07-16",
+        "language": "en",
+        "genres": [
+          18
+        ],
+        "country": null,
+        "vote_count": 2428,
+        "vote_average": 8.084,
+        "job": null
+      },
+      {
+        "id": 1955,
+        "title": "O Homem Elefante",
+        "type": "movie",
+        "date": "1980-10-09",
+        "language": "en",
+        "genres": [
+          18,
+          36
+        ],
+        "country": null,
+        "vote_count": 4201,
+        "vote_average": 8.1,
+        "job": null
+      },
+      {
+        "id": 279,
+        "title": "Amadeus",
+        "type": "movie",
+        "date": "1984-09-19",
+        "language": "en",
+        "genres": [
+          18,
+          36,
+          10402
+        ],
+        "country": null,
+        "vote_count": 5102,
+        "vote_average": 8.029,
+        "job": null
+      },
+      {
+        "id": 962,
+        "title": "Em Busca do Ouro",
+        "type": "movie",
+        "date": "1925-07-13",
+        "language": "en",
+        "genres": [
+          12,
+          35,
+          18
+        ],
+        "country": null,
+        "vote_count": 1966,
+        "vote_average": 7.96,
+        "job": null
+      },
+      {
+        "id": 3112,
+        "title": "O Mensageiro do Diabo",
+        "type": "movie",
+        "date": "1955-07-26",
+        "language": "en",
+        "genres": [
+          80,
+          18,
+          53
+        ],
+        "country": null,
+        "vote_count": 1983,
+        "vote_average": 7.851,
+        "job": null
+      }
+    ],
+    "page_ids": [
+      "movie:274",
+      "movie:914",
+      "movie:3082",
+      "movie:901",
+      "movie:10098",
+      "movie:655",
+      "movie:1955",
+      "movie:279",
+      "movie:962",
+      "movie:3112",
+      "movie:903",
+      "movie:404",
+      "movie:3114",
+      "movie:10331",
+      "movie:995",
+      "movie:746",
+      "movie:638",
+      "movie:5143",
+      "movie:339",
+      "movie:85350"
+    ],
+    "missing_date": 0,
+    "future": 0
+  }
+]
