@@ -105,6 +105,8 @@ def render_era(row):
  w,h=mask.size;scale=min(1090/w,400/h);mask=mask.resize((round(w*scale),round(h*scale)),R);w,h=mask.size
  im=background(c,(640,360));x,y=(W-w)//2,(H-h)//2;art=fit(p,mask.size,(.5,.40))
  expanded=mask.filter(ImageFilter.MaxFilter(7));rim=tuple(round(v*.65+80) for v in c);im.paste(rim,(x,y,x+w,y+h),expanded)
+ # Give darker source stills a slight uniform lift so digits remain legible.
+ art=Image.blend(art,Image.new("RGB",art.size,tuple(round(v*.53) for v in c)),.09)
  im.paste(art,(x,y),mask)
  # Tiny external contour ensures the artwork-filled digits remain legible on dark stills.
  return im,{"id":id,"title":t,"layout":"central-decade-numerals","title_rendered":False,"font_px":None,"number":num,"number_box":[x,y,x+w,y+h],"source":src,"palette":c}
@@ -131,6 +133,25 @@ def flag_atlas(t,p,c,code):
  mask=Image.new("L",(x1-x0,y1-y0));d=ImageDraw.Draw(mask)
  for ring in q:d.polygon([(x-x0,y-y0) for x,y in ring],fill=255)
  art=p.resize(mask.size,R)
+ # Preserve the round proportions of the real emblems inside tall silhouettes.
+ # The emblem pixels are cropped from the original national flag, never redrawn.
+ aw,ah=art.size;dflag=ImageDraw.Draw(art);pw,ph=p.size
+ if code=="AR":
+  white=p.getpixel((int(pw*.10),int(ph*.50)));dflag.rectangle((0,round(ah/3),aw,round(ah*2/3)),fill=white)
+  patch=p.crop((round(pw*.38),round(ph*.36),round(pw*.62),round(ph*.64)))
+  ss=min(aw*.55/patch.width,ah*.22/patch.height);patch=patch.resize((round(patch.width*ss),round(patch.height*ss)),R)
+  art.paste(patch,((aw-patch.width)//2,(ah-patch.height)//2))
+ elif code=="PT":
+  green=p.getpixel((int(pw*.10),int(ph*.10)));red=p.getpixel((int(pw*.82),int(ph*.10)));split=round(aw*.4)
+  dflag.rectangle((0,0,split-1,ah),fill=green);dflag.rectangle((split,0,aw,ah),fill=red)
+  patch=p.crop((round(pw*.23),round(ph*.19),round(pw*.57),round(ph*.81)))
+  ss=min(aw*.78/patch.width,ah*.29/patch.height);patch=patch.resize((round(patch.width*ss),round(patch.height*ss)),R)
+  art.paste(patch,(split-patch.width//2,(ah-patch.height)//2))
+ elif code=="CA":
+  white=p.getpixel((pw//2,2));dflag.rectangle((round(aw*.25),0,round(aw*.75),ah),fill=white)
+  patch=p.crop((round(pw*.26),round(ph*.08),round(pw*.74),round(ph*.92)))
+  ss=min(aw*.34/patch.width,ah*.35/patch.height);patch=patch.resize((round(patch.width*ss),round(patch.height*ss)),R)
+  art.paste(patch,(round(aw*.43-patch.width/2),round(ah*.69-patch.height/2)))
  im=background(c,(976,340))
  im.paste(art,(x0,y0),mask)
  # No rectangular or generic frame; thin boundary follows the country only.
@@ -140,9 +161,9 @@ def flag_atlas(t,p,c,code):
 def region_flags(t,flags,c):
  # A region has no national flag. Show the actual member flags with their original
  # proportions, no container/TV frame and no made-up regional flag.
- im=background(c,(980,340));n=len(flags);rows=([2] if n==2 else ([2,2] if n==4 else ([3,2] if n==5 else ([3,3] if n==6 else [3,2,2]))))
+ im=background(c,(980,340));n=len(flags);rows=([1,1] if n==2 else ([2,2] if n==4 else ([3,2] if n==5 else ([3,3] if n==6 else [3,2,2]))))
  x0,x1=734,1220;y0,y1=180,500
- if n==2:y0,y1=225,465
+ if n==2:y0,y1=120,550
  if n==7:y0,y1=145,535
  row_h=(y1-y0)/len(rows);boxes=[];k=0
  for ri,cols in enumerate(rows):
@@ -170,14 +191,14 @@ def portraits(t,photos,c,session):
  im=background(c,(985,405)).convert("RGBA")
  # Heads separated, shoulders may overlap naturally. Center figure in foreground;
  # lower aligned than the pilot; no portrait containers.
- specs=[(808,655,224,480),(977,690,280,540),(1152,655,224,480)]
+ specs=[(808,720,240,500),(977,720,290,540),(1152,720,240,500)]
  layers=[];boxes=[]
  for p,(cx,bottom,mw,mh) in zip(photos,specs):
   a=cutout(p,session);sc=min(mw/a.width,mh/a.height);a=a.resize((round(a.width*sc),round(a.height*sc)),R)
   x=round(cx-a.width/2);y=bottom-a.height;x=max(700,title_box(t)[2]+40,min(W-a.width-14,x))
   layer=Image.new("RGBA",(W,H));layer.alpha_composite(a,(x,y));layers.append(layer);boxes.append([x,y,x+a.width,y+a.height])
  for i in (0,2,1):
-  a=layers[i].getchannel("A");rim=ImageChops.subtract(a.filter(ImageFilter.MaxFilter(5)),a)
+  a=layers[i].getchannel("A");rim=ImageChops.subtract(a.filter(ImageFilter.MaxFilter(3)),a)
   line=Image.new("RGBA",(W,H),(*accent(c,.85),255));empty=Image.new("RGBA",(W,H))
   im.alpha_composite(Image.composite(line,empty,rim));im.alpha_composite(layers[i])
  im=im.convert("RGB");title(im,t);return im,boxes
