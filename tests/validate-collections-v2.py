@@ -146,6 +146,14 @@ if fr_path.exists():
   assert all(s.get('backdrop_path') for s in r['artworks'])
  CM.update(fr_art)
 
+br_path=ROOT/'docs/brazil-cinema-production/artwork.json'
+if br_path.exists():
+ br_art={r['id']:r for r in read('docs/brazil-cinema-production/artwork.json')}
+ assert len(br_art)==12 and set(br_art)=={f['id'] for f in next(h for h in new if h['id']=='hub-brazil')['folders']}
+ assert len({r['palette'] for r in br_art.values()})==12 and len({r['source']['backdrop_path'] for r in br_art.values()})==12
+ assert all(r['font_px']==68 and r['layout']=='brasil-em-cena' and r['dimensions']==[1280,720] and r['title_to_art_horizontal_gap_px']>=50 and r['map_source']['feature']=='Brazil' for r in br_art.values())
+ CM.update(br_art)
+
 prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
 for c in covers:
  h,f=F[c['folder_id']]
