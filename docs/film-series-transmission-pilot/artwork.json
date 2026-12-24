@@ -1,0 +1,161 @@
+[
+  {
+    "id": "movies-western",
+    "title": "Faroeste",
+    "font_px": 68,
+    "path": "docs/film-series-transmission-pilot/movies-western-transmission.webp",
+    "source": {
+      "title": "The Good, the Bad and the Ugly",
+      "year": "1966",
+      "media_type": "movie",
+      "tmdb_id": 429,
+      "backdrop_path": "/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+      "selection": "Obra representativa selecionada"
+    },
+    "palette": [
+      187,
+      125,
+      73
+    ],
+    "title_lines": [
+      "Faroeste"
+    ]
+  },
+  {
+    "id": "movies-music",
+    "title": "Música e musicais",
+    "font_px": 68,
+    "path": "docs/film-series-transmission-pilot/movies-music-transmission.webp",
+    "source": {
+      "title": "La La Land",
+      "year": "2016",
+      "media_type": "movie",
+      "tmdb_id": 313369,
+      "backdrop_path": "/qJeU7KM4nT2C1WpOrwPcSDGFUWE.jpg",
+      "selection": "Obra representativa selecionada"
+    },
+    "palette": [
+      167,
+      112,
+      179
+    ],
+    "title_lines": [
+      "Música e",
+      "musicais"
+    ]
+  },
+  {
+    "id": "movies-independent",
+    "title": "Cinema independente",
+    "font_px": 68,
+    "path": "docs/film-series-transmission-pilot/movies-independent-transmission.webp",
+    "source": {
+      "title": "The Substance",
+      "year": "2024",
+      "media_type": "movie",
+      "tmdb_id": 933260,
+      "backdrop_path": "/7h6TqPB3ESmjuVbxCxAeB1c9OB1.jpg",
+      "selection": "Lista de curadoria TMDB 8658982"
+    },
+    "palette": [
+      95,
+      158,
+      151
+    ],
+    "title_lines": [
+      "Cinema",
+      "independente"
+    ]
+  },
+  {
+    "id": "series-airing",
+    "title": "Séries atuais",
+    "font_px": 68,
+    "path": "docs/film-series-transmission-pilot/series-airing-transmission.webp",
+    "source": {
+      "title": "Eshref Tek",
+      "year": "2026",
+      "media_type": "tv",
+      "tmdb_id": 337372,
+      "backdrop_path": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+      "selection": "Descoberta TMDB dentro da janela atual"
+    },
+    "palette": [
+      99,
+      153,
+      182
+    ],
+    "title_lines": [
+      "Séries atuais"
+    ]
+  },
+  {
+    "id": "series-completed",
+    "title": "Séries consagradas",
+    "font_px": 68,
+    "path": "docs/film-series-transmission-pilot/series-completed-transmission.webp",
+    "source": {
+      "title": "Breaking Bad",
+      "year": "2008",
+      "media_type": "tv",
+      "tmdb_id": 1396,
+      "backdrop_path": "/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
+      "selection": "Obra representativa selecionada"
+    },
+    "palette": [
+      162,
+      152,
+      85
+    ],
+    "title_lines": [
+      "Séries",
+      "consagradas"
+    ]
+  },
+  {
+    "id": "series-miniseries",
+    "title": "Minisséries e telefilmes premiados",
+    "font_px": 68,
+    "path": "docs/film-series-transmission-pilot/series-miniseries-transmission.webp",
+    "source": {
+      "title": "Chernobyl",
+      "year": "2019",
+      "media_type": "tv",
+      "tmdb_id": 87108,
+      "backdrop_path": "/900tHlUYUkp7Ol04XFSoAaEIXcT.jpg",
+      "selection": "Obra representativa selecionada"
+    },
+    "palette": [
+      153,
+      130,
+      161
+    ],
+    "title_lines": [
+      "Minisséries",
+      "e telefilmes",
+      "premiados"
+    ]
+  },
+  {
+    "id": "series-telenovelas",
+    "title": "Novelas",
+    "font_px": 68,
+    "path": "docs/film-series-transmission-pilot/series-telenovelas-transmission.webp",
+    "source": {
+      "title": "Brazil Avenue",
+      "year": "2012",
+      "media_type": "tv",
+      "tmdb_id": 45815,
+      "backdrop_path": "/cQDSKcsqNQZFPXjMGvV50foXgUf.jpg",
+      "selection": "Obra representativa selecionada"
+    },
+    "palette": [
+      183,
+      117,
+      117
+    ],
+    "title_lines": [
+      "Novelas"
+    ]
+  }
+]
