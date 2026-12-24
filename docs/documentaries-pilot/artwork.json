@@ -1,0 +1,209 @@
+[
+  {
+    "variant": "01-panorama",
+    "sample": "natureza",
+    "title": "Natureza e planeta",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "source": {
+      "work": "Planet Earth II",
+      "year": 2016,
+      "tmdb_id": 68595,
+      "media_type": "tv",
+      "backdrop_path": "/pzkuv68GcI2PIYLLdPuKxFbT81H.jpg"
+    },
+    "palette": [
+      112,
+      159,
+      118
+    ],
+    "path": "docs/documentaries-pilot/01-panorama-natureza.webp"
+  },
+  {
+    "variant": "02-arquivo",
+    "sample": "natureza",
+    "title": "Natureza e planeta",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "source": {
+      "work": "Planet Earth II",
+      "year": 2016,
+      "tmdb_id": 68595,
+      "media_type": "tv",
+      "backdrop_path": "/pzkuv68GcI2PIYLLdPuKxFbT81H.jpg"
+    },
+    "palette": [
+      112,
+      159,
+      118
+    ],
+    "path": "docs/documentaries-pilot/02-arquivo-natureza.webp"
+  },
+  {
+    "variant": "03-lente",
+    "sample": "natureza",
+    "title": "Natureza e planeta",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "source": {
+      "work": "Planet Earth II",
+      "year": 2016,
+      "tmdb_id": 68595,
+      "media_type": "tv",
+      "backdrop_path": "/pzkuv68GcI2PIYLLdPuKxFbT81H.jpg"
+    },
+    "palette": [
+      112,
+      159,
+      118
+    ],
+    "path": "docs/documentaries-pilot/03-lente-natureza.webp"
+  },
+  {
+    "variant": "01-panorama",
+    "sample": "biografias",
+    "title": "Biografias",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "source": {
+      "work": "Becoming",
+      "year": 2020,
+      "tmdb_id": 699280,
+      "media_type": "movie",
+      "backdrop_path": "/dPBoyjIj8Hl8HnEVOVDk8hyl1OZ.jpg"
+    },
+    "palette": [
+      183,
+      138,
+      107
+    ],
+    "path": "docs/documentaries-pilot/01-panorama-biografias.webp"
+  },
+  {
+    "variant": "02-arquivo",
+    "sample": "biografias",
+    "title": "Biografias",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "source": {
+      "work": "Becoming",
+      "year": 2020,
+      "tmdb_id": 699280,
+      "media_type": "movie",
+      "backdrop_path": "/dPBoyjIj8Hl8HnEVOVDk8hyl1OZ.jpg"
+    },
+    "palette": [
+      183,
+      138,
+      107
+    ],
+    "path": "docs/documentaries-pilot/02-arquivo-biografias.webp"
+  },
+  {
+    "variant": "03-lente",
+    "sample": "biografias",
+    "title": "Biografias",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "source": {
+      "work": "Becoming",
+      "year": 2020,
+      "tmdb_id": 699280,
+      "media_type": "movie",
+      "backdrop_path": "/dPBoyjIj8Hl8HnEVOVDk8hyl1OZ.jpg"
+    },
+    "palette": [
+      183,
+      138,
+      107
+    ],
+    "path": "docs/documentaries-pilot/03-lente-biografias.webp"
+  },
+  {
+    "variant": "01-panorama",
+    "sample": "espaco",
+    "title": "Espaço e astronomia",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "source": {
+      "work": "Apollo 11",
+      "year": 2019,
+      "tmdb_id": 549559,
+      "media_type": "movie",
+      "backdrop_path": "/7KuGLqB3NcK0WPiDsfrUwrOqzDe.jpg"
+    },
+    "palette": [
+      110,
+      141,
+      196
+    ],
+    "path": "docs/documentaries-pilot/01-panorama-espaco.webp"
+  },
+  {
+    "variant": "02-arquivo",
+    "sample": "espaco",
+    "title": "Espaço e astronomia",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "source": {
+      "work": "Apollo 11",
+      "year": 2019,
+      "tmdb_id": 549559,
+      "media_type": "movie",
+      "backdrop_path": "/7KuGLqB3NcK0WPiDsfrUwrOqzDe.jpg"
+    },
+    "palette": [
+      110,
+      141,
+      196
+    ],
+    "path": "docs/documentaries-pilot/02-arquivo-espaco.webp"
+  },
+  {
+    "variant": "03-lente",
+    "sample": "espaco",
+    "title": "Espaço e astronomia",
+    "font_px": 68,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "source": {
+      "work": "Apollo 11",
+      "year": 2019,
+      "tmdb_id": 549559,
+      "media_type": "movie",
+      "backdrop_path": "/7KuGLqB3NcK0WPiDsfrUwrOqzDe.jpg"
+    },
+    "palette": [
+      110,
+      141,
+      196
+    ],
+    "path": "docs/documentaries-pilot/03-lente-espaco.webp"
+  }
+]
