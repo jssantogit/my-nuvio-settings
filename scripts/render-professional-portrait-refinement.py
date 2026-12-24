@@ -57,7 +57,7 @@ def title_box(t):
  return [80,625-b[3]+b[1],80+b[2]-b[0],625]
 def display_title(t):return t.replace("-\n","-").replace("\n"," ")
 
-PICKS=json.loads("{\"special-directors\":[3,3,2],\"special-actors\":[4,3,5],\"specials-diretores-grandes-mestres\":[1,1,3],\"specials-diretores-cinema-contemporaneo\":[2,4,1],\"specials-atores-grandes-nomes\":[2,3,2],\"specials-direcao-de-fotografia\":[1,2,1],\"specials-compositores-de-cinema\":[1,2,2],\"specials-roteiristas\":[4,4,1]}")
+PICKS=json.loads("{\"special-directors\":[3,2,2],\"special-actors\":[3,3,5],\"specials-diretores-grandes-mestres\":[1,1,3],\"specials-diretores-cinema-contemporaneo\":[2,4,1],\"specials-atores-grandes-nomes\":[2,3,2],\"specials-direcao-de-fotografia\":[1,1,1],\"specials-compositores-de-cinema\":[1,1,1],\"specials-roteiristas\":[2,2,1]}")
 ROWS=json.loads("[[\"special-directors\",\"Diretores\\nessenciais\",[161,140,107],[\"Christopher Nolan\",\"Denis Villeneuve\",\"Martin Scorsese\"]],[\"special-actors\",\"Atores em\\ndestaque\",[164,119,147],[\"Margot Robbie\",\"Leonardo DiCaprio\",\"Denzel Washington\"]],[\"specials-diretores-grandes-mestres\",\"Diretores\\ngrandes\\nmestres\",[179,152,120],[\"Alfred Hitchcock\",\"Stanley Kubrick\",\"Akira Kurosawa\"]],[\"specials-diretores-cinema-contemporaneo\",\"Diretores\\ncinema\\ncontemporâneo\",[119,159,152],[\"Guillermo del Toro\",\"Wes Anderson\",\"Alfonso Cuarón\"]],[\"specials-atores-grandes-nomes\",\"Atores\\ngrandes\\nnomes\",[114,152,177],[\"Meryl Streep\",\"Al Pacino\",\"Robert De Niro\"]],[\"specials-direcao-de-fotografia\",\"Direção de\\nfotografia\",[151,128,177],[\"Emmanuel Lubezki\",\"Roger Deakins\",\"Hoyte van Hoytema\"]],[\"specials-compositores-de-cinema\",\"Compositores\\nde cinema\",[122,152,181],[\"Hans Zimmer\",\"John Williams\",\"Ennio Morricone\"]],[\"specials-roteiristas\",\"Roteiristas\",[175,128,131],[\"Nora Ephron\",\"Aaron Sorkin\",\"Charlie Kaufman\"]]]")
 OLD=json.loads((ROOT/"docs/specials-production/artwork.json").read_text())
 OPTIONS=json.loads((ROOT/"docs/professional-portrait-source-review/sources.json").read_text())
@@ -79,26 +79,29 @@ def quality_mask(p,s):
  mm=remove(p,session=s,only_mask=True,post_process_mask=False).convert("L")
  a=np.array(mm)
  return a,float(np.mean(a[-max(3,p.height//20):,p.width//3:2*p.width//3]>128))
-def matte(p,session):
- a,base=quality_mask(p,session);used="isnet-general-use"
- if base<.40:
-  # The subject reaches the bottom in every reviewed source. Human segmentation
-  # gives an independent fallback for low-contrast suit/shirt pixels.
-  global human
-  if human is None:human=new_session("u2net_human_seg",providers=["CPUExecutionProvider"])
-  a2,b2=quality_mask(p,human)
-  if b2>base+.12:a=a2;used="u2net_human_seg"
- # Preserve genuine interior pixels. Do not erase eyes, hair or clothing texture.
- solid=a>135
- labels,n=ndimage.label(solid)
- sizes=np.bincount(labels.ravel());sizes[0]=0
+def matte(p,session,face):
+ a,base=quality_mask(p,session);a2,b2=quality_mask(p,human)
+ # ISNet preserves head/hair; human segmentation independently restores
+ # low-contrast clothing and body, starting only below the jaw.
+ fx,fy,fw,fh=face
+ y=np.mgrid[:p.height,:p.width][0]
+ mix=np.clip((y-(fy+fh*.92))/max(20,p.height*.07),0,1)
+ mixed=np.maximum(a,a2)
+ a=np.round(a*(1-mix)+mixed*mix).astype("uint8")
+ solid=a>125
+ labels,n=ndimage.label(solid);sizes=np.bincount(labels.ravel());sizes[0]=0
  assert sizes.max()>0
  largest=labels==int(sizes.argmax());filled=ndimage.binary_fill_holes(largest)
- inner=ndimage.binary_erosion(filled,iterations=2)
- near=ndimage.binary_dilation(filled,iterations=7)
- a=np.where(near,a,0);a[inner]=255;a[a<12]=0
- assert .08<np.mean(a>127)<.99
- return Image.fromarray(a.astype("uint8")),used
+ # Clothing spans between connected silhouette boundaries; fill internal matte
+ # holes, preserving the exact source pixels instead of creating new material.
+ for iy in range(round(fy+fh),p.height):
+  covered=np.flatnonzero(filled[iy])
+  if len(covered)>2:filled[iy,covered[0]:covered[-1]+1]=True
+ inner=ndimage.binary_erosion(filled,iterations=2);near=ndimage.binary_dilation(filled,iterations=5)
+ a=np.where(near,a,0);a[inner]=255
+ a=ndimage.grey_erosion(a,size=(3,3));a[a<12]=0
+ assert .08<np.mean(a>127)<.995
+ return Image.fromarray(a.astype("uint8")),"isnet-general-use + u2net_human_seg"
 def smooth(x):return np.clip(x,0,1)**2*(3-2*np.clip(x,0,1))
 def place(p,mask,face,target,side,safe):
  fx,fy,fw,fh=face;cx,cy,facew=target;scale=facew/fw
@@ -122,7 +125,7 @@ def place(p,mask,face,target,side,safe):
  # A bounded left-to-right clothing-only transition protects the title gutter.
  global_x=x+xx
  trim=smooth((global_x-safe)/35)
- alpha*=np.where(yy>start,trim,1)
+ alpha*=1-vertical*(1-trim)
  # Ensure cutout source is opaque within visible face; any fade above is zero.
  p.putalpha(Image.fromarray(np.round(np.clip(alpha,0,255)).astype("uint8")))
  c=Image.new("RGBA",(W,H));c.alpha_composite(p,(x,y))
@@ -139,7 +142,7 @@ def render(row,session):
  for i,(name,tag) in enumerate(zip(names,PICKS[id])):
   source=next(s for s in OPTIONS if s["folder_id"]==id and s["person"]==name and s["candidate"]==tag)
   p=photo(source["profile_path"]);p.thumbnail((900,1200),R);fb,detected=facebox(p)
-  mask,model=matte(p,session)
+  mask,model=matte(p,session,fb)
   layer,b,face=place(p,mask,fb,targets[i],("left","middle","right")[i],safe)
   layers.append(layer);boxes.append(list(b));faces.append(face)
   chosen.append(dict(source,matting_model=model,face_detection=detected,face_box=face,source_size=list(p.size)))
@@ -149,12 +152,15 @@ def render(row,session):
  assert all(f[0]>=box[2]+24 for f in faces),(id,box,faces)
  im=background(color,(980,410)).convert("RGBA")
  for i in (1,0,2):im.alpha_composite(layers[i])
+ # Center head is foreground even when neighbouring shoulders extend inward.
+ head=layers[1].copy();ay=np.asarray(head.getchannel('A'),dtype=np.float32).copy();yy=np.arange(H)[:,None]
+ ay*=1-smooth((yy-(faces[1][3]+12))/28);head.putalpha(Image.fromarray(np.round(ay).astype('uint8')));im.alpha_composite(head)
  im=im.convert("RGB");title(im,t);dest=OUT/(id+".webp");im.save(dest,quality=94,method=6)
- r=dict(old,sources=chosen,portrait_boxes=boxes,face_boxes=faces,title_box=box,title_rendered=True,display_title=t.replace("\n"," "),title_separator=False,matting_model="isnet-general-use with reviewed human-seg fallback",title_to_art_horizontal_gap_px=min(b[0] for b in boxes)-box[2],sha256=hashlib.sha256(dest.read_bytes()).hexdigest(),candidate_path=str(dest.relative_to(ROOT)))
+ r=dict(old,sources=chosen,portrait_boxes=boxes,face_boxes=faces,title_box=box,title_rendered=True,display_title=t.replace("\n"," "),title_separator=False,matting_model="isnet-general-use + u2net_human_seg body fusion",title_to_art_horizontal_gap_px=min(b[0] for b in boxes)-box[2],sha256=hashlib.sha256(dest.read_bytes()).hexdigest(),candidate_path=str(dest.relative_to(ROOT)))
  r["edge_treatment"]="No outlines; source crop transitions limited to lower clothes; opaque faces; full head separation; anchored to lower-right."
  print(id,faces,boxes,flush=True)
  return im,r
-human=None
+human=new_session("u2net_human_seg",providers=["CPUExecutionProvider"])
 session=new_session("isnet-general-use",providers=["CPUExecutionProvider"])
 items=[render(r,session) for r in ROWS]
 for index in range(2):
