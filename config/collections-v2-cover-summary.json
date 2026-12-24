@@ -1,9 +1,9 @@
 {
   "total": 325,
   "counts": {
-    "approved": 127,
-    "legacy": 68,
-    "pending": 130
+    "approved": 140,
+    "pending": 130,
+    "legacy": 55
   },
   "sections": [
     {
@@ -59,7 +59,7 @@
       "id": "hub-classic-cartoons",
       "title": "Desenhos e Nostalgia",
       "counts": {
-        "legacy": 13
+        "approved": 13
       }
     },
     {

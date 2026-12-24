@@ -54,6 +54,13 @@ assert len(rows)==375
 assert all(r['folder_id'] not in F for r in rows if r['action']=='consolidar')
 assert len(covers)==len(F) and {c['folder_id'] for c in covers}==set(F)
 CM={x['id']:x for x in manifest}; backfill={r['id']:r for r in read('docs/cover-backfill/artwork.json')} if (ROOT/'docs/cover-backfill/artwork.json').exists() else {}; CM.update(backfill)
+nostalgia_path=ROOT/'docs/nostalgia-production/artwork.json'
+if nostalgia_path.exists():
+ nostalgia={r['id']:r for r in read('docs/nostalgia-production/artwork.json')}
+ assert len(nostalgia)==13 and len({r['color'] for r in nostalgia.values()})==13
+ assert len({r['backdrop_path'] for r in nostalgia.values()})==13
+ assert all(r['font_px']==68 and r['screen_size']==[432,243] and r['title_to_tv_horizontal_gap_px']>=72 for r in nostalgia.values())
+ CM.update(nostalgia)
 prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
 for c in covers:
  h,f=F[c['folder_id']]

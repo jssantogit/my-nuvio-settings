@@ -22713,13 +22713,13 @@
             "tmdbSourceType": "COMPANY"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/0fef5ba4.webp",
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/desenhos/cartoons-warner-looney-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-warner-looney-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
@@ -22831,13 +22831,13 @@
             "tmdbSourceType": "COMPANY"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/desenhos/cartoons-hanna-barbera-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-hanna-barbera-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
@@ -22949,13 +22949,13 @@
             "tmdbSourceType": "COMPANY"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/21-metro-goldwyn-mayer/logos/color/21_color_1.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/desenhos/cartoons-mgm-tex-avery-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-mgm-tex-avery-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
@@ -23101,13 +23101,13 @@
             "tmdbSourceType": "COMPANY"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/desenhos/cartoons-lantz-depatie-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-lantz-depatie-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
@@ -23219,13 +23219,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://i.ibb.co/kVzspf0h/DChannel.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/desenhos/cartoons-disney-classics-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-disney-classics-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
@@ -23337,13 +23337,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/desenhos/cartoons-disney-tv-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-disney-tv-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
@@ -23455,13 +23455,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/networks/56-cartoon-network/logos/white/56_white_1.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/desenhos/cartoons-cartoon-network-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-cartoon-network-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
@@ -23675,13 +23675,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/networks/13-nickelodeon/logos/color/13_color_1.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/desenhos/cartoons-nickelodeon-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-nickelodeon-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
@@ -23793,13 +23793,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/desenhos/cartoons-fox-kids-jetix-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-fox-kids-jetix-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
@@ -23911,13 +23911,13 @@
             "tmdbSourceType": "COMPANY"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/7-dreamworks-pictures/logos/white/7_white_1.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/desenhos/cartoons-dreamworks-tv-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-dreamworks-tv-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
@@ -23995,13 +23995,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/desenhos/cartoons-action-1980s-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-action-1980s-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
@@ -24079,13 +24079,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/desenhos/cartoons-classics-1990s-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-classics-1990s-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
@@ -24163,13 +24163,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/desenhos/cartoons-classics-2000s-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-classics-2000s-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"

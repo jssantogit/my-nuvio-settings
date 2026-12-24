@@ -1,0 +1,468 @@
+[
+  {
+    "group": "warner",
+    "media_type": "movie",
+    "work": "The Looney, Looney, Looney Bugs Bunny Movie",
+    "year": 1981,
+    "tmdb_id": 41394,
+    "backdrop_path": "/kxPhmmpe60LjuLsNXZI71w9Zg05.jpg",
+    "index": 6,
+    "id": "cartoons-warner-looney",
+    "title": "Warner e Looney Tunes",
+    "path": "covers/v2/desenhos/cartoons-warner-looney-v2-crt.webp",
+    "color": "#ac6f3b",
+    "source_url": "https://image.tmdb.org/t/p/w1280/kxPhmmpe60LjuLsNXZI71w9Zg05.jpg",
+    "source_sha256": "338dbe1ff4cf5eb0d5dd00f0b17b67c1e62468b9b917666d472b549bf0b471cd",
+    "sha256": "bbf882f2200c25506c25dd572c0e2b8376509fccc944fb45c9d0441bbe90dc1b",
+    "trimmed_source_padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_size": [
+      1280,
+      720
+    ],
+    "fit": "cover, no artificial bars",
+    "lines": [
+      "Warner e",
+      "Looney Tunes"
+    ],
+    "title_to_tv_horizontal_gap_px": 142,
+    "screen_size": [
+      432,
+      243
+    ],
+    "font_px": 68
+  },
+  {
+    "group": "hanna",
+    "media_type": "tv",
+    "work": "Scooby-Doo, Where Are You!",
+    "year": 1969,
+    "tmdb_id": 926,
+    "backdrop_path": "/cMCsvzSanJYIznfEHDGyrFxXihD.jpg",
+    "index": 2,
+    "id": "cartoons-hanna-barbera",
+    "title": "Hanna-Barbera",
+    "path": "covers/v2/desenhos/cartoons-hanna-barbera-v2-crt.webp",
+    "color": "#717d46",
+    "source_url": "https://image.tmdb.org/t/p/w1280/cMCsvzSanJYIznfEHDGyrFxXihD.jpg",
+    "source_sha256": "ff19ad45eeff0964394edef3a10455be5320c10c9b39fb6b159e8dfb8e4f147d",
+    "sha256": "fd939d253fb14a1665bb90a21c331638f5d7e4ea08dc1026c13ed446454dd296",
+    "trimmed_source_padding": [
+      0,
+      0,
+      21,
+      0
+    ],
+    "source_size": [
+      1280,
+      720
+    ],
+    "fit": "cover, no artificial bars",
+    "lines": [
+      "Hanna-Barbera"
+    ],
+    "title_to_tv_horizontal_gap_px": 85,
+    "screen_size": [
+      432,
+      243
+    ],
+    "font_px": 68
+  },
+  {
+    "id": "cartoons-mgm-tex-avery",
+    "media_type": "movie",
+    "work": "Dumb-Hounded",
+    "year": 1943,
+    "tmdb_id": 84762,
+    "backdrop_path": "/kppS6njMFQ77HUMC9tcNAwZi9Kr.jpg",
+    "index": 4,
+    "title": "MGM e Tex Avery",
+    "path": "covers/v2/desenhos/cartoons-mgm-tex-avery-v2-crt.webp",
+    "color": "#9b5351",
+    "source_url": "https://image.tmdb.org/t/p/w1280/kppS6njMFQ77HUMC9tcNAwZi9Kr.jpg",
+    "source_sha256": "250d8fb0c534ccbcda298c1bbd570cef57cff3e9c261f076afd7e3c85b35aff4",
+    "sha256": "17d2660b389a58d979ab836039a738311cc9b546941392009687e4193ef0d349",
+    "trimmed_source_padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_size": [
+      1280,
+      720
+    ],
+    "fit": "cover, no artificial bars",
+    "lines": [
+      "MGM e",
+      "Tex Avery"
+    ],
+    "title_to_tv_horizontal_gap_px": 294,
+    "screen_size": [
+      432,
+      243
+    ],
+    "font_px": 68
+  },
+  {
+    "id": "cartoons-lantz-depatie",
+    "media_type": "movie",
+    "work": "The Pink Phink",
+    "year": 1964,
+    "tmdb_id": 149193,
+    "backdrop_path": "/mXjHT9C5k0xjqMnwX4VZe3LGTtc.jpg",
+    "index": 1,
+    "title": "Walter Lantz e DePatie-Freleng",
+    "path": "covers/v2/desenhos/cartoons-lantz-depatie-v2-crt.webp",
+    "color": "#b96a8e",
+    "source_url": "https://image.tmdb.org/t/p/w1280/mXjHT9C5k0xjqMnwX4VZe3LGTtc.jpg",
+    "source_sha256": "bf4826526e9523dd06d9fe8ed11de54a30df8d0b20d283192cb3dd7c3086aa97",
+    "sha256": "085ed2581b1a08ac02befc76e4c5acd19da71187d4aae4607d1991fdd9d93734",
+    "source_crop_box": [
+      751,
+      61,
+      1152,
+      601
+    ],
+    "matte": "original white art background; pawprint border removed",
+    "lines": [
+      "Walter Lantz",
+      "e DePatie-",
+      "Freleng"
+    ],
+    "title_to_tv_horizontal_gap_px": 177,
+    "screen_size": [
+      432,
+      243
+    ],
+    "font_px": 68
+  },
+  {
+    "id": "cartoons-disney-classics",
+    "media_type": "movie",
+    "work": "The Lion King",
+    "year": 1994,
+    "tmdb_id": 8587,
+    "backdrop_path": "/yDaMQbBfyGzGWKxUsPMxzWVuJlY.jpg",
+    "index": 4,
+    "title": "Disney clássicos",
+    "path": "covers/v2/desenhos/cartoons-disney-classics-v2-crt.webp",
+    "color": "#b58b48",
+    "source_url": "https://image.tmdb.org/t/p/w1280/yDaMQbBfyGzGWKxUsPMxzWVuJlY.jpg",
+    "source_sha256": "998510fe706df47ccdec2aea9544b59d50c99412225a59c2023fdb6783abd29d",
+    "sha256": "7a6a04d4aa2137b1bd80f392a6fd352e8408b50764aa461178f28a5a172eda7d",
+    "trimmed_source_padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_size": [
+      1280,
+      720
+    ],
+    "fit": "cover, no artificial bars",
+    "lines": [
+      "Disney",
+      "clássicos"
+    ],
+    "title_to_tv_horizontal_gap_px": 323,
+    "screen_size": [
+      432,
+      243
+    ],
+    "font_px": 68
+  },
+  {
+    "id": "cartoons-disney-tv",
+    "media_type": "tv",
+    "work": "DuckTales",
+    "year": 1987,
+    "tmdb_id": 720,
+    "backdrop_path": "/usIxKaflO1Ns2CgmX23Mo1C9cdC.jpg",
+    "index": 2,
+    "title": "Disney Television Animation",
+    "path": "covers/v2/desenhos/cartoons-disney-tv-v2-crt.webp",
+    "color": "#7568a1",
+    "source_url": "https://image.tmdb.org/t/p/w1280/usIxKaflO1Ns2CgmX23Mo1C9cdC.jpg",
+    "source_sha256": "0761bdc5e0200cd73be9d969bc2cfc6a5da070ac11f178f79f7bd45980ec2bf0",
+    "sha256": "03d1e4d07ea720428409f850a63604a39ab7047058d1b442c25dc67e37e069d7",
+    "trimmed_source_padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_size": [
+      1280,
+      720
+    ],
+    "fit": "cover, no artificial bars",
+    "lines": [
+      "Disney",
+      "Television",
+      "Animation"
+    ],
+    "title_to_tv_horizontal_gap_px": 272,
+    "screen_size": [
+      432,
+      243
+    ],
+    "font_px": 68
+  },
+  {
+    "group": "cn",
+    "media_type": "tv",
+    "work": "The Powerpuff Girls",
+    "year": 1998,
+    "tmdb_id": 607,
+    "backdrop_path": "/hNwcgo06myd7ei7p8A1Y1b0VabU.jpg",
+    "index": 5,
+    "id": "cartoons-cartoon-network",
+    "title": "Cartoon Network",
+    "path": "covers/v2/desenhos/cartoons-cartoon-network-v2-crt.webp",
+    "color": "#4f7da1",
+    "source_url": "https://image.tmdb.org/t/p/w1280/hNwcgo06myd7ei7p8A1Y1b0VabU.jpg",
+    "source_sha256": "3e623bb323c100a2ab7df7ee7ab124fbb80fcbb91ad3f0bab77c5503a241cacc",
+    "sha256": "a2573c4d307fdbad0c14f010fb3659003b7504efc0b4ec9df4a529026c940ef1",
+    "trimmed_source_padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_size": [
+      1280,
+      720
+    ],
+    "fit": "cover, no artificial bars",
+    "lines": [
+      "Cartoon",
+      "Network"
+    ],
+    "title_to_tv_horizontal_gap_px": 338,
+    "screen_size": [
+      432,
+      243
+    ],
+    "font_px": 68
+  },
+  {
+    "id": "cartoons-nickelodeon",
+    "media_type": "tv",
+    "work": "SpongeBob SquarePants",
+    "year": 1999,
+    "tmdb_id": 387,
+    "backdrop_path": "/maFEWU41jdUOzDfRVkojq7fluIm.jpg",
+    "index": 1,
+    "title": "Nickelodeon",
+    "path": "covers/v2/desenhos/cartoons-nickelodeon-v2-crt.webp",
+    "color": "#b86f47",
+    "source_url": "https://image.tmdb.org/t/p/w1280/maFEWU41jdUOzDfRVkojq7fluIm.jpg",
+    "source_sha256": "9a5b20bc7a7c1546c0dfb6e976d8030f365ef82009bfd8bff18955e9f99ebf7e",
+    "sha256": "e32ee7df643cbe913c8bf6744e373e19d33a49a25853fbd6d8b61a044375daa9",
+    "trimmed_source_padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_size": [
+      1280,
+      720
+    ],
+    "fit": "cover, no artificial bars",
+    "lines": [
+      "Nickelodeon"
+    ],
+    "title_to_tv_horizontal_gap_px": 194,
+    "screen_size": [
+      432,
+      243
+    ],
+    "font_px": 68
+  },
+  {
+    "id": "cartoons-fox-kids-jetix",
+    "media_type": "tv",
+    "work": "X-Men",
+    "year": 1992,
+    "tmdb_id": 4574,
+    "backdrop_path": "/wM1Jzc1DiPlw4hKcq4VNVyLCahY.jpg",
+    "index": 2,
+    "title": "Fox Kids e Jetix",
+    "path": "covers/v2/desenhos/cartoons-fox-kids-jetix-v2-crt.webp",
+    "color": "#975955",
+    "source_url": "https://image.tmdb.org/t/p/w1280/wM1Jzc1DiPlw4hKcq4VNVyLCahY.jpg",
+    "source_sha256": "1d453182de965001b4a2d4202997e039744bc486ba7981c77fd1c80dea180b52",
+    "sha256": "15ce1ce82c1c3e598d9327efa2560e71dd5addec78ed3a2c4da2e321aec3ab2c",
+    "trimmed_source_padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_size": [
+      1280,
+      720
+    ],
+    "fit": "cover, no artificial bars",
+    "lines": [
+      "Fox Kids e Jetix"
+    ],
+    "title_to_tv_horizontal_gap_px": 76,
+    "screen_size": [
+      432,
+      243
+    ],
+    "font_px": 68
+  },
+  {
+    "id": "cartoons-dreamworks-tv",
+    "media_type": "tv",
+    "work": "The Penguins of Madagascar",
+    "year": 2008,
+    "tmdb_id": 7869,
+    "backdrop_path": "/k6a0Y4AyYJdW4HrnjcYtKx4pvwG.jpg",
+    "index": 2,
+    "title": "DreamWorks Television",
+    "path": "covers/v2/desenhos/cartoons-dreamworks-tv-v2-crt.webp",
+    "color": "#568f83",
+    "source_url": "https://image.tmdb.org/t/p/w1280/k6a0Y4AyYJdW4HrnjcYtKx4pvwG.jpg",
+    "source_sha256": "b0313dc334cf16043c00627bb5356697ed581e905867232de427e93b717eae34",
+    "sha256": "a56525fb958cdc1707093b2873d33414f966b43e73a606c9a57355e214e0699b",
+    "trimmed_source_padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_size": [
+      1280,
+      720
+    ],
+    "fit": "cover, no artificial bars",
+    "lines": [
+      "DreamWorks",
+      "Television"
+    ],
+    "title_to_tv_horizontal_gap_px": 173,
+    "screen_size": [
+      432,
+      243
+    ],
+    "font_px": 68
+  },
+  {
+    "id": "cartoons-action-1980s",
+    "media_type": "tv",
+    "work": "ThunderCats",
+    "year": 1985,
+    "tmdb_id": 1988,
+    "backdrop_path": "/1CjiSljtYFEZI6TSM5KfWLY19Ed.jpg",
+    "index": 3,
+    "title": "Heróis e ação dos anos 1980",
+    "path": "covers/v2/desenhos/cartoons-action-1980s-v2-crt.webp",
+    "color": "#8d709f",
+    "source_url": "https://image.tmdb.org/t/p/w1280/1CjiSljtYFEZI6TSM5KfWLY19Ed.jpg",
+    "source_sha256": "81655f4c91dae6d0215506e8c9d49a7cb17a3af527e0fcfe88e91c85822a0ad9",
+    "sha256": "2b7afd75f7fc4cb351f86ee5dabf3a514104822ec542b76ff748d5fe445441b7",
+    "trimmed_source_padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_size": [
+      1280,
+      720
+    ],
+    "fit": "cover, no artificial bars",
+    "lines": [
+      "Heróis e ação",
+      "dos anos 1980"
+    ],
+    "title_to_tv_horizontal_gap_px": 110,
+    "screen_size": [
+      432,
+      243
+    ],
+    "font_px": 68
+  },
+  {
+    "id": "cartoons-classics-1990s",
+    "media_type": "tv",
+    "work": "Animaniacs",
+    "year": 1993,
+    "tmdb_id": 82,
+    "backdrop_path": "/5Ps51vGhzi0NguVh81SpRWhxnRU.jpg",
+    "index": 2,
+    "title": "Clássicos dos anos 1990",
+    "path": "covers/v2/desenhos/cartoons-classics-1990s-v2-crt.webp",
+    "color": "#719a6e",
+    "source_url": "https://image.tmdb.org/t/p/w1280/5Ps51vGhzi0NguVh81SpRWhxnRU.jpg",
+    "source_sha256": "baf4d84d931e84099e27ff9fdbd8e6b73d68831e037137278ad67581d2584af5",
+    "sha256": "6fd28a1de2022cbcb4fc68d4344ac4834631f714bf5702375bdaba33519a8682",
+    "trimmed_source_padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_size": [
+      1280,
+      720
+    ],
+    "fit": "cover, no artificial bars",
+    "lines": [
+      "Clássicos dos",
+      "anos 1990"
+    ],
+    "title_to_tv_horizontal_gap_px": 154,
+    "screen_size": [
+      432,
+      243
+    ],
+    "font_px": 68
+  },
+  {
+    "id": "cartoons-classics-2000s",
+    "media_type": "tv",
+    "work": "Avatar: The Last Airbender",
+    "year": 2005,
+    "tmdb_id": 246,
+    "backdrop_path": "/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
+    "index": 1,
+    "title": "Clássicos dos anos 2000",
+    "path": "covers/v2/desenhos/cartoons-classics-2000s-v2-crt.webp",
+    "color": "#4d8391",
+    "source_url": "https://image.tmdb.org/t/p/w1280/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
+    "source_sha256": "a5b234cb1b545441575bbb9e8a7687bf703ebc4cd53d6c111b5f47b08f244317",
+    "sha256": "779be669f07af3f02a90c195d6368f79294ee0399209bd91dc01d50540ced7c4",
+    "trimmed_source_padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_size": [
+      1280,
+      720
+    ],
+    "fit": "cover, no artificial bars",
+    "lines": [
+      "Clássicos dos",
+      "anos 2000"
+    ],
+    "title_to_tv_horizontal_gap_px": 154,
+    "screen_size": [
+      432,
+      243
+    ],
+    "font_px": 68
+  }
+]
