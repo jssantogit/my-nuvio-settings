@@ -1,0 +1,28 @@
+name: Render documentary cover concepts
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - scripts/render-documentaries-pilot.py
+      - .github/workflows/render-documentaries-pilot.yml
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - run: python scripts/render-documentaries-pilot.py
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - run: |
+          git add docs/documentaries-pilot/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Render three documentary cover concepts"
+          git push origin HEAD
