@@ -1,0 +1,767 @@
+{
+  "roles": [
+    {
+      "name": "Akira Kurosawa",
+      "role": "director",
+      "tmdb_id": 5026,
+      "list_id": 8659157,
+      "list_total": 31,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 32,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Alfred Hitchcock",
+      "role": "director",
+      "tmdb_id": 2636,
+      "list_id": 8659069,
+      "list_total": 61,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 64,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Stanley Kubrick",
+      "role": "director",
+      "tmdb_id": 240,
+      "list_id": 8659085,
+      "list_total": 13,
+      "first_page_movies": 13,
+      "role_matched": 13,
+      "nonmatched": 0,
+      "native_role_credits": 16,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Francis Ford Coppola",
+      "role": "director",
+      "tmdb_id": 1776,
+      "list_id": 8659074,
+      "list_total": 32,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 35,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Sergio Leone",
+      "role": "director",
+      "tmdb_id": 4385,
+      "list_id": 8677452,
+      "list_total": 7,
+      "first_page_movies": 7,
+      "role_matched": 7,
+      "nonmatched": 0,
+      "native_role_credits": 8,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Billy Wilder",
+      "role": "director",
+      "tmdb_id": 3146,
+      "list_id": 8690669,
+      "list_total": 26,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 27,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "David Lynch",
+      "role": "director",
+      "tmdb_id": 5602,
+      "list_id": 8659072,
+      "list_total": 51,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 66,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Ridley Scott",
+      "role": "director",
+      "tmdb_id": 578,
+      "list_id": 8659083,
+      "list_total": 36,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 40,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Alfonso Cuarón",
+      "role": "director",
+      "tmdb_id": 11218,
+      "list_id": 8677454,
+      "list_total": 11,
+      "first_page_movies": 11,
+      "role_matched": 11,
+      "nonmatched": 0,
+      "native_role_credits": 15,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Guillermo del Toro",
+      "role": "director",
+      "tmdb_id": 10828,
+      "list_id": 8659076,
+      "list_total": 15,
+      "first_page_movies": 15,
+      "role_matched": 15,
+      "nonmatched": 0,
+      "native_role_credits": 16,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Wes Anderson",
+      "role": "director",
+      "tmdb_id": 5655,
+      "list_id": 8659089,
+      "list_total": 22,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 22,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Wong Kar-wai",
+      "role": "director",
+      "tmdb_id": 12453,
+      "list_id": 8690692,
+      "list_total": 20,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 25,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Park Chan-wook",
+      "role": "director",
+      "tmdb_id": 10099,
+      "list_id": 8677462,
+      "list_total": 21,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 27,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Pedro Almodóvar",
+      "role": "director",
+      "tmdb_id": 309,
+      "list_id": 8677456,
+      "list_total": 39,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 41,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Yorgos Lanthimos",
+      "role": "director",
+      "tmdb_id": 122423,
+      "list_id": 8659138,
+      "list_total": 14,
+      "first_page_movies": 14,
+      "role_matched": 14,
+      "nonmatched": 0,
+      "native_role_credits": 15,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Ari Aster",
+      "role": "director",
+      "tmdb_id": 1145520,
+      "list_id": 8690696,
+      "list_total": 7,
+      "first_page_movies": 7,
+      "role_matched": 7,
+      "nonmatched": 0,
+      "native_role_credits": 8,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Robert Eggers",
+      "role": "director",
+      "tmdb_id": 138781,
+      "list_id": 8659162,
+      "list_total": 7,
+      "first_page_movies": 7,
+      "role_matched": 7,
+      "nonmatched": 0,
+      "native_role_credits": 10,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Satoshi Kon",
+      "role": "director",
+      "tmdb_id": 40333,
+      "list_id": 8690682,
+      "list_total": 6,
+      "first_page_movies": 6,
+      "role_matched": 6,
+      "nonmatched": 0,
+      "native_role_credits": 7,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Al Pacino",
+      "role": "actor",
+      "tmdb_id": 1158,
+      "list_id": 8677429,
+      "list_total": 64,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 121,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Robert De Niro",
+      "role": "actor",
+      "tmdb_id": 380,
+      "list_id": 8677430,
+      "list_total": 113,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 235,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Cate Blanchett",
+      "role": "actor",
+      "tmdb_id": 112,
+      "list_id": 8677440,
+      "list_total": 70,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 133,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Christian Bale",
+      "role": "actor",
+      "tmdb_id": 3894,
+      "list_id": 8659019,
+      "list_total": 51,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 76,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Cillian Murphy",
+      "role": "actor",
+      "tmdb_id": 2037,
+      "list_id": 8659120,
+      "list_total": 54,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 75,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Anthony Hopkins",
+      "role": "actor",
+      "tmdb_id": 4173,
+      "list_id": 8677434,
+      "list_total": 116,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 172,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Joaquin Phoenix",
+      "role": "actor",
+      "tmdb_id": 73421,
+      "list_id": 8690653,
+      "list_total": 45,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 71,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Meryl Streep",
+      "role": "actor",
+      "tmdb_id": 5064,
+      "list_id": 8659046,
+      "list_total": 79,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 158,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Viola Davis",
+      "role": "actor",
+      "tmdb_id": 19492,
+      "list_id": 8677442,
+      "list_total": 52,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 83,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Jackie Chan",
+      "role": "actor",
+      "tmdb_id": 18897,
+      "list_id": 8659029,
+      "list_total": 124,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 209,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Roger Deakins",
+      "role": "cinematography",
+      "tmdb_id": 151,
+      "list_id": 8724092,
+      "list_total": 58,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 74,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Emmanuel Lubezki",
+      "role": "cinematography",
+      "tmdb_id": 4185,
+      "list_id": 8724095,
+      "list_total": 34,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 42,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Greig Fraser",
+      "role": "cinematography",
+      "tmdb_id": 67113,
+      "list_id": 8724094,
+      "list_total": 26,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 41,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Hoyte van Hoytema",
+      "role": "cinematography",
+      "tmdb_id": 74401,
+      "list_id": 8724093,
+      "list_total": 16,
+      "first_page_movies": 16,
+      "role_matched": 16,
+      "nonmatched": 0,
+      "native_role_credits": 25,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Robert Richardson",
+      "role": "cinematography",
+      "tmdb_id": 149,
+      "list_id": 8724096,
+      "list_total": 43,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 52,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Christopher Doyle",
+      "role": "cinematography",
+      "tmdb_id": 1357,
+      "list_id": 8724107,
+      "list_total": 54,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 96,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Hans Zimmer",
+      "role": "composer",
+      "tmdb_id": 947,
+      "list_id": 8724117,
+      "list_total": 150,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 185,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "John Williams",
+      "role": "composer",
+      "tmdb_id": 491,
+      "list_id": 8724116,
+      "list_total": 118,
+      "first_page_movies": 20,
+      "role_matched": 18,
+      "nonmatched": 2,
+      "native_role_credits": 129,
+      "other_roles_on_first_page": [
+        {
+          "id": 1061474,
+          "roles": [
+            "Music"
+          ],
+          "title": "Superman"
+        },
+        {
+          "id": 1234821,
+          "roles": [
+            "Music"
+          ],
+          "title": null
+        }
+      ]
+    },
+    {
+      "name": "Ennio Morricone",
+      "role": "composer",
+      "tmdb_id": 1259,
+      "list_id": 8724120,
+      "list_total": 150,
+      "first_page_movies": 20,
+      "role_matched": 19,
+      "nonmatched": 1,
+      "native_role_credits": 329,
+      "other_roles_on_first_page": [
+        {
+          "id": 5336,
+          "roles": [
+            "Music",
+            "Music Consultant"
+          ],
+          "title": null
+        }
+      ]
+    },
+    {
+      "name": "Joe Hisaishi",
+      "role": "composer",
+      "tmdb_id": 636,
+      "list_id": 8724128,
+      "list_total": 59,
+      "first_page_movies": 20,
+      "role_matched": 18,
+      "nonmatched": 2,
+      "native_role_credits": 88,
+      "other_roles_on_first_page": [
+        {
+          "id": 66943,
+          "roles": [
+            "Conductor",
+            "Music",
+            "Music Arranger",
+            "cast"
+          ],
+          "title": "久石譲 in 武道館 ~宮崎アニメと共に歩んだ25年間"
+        },
+        {
+          "id": 76427,
+          "roles": [
+            "Music"
+          ],
+          "title": "Techno Police 21C"
+        }
+      ]
+    },
+    {
+      "name": "Howard Shore",
+      "role": "composer",
+      "tmdb_id": 117,
+      "list_id": 8724118,
+      "list_total": 81,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 92,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Danny Elfman",
+      "role": "composer",
+      "tmdb_id": 531,
+      "list_id": 8724121,
+      "list_total": 114,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 115,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Aaron Sorkin",
+      "role": "writer",
+      "tmdb_id": 13520,
+      "list_id": 8724142,
+      "list_total": 12,
+      "first_page_movies": 12,
+      "role_matched": 12,
+      "nonmatched": 0,
+      "native_role_credits": 12,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Charlie Kaufman",
+      "role": "writer",
+      "tmdb_id": 202,
+      "list_id": 8724143,
+      "list_total": 9,
+      "first_page_movies": 9,
+      "role_matched": 9,
+      "nonmatched": 0,
+      "native_role_credits": 12,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Nora Ephron",
+      "role": "writer",
+      "tmdb_id": 9248,
+      "list_id": 8724145,
+      "list_total": 13,
+      "first_page_movies": 13,
+      "role_matched": 13,
+      "nonmatched": 0,
+      "native_role_credits": 15,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "David Koepp",
+      "role": "writer",
+      "tmdb_id": 508,
+      "list_id": 8724151,
+      "list_total": 36,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 43,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Taylor Sheridan",
+      "role": "writer",
+      "tmdb_id": 1215399,
+      "list_id": 8724144,
+      "list_total": 6,
+      "first_page_movies": 6,
+      "role_matched": 6,
+      "nonmatched": 0,
+      "native_role_credits": 10,
+      "other_roles_on_first_page": []
+    },
+    {
+      "name": "Richard Curtis",
+      "role": "writer",
+      "tmdb_id": 7018,
+      "list_id": 8724160,
+      "list_total": 28,
+      "first_page_movies": 20,
+      "role_matched": 20,
+      "nonmatched": 0,
+      "native_role_credits": 42,
+      "other_roles_on_first_page": []
+    }
+  ],
+  "spotlight": [
+    {
+      "folder_id": "spotlight-em-destaque",
+      "folder": "Em destaque",
+      "list_id": 8687275,
+      "name": "Nuvio Spotlight: The Headliner",
+      "pages": 2,
+      "complete": true,
+      "current_items": 40,
+      "old_work_assets": [
+        509,
+        508,
+        447061
+      ],
+      "matches": []
+    },
+    {
+      "folder_id": "spotlight-diretor-em-destaque",
+      "folder": "Diretor em destaque",
+      "list_id": 8687276,
+      "name": "Nuvio Spotlight: The Visionary",
+      "pages": 2,
+      "complete": true,
+      "current_items": 40,
+      "old_work_assets": [
+        746358,
+        257211
+      ],
+      "matches": []
+    },
+    {
+      "folder_id": "spotlight-artista-em-destaque",
+      "folder": "Artista em destaque",
+      "list_id": 8687277,
+      "name": "Nuvio Spotlight: The Powerhouse",
+      "pages": 3,
+      "complete": true,
+      "current_items": 48,
+      "old_work_assets": [
+        4348,
+        122906,
+        115
+      ],
+      "matches": []
+    },
+    {
+      "folder_id": "spotlight-saga-em-destaque",
+      "folder": "Saga em destaque",
+      "list_id": 8687278,
+      "name": "Nuvio Spotlight: The Saga",
+      "pages": 1,
+      "complete": true,
+      "current_items": 5,
+      "old_work_assets": [
+        634,
+        95610,
+        1272149
+      ],
+      "matches": []
+    },
+    {
+      "folder_id": "spotlight-pulso-cultural",
+      "folder": "Pulso cultural",
+      "list_id": 8687279,
+      "name": "Nuvio Spotlight: The Cultural Pulse",
+      "pages": 2,
+      "complete": true,
+      "current_items": 28,
+      "old_work_assets": [
+        2609,
+        353577,
+        427045
+      ],
+      "matches": []
+    },
+    {
+      "folder_id": "spotlight-cinema-de-prestigio",
+      "folder": "Cinema de prestígio",
+      "list_id": 8687280,
+      "name": "Nuvio Spotlight: The Prestige Darling",
+      "pages": 2,
+      "complete": true,
+      "current_items": 30,
+      "old_work_assets": [
+        331482,
+        17474,
+        167073
+      ],
+      "matches": []
+    },
+    {
+      "folder_id": "spotlight-lendas-do-cinema",
+      "folder": "Lendas do cinema",
+      "list_id": 8687281,
+      "name": "Nuvio Spotlight: The Living Legend",
+      "pages": 2,
+      "complete": true,
+      "current_items": 40,
+      "old_work_assets": [
+        38,
+        526702
+      ],
+      "matches": []
+    },
+    {
+      "folder_id": "spotlight-sessao-nostalgia",
+      "folder": "Sessão nostalgia",
+      "list_id": 8687282,
+      "name": "Nuvio Spotlight: Retro Rewind",
+      "pages": 2,
+      "complete": true,
+      "current_items": 30,
+      "old_work_assets": [
+        284,
+        200727,
+        907
+      ],
+      "matches": []
+    }
+  ],
+  "monsterverse_candidates": [
+    {
+      "id": 1837010,
+      "http": 200,
+      "name": "Monsterverse",
+      "items": []
+    },
+    {
+      "id": 1767969,
+      "http": 200,
+      "name": "Monsterverse Collection",
+      "items": [
+        {
+          "id": 293167,
+          "title": "Kong: A Ilha da Caveira"
+        }
+      ]
+    },
+    {
+      "id": 535313,
+      "http": 200,
+      "name": "Godzilla: Coleção",
+      "items": [
+        {
+          "id": 373571,
+          "title": "Godzilla II: Rei dos Monstros"
+        },
+        {
+          "id": 124905,
+          "title": "Godzilla"
+        }
+      ]
+    },
+    {
+      "id": 135498,
+      "http": 200,
+      "name": "King Kong (1976) Coleção",
+      "items": [
+        {
+          "id": 10730,
+          "title": "King Kong"
+        },
+        {
+          "id": 31947,
+          "title": "King Kong 2"
+        }
+      ]
+    }
+  ]
+}
