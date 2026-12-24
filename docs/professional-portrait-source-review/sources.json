@@ -1,0 +1,772 @@
+[
+  {
+    "person": "Christopher Nolan",
+    "tmdb_id": 525,
+    "profile_path": "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg",
+    "candidate": 1,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Christopher Nolan",
+    "tmdb_id": 525,
+    "profile_path": "/6kJBoNiogwdcXgcRn88kDkdFNKR.jpg",
+    "candidate": 2,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Christopher Nolan",
+    "tmdb_id": 525,
+    "profile_path": "/liKOi4aHywQh9UguLgf6wFyGFMU.jpg",
+    "candidate": 3,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Christopher Nolan",
+    "tmdb_id": 525,
+    "profile_path": "/62gmVhxnamAtZkhVWw1t2QHK9dL.jpg",
+    "candidate": 4,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Christopher Nolan",
+    "tmdb_id": 525,
+    "profile_path": "/7ROU8J8CymyVMotrNqDAkLNyTTV.jpg",
+    "candidate": 5,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Denis Villeneuve",
+    "tmdb_id": 137427,
+    "profile_path": "/433lXlkdMGXzrpwnKM4Ul1sln15.jpg",
+    "candidate": 1,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Denis Villeneuve",
+    "tmdb_id": 137427,
+    "profile_path": "/zdDx9Xs93UIrJFWYApYR28J8M6b.jpg",
+    "candidate": 2,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Denis Villeneuve",
+    "tmdb_id": 137427,
+    "profile_path": "/c9vs3EJpx555US89I975csyf5js.jpg",
+    "candidate": 3,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Denis Villeneuve",
+    "tmdb_id": 137427,
+    "profile_path": "/xzQYqb4nR8xT7Zdw5itbEL9K3fd.jpg",
+    "candidate": 4,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Denis Villeneuve",
+    "tmdb_id": 137427,
+    "profile_path": "/5elBsz5hIGiZBICB7GumW2jlGnk.jpg",
+    "candidate": 5,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Martin Scorsese",
+    "tmdb_id": 1032,
+    "profile_path": "/g3DjfKsgZQWZiw30I20hZVk1oMX.jpg",
+    "candidate": 1,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Martin Scorsese",
+    "tmdb_id": 1032,
+    "profile_path": "/9U9Y5GQuWX3EZy39B8nkk4NY01S.jpg",
+    "candidate": 2,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Martin Scorsese",
+    "tmdb_id": 1032,
+    "profile_path": "/4Xwx5XL1RJj0JQmEo8Fhr6nkpOg.jpg",
+    "candidate": 3,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Martin Scorsese",
+    "tmdb_id": 1032,
+    "profile_path": "/tPQ6oziPA7rjc58JZyx0O9jwqzJ.jpg",
+    "candidate": 4,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Martin Scorsese",
+    "tmdb_id": 1032,
+    "profile_path": "/tkN78z6p4yJmoZiX6n98dPyttdU.jpg",
+    "candidate": 5,
+    "folder_id": "special-directors"
+  },
+  {
+    "person": "Margot Robbie",
+    "tmdb_id": 234352,
+    "profile_path": "/rvkpaosyMm5tyVIs7mkmBNT0xx2.jpg",
+    "candidate": 1,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Margot Robbie",
+    "tmdb_id": 234352,
+    "profile_path": "/euDPyqLnuwaWMHajcU3oZ9uZezR.jpg",
+    "candidate": 2,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Margot Robbie",
+    "tmdb_id": 234352,
+    "profile_path": "/ecv9SBN9m1cEZFfSopph6wf8fk.jpg",
+    "candidate": 3,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Margot Robbie",
+    "tmdb_id": 234352,
+    "profile_path": "/pbSz7d1aURy88HGzFWng5EoFU81.jpg",
+    "candidate": 4,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Margot Robbie",
+    "tmdb_id": 234352,
+    "profile_path": "/jWzN6U6gHkOSkuXfzS3P8dteJDo.jpg",
+    "candidate": 5,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Leonardo DiCaprio",
+    "tmdb_id": 6193,
+    "profile_path": "/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg",
+    "candidate": 1,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Leonardo DiCaprio",
+    "tmdb_id": 6193,
+    "profile_path": "/aLUFp0zWpLVyIOgY0scIpuuKZLE.jpg",
+    "candidate": 2,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Leonardo DiCaprio",
+    "tmdb_id": 6193,
+    "profile_path": "/jqbqNrOIB3alGMX6Gh2MbOKMXZO.jpg",
+    "candidate": 3,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Leonardo DiCaprio",
+    "tmdb_id": 6193,
+    "profile_path": "/vo4fltT9zZ1kH8nhLetz8MED6jp.jpg",
+    "candidate": 4,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Leonardo DiCaprio",
+    "tmdb_id": 6193,
+    "profile_path": "/nb7e6caBO5BxZ8lyIp9Hzv69oNB.jpg",
+    "candidate": 5,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Denzel Washington",
+    "tmdb_id": 5292,
+    "profile_path": "/jj2Gcobpopokal0YstuCQW0ldJ4.jpg",
+    "candidate": 1,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Denzel Washington",
+    "tmdb_id": 5292,
+    "profile_path": "/cEU2Vrdo83izpGmOvbVAOz5jCof.jpg",
+    "candidate": 2,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Denzel Washington",
+    "tmdb_id": 5292,
+    "profile_path": "/gqWdwCoQP8aL2qL6eZgkFwghp7u.jpg",
+    "candidate": 3,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Denzel Washington",
+    "tmdb_id": 5292,
+    "profile_path": "/8bSw5zpBYFo6zjazSIt4aZmiEjx.jpg",
+    "candidate": 4,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Denzel Washington",
+    "tmdb_id": 5292,
+    "profile_path": "/semwsON3dN3np6cyzlCw7F2YDGe.jpg",
+    "candidate": 5,
+    "folder_id": "special-actors"
+  },
+  {
+    "person": "Alfred Hitchcock",
+    "tmdb_id": 2636,
+    "profile_path": "/osE39XteDT85B6sML8uTXFFv1sb.jpg",
+    "candidate": 1,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Alfred Hitchcock",
+    "tmdb_id": 2636,
+    "profile_path": "/A6YOiHQ48bxbQGFIEULGIsbJi6x.jpg",
+    "candidate": 2,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Alfred Hitchcock",
+    "tmdb_id": 2636,
+    "profile_path": "/ujJqCav79hFf4UVFgPoPp3Lfzo4.jpg",
+    "candidate": 3,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Alfred Hitchcock",
+    "tmdb_id": 2636,
+    "profile_path": "/108fiNM6poRieMg7RIqLJRxdAwG.jpg",
+    "candidate": 4,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Alfred Hitchcock",
+    "tmdb_id": 2636,
+    "profile_path": "/zURkJy1gwUNuVvFN8Emr0f5T2AO.jpg",
+    "candidate": 5,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Stanley Kubrick",
+    "tmdb_id": 240,
+    "profile_path": "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg",
+    "candidate": 1,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Stanley Kubrick",
+    "tmdb_id": 240,
+    "profile_path": "/exfQ6vXXq7rMS5YWb3B88PK39a1.jpg",
+    "candidate": 2,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Stanley Kubrick",
+    "tmdb_id": 240,
+    "profile_path": "/4azoknQJpwC6L0ILxgvNgXUuNOr.jpg",
+    "candidate": 3,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Stanley Kubrick",
+    "tmdb_id": 240,
+    "profile_path": "/lpnyMWomTwper9duSLZCyFwJq3R.jpg",
+    "candidate": 4,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Stanley Kubrick",
+    "tmdb_id": 240,
+    "profile_path": "/6K3ycyLeadkwMUPOCCOUr6OYY13.jpg",
+    "candidate": 5,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Akira Kurosawa",
+    "tmdb_id": 5026,
+    "profile_path": "/ca8fRqLDfTJTCamLKHp70up23ET.jpg",
+    "candidate": 1,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Akira Kurosawa",
+    "tmdb_id": 5026,
+    "profile_path": "/g2iwSho2vJxVz7cbD1FAKAmPD6A.jpg",
+    "candidate": 2,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Akira Kurosawa",
+    "tmdb_id": 5026,
+    "profile_path": "/hLli4aiZRzqBhTda3ZOoqoeCKiK.jpg",
+    "candidate": 3,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Akira Kurosawa",
+    "tmdb_id": 5026,
+    "profile_path": "/gyL0cPAlUGZKWUOhZXGLyeKqBrs.jpg",
+    "candidate": 4,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Akira Kurosawa",
+    "tmdb_id": 5026,
+    "profile_path": "/kasYbHNdzCgKHPph7Rjxzq3GVhW.jpg",
+    "candidate": 5,
+    "folder_id": "specials-diretores-grandes-mestres"
+  },
+  {
+    "person": "Guillermo del Toro",
+    "tmdb_id": 10828,
+    "profile_path": "/gldeyCtKcaqnK1v4Vu9vqayhzUQ.jpg",
+    "candidate": 1,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Guillermo del Toro",
+    "tmdb_id": 10828,
+    "profile_path": "/cWvt8FdPAH0j3QtLzAN1j7ZJJrr.jpg",
+    "candidate": 2,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Guillermo del Toro",
+    "tmdb_id": 10828,
+    "profile_path": "/wpnPWMRasECq6DxtZjSVTZNeGja.jpg",
+    "candidate": 3,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Guillermo del Toro",
+    "tmdb_id": 10828,
+    "profile_path": "/yZeTEOfPYFlVV1hvZJmrJkv4Oqc.jpg",
+    "candidate": 4,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Guillermo del Toro",
+    "tmdb_id": 10828,
+    "profile_path": "/q6IiOcTaaQN554kysBDt8VfPtRp.jpg",
+    "candidate": 5,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Wes Anderson",
+    "tmdb_id": 5655,
+    "profile_path": "/s03CeUeC5yAXyB1acqP0zGNo2SC.jpg",
+    "candidate": 1,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Wes Anderson",
+    "tmdb_id": 5655,
+    "profile_path": "/oKDlhTjORiTQriqoUFJMTgGiwPg.jpg",
+    "candidate": 2,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Wes Anderson",
+    "tmdb_id": 5655,
+    "profile_path": "/b1LH059EGnU01rsZwcqYzNjY7w9.jpg",
+    "candidate": 3,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Wes Anderson",
+    "tmdb_id": 5655,
+    "profile_path": "/dfhay5ryMKh2XToCdvB2utTUWhD.jpg",
+    "candidate": 4,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Wes Anderson",
+    "tmdb_id": 5655,
+    "profile_path": "/nqdzCM3D149kzjn5Mqk4DEc98Cm.jpg",
+    "candidate": 5,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Alfonso Cuarón",
+    "tmdb_id": 11218,
+    "profile_path": "/gaHhrzPfxfc3cbQLkDt54gtP3n1.jpg",
+    "candidate": 1,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Alfonso Cuarón",
+    "tmdb_id": 11218,
+    "profile_path": "/eoCHiXaQzGgx9RiwXnt3k239FLc.jpg",
+    "candidate": 2,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Alfonso Cuarón",
+    "tmdb_id": 11218,
+    "profile_path": "/sKpIHDEKmCDBs4O9sljW99FLVnt.jpg",
+    "candidate": 3,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Alfonso Cuarón",
+    "tmdb_id": 11218,
+    "profile_path": "/5qZJI7lb2tH2cttPKLtLpZT7L5G.jpg",
+    "candidate": 4,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Alfonso Cuarón",
+    "tmdb_id": 11218,
+    "profile_path": "/ckBU795Gs2qHdDaOLTWRoa3fKr9.jpg",
+    "candidate": 5,
+    "folder_id": "specials-diretores-cinema-contemporaneo"
+  },
+  {
+    "person": "Meryl Streep",
+    "tmdb_id": 5064,
+    "profile_path": "/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg",
+    "candidate": 1,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Meryl Streep",
+    "tmdb_id": 5064,
+    "profile_path": "/emAAzyK1rJ6aiMi0wsWYp51EC3h.jpg",
+    "candidate": 2,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Meryl Streep",
+    "tmdb_id": 5064,
+    "profile_path": "/v59FjBat2WXuSYttr1O1FTAh4qZ.jpg",
+    "candidate": 3,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Meryl Streep",
+    "tmdb_id": 5064,
+    "profile_path": "/mwimWeTiLoTKnYBsTy7E5P1IxDC.jpg",
+    "candidate": 4,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Meryl Streep",
+    "tmdb_id": 5064,
+    "profile_path": "/vAzKggFbilf6eG1RY2lj6pdhrKl.jpg",
+    "candidate": 5,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Al Pacino",
+    "tmdb_id": 1158,
+    "profile_path": "/m8HAAjq1T75JypKk0v1FFQn4ysZ.jpg",
+    "candidate": 1,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Al Pacino",
+    "tmdb_id": 1158,
+    "profile_path": "/vfbfcqINRHzXNTenycHIjNO6Va7.jpg",
+    "candidate": 2,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Al Pacino",
+    "tmdb_id": 1158,
+    "profile_path": "/jZjzU3wHXThL6J0eCzrm9pNvOLV.jpg",
+    "candidate": 3,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Al Pacino",
+    "tmdb_id": 1158,
+    "profile_path": "/2dGBb1fOcNdZjtQToVPFxXjm4ke.jpg",
+    "candidate": 4,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Al Pacino",
+    "tmdb_id": 1158,
+    "profile_path": "/qs5KH7A6oH1wVDz0K3yYOzuanE0.jpg",
+    "candidate": 5,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Robert De Niro",
+    "tmdb_id": 380,
+    "profile_path": "/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg",
+    "candidate": 1,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Robert De Niro",
+    "tmdb_id": 380,
+    "profile_path": "/gBFAOYOF1qIC6Xm2LOyah9BqYaW.jpg",
+    "candidate": 2,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Robert De Niro",
+    "tmdb_id": 380,
+    "profile_path": "/t16GxF6tYNcMPdQJfo3afwWOftW.jpg",
+    "candidate": 3,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Robert De Niro",
+    "tmdb_id": 380,
+    "profile_path": "/plQP28L7nrezzP2T450HZTZAEPV.jpg",
+    "candidate": 4,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Robert De Niro",
+    "tmdb_id": 380,
+    "profile_path": "/oZ0dBXubgHlNrI9T4cIiLUZaFT8.jpg",
+    "candidate": 5,
+    "folder_id": "specials-atores-grandes-nomes"
+  },
+  {
+    "person": "Emmanuel Lubezki",
+    "tmdb_id": 4185,
+    "profile_path": "/v5reoqVqGobAVAq4RploSoWD3DZ.jpg",
+    "candidate": 1,
+    "folder_id": "specials-direcao-de-fotografia"
+  },
+  {
+    "person": "Emmanuel Lubezki",
+    "tmdb_id": 4185,
+    "profile_path": "/ytASwKsYbiTHOQs8FjBgmdu8P7x.jpg",
+    "candidate": 2,
+    "folder_id": "specials-direcao-de-fotografia"
+  },
+  {
+    "person": "Roger Deakins",
+    "tmdb_id": 151,
+    "profile_path": "/y6tSqoDvl705BnLELyCuUqQujfv.jpg",
+    "candidate": 1,
+    "folder_id": "specials-direcao-de-fotografia"
+  },
+  {
+    "person": "Roger Deakins",
+    "tmdb_id": 151,
+    "profile_path": "/pSCN7CfILlfQrxX43Kgqrx5mBYQ.jpg",
+    "candidate": 2,
+    "folder_id": "specials-direcao-de-fotografia"
+  },
+  {
+    "person": "Roger Deakins",
+    "tmdb_id": 151,
+    "profile_path": "/yygOAHhiD6nnpwe4VSzVyuEAOWn.jpg",
+    "candidate": 3,
+    "folder_id": "specials-direcao-de-fotografia"
+  },
+  {
+    "person": "Roger Deakins",
+    "tmdb_id": 151,
+    "profile_path": "/qrYyzKq0nJpZPFFQ4May3s7XG3E.jpg",
+    "candidate": 4,
+    "folder_id": "specials-direcao-de-fotografia"
+  },
+  {
+    "person": "Roger Deakins",
+    "tmdb_id": 151,
+    "profile_path": "/c72aCFiGibzQTeiBgublp45HpHK.jpg",
+    "candidate": 5,
+    "folder_id": "specials-direcao-de-fotografia"
+  },
+  {
+    "person": "Hoyte van Hoytema",
+    "tmdb_id": 74401,
+    "profile_path": "/y2HXvac1oPzciwxfdyWc5syThRk.jpg",
+    "candidate": 1,
+    "folder_id": "specials-direcao-de-fotografia"
+  },
+  {
+    "person": "Hoyte van Hoytema",
+    "tmdb_id": 74401,
+    "profile_path": "/3uYbESmX4UoOE1ibk5QAn7fZpuK.jpg",
+    "candidate": 2,
+    "folder_id": "specials-direcao-de-fotografia"
+  },
+  {
+    "person": "Hans Zimmer",
+    "tmdb_id": 947,
+    "profile_path": "/tpQnDeHY15szIXvpnhlprufz4d.jpg",
+    "candidate": 1,
+    "folder_id": "specials-compositores-de-cinema"
+  },
+  {
+    "person": "Hans Zimmer",
+    "tmdb_id": 947,
+    "profile_path": "/aDfoFzO1gF7YTeHpJfya3Wd4xHI.jpg",
+    "candidate": 2,
+    "folder_id": "specials-compositores-de-cinema"
+  },
+  {
+    "person": "Hans Zimmer",
+    "tmdb_id": 947,
+    "profile_path": "/6eDwzNdFZI3xm0sMym8dYytvjqd.jpg",
+    "candidate": 3,
+    "folder_id": "specials-compositores-de-cinema"
+  },
+  {
+    "person": "Hans Zimmer",
+    "tmdb_id": 947,
+    "profile_path": "/4meA2licGfZVAuDiwlc3vIpPCB7.jpg",
+    "candidate": 4,
+    "folder_id": "specials-compositores-de-cinema"
+  },
+  {
+    "person": "Hans Zimmer",
+    "tmdb_id": 947,
+    "profile_path": "/ocnMseJ5GaNOWGkEzFTgGAXUJm4.jpg",
+    "candidate": 5,
+    "folder_id": "specials-compositores-de-cinema"
+  },
+  {
+    "person": "John Williams",
+    "tmdb_id": 491,
+    "profile_path": "/wswitHP5jQNvsIxd6Yypa1Crmn1.jpg",
+    "candidate": 1,
+    "folder_id": "specials-compositores-de-cinema"
+  },
+  {
+    "person": "John Williams",
+    "tmdb_id": 491,
+    "profile_path": "/aw3Kat8SZ8BpXNNBwni0M0XznIR.jpg",
+    "candidate": 2,
+    "folder_id": "specials-compositores-de-cinema"
+  },
+  {
+    "person": "Ennio Morricone",
+    "tmdb_id": 1259,
+    "profile_path": "/lMID2Ovs2PUPLfHhA4YgBbiQJEW.jpg",
+    "candidate": 1,
+    "folder_id": "specials-compositores-de-cinema"
+  },
+  {
+    "person": "Ennio Morricone",
+    "tmdb_id": 1259,
+    "profile_path": "/bp0Kif9FllsyI97X9jaaAKmPzdp.jpg",
+    "candidate": 2,
+    "folder_id": "specials-compositores-de-cinema"
+  },
+  {
+    "person": "Ennio Morricone",
+    "tmdb_id": 1259,
+    "profile_path": "/AnItysU3XsiUpAuBN7gpA1R2aNl.jpg",
+    "candidate": 3,
+    "folder_id": "specials-compositores-de-cinema"
+  },
+  {
+    "person": "Ennio Morricone",
+    "tmdb_id": 1259,
+    "profile_path": "/5CQ9NHVfjKm3WFntEazoxWnhhgB.jpg",
+    "candidate": 4,
+    "folder_id": "specials-compositores-de-cinema"
+  },
+  {
+    "person": "Nora Ephron",
+    "tmdb_id": 9248,
+    "profile_path": "/5m0iu8lT0TVu0nKk5eWOR7w2K0a.jpg",
+    "candidate": 1,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Nora Ephron",
+    "tmdb_id": 9248,
+    "profile_path": "/qG1nPylDETIrgnp9MkM5ZYsIuCu.jpg",
+    "candidate": 2,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Nora Ephron",
+    "tmdb_id": 9248,
+    "profile_path": "/hGqgtvnogbuuoLEVSeDNPhuvXiq.jpg",
+    "candidate": 3,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Nora Ephron",
+    "tmdb_id": 9248,
+    "profile_path": "/qPosM473aULwkCS73JrlntsTTLq.jpg",
+    "candidate": 4,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Nora Ephron",
+    "tmdb_id": 9248,
+    "profile_path": "/tdPD7vwWnDcfv01WV5bu83WtFus.jpg",
+    "candidate": 5,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Aaron Sorkin",
+    "tmdb_id": 13520,
+    "profile_path": "/rcRPzHLGQIKZ6BWu5EVeDFDy75Y.jpg",
+    "candidate": 1,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Aaron Sorkin",
+    "tmdb_id": 13520,
+    "profile_path": "/siaVVapMA9gtR7taq4AlAsPrhNS.jpg",
+    "candidate": 2,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Aaron Sorkin",
+    "tmdb_id": 13520,
+    "profile_path": "/hGkusztbd1rb23QFAjvpJxKSTAU.jpg",
+    "candidate": 3,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Aaron Sorkin",
+    "tmdb_id": 13520,
+    "profile_path": "/26kuOFfR2RgcNqq6fm2qdWq0kyI.jpg",
+    "candidate": 4,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Aaron Sorkin",
+    "tmdb_id": 13520,
+    "profile_path": "/bE1tB97xJslmTvbMTYSJVyE7i8Z.jpg",
+    "candidate": 5,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Charlie Kaufman",
+    "tmdb_id": 202,
+    "profile_path": "/75aOpLBpvdtQM3BkWGFUvMs6LvH.jpg",
+    "candidate": 1,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Charlie Kaufman",
+    "tmdb_id": 202,
+    "profile_path": "/vbIFX7WTLDUMYQMFEvnXsBUTDMj.jpg",
+    "candidate": 2,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Charlie Kaufman",
+    "tmdb_id": 202,
+    "profile_path": "/tH9XNsaXrDBcrHNbiHqQ9BVHWLU.jpg",
+    "candidate": 3,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Charlie Kaufman",
+    "tmdb_id": 202,
+    "profile_path": "/sia9iEjksBXDkk6qGdG3MQbzyS5.jpg",
+    "candidate": 4,
+    "folder_id": "specials-roteiristas"
+  },
+  {
+    "person": "Charlie Kaufman",
+    "tmdb_id": 202,
+    "profile_path": "/fV3jgR6Cy9qAgPJsV5NmF988E1A.jpg",
+    "candidate": 5,
+    "folder_id": "specials-roteiristas"
+  }
+]
