@@ -13,19 +13,25 @@
     "list_name": "Nuvio Spotlight: The Headliner",
     "list_fingerprint": "607ed13f2db3f27eda3dde2a0d816ff015cd1d5ade1db1719a9e363241499254",
     "list_count": 40,
+    "selection_revision": 2,
     "source": {
       "type": "movie",
       "id": 745,
       "name": "O Sexto Sentido",
-      "path": "/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg"
+      "path": "/grG6sAPaJXcm2bHOzzKAFt0xhUn.jpg"
     },
     "crop_center": [
-      0.62,
+      0.609,
       0.5
     ],
     "fade_px": 265,
-    "source_face": null,
-    "sha256": "a8986fc4cf8c1263d7fd28d182041a356d6a1cf5c8d11b5fe8e7e43b82f64cb8"
+    "source_face": [
+      755,
+      503,
+      95,
+      95
+    ],
+    "sha256": "bd78b500a90542e4fe02ec21a6fcda0fce73561e30bf42084ab6eb013bc51164"
   },
   {
     "id": "spotlight-diretor-em-destaque",
@@ -41,6 +47,7 @@
     "list_name": "Nuvio Spotlight: The Visionary",
     "list_fingerprint": "37ba9d977911d162730a2f8c2b9c50588567ce9a7eaf7b8ceb4017ce58ec2d0f",
     "list_count": 40,
+    "selection_revision": 2,
     "source": {
       "type": "person",
       "id": 2662,
@@ -89,19 +96,25 @@
     "list_name": "Nuvio Spotlight: The Powerhouse",
     "list_fingerprint": "ab69c841bd7f5e6ca1b8f603d6cec4e5102a16374a97ecea5ad643449184bc39",
     "list_count": 48,
+    "selection_revision": 2,
     "source": {
       "type": "movie",
       "id": 550,
       "name": "Clube da Luta",
-      "path": "/c6OLXfKAk5BKeR6broC8pYiCquX.jpg"
+      "path": "/rr7E0NoGKxvbkb89eR1GwfoYjpA.jpg"
     },
     "crop_center": [
-      0.62,
+      0.108,
       0.5
     ],
     "fade_px": 265,
-    "source_face": null,
-    "sha256": "6020afd73625289a63b0e0432c5c8bce21571cdf11ce5e178558b760e7058cf5"
+    "source_face": [
+      397,
+      277,
+      272,
+      272
+    ],
+    "sha256": "97caaeb5efa11f26b66ebdf3b51a38354f6babbf98a0365dfcaa90dfee341c7a"
   },
   {
     "id": "spotlight-saga-em-destaque",
@@ -117,19 +130,25 @@
     "list_name": "Nuvio Spotlight: The Saga",
     "list_fingerprint": "6b621a49099af918f04d680c6ca898d107e3ba6a02fe5f14010bc7027d6071b9",
     "list_count": 5,
+    "selection_revision": 2,
     "source": {
       "type": "movie",
       "id": 562,
       "name": "Duro de Matar",
-      "path": "/uNfsaypC3jeSkNhN2ulMEE5926.jpg"
+      "path": "/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg"
     },
     "crop_center": [
-      0.62,
+      0.9008,
       0.5
     ],
     "fade_px": 265,
-    "source_face": null,
-    "sha256": "c2426dbb36c60fc14497a26b1910009b28b7340ab77941e2a1cf62ce9c219f89"
+    "source_face": [
+      794,
+      125,
+      331,
+      331
+    ],
+    "sha256": "b7284823516fd2608732873e51457575b6578cb4e344e84585e00815b35f2023"
   },
   {
     "id": "spotlight-pulso-cultural",
@@ -145,6 +164,7 @@
     "list_name": "Nuvio Spotlight: The Cultural Pulse",
     "list_fingerprint": "7069f18dd6043a18bac75325524b3e541d722827fe12df7ae9a3cf8952f111f4",
     "list_count": 28,
+    "selection_revision": 2,
     "source": {
       "type": "movie",
       "id": 1585,
@@ -178,6 +198,7 @@
     "list_name": "Nuvio Spotlight: The Prestige Darling",
     "list_fingerprint": "7a0c0efda873cfd1e830eacd478f0190561c7e351a78337c7b55557e8a47686b",
     "list_count": 30,
+    "selection_revision": 2,
     "source": {
       "type": "movie",
       "id": 629,
@@ -206,6 +227,7 @@
     "list_name": "Nuvio Spotlight: The Living Legend",
     "list_fingerprint": "92f0bfaf9380da880c0c4c6ca9dc17cd4d940168abc6b181306f4b4f398a20da",
     "list_count": 40,
+    "selection_revision": 2,
     "source": {
       "type": "person",
       "id": 3895,
@@ -254,23 +276,19 @@
     "list_name": "Nuvio Spotlight: Retro Rewind",
     "list_fingerprint": "4b779004bc74aac70a281dd846f866c1d23ffd25a83d8bc5c3b1d9bc95a37a96",
     "list_count": 30,
+    "selection_revision": 2,
     "source": {
       "type": "movie",
-      "id": 1585,
-      "name": "A Felicidade Não Se Compra",
-      "path": "/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg"
+      "id": 765897,
+      "name": "Invencível",
+      "path": "/w93509Dz3Cq5hwlQ1UE9IpTNV5T.jpg"
     },
     "crop_center": [
-      0.0,
+      0.62,
       0.5
     ],
     "fade_px": 265,
-    "source_face": [
-      347,
-      441,
-      147,
-      147
-    ],
-    "sha256": "b38045942b4a50a222ccac4ebc42d0bcdf9a8412b2677bcd7827e3d7ac35487a"
+    "source_face": null,
+    "sha256": "c77e9d53cb7d291fe757b3b21ce169e3b0ca5a700858326e79215d8eb1572362"
   }
 ]
