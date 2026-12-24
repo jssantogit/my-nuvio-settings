@@ -10,6 +10,12 @@ hub_path=ROOT/'docs/brand-hub-consolidation/summary.json'
 hub_events=[]
 if hub_path.exists():
  summary=read('docs/brand-hub-consolidation/summary.json');ledger=read('docs/brand-hub-consolidation/source-ledger.json');hub_events=read('docs/brand-hub-consolidation/migration-events.json')
+repair_path=ROOT/'docs/collections-v2-functional-repair/summary.json'
+repair_applied=repair_path.exists()
+if repair_applied:
+ repair_summary=read('docs/collections-v2-functional-repair/summary.json')
+ summary=dict(summary,final_sources=repair_summary['final_sources'])
+ ledger=read('docs/collections-v2-functional-repair/source-ledger.json')
 covers=read('config/collections-v2-cover-status.json');manifest=read('config/cover-typography-manifest.json')
 F={f['id']:(h,f) for h in new for f in h['folders']};O={f['id']:(h,f) for h in old for f in h['folders']}
 def sig(s):
@@ -83,8 +89,22 @@ changed=set(oid for e in events if e['kind'] in ('filter','dedup_within') for oi
 split_prior={tuple(v) for e in hub_events if e['kind']=='split_company_union' for v in e.get('prior',[])}
 for oid,ts in old_ledger.items():
  if any((t['folder'],t['source_index']) in split_prior for t in ts):changed.add(oid)
+retired={}
+if repair_applied:
+ retired=read('docs/collections-v2-functional-repair/retired-origins.json')
+ changed.update(read('docs/collections-v2-functional-repair/changed-origins.json'))
+ assert len(ledger)==1407 and repair_summary['all_folders_and_cover_fields_unchanged']
+ assert repair_summary['active_origin_count']+repair_summary['retired_origin_count']==1407
+ import importlib.util
+ spec=importlib.util.spec_from_file_location('repair',ROOT/'scripts/repair-collections-v2.py');repair=importlib.util.module_from_spec(spec);spec.loader.exec_module(repair)
+ effective_keys=[repair.effective(s) for h,f in F.values() for s in f['sources']]
+ assert len(set(effective_keys))==len(effective_keys)
+ assert all(s.get('tmdbSourceType')!='COMPANY' for _,f in F.values() for s in f['sources'])
+ assert all(s.get('sortBy')!='original' for _,f in F.values() for s in f['sources'] if s.get('tmdbSourceType')=='DISCOVER')
 for oid,targets in ledger.items():
- assert targets
+ if not targets:
+  assert repair_applied and oid in retired and retired[oid],oid
+  continue
  mapped=[]
  for t in targets:
   actual=sig(F[t['folder']][1]['sources'][t['source_index']-1]);assert actual==t['signature'];mapped.append(actual)

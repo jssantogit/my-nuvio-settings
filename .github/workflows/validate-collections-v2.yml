@@ -13,6 +13,8 @@ on:
       - docs/centered-brand-logos/artwork.json
       - docs/brand-hub-consolidation/**
       - docs/collections-v2-hub-split/**
+      - docs/collections-v2-functional-repair/**
+      - scripts/repair-collections-v2.py
       - scripts/repartition-collections-v2-hubs.py
       - docs/tv-programs-production/**
       - docs/film-series-transmission-production/**
@@ -52,9 +54,14 @@ jobs:
           else
             cp /tmp/brand-consolidated/collections-v2.json /tmp/brand-consolidated/repartitioned.json
           fi
+          if test -f docs/collections-v2-functional-repair/summary.json; then
+            python scripts/repair-collections-v2.py /tmp/brand-consolidated/repartitioned.json --output /tmp/brand-consolidated/repaired.json
+          else
+            cp /tmp/brand-consolidated/repartitioned.json /tmp/brand-consolidated/repaired.json
+          fi
           python - <<'PY'
           import json
-          a=json.load(open('/tmp/brand-consolidated/repartitioned.json'))
+          a=json.load(open('/tmp/brand-consolidated/repaired.json'))
           b=json.load(open('config/collections-v2.json'))
           for data in (a,b):
               for h in data:
