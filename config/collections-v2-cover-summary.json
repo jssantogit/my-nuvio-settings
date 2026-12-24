@@ -1,9 +1,9 @@
 {
   "total": 337,
   "counts": {
-    "approved": 291,
-    "legacy": 11,
-    "pending": 35
+    "approved": 303,
+    "legacy": 10,
+    "pending": 24
   },
   "sections": [
     {
@@ -101,8 +101,7 @@
       "id": "hub-brazil",
       "title": "Cinema Brasileiro",
       "counts": {
-        "legacy": 1,
-        "pending": 11
+        "approved": 12
       }
     },
     {

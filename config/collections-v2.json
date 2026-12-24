@@ -42437,13 +42437,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/epocas-paises-autores/special-brazil-v1.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/cinema-brasileiro/special-brazil-v2-brasil-em-cena.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp"
@@ -42555,13 +42555,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/cinema-brasileiro/brazil-cinema-contemporaneo-v2-brasil-em-cena.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -42673,13 +42673,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/cinema-brasileiro/brazil-classicos-brasileiros-v2-brasil-em-cena.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -42791,13 +42791,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/cinema-brasileiro/brazil-comedia-brasileira-v2-brasil-em-cena.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -42909,13 +42909,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/cinema-brasileiro/brazil-drama-brasileiro-v2-brasil-em-cena.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -43027,13 +43027,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/cinema-brasileiro/brazil-crime-e-suspense-brasileiro-v2-brasil-em-cena.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -43145,13 +43145,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/cinema-brasileiro/brazil-documentarios-brasileiros-v2-brasil-em-cena.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -43263,13 +43263,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/cinema-brasileiro/brazil-series-brasileiras-v2-brasil-em-cena.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -43381,13 +43381,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/cinema-brasileiro/brazil-novelas-brasileiras-v2-brasil-em-cena.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -43567,13 +43567,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/cinema-brasileiro/brazil-animacao-brasileira-v2-brasil-em-cena.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -43719,13 +43719,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/cinema-brasileiro/brazil-programas-brasileiros-v2-brasil-em-cena.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
@@ -43837,13 +43837,13 @@
             "tmdbSourceType": "DISCOVER"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": null,
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": null,
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/cinema-brasileiro/brazil-cinema-de-outros-tempos-v2-brasil-em-cena.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": null
