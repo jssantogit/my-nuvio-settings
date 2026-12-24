@@ -1,0 +1,28 @@
+name: Review franchise wordmark variants
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - scripts/source-franchise-wordmark-candidates.py
+      - .github/workflows/source-franchise-wordmark-candidates.yml
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - run: python scripts/source-franchise-wordmark-candidates.py
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - run: |
+          git add docs/franchises-pilot/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Source authentic wordmark alternatives"
+          git push origin HEAD
