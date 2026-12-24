@@ -1,0 +1,697 @@
+{
+  "directorial debut": [
+    {
+      "id": 354950,
+      "name": "directorial debut",
+      "total": 14,
+      "sample": [
+        {
+          "id": 1111750,
+          "title": "Goodbye Julia",
+          "votes": 27,
+          "genres": [
+            80,
+            18
+          ]
+        },
+        {
+          "id": 1536433,
+          "title": "Sad Girlz",
+          "votes": 13,
+          "genres": [
+            18
+          ]
+        },
+        {
+          "id": 524635,
+          "title": "The Chronology of Water",
+          "votes": 109,
+          "genres": [
+            18
+          ]
+        },
+        {
+          "id": 530074,
+          "title": "A Self-Induced Hallucination",
+          "votes": 13,
+          "genres": [
+            99,
+            27
+          ]
+        },
+        {
+          "id": 1518204,
+          "title": "Allen",
+          "votes": 92,
+          "genres": [
+            878,
+            12,
+            35
+          ]
+        },
+        {
+          "id": 437557,
+          "title": "Blockers",
+          "votes": 2213,
+          "genres": [
+            35
+          ]
+        },
+        {
+          "id": 1662414,
+          "title": "Propeller One-Way Night Coach",
+          "votes": 65,
+          "genres": [
+            12,
+            18,
+            10751
+          ]
+        },
+        {
+          "id": 1465557,
+          "title": "Our Hero, Balthazar",
+          "votes": 33,
+          "genres": [
+            18,
+            35
+          ]
+        },
+        {
+          "id": 1380316,
+          "title": "Is God Is",
+          "votes": 177,
+          "genres": [
+            53,
+            18
+          ]
+        },
+        {
+          "id": 1270041,
+          "title": "Bring the Law",
+          "votes": 11,
+          "genres": [
+            28,
+            53
+          ]
+        }
+      ]
+    }
+  ],
+  "director debut": [],
+  "feature film debut": [],
+  "hidden gem": [
+    {
+      "id": 305349,
+      "name": "hidden gem",
+      "total": 1,
+      "sample": [
+        {
+          "id": 23986,
+          "title": "Cremaster 3",
+          "votes": 36,
+          "genres": [
+            18,
+            14
+          ]
+        }
+      ]
+    }
+  ],
+  "underrated": [
+    {
+      "id": 291717,
+      "name": "underrated",
+      "total": 1,
+      "sample": [
+        {
+          "id": 23437,
+          "title": "A Nightmare on Elm Street",
+          "votes": 3053,
+          "genres": [
+            27,
+            9648,
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "id": 309426,
+      "name": "understated",
+      "total": 65,
+      "sample": [
+        {
+          "id": 10681,
+          "title": "WALL·E",
+          "votes": 21424,
+          "genres": [
+            16,
+            10751,
+            878
+          ]
+        },
+        {
+          "id": 30017,
+          "title": "Close-Up",
+          "votes": 490,
+          "genres": [
+            80,
+            18
+          ]
+        },
+        {
+          "id": 314365,
+          "title": "Spotlight",
+          "votes": 9190,
+          "genres": [
+            18,
+            36
+          ]
+        },
+        {
+          "id": 60567,
+          "title": "The Big City",
+          "votes": 115,
+          "genres": [
+            18
+          ]
+        },
+        {
+          "id": 11898,
+          "title": "Kind Hearts and Coronets",
+          "votes": 648,
+          "genres": [
+            35,
+            80
+          ]
+        },
+        {
+          "id": 10377,
+          "title": "My Cousin Vinny",
+          "votes": 2064,
+          "genres": [
+            35,
+            18
+          ]
+        },
+        {
+          "id": 629542,
+          "title": "The Bad Guys",
+          "votes": 2796,
+          "genres": [
+            28,
+            12,
+            16,
+            35,
+            80,
+            10751
+          ]
+        },
+        {
+          "id": 472516,
+          "title": "The Moment You Fall in Love",
+          "votes": 141,
+          "genres": [
+            18,
+            16,
+            10749,
+            35
+          ]
+        },
+        {
+          "id": 1506401,
+          "title": "The Child",
+          "votes": 34,
+          "genres": [
+            18
+          ]
+        },
+        {
+          "id": 947502,
+          "title": "In Waves",
+          "votes": 52,
+          "genres": [
+            16,
+            18,
+            10749
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14785,
+      "name": "underwater",
+      "total": 101,
+      "sample": [
+        {
+          "id": 689242,
+          "title": "Diving with Dolphins",
+          "votes": 22,
+          "genres": [
+            99
+          ]
+        },
+        {
+          "id": 682110,
+          "title": "My Octopus Teacher",
+          "votes": 1141,
+          "genres": [
+            99
+          ]
+        },
+        {
+          "id": 12,
+          "title": "Finding Nemo",
+          "votes": 21413,
+          "genres": [
+            16,
+            10751,
+            12
+          ]
+        },
+        {
+          "id": 890601,
+          "title": "Puff: Wonders of the Reef",
+          "votes": 109,
+          "genres": [
+            99
+          ]
+        },
+        {
+          "id": 1058647,
+          "title": "The Deepest Breath",
+          "votes": 204,
+          "genres": [
+            99
+          ]
+        },
+        {
+          "id": 776553,
+          "title": "Playing with Sharks",
+          "votes": 14,
+          "genres": [
+            99
+          ]
+        },
+        {
+          "id": 13894,
+          "title": "Sharkwater",
+          "votes": 69,
+          "genres": [
+            99
+          ]
+        },
+        {
+          "id": 152113,
+          "title": "Planet Ocean",
+          "votes": 67,
+          "genres": [
+            99
+          ]
+        },
+        {
+          "id": 570973,
+          "title": "Last Breath",
+          "votes": 128,
+          "genres": [
+            99
+          ]
+        },
+        {
+          "id": 43904,
+          "title": "L'Atalante",
+          "votes": 494,
+          "genres": [
+            35,
+            18,
+            10749
+          ]
+        }
+      ]
+    }
+  ],
+  "miniseries": [
+    {
+      "id": 11162,
+      "name": "miniseries",
+      "total": 1430,
+      "sample": [
+        {
+          "id": 302162,
+          "title": "Song of the Samurai - Chapter: Youthful Days in Edo",
+          "votes": 27,
+          "genres": [
+            10759
+          ]
+        },
+        {
+          "id": 253296,
+          "title": "Century of Love",
+          "votes": 57,
+          "genres": [
+            18,
+            10765,
+            10759
+          ]
+        },
+        {
+          "id": 76546,
+          "title": "Penguins: Spy in the Huddle",
+          "votes": 12,
+          "genres": [
+            99
+          ]
+        },
+        {
+          "id": 220398,
+          "title": "Destiny Seeker",
+          "votes": 26,
+          "genres": [
+            18,
+            35
+          ]
+        },
+        {
+          "id": 21586,
+          "title": "Hot Wind",
+          "votes": 11,
+          "genres": [
+            35
+          ]
+        },
+        {
+          "id": 19406,
+          "title": "The Story of India",
+          "votes": 11,
+          "genres": [
+            99
+          ]
+        },
+        {
+          "id": 222241,
+          "title": "Laws of Attraction",
+          "votes": 18,
+          "genres": [
+            80,
+            18
+          ]
+        },
+        {
+          "id": 67170,
+          "title": "Zindagi Gulzar Hai",
+          "votes": 18,
+          "genres": [
+            18,
+            10751
+          ]
+        },
+        {
+          "id": 233732,
+          "title": "All the Love Our Hearts Carry",
+          "votes": 16,
+          "genres": [
+            18,
+            9648
+          ]
+        },
+        {
+          "id": 240591,
+          "title": "Love for Love's Sake",
+          "votes": 41,
+          "genres": [
+            18,
+            10765
+          ]
+        }
+      ]
+    }
+  ],
+  "limited series": [],
+  "independent film": [
+    {
+      "id": 281237,
+      "name": "independent film",
+      "total": 463,
+      "sample": [
+        {
+          "id": 1157251,
+          "title": "My Last Best Friend",
+          "votes": 36,
+          "genres": [
+            18,
+            9648
+          ]
+        },
+        {
+          "id": 1206988,
+          "title": "A Tribe Called Judah",
+          "votes": 12,
+          "genres": [
+            35,
+            80
+          ]
+        },
+        {
+          "id": 1596332,
+          "title": "American Doctor",
+          "votes": 15,
+          "genres": [
+            99,
+            10752
+          ]
+        },
+        {
+          "id": 45139,
+          "title": "Jesus",
+          "votes": 259,
+          "genres": [
+            18
+          ]
+        },
+        {
+          "id": 1765072,
+          "title": "You Can See Everything",
+          "votes": 639,
+          "genres": [
+            99
+          ]
+        },
+        {
+          "id": 1186532,
+          "title": "The Forge",
+          "votes": 371,
+          "genres": [
+            18,
+            10751
+          ]
+        },
+        {
+          "id": 1339713,
+          "title": "Obsession",
+          "votes": 7116,
+          "genres": [
+            27,
+            53
+          ]
+        },
+        {
+          "id": 1167307,
+          "title": "David",
+          "votes": 215,
+          "genres": [
+            16,
+            10751,
+            18,
+            36,
+            12
+          ]
+        },
+        {
+          "id": 1000837,
+          "title": "I'm Still Here",
+          "votes": 1277,
+          "genres": [
+            18,
+            36
+          ]
+        },
+        {
+          "id": 1358381,
+          "title": "Finding Faith",
+          "votes": 10,
+          "genres": [
+            18,
+            53,
+            10770
+          ]
+        }
+      ]
+    },
+    {
+      "id": 360004,
+      "name": "scottish independent film",
+      "total": 0,
+      "sample": []
+    },
+    {
+      "id": 358868,
+      "name": "telugu independent film",
+      "total": 0,
+      "sample": []
+    },
+    {
+      "id": 370508,
+      "name": "utah independent film",
+      "total": 0,
+      "sample": []
+    },
+    {
+      "id": 370509,
+      "name": "colorado independent film",
+      "total": 0,
+      "sample": []
+    },
+    {
+      "id": 370510,
+      "name": "denver independent film",
+      "total": 0,
+      "sample": []
+    },
+    {
+      "id": 373727,
+      "name": "uk independent film",
+      "total": 0,
+      "sample": []
+    },
+    {
+      "id": 388723,
+      "name": "pakistani independent film",
+      "total": 0,
+      "sample": []
+    }
+  ],
+  "cult film": [
+    {
+      "id": 374649,
+      "name": "cult film",
+      "total": 2,
+      "sample": [
+        {
+          "id": 540,
+          "title": "D.E.B.S.",
+          "votes": 684,
+          "genres": [
+            28,
+            35,
+            10749
+          ]
+        },
+        {
+          "id": 24018,
+          "title": "Glen or Glenda?",
+          "votes": 166,
+          "genres": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": 365278,
+      "name": "multfilm",
+      "total": 0,
+      "sample": []
+    },
+    {
+      "id": 335552,
+      "name": "film cut",
+      "total": 0,
+      "sample": []
+    }
+  ],
+  "8660201": {
+    "name": "Top Streaming Movies Combined",
+    "description": "Updated frequently based on combined://movies. Last updated August 10, 2026.",
+    "count": 146,
+    "sample": [
+      "The Last House",
+      "Obsession",
+      "The Devil's Mouth",
+      "Avatar Aang: The Last Airbender",
+      "Masters of the Universe",
+      "Project Hail Mary",
+      "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "Mortal Kombat II",
+      "The Devil Wears Prada 2",
+      "Avatar: Fire and Ash"
+    ]
+  },
+  "8658982": {
+    "name": "Mubi US - Top Rated Movies",
+    "description": "Curated list of Top Rated on Mubi (US). Updated frequently. Last updated August 28, 2026.",
+    "count": 13,
+    "sample": [
+      "Paths of Glory",
+      "Dancer in the Dark",
+      "Dogville",
+      "The Killing",
+      "The Fall",
+      "We Need to Talk About Kevin",
+      "Enter the Void",
+      "The Substance",
+      "The Way Back",
+      "Camp X-Ray"
+    ]
+  },
+  "8658958": {
+    "name": "Criterion US - Top Rated Movies",
+    "description": "Curated list of Top Rated on Criterion (US). Updated frequently. Last updated August 28, 2026.",
+    "count": 55,
+    "sample": [
+      "The Silence of the Lambs",
+      "The Great Dictator",
+      "Modern Times",
+      "City Lights",
+      "The Kid",
+      "Paris, Texas",
+      "The Elephant Man",
+      "Amadeus",
+      "The Gold Rush",
+      "The Night of the Hunter"
+    ]
+  },
+  "8658983": {
+    "name": "Mubi US - Popular Movies",
+    "description": "Curated list of Most Popular on Mubi (US). Updated frequently. Last updated August 28, 2026.",
+    "count": 46,
+    "sample": [
+      "Rosebush Pruning",
+      "The Substance",
+      "Die My Love",
+      "Wasteman",
+      "Father Mother Sister Brother",
+      "The History of Sound",
+      "The Mastermind",
+      "Hundreds of Beavers",
+      "Bird",
+      "Plainclothes"
+    ]
+  },
+  "8687275": {
+    "name": "Nuvio Spotlight: The Headliner",
+    "description": "Permanent Nuvio Spotlight List for The Headliner - Dynamic automated rotation. Do not edit by hand.",
+    "count": 40,
+    "sample": [
+      "The Sixth Sense",
+      "Die Hard",
+      "The Fifth Element",
+      "Unbreakable",
+      "Twelve Monkeys",
+      "Sin City",
+      "Armageddon",
+      "RED",
+      "A Good Day to Die Hard",
+      "Die Hard 2"
+    ]
+  }
+}
