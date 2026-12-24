@@ -151,7 +151,6 @@ def render(row,session):
  assert all(f[0]>=box[2]+24 for f in faces),(id,box,faces)
  im=background(color,(980,410)).convert("RGBA")
  for i in (0,1):im.alpha_composite(layers[i])
- ay*=1-smooth((yy-(faces[1][3]+12))/28);head.putalpha(Image.fromarray(np.round(ay).astype('uint8')));im.alpha_composite(head)
  im=im.convert("RGB");title(im,t);dest=OUT/(id+".webp");im.save(dest,quality=94,method=6)
  r=dict(old,sources=chosen,portrait_boxes=boxes,face_boxes=faces,title_box=box,title_rendered=True,display_title=t.replace("\n"," "),title_separator=False,portrait_count=2,matting_model="isnet-general-use + u2net_human_seg body fusion",title_to_art_horizontal_gap_px=min(b[0] for b in boxes)-box[2],sha256=hashlib.sha256(dest.read_bytes()).hexdigest(),candidate_path=str(dest.relative_to(ROOT)))
  r["edge_treatment"]="Two larger independent portraits, no outlines or overlapping faces; source crop transitions confined to lower clothing; anchored to lower-right."
