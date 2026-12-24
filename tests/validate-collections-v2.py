@@ -118,6 +118,13 @@ if tv_path.exists():
  assert all(r['font_px']==68 and r['layout']=='tv-programs-graphic' and r['dimensions']==[1280,720] and r['title_to_art_horizontal_gap_px']>=72 for r in tv_art.values())
  CM.update(tv_art)
 
+trans_path=ROOT/'docs/film-series-transmission-production/artwork.json'
+if trans_path.exists():
+ trans_art={r['id']:r for r in read('docs/film-series-transmission-production/artwork.json')}
+ assert len(trans_art)==7 and set(trans_art)=={f['id'] for h in new if h['id'] in ('hub-movies','hub-series') for f in h['folders']}
+ assert all(r['font_px']==68 and r['layout']=='diagonal-transmission-clean' and r['signal_icon'] is False and r['dimensions']==[1280,720] and r['title_to_art_horizontal_gap_px']>=72 and r['source']['backdrop_path'] for r in trans_art.values())
+ CM.update(trans_art)
+
 prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
 for c in covers:
  h,f=F[c['folder_id']]

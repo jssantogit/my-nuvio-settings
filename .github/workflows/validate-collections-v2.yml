@@ -13,6 +13,7 @@ on:
       - docs/centered-brand-logos/artwork.json
       - docs/brand-hub-consolidation/**
       - docs/tv-programs-production/**
+      - docs/film-series-transmission-production/**
       - scripts/consolidate-brand-hub.py
       - scripts/render-brand-hub-logos.py
       - scripts/render-centered-brand-logos.py
