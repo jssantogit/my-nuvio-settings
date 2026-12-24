@@ -14,6 +14,8 @@ on:
       - docs/brand-hub-consolidation/**
       - docs/collections-v2-hub-split/**
       - docs/collections-v2-functional-repair/**
+      - docs/collections-v2-editorial/**
+      - scripts/reorganize-collections-v2.py
       - scripts/repair-collections-v2.py
       - scripts/repartition-collections-v2-hubs.py
       - docs/tv-programs-production/**
@@ -59,9 +61,14 @@ jobs:
           else
             cp /tmp/brand-consolidated/repartitioned.json /tmp/brand-consolidated/repaired.json
           fi
+          if test -f docs/collections-v2-editorial/summary.json; then
+            python scripts/reorganize-collections-v2.py /tmp/brand-consolidated/repaired.json --output /tmp/brand-consolidated/editorial.json
+          else
+            cp /tmp/brand-consolidated/repaired.json /tmp/brand-consolidated/editorial.json
+          fi
           python - <<'PY'
           import json
-          a=json.load(open('/tmp/brand-consolidated/repaired.json'))
+          a=json.load(open('/tmp/brand-consolidated/editorial.json'))
           b=json.load(open('config/collections-v2.json'))
           for data in (a,b):
               for h in data:

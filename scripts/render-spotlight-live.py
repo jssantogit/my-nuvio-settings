@@ -13,7 +13,7 @@ OUT=ROOT/"covers/destaques";OUT.mkdir(exist_ok=True)
 PREFIX="https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/"
 FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf";F=ImageFont.truetype(FONT,68)
 CASCADE=cv2.CascadeClassifier(cv2.data.haarcascades+"haarcascade_frontalface_default.xml")
-LINES={"Em destaque":["Em destaque"],"Diretor em destaque":["Diretor em","destaque"],"Artista em destaque":["Artista em","destaque"],"Saga em destaque":["Saga em","destaque"],"Pulso cultural":["Pulso","cultural"],"Cinema de prestígio":["Cinema de","prestígio"],"Lendas do cinema":["Lendas","do cinema"],"Sessão nostalgia":["Sessão","nostalgia"]}
+LINES={"Seleção editorial":["Seleção","editorial"],"Em destaque":["Em destaque"],"Diretor em destaque":["Diretor em","destaque"],"Artista em destaque":["Artista em","destaque"],"Saga em destaque":["Saga em","destaque"],"Pulso cultural":["Pulso","cultural"],"Cinema de prestígio":["Cinema de","prestígio"],"Lendas do cinema":["Lendas","do cinema"],"Sessão nostalgia":["Sessão","nostalgia"]}
 def read(p):return json.loads(p.read_text())
 def write(p,x):p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+"\n")
 def identity(item):return (item.get("media_type") or "movie",item["id"])
@@ -108,7 +108,7 @@ def main():
   for folder in folders:
    id=folder["id"];lid,name,fp,items,ranked=read_list(folder);dest=OUT/(id+"-v4-type68-live.webp");path=str(dest.relative_to(ROOT))
    prev=old.get(id)
-   if prev and prev.get("selection_revision")==2 and (prev["source"]["type"],prev["source"]["id"]) not in used and prev["list_fingerprint"]==fp and dest.is_file() and hashlib.sha256(dest.read_bytes()).hexdigest()==prev["sha256"]:
+   if prev and prev.get("title")==folder["title"] and prev.get("selection_revision")==2 and (prev["source"]["type"],prev["source"]["id"]) not in used and prev["list_fingerprint"]==fp and dest.is_file() and hashlib.sha256(dest.read_bytes()).hexdigest()==prev["sha256"]:
     manifest.append(prev);used.add((prev['source']['type'],prev['source']['id']));continue
    p,asset=choose(folder,items,ranked,used);used.add((asset['type'],asset['id']));im,cx,fade,fb=compose(folder,p,asset)
    file=tmp/dest.name;im.save(file,"WEBP",quality=93,method=5)

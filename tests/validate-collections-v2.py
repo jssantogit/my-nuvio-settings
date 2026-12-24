@@ -16,6 +16,12 @@ if repair_applied:
  repair_summary=read('docs/collections-v2-functional-repair/summary.json')
  summary=dict(summary,final_sources=repair_summary['final_sources'])
  ledger=read('docs/collections-v2-functional-repair/source-ledger.json')
+editorial_path=ROOT/'docs/collections-v2-editorial/summary.json'
+editorial_applied=editorial_path.exists()
+if editorial_applied:
+ editorial_summary=read('docs/collections-v2-editorial/summary.json');editorial_plan=read('docs/collections-v2-editorial/plan.json')
+ summary=dict(summary,final_sources=editorial_summary['final_sources'],final_folders=editorial_summary['final_folders'])
+ ledger=read('docs/collections-v2-editorial/source-ledger.json')
 covers=read('config/collections-v2-cover-status.json');manifest=read('config/cover-typography-manifest.json')
 F={f['id']:(h,f) for h in new for f in h['folders']};O={f['id']:(h,f) for h in old for f in h['folders']}
 def sig(s):
@@ -48,6 +54,8 @@ if split_applied:
   if h['id'] in groups:
    for g in groups[h['id']]:expected.append(dict(meta,id=g['id'],title=g['title']))
   else:expected.append(meta)
+ if editorial_applied:
+  byid={h['id']:h for h in expected};expected=[byid[id] for id in editorial_plan['order']];byid['hub-spotlight']['pinToTop']=False
  assert expected==[{k:v for k,v in h.items() if k!='folders'} for h in new]
  for parent,parts in groups.items():
   for g in parts:
@@ -56,7 +64,7 @@ if split_applied:
  assert audit['pre_sections']==15 and audit['post_sections']==19 and audit['folders']==337 and audit['sources']==1318
  assert audit['pre_folder_digest']==audit['post_folder_digest']
  assert F['special-awards'][0]['id']=='hub-discover'
- assert len(next(h for h in new if h['id']=='hub-discover')['folders'])==10
+ assert len(next(h for h in new if h['id']=='hub-discover')['folders'])==(7 if editorial_applied else 10)
  assert [len(next(h for h in new if h['id']==g['id'])['folders']) for g in groups['hub-streaming']]==[23,31,23]
  assert [len(next(h for h in new if h['id']==g['id'])['folders']) for g in groups['hub-specials']]==[9,16,8]
 else:
@@ -64,7 +72,7 @@ else:
 if hub_path.exists():
  assert sum(len(h['folders']) for h in new if h['id'] in brand_sections)==77
  assert len(next(h for h in new if h['id']=='hub-classic-cartoons')['folders'])==3
- assert len(next(h for h in new if h['id']=='hub-animation-family')['folders'])==6
+ assert len(next(h for h in new if h['id']=='hub-animation-family')['folders'])==(7 if editorial_applied else 6)
  assert 'anime-studios' not in F and 'special-studios' not in F
 assert all(h['folders'] for h in new) and all(f['sources'] for h,f in F.values())
 keys={k for h,f in O.values() for s in f['sources'] for k in s}
@@ -93,6 +101,7 @@ retired={}
 if repair_applied:
  retired=read('docs/collections-v2-functional-repair/retired-origins.json')
  changed.update(read('docs/collections-v2-functional-repair/changed-origins.json'))
+ if editorial_applied:changed.update(read('docs/collections-v2-editorial/changed-origins.json'))
  assert len(ledger)==1407 and repair_summary['all_folders_and_cover_fields_unchanged']
  assert repair_summary['active_origin_count']+repair_summary['retired_origin_count']==1407
  import importlib.util
@@ -167,14 +176,14 @@ if tv_path.exists():
 trans_path=ROOT/'docs/film-series-transmission-production/artwork.json'
 if trans_path.exists():
  trans_art={r['id']:r for r in read('docs/film-series-transmission-production/artwork.json')}
- assert len(trans_art)==7 and set(trans_art)=={f['id'] for h in new if h['id'] in ('hub-movies','hub-series') for f in h['folders']}
+ assert len(trans_art)==7 and (set(trans_art)<=set(F) if editorial_applied else set(trans_art)=={f['id'] for h in new if h['id'] in ('hub-movies','hub-series') for f in h['folders']})
  assert all(r['font_px']==68 and r['layout']=='diagonal-transmission-clean' and r['signal_icon'] is False and r['dimensions']==[1280,720] and r['title_to_art_horizontal_gap_px']>=72 and r['source']['backdrop_path'] for r in trans_art.values())
  CM.update(trans_art)
 
 doc_path=ROOT/'docs/documentaries-production/artwork.json'
 if doc_path.exists():
  doc_art={r['id']:r for r in read('docs/documentaries-production/artwork.json')}
- assert len(doc_art)==16 and set(doc_art)=={f['id'] for f in next(h for h in new if h['id']=='hub-documentaries')['folders']}
+ assert len(doc_art)==16 and (set(doc_art)<={f['id'] for f in next(h for h in new if h['id']=='hub-documentaries')['folders']} if editorial_applied else set(doc_art)=={f['id'] for f in next(h for h in new if h['id']=='hub-documentaries')['folders']})
  assert len({r['palette'] for r in doc_art.values()})==16 and len({r['source']['backdrop_path'] for r in doc_art.values()})==16
  assert all(r['font_px']==68 and r['layout']=='documentary-panorama' and r['dimensions']==[1280,720] and r['photo_box']==[0,0,1280,414] and r['title_to_art_vertical_gap_px']>=50 for r in doc_art.values())
  CM.update(doc_art)
@@ -241,6 +250,19 @@ if live_path.exists():
   f=F[id][1];assert r['list_id']==f['sources'][0]['tmdbId'] and r['font_px']==68 and r['dimensions']==[1280,720]
   assert r['source']['path'] and r['list_count']>0 and r['list_fingerprint']
  CM.update(live)
+
+if editorial_applied:
+ ed_art={r['id']:r for r in read('docs/collections-v2-editorial/artwork.json')}
+ assert set(ed_art)=={p['id'] for p in editorial_plan['folders'] if p.get('cover_path')}
+ assert all(r['font_px']==68 and r['dimensions']==[1280,720] and r['sha256'] for r in ed_art.values())
+ assert all(r['layout']!='diagonal-transmission-clean' or (r['signal_icon'] is False and r['title_to_art_horizontal_gap_px']>=72) for r in ed_art.values())
+ assert [h['id'] for h in new]==editorial_plan['order'] and all(not h['pinToTop'] for h in new)
+ for hub,ids in editorial_plan['folder_order'].items():assert [f['id'] for f in next(h for h in new if h['id']==hub)['folders']]==ids
+ for p in editorial_plan['folders']:
+  h,f=F[p['id']];assert h['id']==p['hub'] and f['title']==p['title']
+  assert [s['title'] for s in f['sources']]==[x['source']['title'] for x in p['sources']]
+ assert len(ed_art)==editorial_summary['new_or_reworked_covers']-1
+ CM.update(ed_art)
 
 prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
 for c in covers:

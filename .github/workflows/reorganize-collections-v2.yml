@@ -1,0 +1,60 @@
+name: Build and validate editorial V2 after smoke
+on:
+  push:
+    branches: [collections-v2-spotlight-covers]
+    paths:
+      - scripts/reorganize-collections-v2.py
+      - scripts/render-editorial-covers.py
+      - docs/collections-v2-editorial/plan.json
+      - .github/workflows/reorganize-collections-v2.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: v2-live-refresh
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: collections-v2-spotlight-covers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0 opencv-python-headless==4.12.0.88
+      - run: |
+          test ! -f docs/collections-v2-editorial/summary.json
+          python scripts/reorganize-collections-v2.py config/collections-v2.json --output config/collections-v2.json --publish
+      - run: python scripts/render-editorial-covers.py
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - run: python scripts/render-spotlight-live.py
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - run: python tests/validate-collections-v2.py
+      - run: |
+          python scripts/export-collections-v2.py
+          python scripts/refresh-collections-v2-windows.py config/collections-v2.json --date 2027-01-01 --output /tmp/editorial-new-year.json
+      - run: python scripts/audit-v2-editorial.py
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          TRAKT_CLIENT_ID: ${{ secrets.TRAKT_CLIENT_ID }}
+          AUDIT_OUTPUT_DIR: docs/collections-v2-editorial-live-audit
+      - run: |
+          python - <<'PY'
+          import json
+          a=json.load(open('docs/collections-v2-editorial-live-audit/summary.json'))
+          print(a['status_by_provider'],a['effective_query_count'])
+          assert a['status_by_provider']['tmdb']=={'ok':a['sources']-sum(a['status_by_provider']['trakt'].values())},a['errors_empty_untested']
+          assert not a['effective_duplicate_groups'] and not a['invalid_genre_provider_refs'] and not a['metadata_failed']
+          PY
+          cp scripts/audit-v2-editorial.py scripts/audit-v2-functional.py
+          git add scripts/audit-v2-functional.py config/collections-v2.json config/collections-v2-cover-status.json config/collections-v2-cover-summary.json covers/ docs/collections-v2-editorial/ docs/collections-v2-editorial-live-audit/ docs/spotlight-live/ exports/
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish validated editorial hierarchy, real covers and dated V2 export"
+          git push origin HEAD

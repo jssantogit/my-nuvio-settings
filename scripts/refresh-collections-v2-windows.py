@@ -7,7 +7,8 @@ today=datetime.date.fromisoformat(a.date);prior=json.loads(Path(a.input).read_te
 d=copy.deepcopy(prior)
 if (ROOT/"docs/collections-v2-functional-repair/summary.json").exists():
  spec=importlib.util.spec_from_file_location("repair",ROOT/"scripts/repair-collections-v2.py");m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
- plan=m.read(m.PLAN);m.windows(d,plan,today)
+ editorial=ROOT/'docs/collections-v2-editorial/summary.json'
+ plan=m.read(ROOT/'docs/collections-v2-editorial/plan.json' if editorial.exists() else m.PLAN);m.windows(d,plan,today)
  rules={(r["folder"],r["title"]) for r in plan["window_rules"]}
  before={(f["id"],s["title"]):s for h in prior for f in h["folders"] for s in f["sources"]}
  after={(f["id"],s["title"]):s for h in d for f in h["folders"] for s in f["sources"]}
