@@ -57,7 +57,7 @@ def title_box(t):
  return [80,625-b[3]+b[1],80+b[2]-b[0],625]
 def display_title(t):return t.replace("-\n","-").replace("\n"," ")
 
-PICKS=json.loads("{\"special-directors\":[3,2],\"special-actors\":[1,3],\"specials-diretores-grandes-mestres\":[1,1],\"specials-diretores-cinema-contemporaneo\":[2,4],\"specials-atores-grandes-nomes\":[2,3],\"specials-direcao-de-fotografia\":[1,1],\"specials-compositores-de-cinema\":[1,1],\"specials-roteiristas\":[2,2]}")
+PICKS=json.loads("{\"special-directors\":[3,2],\"special-actors\":[1,3],\"specials-diretores-grandes-mestres\":[1,1],\"specials-diretores-cinema-contemporaneo\":[2,4],\"specials-atores-grandes-nomes\":[2,3],\"specials-direcao-de-fotografia\":[2,1],\"specials-compositores-de-cinema\":[1,2],\"specials-roteiristas\":[2,2]}")
 ROWS=json.loads("[[\"special-directors\",\"Diretores\\nessenciais\",[161,140,107],[\"Christopher Nolan\",\"Martin Scorsese\"]],[\"special-actors\",\"Atores em\\ndestaque\",[164,119,147],[\"Margot Robbie\",\"Leonardo DiCaprio\"]],[\"specials-diretores-grandes-mestres\",\"Diretores\\ngrandes\\nmestres\",[179,152,120],[\"Alfred Hitchcock\",\"Stanley Kubrick\"]],[\"specials-diretores-cinema-contemporaneo\",\"Diretores\\ncinema\\ncontemporâneo\",[119,159,152],[\"Guillermo del Toro\",\"Wes Anderson\"]],[\"specials-atores-grandes-nomes\",\"Atores\\ngrandes\\nnomes\",[114,152,177],[\"Meryl Streep\",\"Al Pacino\"]],[\"specials-direcao-de-fotografia\",\"Direção de\\nfotografia\",[151,128,177],[\"Emmanuel Lubezki\",\"Roger Deakins\"]],[\"specials-compositores-de-cinema\",\"Compositores\\nde cinema\",[122,152,181],[\"Hans Zimmer\",\"John Williams\"]],[\"specials-roteiristas\",\"Roteiristas\",[175,128,131],[\"Nora Ephron\",\"Aaron Sorkin\"]]]")
 OLD=json.loads((ROOT/"docs/specials-production/artwork.json").read_text())
 OPTIONS=json.loads((ROOT/"docs/professional-portrait-source-review/sources.json").read_text())
@@ -158,7 +158,16 @@ def render(row,session):
  return im,r
 human=new_session("u2net_human_seg",providers=["CPUExecutionProvider"])
 session=new_session("isnet-general-use",providers=["CPUExecutionProvider"])
-items=[render(r,session) for r in ROWS]
+# Only regenerate the two reviewed exceptions when the preceding real portraits
+# are already present; clean builds render all eight.
+cached={r["id"]:r for r in json.loads((OUT/"artwork.json").read_text())} if (OUT/"artwork.json").exists() else {}
+exceptions={"specials-compositores-de-cinema","specials-direcao-de-fotografia"}
+items=[]
+for row in ROWS:
+ if row[0] in exceptions or row[0] not in cached:items.append(render(row,session))
+ else:
+  with Image.open(OUT/(row[0]+".webp")) as f:items.append((f.convert("RGB"),cached[row[0]]))
+
 for index in range(2):
  grid=Image.new("RGB",(2*640+3*10,2*360+3*10),(9,10,12))
  for i,(im,r) in enumerate(items[index*4:index*4+4]):grid.paste(im.resize((640,360),R),(10+i%2*650,10+i//2*370))
