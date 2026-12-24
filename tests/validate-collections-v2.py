@@ -133,6 +133,19 @@ if doc_path.exists():
  assert all(r['font_px']==68 and r['layout']=='documentary-panorama' and r['dimensions']==[1280,720] and r['photo_box']==[0,0,1280,414] and r['title_to_art_vertical_gap_px']>=50 for r in doc_art.values())
  CM.update(doc_art)
 
+fr_path=ROOT/'docs/franchises-production/artwork.json'
+if fr_path.exists():
+ fr_art={r['id']:r for r in read('docs/franchises-production/artwork.json')}
+ assert len(fr_art)==51 and set(fr_art)=={f['id'] for f in next(h for h in new if h['id']=='hub-franchises')['folders']}
+ assert sum(len(r['logos']) for r in fr_art.values())==57 and sum(len(r['logos'])==2 for r in fr_art.values())==6
+ for r in fr_art.values():
+  assert r['layout']=='franchise-cinematic-logo' and r['title_rendered'] is False and r['font_px'] is None and r['dimensions']==[1280,720]
+  assert len(r['logos'])==len(r['artworks'])==len(r['logo_boxes'])
+  assert all(0<b[0]<b[2]<1280 and 0<b[1]<b[3]<720 for b in r['logo_boxes'])
+  assert all((s.get('logo_path') or s.get('url')) and s['logo_sha256'] for s in r['logos'])
+  assert all(s.get('backdrop_path') for s in r['artworks'])
+ CM.update(fr_art)
+
 prefix='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'
 for c in covers:
  h,f=F[c['folder_id']]
@@ -142,7 +155,7 @@ for c in covers:
   assert (ROOT/r['path']).is_file(),r['path']
   if 'sha256' in r:
    assert hashlib.sha256((ROOT/r['path']).read_bytes()).hexdigest()==r['sha256']
-   assert r['font_px']==68 or (r.get('layout')=='centered-logo-only' and r['font_px'] is None)
+   assert r['font_px']==68 or (r.get('layout') in ('centered-logo-only','franchise-cinematic-logo') and r['font_px'] is None)
  elif c['status']=='pending':assert not f['coverImageUrl'] and not f['hideTitle']
  else:assert c['status']=='legacy' and f['coverImageUrl']
 current_cover_summary=read('config/collections-v2-cover-summary.json') if (ROOT/'config/collections-v2-cover-summary.json').exists() else {'counts':summary['covers'],'total':len(F)}
