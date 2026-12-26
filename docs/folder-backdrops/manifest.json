@@ -1,0 +1,3472 @@
+{
+  "animation-adult": {
+    "hub": "hub-animation-family",
+    "tmdb": "tv/60625",
+    "selection": "Recentes",
+    "source": "/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "02bb2a0731f9a48f7be581303e7fb412bcb05f39386bbe6a900aa96b4d758a43"
+  },
+  "animation-disney": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/17979",
+    "selection": "Disney Pictures · populares",
+    "source": "/uocpNfrP0Vvnf2UxykXuIR1HNUd.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "2634022c98a88b6cb731ebd50b0df124be906534ad5ffae16288004294f68922"
+  },
+  "animation-dreamworks": {
+    "hub": "hub-animation-studios",
+    "tmdb": "movie/315162",
+    "selection": "Filmes populares",
+    "source": "/jr8tSoJGj33XLgFBy6lmZhpGQNu.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "27f8e325cf36b3b85890131b0d58d1c1c2c72d4b12a37084abfc23ac2514bb53"
+  },
+  "animation-family": {
+    "hub": "hub-animation-family",
+    "tmdb": "movie/1137888",
+    "selection": "Filmes populares",
+    "source": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "c15e79ed4af9a308390409702194de9f9d902bf31dbcb0db6f21ef183b9352a1"
+  },
+  "animation-family-animacao-musical": {
+    "hub": "hub-animation-family",
+    "tmdb": "movie/438695",
+    "selection": "Populares",
+    "source": "/ztiFxuG0gC6wQ8y7JZFYbCQyN4Y.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "5629ff6fd098fd346351e0f04f9fb7329a420b556b11dd8799fe991e6e07ad57"
+  },
+  "animation-family-illumination": {
+    "hub": "hub-animation-studios",
+    "tmdb": "movie/519182",
+    "selection": "Filmes populares",
+    "source": "/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "7d20e1258912fc505303934e3dadac43dacb60e36c354d84dfe3f97a33d5efe0"
+  },
+  "animation-family-warner-bros-animacoes": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/155",
+    "selection": "Filmes populares",
+    "source": "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "3b909e3185477358a9ac89636b21f51249124dd2e1d7d2e25bd1742c90a2ec12"
+  },
+  "animation-ghibli": {
+    "hub": "hub-animation-studios",
+    "tmdb": "movie/8392",
+    "selection": "Populares",
+    "source": "/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "d1e8bd0224e84974f1275e8ddbcfe13b0159aaf238a4ca68d1e1206d06786575"
+  },
+  "animation-great": {
+    "hub": "hub-animation-family",
+    "tmdb": "movie/940009",
+    "selection": "Filmes populares",
+    "source": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "baf80df930d0f66326eed52458db07b7edfe719ebde79ebd7a0e187c5b1a3287"
+  },
+  "animation-kids": {
+    "hub": "hub-animation-family",
+    "tmdb": "tv/3570",
+    "selection": "Séries populares",
+    "source": "/sNCpbcCcRadDBMTh6An1dBMakqr.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "8d7d956282785bbc77a431e392e7d063428887198912e9de6aabe7611a8509ef"
+  },
+  "animation-pixar": {
+    "hub": "hub-animation-studios",
+    "tmdb": "movie/585",
+    "selection": "Filmes populares",
+    "source": "/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "0f2352cc7b21080dc03192d9e43a2e82f8eaad604d50a6258ef8144fda5086b0"
+  },
+  "animation-recent": {
+    "hub": "hub-animation-family",
+    "tmdb": "movie/1389765",
+    "selection": "Filmes recentes",
+    "source": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "3c893273745f16e25d061d55fa1b2364bd8c926f47fa53020f42674bccaba585"
+  },
+  "animation-upcoming": {
+    "hub": "hub-animation-family",
+    "tmdb": "movie/1384758",
+    "selection": "Filmes anunciados",
+    "source": "/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "ce782660922d683cf222aa3b5d8d13d333ff4dcc845605678d2bcd2e0908accc"
+  },
+  "anime-amadurecimento-e-juventude": {
+    "hub": "hub-anime",
+    "tmdb": "tv/262259",
+    "selection": "Séries populares",
+    "source": "/b6ZtSMxji30liJBCDViqqcK3gPD.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "cc26217d1516cfe546d1f9c8dc3e435df735d60166e541884b75784f4032d589"
+  },
+  "anime-animacao-coreana": {
+    "hub": "hub-anime",
+    "tmdb": "tv/80281",
+    "selection": "Séries populares",
+    "source": "/1WCzuy60z4Caww11JSZgwOmz3RF.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "14023d46c8ae7eb8493bc8cc1691c5ce347aad5f88ab27d7e738bdbe84547839"
+  },
+  "anime-artes-marciais-e-torneios": {
+    "hub": "hub-anime",
+    "tmdb": "tv/46392",
+    "selection": "Séries populares",
+    "source": "/1xlpfYGGFXOlYqQSUlFKEv4hqbt.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "b6377b973e9033363294dd86e8f807a060d7598040be6f4acabbcd5273f83aba"
+  },
+  "anime-classics": {
+    "hub": "hub-anime",
+    "tmdb": "movie/513813",
+    "selection": "Filmes clássicos",
+    "source": "/eG2VYaTIrbGuuPw5TbvJzjv7Qa5.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "9494ca632fdfe968506f51449e9fa449dbf85e9b10c1a6c8157ed8c81382c816"
+  },
+  "anime-current-season": {
+    "hub": "hub-anime",
+    "tmdb": "tv/320909",
+    "selection": "Temporada atual",
+    "source": "/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "e359867c29d60214a1b7e3a955c649df8bd0d4edc6d708fa65571e8ed9271f7e"
+  },
+  "anime-donghua": {
+    "hub": "hub-anime",
+    "tmdb": "tv/5811",
+    "selection": "Séries populares",
+    "source": "/6zBa5hS3LtU9XCmpvl00bcvFOUF.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "490e9bae887c531faf8d6980259216ac33e60adf8bc79c1e740ab72b7c24628c"
+  },
+  "anime-esportes-e-competicao": {
+    "hub": "hub-anime",
+    "tmdb": "tv/60863",
+    "selection": "Séries populares",
+    "source": "/zr1MDQCPVB5uJEHxiO6Tukn4OjH.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "3a304ed793134880fab6fa69265f587f15d1c01b8eca3ba8d8f5dce615124650"
+  },
+  "anime-films": {
+    "hub": "hub-anime",
+    "tmdb": "movie/1679730",
+    "selection": "Recentes",
+    "source": "/8SEb8rEZ9DYqBT7U3FI5nBOS1lV.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "2384c995c0b626a9472cddb686735ca7b76ec08853ef7627b5f6d93657b8a655"
+  },
+  "anime-isekai-e-mundos-de-jogo": {
+    "hub": "hub-anime",
+    "tmdb": "tv/94664",
+    "selection": "Séries populares",
+    "source": "/4n254E5RVKprQbJNV86Kr5WuZaI.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "b6c79577f229773ff34e44f0428d7c58d5d176c5bd2fcef7a0bd20d0e2588a28"
+  },
+  "anime-mecha-e-cyberpunk": {
+    "hub": "hub-anime",
+    "tmdb": "tv/31724",
+    "selection": "Séries populares",
+    "source": "/5hS2OIuZSKGkR8R5l3bY5zh04Ce.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "6ed7f4ba9ab4182061f9985861b83efdb697dc4e450a09c2a7cec8d9117ec731"
+  },
+  "anime-next-premieres": {
+    "hub": "hub-anime",
+    "tmdb": "tv/306120",
+    "selection": "Animes anunciados",
+    "source": "/m0aZswbptBViHwn5a76IcGj5ylj.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "1f6a2dd6e45edf8d11cec0c814c4d0a82ad634e9e1929cd9219d0d0ecc28b12b"
+  },
+  "anime-popular": {
+    "hub": "hub-anime",
+    "tmdb": "tv/57775",
+    "selection": "Séries",
+    "source": "/vuajwjep1FxphPhMEWKv4bfrCnf.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "afb7b29bd46f860551426cb47a3af978caf032bf3144508e47685272726541b9"
+  },
+  "anime-top-rated": {
+    "hub": "hub-anime",
+    "tmdb": "tv/87306",
+    "selection": "Séries",
+    "source": "/fvfnB8F1tkEoGmAo7IIyCGEpB51.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "c84e1f6ca21c6abef4454e0b19e8dbea6f7fde35725cc85721ed996f69958c2e"
+  },
+  "anime-vida-cotidiana": {
+    "hub": "hub-anime",
+    "tmdb": "tv/45247",
+    "selection": "Séries populares",
+    "source": "/e1R4kNrWvSfb8AVViMp0okVJfuk.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "6aec11ca8f5ba3f7c77214413ebd8c4fc58a80cccbe549253b6644d189585a28"
+  },
+  "anime-vida-escolar": {
+    "hub": "hub-anime",
+    "tmdb": "tv/30984",
+    "selection": "Séries populares",
+    "source": "/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "d5fb12b105e8d31fa8f8f7d9094eedeb510f72e336da69dccecc1e3e83716e62"
+  },
+  "asia-cdramas": {
+    "hub": "hub-asia",
+    "tmdb": "tv/310818",
+    "selection": "Populares",
+    "source": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "1472bfb04eef154137d1f9900448ef501b786f056d027b941bc5be2dfb711987"
+  },
+  "asia-cinema": {
+    "hub": "hub-asia",
+    "tmdb": "movie/1491920",
+    "selection": "China",
+    "source": "/J1UgJwRxDQS92kw75KgeVFZMHf.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "357c83d53142ee78b9663ea34da91b170fa595fdb48d85d5f64d22d1b5e146a9"
+  },
+  "asia-cinema-chines-e-de-hong-kong": {
+    "hub": "hub-asia",
+    "tmdb": "movie/1280738",
+    "selection": "Populares",
+    "source": "/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "c60e6a541ea535d19258b5150a47604af10cf45ecc6efad14c78b8a419efdc05"
+  },
+  "asia-cinema-do-sudeste-asiatico": {
+    "hub": "hub-asia",
+    "tmdb": "movie/1797381",
+    "selection": "Populares",
+    "source": "/zmmt5RtXUXWCVZ1UAy6C9xVDVSx.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "2f2ca0d9de376c03e965df0021c059539c674382b1abc36e8cbf0acec988539f"
+  },
+  "asia-cinema-indiano": {
+    "hub": "hub-asia",
+    "tmdb": "movie/1402181",
+    "selection": "Populares",
+    "source": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0d721e3b53ebafba09697e3c5c2c932c94d6f8d0d1c3582e0e81294c02235a72"
+  },
+  "asia-cinema-japones": {
+    "hub": "hub-asia",
+    "tmdb": "movie/129",
+    "selection": "Populares",
+    "source": "/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "9d9b8edd457fb3f7f5c05a4ff2c12fed708ca53b7d6c92927a3d84da55e0964d"
+  },
+  "asia-doramas-de-hong-kong": {
+    "hub": "hub-asia",
+    "tmdb": "tv/15844",
+    "selection": "Populares",
+    "source": "/w6SFPNZJScvO47QjGyFlaUvriKX.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "01e2da52c92c4c0db766fa9dbbced056ad16604dee51e685d9af4ae66263e958"
+  },
+  "asia-doramas-tailandeses": {
+    "hub": "hub-asia",
+    "tmdb": "tv/62245",
+    "selection": "Populares",
+    "source": "/cEwNRLINZ3rTtf2qZBbq2EZaLgG.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "3afe853a8c50b6fcddedae283d139a53dc615aebcc8377d3814117c726aec32d"
+  },
+  "asia-doramas-taiwaneses": {
+    "hub": "hub-asia",
+    "tmdb": "tv/19530",
+    "selection": "Populares",
+    "source": "/luUTaPpTBM8BjP4wgCLxNIPkx6k.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "cda9a63dee2266efcf4c14621b796143ec0e69be9cbaab634155139e589751ae"
+  },
+  "asia-jdramas": {
+    "hub": "hub-asia",
+    "tmdb": "tv/2661",
+    "selection": "Populares",
+    "source": "/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "835f1d938b039cf4072223530330a6f300fcc8148518d305d4be0d66ae0e2ab6"
+  },
+  "asia-kdramas": {
+    "hub": "hub-asia",
+    "tmdb": "tv/258862",
+    "selection": "Recentes",
+    "source": "/sq3p0mhsTk7WBfZlVQC4t4JPEpV.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "1cb8d442b77fac1c0bc9c9d5f6fb89a62c31120951e53c17de6a7be6586a81df"
+  },
+  "asia-korean-films": {
+    "hub": "hub-asia",
+    "tmdb": "movie/607833",
+    "selection": "Recentes",
+    "source": "/3U0FvbKqf1Q8fUMWNSPxgfcRIyB.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "1dbd7a00b714cfc25b253ae5ab58af49dbab34aaeceec981ecf92056d0e04f8b"
+  },
+  "asia-series-filipinas": {
+    "hub": "hub-asia",
+    "tmdb": "tv/43689",
+    "selection": "Populares",
+    "source": "/gDXbMKDChOWUjXlXMB0nNvLwRTQ.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "3265b6961ee18bb99f177a65c46c2f895674c11c0ba8ee81863d430bd0552596"
+  },
+  "asia-series-indianas": {
+    "hub": "hub-asia",
+    "tmdb": "tv/32707",
+    "selection": "Populares",
+    "source": "/6wRJMH89CApvyXFMW0fx2ssgaaf.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "ec85b1201f799ceccb09b58ec257bc56210499c34f965dd8310afc4cd0224ee8"
+  },
+  "asia-series-indonesias": {
+    "hub": "hub-asia",
+    "tmdb": "tv/52762",
+    "selection": "Populares",
+    "source": "/5DftBJY3sHQApQQPyZ4p6aM3Eha.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "649fb90d5bc8442c66c41e2ff376688f03557405e7f8c41c920896b9a4882c65"
+  },
+  "brand-20th-century": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/533535",
+    "selection": "20th Century · Filmes",
+    "source": "/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "ce5d28d0a66a45e3a3d14b2d10909bea0df8123f1e9f4252b39ac1eb11abe063"
+  },
+  "brand-a24": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/1083381",
+    "selection": "A24",
+    "source": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "99e8a34b69eac142acdafdd8bcf2036c2d192ee6a6d2377cda67c8a6111052ec"
+  },
+  "brand-blumhouse": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/244786",
+    "selection": "Blumhouse Productions",
+    "source": "/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "8e276e7347c7f4af13ed726becffccd8c4111f329d7bbb8277c0c29408ed8eff"
+  },
+  "brand-bones": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/31911",
+    "selection": "Bones",
+    "source": "/2UG177tWHy7xRmMKWJHB7nAUmKd.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "920d1179caaa410360c082ae048f77e8c2714d674afe412e7729fef281a532fe"
+  },
+  "brand-depatie-freleng": {
+    "hub": "hub-animation-studios",
+    "tmdb": "movie/379458",
+    "selection": "Filmes e especiais",
+    "source": "/4BoucA91J0eF3WFSG8PIAWm3fWf.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "574b6d760fa3b72aac0a8aa0630303db9e35d970ad5b64e505dc66f2f8c09291"
+  },
+  "brand-focus": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/4588",
+    "selection": "Focus Features",
+    "source": "/lU1fQews2gye23PocVE48CsTmOQ.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "7e6dbd232562f69c90ca00a1b6be2a45d7a371904725582a64f2ea0c7fdb7167"
+  },
+  "brand-kyoto-animation": {
+    "hub": "hub-animation-studios",
+    "tmdb": "movie/1359607",
+    "selection": "Kyoto Animation",
+    "source": "/nBKrBDxNx10SuAKPLRtBXoRku5y.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "e06046ea8d7c12a7cc2a7612cad7372ce5e407df8143bbb6cb545d5ece54bab6"
+  },
+  "brand-madhouse": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/42705",
+    "selection": "Madhouse",
+    "source": "/uvCkSZwCTKnBtBOvDpcOvQA6xBg.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "c588a80ff9b507cf33d1dc81804bdbabd2dd032bb9d9e13a9517476a33b993d2"
+  },
+  "brand-mappa": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/114410",
+    "selection": "MAPPA",
+    "source": "/5DUMPBSnHOZsbBv81GFXZXvDpo6.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "6a0581a8e9c54fbaed9fc69443d2446228119306d70cc7a4a85c6059d987e0b0"
+  },
+  "brand-paramount-pictures": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/980431",
+    "selection": "Paramount Pictures",
+    "source": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "8277b74542301f34a9a3d111f786a5ecff8644a81e17abdfa4e7c3c6dba14b6d"
+  },
+  "brand-production-ig": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/207468",
+    "selection": "Production I.G",
+    "source": "/9DrORnlwnjt5SeJKcuE5sqOoIdV.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "ee89b1d4b1f661ea25949b1059ace09fa76bb2ce2194b69f4fa743dcec22d0ff"
+  },
+  "brand-searchlight": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/399055",
+    "selection": "Searchlight Pictures",
+    "source": "/abirSHwWgKajV3hXhaIR5lcCIXe.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "b1ce30b018e5edc1f642755129d08b2ad6a217d39ce24eb272be6f3ff1cec7d0"
+  },
+  "brand-sony-pictures": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/585083",
+    "selection": "Sony Pictures",
+    "source": "/7QabKu8tizoqy8qCZJXljdSpP4A.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "5a1a2ebc44eea7c03e44ebdcfda31e8b02b87ba8ba74855c9116503852c98fdf"
+  },
+  "brand-trigger": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/65950",
+    "selection": "Trigger",
+    "source": "/wosCqZNuCSP7MnNRJOy665yXs4Z.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "1c4be426a7d0b2d9f30f7ca26d3a1d5ba63632b8b71e36787db7dbfc27c3cf59"
+  },
+  "brand-ufotable": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/34787",
+    "selection": "Ufotable",
+    "source": "/yFrAuojlFsyrziBP22mBunjpX7W.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "b859c4f912de80adeac2879f598321fa8f1ed2fbae6eb753a9c3531c5c8efa61"
+  },
+  "brand-universal": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/755898",
+    "selection": "Universal Pictures",
+    "source": "/kqHypb4MdEBUFiphf49bK99T4cn.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "b9b4e30b7e5a2de8366a79676aad9c60bee3eee5ab146e2ec9637c158b549277"
+  },
+  "brand-walter-lantz": {
+    "hub": "hub-animation-studios",
+    "tmdb": "movie/376960",
+    "selection": "Filmes e especiais",
+    "source": "/z7Hf3e2e0OOWIjJM4Fh2xfDpW8S.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "fc4f6165dbb1077ba88a2751f2647799a6238faae86acca671aafd08e5e9d568"
+  },
+  "brand-wit-studio": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/91768",
+    "selection": "WIT Studio",
+    "source": "/2ta3O7D1Nh42nTZof9qxJCVAvwk.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "0f90a5175b70ef69eae32211d09544fc9b38d0644732df49975233f7eb6dc950"
+  },
+  "brazil-animacao-brasileira": {
+    "hub": "hub-brazil",
+    "tmdb": "movie/205949",
+    "selection": "Filmes populares",
+    "source": "/epa4UF7IshoUnZlUkOkWP9mJVy3.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "b2d46a6f8939c8bc239244d2d2b76110069a7d563bffa8a3610b71e4ae30f0c4"
+  },
+  "brazil-cinema-contemporaneo": {
+    "hub": "hub-brazil",
+    "tmdb": "movie/1173558",
+    "selection": "Populares",
+    "source": "/a65WMR49PnWmSaCzaCyMNNHKQfn.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "ee3fa1ac05831efcc62e17ed57894f3f720c9dec26ab0556358527c88f3b2262"
+  },
+  "brazil-cinema-de-outros-tempos": {
+    "hub": "hub-brazil",
+    "tmdb": "movie/598",
+    "selection": "Populares",
+    "source": "/5p3aTxtUtZHCHwYsuycutmxIhND.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0e3bea1cd2ba5927d3a078dc8d58e5bab8b582f3dcd2000e65ac4a74d2ed2875"
+  },
+  "brazil-classicos-brasileiros": {
+    "hub": "hub-brazil",
+    "tmdb": "movie/54989",
+    "selection": "Populares",
+    "source": "/7EwzruqMhiXiVBntRoUjOhey8ap.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "bffca8634108700c7cba9c7f76e77b8cd12280ff54432be7dd0aeb873e0164f5"
+  },
+  "brazil-comedia-brasileira": {
+    "hub": "hub-brazil",
+    "tmdb": "movie/40096",
+    "selection": "Populares",
+    "source": "/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "fb58d94071700dce943899a7d09d0fef8e82ece16950ceb8c919b636b380cca2"
+  },
+  "brazil-crime-e-suspense-brasileiro": {
+    "hub": "hub-brazil",
+    "tmdb": "movie/598",
+    "selection": "Populares",
+    "source": "/rr0vFvjbAU7zaLjSRtUAxavH2bv.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "72dbf194cf313dfde66a94fa6521ddb01be9c616abba247b6b09ee9ddf9ce34c"
+  },
+  "brazil-documentarios-brasileiros": {
+    "hub": "hub-brazil",
+    "tmdb": "movie/432041",
+    "selection": "Populares",
+    "source": "/qOEloOCqTAd2QHW2YOi2ZEvA8TF.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "aaddf148b9f0e34109141f43675bb3b93b12800bf974ee12b67d2fa5e2557f75"
+  },
+  "brazil-drama-brasileiro": {
+    "hub": "hub-brazil",
+    "tmdb": "movie/1000837",
+    "selection": "Populares",
+    "source": "/x0pkoGlwWdkzRxgQioD3cUG0awu.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "ae9cd18956e1190a6c1e5fd717a38408bb3c3997ec3dc1a4118a5d1a9f3517ba"
+  },
+  "brazil-novelas-brasileiras": {
+    "hub": "hub-brazil",
+    "tmdb": "tv/14853",
+    "selection": "Populares",
+    "source": "/7FCw6qSwkz9IJ1o3mQthRbVAGOA.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "90b2ac48e685d7cecdebc3c9f0a88cda9afe5ae2cb77d52bf2542873b29fca63"
+  },
+  "brazil-programas-brasileiros": {
+    "hub": "hub-brazil",
+    "tmdb": "tv/222764",
+    "selection": "Populares",
+    "source": "/5sZvnK6hd3NC8MSI70avNzFVMGF.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "74476e16e4a10e6ef471f2c6f20b0c2c70c4bbdf2e731e402ebdbe1343229672"
+  },
+  "brazil-series-brasileiras": {
+    "hub": "hub-brazil",
+    "tmdb": "tv/154018",
+    "selection": "Populares",
+    "source": "/tqP5hdz5Q0CtSnuYjbtutHMxHK9.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "a2cdb7b765e1e0cc79191c7a63e8f8c0cb0af59e8acc74faa88fba21b946ede6"
+  },
+  "cartoons-action-1980s": {
+    "hub": "hub-classic-cartoons",
+    "tmdb": "tv/36046",
+    "selection": "Ação dos anos 80",
+    "source": "/nyyZ7co7wypIqSwkgoBBMe9jDK4.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "f8f0e7d8283b63dad3d98aa622f2f4435c4898db9792469287e595c002aee6f3"
+  },
+  "cartoons-cartoon-network": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/3611",
+    "selection": "Clássicos até 2009",
+    "source": "/iohe4KtMpFKYzuA3QIBRrcbJIbz.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "88c5aa61a14f36dffd7cfeaa74ce3ff7f1cff2fbdf57786cbae0643612af727c"
+  },
+  "cartoons-classics-1990s": {
+    "hub": "hub-classic-cartoons",
+    "tmdb": "tv/1434",
+    "selection": "Populares",
+    "source": "/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "ae6c186895b7957abaa30d85f7e79394082ffe7d994631fa72ce82398a6f5da7"
+  },
+  "cartoons-classics-2000s": {
+    "hub": "hub-classic-cartoons",
+    "tmdb": "tv/1433",
+    "selection": "Populares",
+    "source": "/iLhBqngZEjmIqVpnAFCsNtfEf3Z.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "2624202c06841b423f2705e7d259a4e09e42522769dcc52e1e06fc71a160c230"
+  },
+  "cartoons-disney-tv": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/72350",
+    "selection": "Disney Channel",
+    "source": "/tco0lyOHy3bjy2hyishbuCk0Yvg.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "bf7e2ca5bc846d6af2d35ec2e6e7f41a19a686c16b3340210076e1e3b02a2889"
+  },
+  "cartoons-fox-kids-jetix": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/82",
+    "selection": "Fox Kids",
+    "source": "/8TThBwlIZnzCFkj21rv5Nv2lTNG.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "5d442c97b285bd35d3ae93d40fdd269b26e6ba9adcf26312c0f4e8a5fd1da012"
+  },
+  "cartoons-hanna-barbera": {
+    "hub": "hub-animation-studios",
+    "tmdb": "movie/17681",
+    "selection": "Filmes e especiais",
+    "source": "/h84z0EDepDePgaoiW9QSj8RjXED.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "05c498a52c3008acdc1c449944a90e5b42ed7e013fd62cffaf9b3f4bbf257a58"
+  },
+  "cartoons-mgm-tex-avery": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/36557",
+    "selection": "Filmes e curtas",
+    "source": "/mXFmGlMCgTIOyHaGmQG1Hb6Rv2m.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "4e7f0bfb13b9f0c84c879796bd9a951eeea1852098cff6e026f65adc61a859e3"
+  },
+  "cartoons-nickelodeon": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/3022",
+    "selection": "Populares",
+    "source": "/fKpfCR3l0WukHTkI6Z2ySX1if4P.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "db6ed961b9a7273c01fdd456ecb29eef2194256136fcec617a44fdf726b35f71"
+  },
+  "classic-cartoons-adult-swim": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/60625",
+    "selection": "Populares",
+    "source": "/i4PpW1XyRlBuSNSIBRIIwSjEpjl.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "b49196bf57fb78fc4b0f690e3ba07f115bbe8b3047a471409e06ad1b7fc400a7"
+  },
+  "classic-cartoons-disney-junior": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/46262",
+    "selection": "Populares",
+    "source": "/5hXkZ1CQlH24OB5Nr32boR4RgmT.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "2dd5d41267d59e9427e77a09eb79ebfc867eb1147cf1b610c951c4435ee914cd"
+  },
+  "classic-cartoons-pbs-animacoes": {
+    "hub": "hub-animation-studios",
+    "tmdb": "tv/35094",
+    "selection": "Populares",
+    "source": "/lQ1WqzCSyjH3Zhe11776cnP7ESO.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "c193618d5f07401a6de76a340cd6fb1f41428a14180c3a880330e121238dc53e"
+  },
+  "discover-cinema-mundial-em-alta": {
+    "hub": "hub-discover",
+    "tmdb": "movie/57004",
+    "selection": "África e O. Médio · filmes",
+    "source": "/d6aqi4n1sgQhFF0Rj7JdAjsL1oA.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "8d18d0dcc21fc33a98a2944b94c8bbc89fc37cd2ddd0c3452ec272167c57fae4"
+  },
+  "discover-cult-favorites": {
+    "hub": "hub-discover",
+    "tmdb": "movie/36271",
+    "selection": "Cult dos anos 90",
+    "source": "/aZj6E0lLyfaSMEt3ZUfid6eWCN4.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0999fd65518444b3e6e7d636efc74a311c90ec51ae54069b566ea297c63667af"
+  },
+  "discover-director-debuts": {
+    "hub": "hub-discover",
+    "tmdb": "movie/1270041",
+    "selection": "Recentes",
+    "source": "/iibib9kLskmOodcsOMedXXxRju5.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "009609e33ca7c37851d5d433875c5dea5ea0b5d60e7823100482b405c553ef6f"
+  },
+  "discover-gems": {
+    "hub": "hub-discover",
+    "tmdb": "movie/46633",
+    "selection": "Baixo orçamento",
+    "source": "/afh5uOZ3xrGRoaC2wxFOa88OIkd.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "700ac2578b6c41e84f05006729801773ae4779006b20a57b3c06eb34c3cbbe20"
+  },
+  "discover-rediscovered": {
+    "hub": "hub-discover",
+    "tmdb": "movie/486646",
+    "selection": "Filmes até 1989",
+    "source": "/mm178VwPWk8RJKB04QTZAFUkl2x.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "00a22883e0cc0fd622bef1a8cd533e4341c1391a607edfb7c8bfa17e44b593d4"
+  },
+  "docs-biographies": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/576712",
+    "selection": "Filmes populares",
+    "source": "/Amp8FamnKw8jUFptKHOXRL4VseU.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "db2e992145cb88a3c16f1503b4b01e284a9da958349b0ec5e5102c02a93c64ef"
+  },
+  "docs-culture-travel": {
+    "hub": "hub-documentaries",
+    "tmdb": "tv/328264",
+    "selection": "Recentes",
+    "source": "/ydlAsSoDqpwuNIwdAJibQKvMgGD.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "5468bdd0028addcb69fa699df5c4bf09c7d642b71b39afa9a967001e28e1ebfb"
+  },
+  "docs-history": {
+    "hub": "hub-documentaries",
+    "tmdb": "tv/61833",
+    "selection": "Séries históricas",
+    "source": "/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "5ee37475cefdfd98fb6f0234c14f0bc2a628b39b4e888d412d01667741d4c9b0"
+  },
+  "docs-music": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/1226841",
+    "selection": "Artistas",
+    "source": "/2YAsgcRDuISJbp2Fum9wvMCkLZe.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "8a3bb32640d4e459c9a3008e25c7983ed207301a07772bf2f43eb1ec15dea416"
+  },
+  "docs-nature": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/11314",
+    "selection": "Filmes avaliados",
+    "source": "/g2ULq1sv4rDY7UsLzaiGdb6zjbj.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "60e4f0e7f766c76d179c1714e70cc418a15068553006d2804e867c419cfeeb9e"
+  },
+  "docs-recent": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/1824685",
+    "selection": "Filmes recentes",
+    "source": "/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "45b19ff2522fa56b05ee8d89d77ac932870f1eb4a057128d05730cebed8180d6"
+  },
+  "docs-science": {
+    "hub": "hub-documentaries",
+    "tmdb": "tv/1428",
+    "selection": "Ciência e espaço",
+    "source": "/hjtCNgiDAChuDNtXdy8aSGvAg7.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "f47a92f1686946644e45d01e66847da6f69ef701d9985c4204f3fdc7854b1c03"
+  },
+  "docs-society-politics": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/359364",
+    "selection": "Filmes populares",
+    "source": "/c0gtBfDyOrba9e5wnFjrxn8rxQr.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "e8155c3f4d52826a8660604928b018893adb9eeecfe6d2c0933b7c304cd14966"
+  },
+  "docs-sports": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/555530",
+    "selection": "Filmes bem avaliados",
+    "source": "/rXd2v3FM4p0rv3ODJzkKU69BK4m.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "3d390ff4b1bfac513771234ffce3beea7c0010dde16580e24aafad53b202d64e"
+  },
+  "docs-trending": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/1096228",
+    "selection": "Filmes populares",
+    "source": "/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "3205d34a7d231778e01d2e2d37f3432859d1b0699269ff6cc63a575e1f53e441"
+  },
+  "docs-true-crime": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/624372",
+    "selection": "Filmes bem avaliados",
+    "source": "/iTYKRJdCUdr7D9JNaSMxiUuseey.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0ee45dd5595cf1700658510e5f09eb66ccbbce1b0116d1294033e13a8a5e1873"
+  },
+  "docs-war-conflicts": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/37828",
+    "selection": "Filmes",
+    "source": "/eje6RaOBEPlPuiuX4TDwug8XXDd.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "67adbc875b6d581ded2032ea997e6334673ebe62f48f98ef2ceb477d9328a055"
+  },
+  "documentaries-civilizacoes-antigas": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/699516",
+    "selection": "Filmes populares",
+    "source": "/kP8yiuGOHuRIvzUOqyoFztzVNxD.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "908bbf4497efbe82ef03cc30a3d010fdb6be59ea05ce23ba775e6c8309db22d8"
+  },
+  "documentaries-escandalos-e-investigacoes": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/567860",
+    "selection": "Filmes populares",
+    "source": "/5i2prsAzznXWGSmhkr9yMh5tnmO.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "6dc74a97609e925809afa3dab82d065a00e568c0fd7414a1caf84bca7d836e43"
+  },
+  "documentaries-espaco-e-astronomia": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/1241892",
+    "selection": "Filmes populares",
+    "source": "/bJTBYQ5Rlzv3vZG2SOsmy363yFa.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "f3d807beefa5a636253282767ab39c6433dc8c4fabd318648592358ca2c4874b"
+  },
+  "documentaries-oceanos-e-vida-marinha": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/682110",
+    "selection": "Filmes populares",
+    "source": "/sW7VOrkHKYIeV9PaYc5IqGU2XK8.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "515af695f2c4aeb159bb8bde91eafde211200f46964d676bfaa51ef64122a755"
+  },
+  "documentaries-segunda-guerra-mundial": {
+    "hub": "hub-documentaries",
+    "tmdb": "movie/1732663",
+    "selection": "Filmes populares",
+    "source": "/aFZwSLAyRKsEWpKo5eAx7vXc1xH.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "33121fa7f8d3f01f4c6ab0fdb3622283341afdebba9d80d91f32cea60a1b53c1"
+  },
+  "franchise-alien-predator": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/348",
+    "selection": "Alien",
+    "source": "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "ca52c0ff5775ef55ddea64e2b91617bee3fdf3a3ec6f4023ef93a80fd321fba5"
+  },
+  "franchise-dc": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/49026",
+    "selection": "DC · Filmes",
+    "source": "/y2DB71C4nyIdMrANijz8mzvQtk6.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "a43443883faad075492c64f6a2d2ec7572f95d9babc077dbcef32664b2456dbe"
+  },
+  "franchise-indiana-jones": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/85",
+    "selection": "Saga completa",
+    "source": "/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "22e5af1fe77412c7a3d370f4a2f617d9ad50967918a13a716e18e17b11d6901f"
+  },
+  "franchise-jurassic": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/330",
+    "selection": "Saga Jurassic",
+    "source": "/A4rYaPdzgocCjQ0n9LUSYUxyvpS.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "2bf1392e332adc9b758805359013572b4e3a63f30449ec74a71714cd219fecf8"
+  },
+  "franchise-marvel": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/969681",
+    "selection": "Marvel Studios · Filmes",
+    "source": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "891749c4d8af2fa225723616c775dda0f818a77ce9f353191f789453df2674d0"
+  },
+  "franchise-middle-earth": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/122",
+    "selection": "O Senhor dos Anéis",
+    "source": "/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "fc813f8bd43f8b05dac05dfaf63fdb19bb2ce28d09a4605ba856644b8c253858"
+  },
+  "franchise-monsterverse": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/31947",
+    "selection": "King Kong (1976)",
+    "source": "/lSSPpUWS8i5JVL84HZA14pIUzqB.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "183aa0ce3d1e67fb566dd4117099642e834a1ed65a5f654ca3f5994db643a05f"
+  },
+  "franchise-spy": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/660",
+    "selection": "James Bond",
+    "source": "/7DLCXCQx52YLle1qTokrjROTwVV.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "6d13a28eb69ac1bf84f9be6316e03a9bd71100df458402864f51535e70380287"
+  },
+  "franchise-star-trek": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/54138",
+    "selection": "Linha do tempo Kelvin",
+    "source": "/npDrIM6ZbuD7nUxI7ZzNBxs4IRF.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "1f72318fa524a98a5ecdea9e2503929217dcc28cbbe99b9e44d60a3377876412"
+  },
+  "franchise-star-wars": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/11",
+    "selection": "Filmes principais",
+    "source": "/3H94YlnYWVLKQKEnfTBKvrCmHmt.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "5e9b1dfc1546bc53489fb3bd0e3f796afe3bee145e2a1cb6e5a0b16cba998dc9"
+  },
+  "franchise-wizarding-world": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/675",
+    "selection": "Harry Potter",
+    "source": "/9svsJni0pNROt53QBEj9JqZMuEK.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "dc5adf6ce0ac103ad524089cdf93d07b86c2f49d64f1d9ac925c3802b9b0ef8f"
+  },
+  "franchises-a-era-do-gelo": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/425",
+    "selection": "Saga cinematográfica",
+    "source": "/tyVAGH1vw9JDgxPyTUQPn91nIYc.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "d2c735783ebd34f98dfef125702e521bbcd9a35b66f3f01d4400ae22c864828f"
+  },
+  "franchises-as-cronicas-de-narnia": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/2454",
+    "selection": "Saga cinematográfica",
+    "source": "/9pBv1BOSloAUgAkF0meJWdnbV4Q.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "60e466fc2d2ea07c5de69747720b85301521d4e86ed55e711401cfc9f66ee866"
+  },
+  "franchises-avatar": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/19995",
+    "selection": "Saga cinematográfica",
+    "source": "/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "d3e009fd572ba90648b01dba642467c9a9ac22b26fd532ba9e3b4e4e2c54ca78"
+  },
+  "franchises-blade-runner": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/335984",
+    "selection": "Saga cinematográfica",
+    "source": "/3bWUP9kyf9BxVc0hmZdqXB2w4UP.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "a39b4585c12a94d9f50ad99cfe06fe993cc12e94256a92c134ddf8642b003e16"
+  },
+  "franchises-como-treinar-o-seu-dragao": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/82702",
+    "selection": "Saga cinematográfica",
+    "source": "/8AAuJtCzaibYkbE0QVHc8EBsELB.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "e285f4decd57d2d66a0b553c614be17b90bd01f1828daea042b15fcf7f436f02"
+  },
+  "franchises-creed": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/312221",
+    "selection": "Saga cinematográfica",
+    "source": "/kODNw6GJNdgldUMEhKPlCw8wQCr.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "8a22379944ebebb6e1b3286370d118ac866e102b1660e8355989830180469bbb"
+  },
+  "franchises-de-volta-para-o-futuro": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/196",
+    "selection": "Saga cinematográfica",
+    "source": "/AtF7TESJEMmImBRUj9Z7HmW2ZH0.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "b853cce7fd241d01925a52d1a0cf8308a60cdc2acf025d3f45decb707a700e60"
+  },
+  "franchises-demon-slayer-filmes": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/635302",
+    "selection": "Saga cinematográfica",
+    "source": "/qjGrUmKW78MCFG8PTLDBp67S27p.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "a6054b4a997d9c077e2aab1bc8c872a5b163051f2a1ce92e5aedc8499ea4dc0b"
+  },
+  "franchises-detective-conan-filmes": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/21422",
+    "selection": "Saga cinematográfica",
+    "source": "/fUHuBNqTFGCohCuHDEqHs1pDPj7.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "7ed7bb2a4a5e5756b333a7f3b186973d8caaace9cf9d2fdfa2faced231c7dd38"
+  },
+  "franchises-dragon-ball-filmes": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/39145",
+    "selection": "Saga cinematográfica",
+    "source": "/a7yu3kFNsKuDdXlpcElBvBvaoIk.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "68358b855576d15f7015c9d18fe5173316add7333f926a7daf5331c9c5941d48"
+  },
+  "franchises-duna": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/693134",
+    "selection": "Saga cinematográfica",
+    "source": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "3a1a0c6c285635bb8f9a8641e3988fb4b2d5a9b586e783ae6ecd3d650bb46948"
+  },
+  "franchises-evangelion-filmes": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/283566",
+    "selection": "Saga cinematográfica",
+    "source": "/1EAxNqdkVnp48a7NUuNBHGflowM.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "8bae738123b465a7f16f4ab7878b9b9ed86aedd712a32d272fde16f5d5ac2e72"
+  },
+  "franchises-halloween": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/11357",
+    "selection": "Saga cinematográfica",
+    "source": "/zE4I9YvrrMUfwDZ3zLiN10eRZxG.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "353ea266dbd546b58a67e3a2bc446c49a66e4f0dd33807caa28410b817b169ab"
+  },
+  "franchises-invocacao-do-mal": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/1038392",
+    "selection": "Saga cinematográfica",
+    "source": "/i8MupUe4xgmYXoRNAQMYvuoexSU.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "19da68d96483bb6479bc0c04fb77123e91e4900cd7be45fc3ab49bdbc9488e2f"
+  },
+  "franchises-jason-bourne": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/324668",
+    "selection": "Saga cinematográfica",
+    "source": "/7mHeyU0a538bgguOeF57I8ZroSk.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "7ce4ef92d09334c6440d366e10bfb51ea4798cac783d788fc9c5004a4a9bf525"
+  },
+  "franchises-jogos-mortais": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/176",
+    "selection": "Saga cinematográfica",
+    "source": "/ok4ot3YbfDYZcINXf91JUfq3maB.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "6c28835680b7d0eca2a27eebc0c1e706760749a9b60c7a6a87ad82975c3d6f36"
+  },
+  "franchises-jogos-vorazes": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/101299",
+    "selection": "Saga cinematográfica",
+    "source": "/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "cf6a4c8355e840fb785acbbb4e9be793fbba45a72c7a9d92e17df5fa12486455"
+  },
+  "franchises-john-wick": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/245891",
+    "selection": "Saga cinematográfica",
+    "source": "/ff2ti5DkA9UYLzyqhQfI2kZqEuh.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "7ef09a73b74594eb889bf0ce681b743bee049e88a8f72eafd6ed0d12395f9ba1"
+  },
+  "franchises-kingsman": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/476669",
+    "selection": "Saga cinematográfica",
+    "source": "/oQPbZ5e6J9fuAyv4Gl0mMZMIyPI.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "11c4770875f9cc94b4aee712ec7dd1ba881d1d590fdf4d2d6f9971deefbe0cff"
+  },
+  "franchises-kung-fu-panda": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/49444",
+    "selection": "Saga cinematográfica",
+    "source": "/iBUIS2duNa9aDfLgRr8thsUPRs0.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "c8ee992b0d6bd3f5a01bbc5ab62899c068da0488320be59bab4ab4f9cfbf0d65"
+  },
+  "franchises-mad-max": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/786892",
+    "selection": "Saga cinematográfica",
+    "source": "/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "1cd3399cf24697fcfc8ec45fe033bd6e4c7087520c60e3da73b239756bde7a61"
+  },
+  "franchises-matrix": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/605",
+    "selection": "Saga cinematográfica",
+    "source": "/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "239046d31508dbc27099d631380abdc403c9558cd8fe80d1e2d1f5cc41ee95fb"
+  },
+  "franchises-maze-runner": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/198663",
+    "selection": "Saga cinematográfica",
+    "source": "/lpNzw4fGl1cB3Lbq8LDnLxrTp3U.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "bb03611e96714d86f08e3071028ad5d9aa3104baf59d967769a1ca29bd816187"
+  },
+  "franchises-meu-malvado-favorito": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/324852",
+    "selection": "Saga cinematográfica",
+    "source": "/ftRkFtAGuHngHnLiOxktq0aCVMF.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "21c9bd6a83db6e2bcdd2c16db3ad823b6e39012ef3fd86926cf7f2b942ac1dde"
+  },
+  "franchises-my-hero-academia-filmes": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/592350",
+    "selection": "Saga cinematográfica",
+    "source": "/9guoVF7zayiiUq5ulKQpt375VIy.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "55497842273deb7b2931f92d7fba978ed013e75467c687ef65851d9048b18fca"
+  },
+  "franchises-naruto-filmes": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/118406",
+    "selection": "Saga cinematográfica",
+    "source": "/hBIZ6RiaCWszRbdvHAy6RWHyT3c.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "f10debb06f5f742a64be1b73f19a311076c1b600cac7a8d6b861b17f68650095"
+  },
+  "franchises-o-exterminador-do-futuro": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/87101",
+    "selection": "Saga cinematográfica",
+    "source": "/wvlIoof1FnKPLv9jAYanuP31V0C.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "9b0ed33df7178a2ef358f87f116a4a19cb53066c67a2adcf89e907b7a12aea0d"
+  },
+  "franchises-o-poderoso-chefao": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/242",
+    "selection": "Saga cinematográfica",
+    "source": "/9jzcBj3K3sOJe1yF73JEFPISIHE.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "a6bd3419b3f193903e89bc2c26efcd4a647d003eb00103a089caee09ae22ccc2"
+  },
+  "franchises-one-piece-filmes": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/23446",
+    "selection": "Saga cinematográfica",
+    "source": "/pmMdke4HG8xq6Tu4gfE4QFM7OQp.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "cff022d8272594a8d61d62d2ca8e2bcf151f236737c36e7cbefa349353afbd7a"
+  },
+  "franchises-panico": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/4232",
+    "selection": "Saga cinematográfica",
+    "source": "/4w6nQYAY0eb7B0VVRDXilXcgAUV.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "c572ff7bb69bbb9f0931da22b1fc5672b5513c0c0787ce403ff70037664de2fc"
+  },
+  "franchises-piratas-do-caribe": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/22",
+    "selection": "Saga cinematográfica",
+    "source": "/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "8274f992c377070a417c0316c44baa68aec819bb97cd7a0bfb92349a7c9551f7"
+  },
+  "franchises-planeta-dos-macacos-reinicio": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/119450",
+    "selection": "Saga cinematográfica",
+    "source": "/3SozaNPOYUadcmTPgndDibMyDNC.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "ba43d44c82011ec8d0c05a2e7f3c53832a0dec282e6ecc0b83ea9b7661ba585e"
+  },
+  "franchises-pokemon-filmes": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/10991",
+    "selection": "Saga cinematográfica",
+    "source": "/dLGQo5Xq6H18vPx00Czot8VHi3K.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "51b8662b23039533f40d185ccde447984109322f319511d4205f6a6a1763b2aa"
+  },
+  "franchises-premonicao": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/9286",
+    "selection": "Saga cinematográfica",
+    "source": "/nSV1NIAK0Sp5dM1oiobtqbJ8Jrv.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "564f4bfe71ee852de686f21500855ac86172acd23ddd6cf7e13bf76068a2e848"
+  },
+  "franchises-rocky": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/1371",
+    "selection": "Saga cinematográfica",
+    "source": "/ljOHSIyTbxdkQFjcJyWKfGm2i2r.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "16b740ff554eafe44d75b525fcfac68775a1a3e2eafed0d8beaa8a4f4e0ea06d"
+  },
+  "franchises-shrek": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/810",
+    "selection": "Saga cinematográfica",
+    "source": "/wvXxKpFGXvQJRB0nvvfURhRD3C0.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "e12c7f71056caacb8ca8932f1f256567b7756b55a20d68ae75c15e95b8f2f7d8"
+  },
+  "franchises-sonic": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/454626",
+    "selection": "Saga cinematográfica",
+    "source": "/stmYfCUGd8Iy6kAMBr6AmWqx8Bq.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "5df7848076555c262ca9e12ed7a8cb10af1b9fa316183b39b168ac4983a5aee7"
+  },
+  "franchises-toy-story": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/301528",
+    "selection": "Saga cinematográfica",
+    "source": "/q62bpQ67qaXY0u6b2wFEnQYIbPd.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "52db6d57385cff4df79ddcb1a9e013c334c18d722143911e3eb26884e00eb36e"
+  },
+  "franchises-transformers": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/8373",
+    "selection": "Saga cinematográfica",
+    "source": "/bH1bhjn37uA1zOPvyHbzJSvza7v.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "5d2efde2cf078a6af11162159ec71ed2d9211278d15dbeed66c37cb6d23599c3"
+  },
+  "franchises-velozes-e-furiosos": {
+    "hub": "hub-franchises",
+    "tmdb": "movie/51497",
+    "selection": "Saga cinematográfica",
+    "source": "/tQN9JEQ4N4aqej7O6AkQtt0dLpt.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "32857595670c6c481b85f4fa580b1a03911bda1a000d3a855a42a15992a61cc4"
+  },
+  "mood-action-adventure": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1145110",
+    "selection": "Filmes populares",
+    "source": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0eb4808fb62d280f4281321cb47dbc470ca740756e468581ffda4fb83059e063"
+  },
+  "mood-aliens": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/329865",
+    "selection": "Filmes",
+    "source": "/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "130a997b400fc4c52b101b0d564979d2437ea0ad25253326386bcd9db029672d"
+  },
+  "mood-apocalypse": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/68726",
+    "selection": "Filmes",
+    "source": "/ig7qUy7drkEFZNCK7gi0hMn1WMN.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "7b96966c398516abe65abf93d1d59d80915ad69e5244491ee7605d90d9d41afe"
+  },
+  "mood-comedy": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1584720",
+    "selection": "Filmes populares",
+    "source": "/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "27446c15171b436b5cb6dc1464c414f69acdd21826d8753915e622594acb9494"
+  },
+  "mood-crime": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/27205",
+    "selection": "Filmes populares",
+    "source": "/ii8QGacT3MXESqBckQlyrATY0lT.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "f45668154e10175c54f1d390cecac04c29f8dbbee377db58f2099802b8b09ea3"
+  },
+  "mood-demons-occult": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1421903",
+    "selection": "Filmes",
+    "source": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "dd7d6226a93dbbd73c57797b4f490827fa421f75b8c5eb6ea3f2cd058ddd9559"
+  },
+  "mood-disasters": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1573",
+    "selection": "Filmes",
+    "source": "/cDtefl7KGnKrDziEUXetMnztvqr.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "c0b746eaea2759da511b09e11000277f40504d2817f2abb58d35662dfc5947a6"
+  },
+  "mood-drama": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/278",
+    "selection": "Filmes populares",
+    "source": "/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "96ad7da8200622ccc0fd482cf059fe78277e509fb6281f6b5631598cf52fb73d"
+  },
+  "mood-fantasy": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/671",
+    "selection": "Filmes populares",
+    "source": "/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "64d2e9e95c9d71a74cc658127ac11745b582ae130c38f6a3fbc194dd188af9b1"
+  },
+  "mood-gods-mythology": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/652",
+    "selection": "Filmes",
+    "source": "/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "00a116eebbe6134607178d7a961d5ff50cb9ee4298337ca98759525c043cc5d4"
+  },
+  "mood-history": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1481600",
+    "selection": "Filmes populares",
+    "source": "/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "8ec0a1b3065eb568ea3d3964805b5b29697cf68ddec1cddd5cc9adb90593436f"
+  },
+  "mood-horror": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1480276",
+    "selection": "Filmes populares",
+    "source": "/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "6edc9bc0de20591667030087e7e36101796b0f4b41e4fb8bd182156d8d91ca3c"
+  },
+  "mood-magic-witchcraft": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/671",
+    "selection": "Filmes",
+    "source": "/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "7f8cd582c69475f774313fd4a2392dd9f2e85f2aff1c959f7f5674357509144b"
+  },
+  "mood-monsters": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1421903",
+    "selection": "Filmes",
+    "source": "/rLoTnEUmQOuT4Kt7BiqQfhjsMUd.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "6a6324a47af639e9b8502384dd66b8734bcba60a962bd24b281e8c3c46ed219d"
+  },
+  "mood-mystery-investigation": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1623160",
+    "selection": "Filmes populares",
+    "source": "/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "9659b7e32638e799ea4306e646e37d57bc2351e086816a3da43de8d8669a1fe0"
+  },
+  "mood-organized-crime": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/680",
+    "selection": "Filmes",
+    "source": "/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "9752bfaaddaa92b254acd3dd19499ebd1e1fe83e09c5dd266a89539ae740f591"
+  },
+  "mood-post-apocalypse": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/198663",
+    "selection": "Filmes",
+    "source": "/eTlcNXGv32zkVI7ZDHhfeaKHXKQ.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "5bfb4aa7dc45088f08efafa19bf7771b41ca6b7c4c18e12223aaa0f95a8edff3"
+  },
+  "mood-revenge": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1400940",
+    "selection": "Filmes",
+    "source": "/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0942ae80cbc7ad27fbc1d24b75b5a376c6071ad2a3c84a3d394f3a5a347aba50"
+  },
+  "mood-romance": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/508",
+    "selection": "Filmes populares",
+    "source": "/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "b537916017e90bcea7384937b48441d555aa585b7a39db05b445257330ac6498"
+  },
+  "mood-school-romance": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/9880",
+    "selection": "Filmes",
+    "source": "/ktPixrzD9Rbet7Co4uUWxyR9191.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "57a7b551da0b5f4651dd80bdaaeddd9f5a141c8342fb40cd437cc157d162e4c6"
+  },
+  "mood-science-fiction": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/693134",
+    "selection": "Filmes populares",
+    "source": "/rRBD8ORo9y34tYkAQJVbn4Ml6tu.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "5ecb657554d1ec719caa85d701ef6e289c05f0c82e0d69ac4f5bc3fb298068e8"
+  },
+  "mood-space": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/11",
+    "selection": "Filmes",
+    "source": "/4qCqAdHcNKeAHcK8tJ8wNJZa9cx.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "b3e5fb963dc9b3be61a1014ea32ab7fb68e1ae0cadc51438892411fbeec7a76a"
+  },
+  "mood-sports": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1286656",
+    "selection": "Filmes populares",
+    "source": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "09699a4a54ed30ee46bce54c54270c1659ac24b1e5b40c1b6f5aa02b8f6f313a"
+  },
+  "mood-supernatural-horror": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1233413",
+    "selection": "Filmes",
+    "source": "/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "2d16724fc246b8dcd1149d6c71529d3e5c63f7a7f64270279f341805dccfa497"
+  },
+  "mood-survival": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1255833",
+    "selection": "Filmes",
+    "source": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "dcc94b33f7d0dff925c2ce7265f47af5eb50c1b1566c84020f1686d9196ee774"
+  },
+  "mood-suspense": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1400940",
+    "selection": "Populares",
+    "source": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "20eff32123ba6c5eba0af75d7cc9a16d35061f100497916b00842d0f3fe30ef0"
+  },
+  "mood-teens-school": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/315635",
+    "selection": "Filmes",
+    "source": "/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "5bf963aa6d0f7d5e96e680aca06f0400af7805d266d70a6b3c8e7eb7b008b0ec"
+  },
+  "mood-time-travel": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/372058",
+    "selection": "Filmes",
+    "source": "/mMtUybQ6hL24FXo0F3Z4j2KG7kZ.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "5fd615a61449b0593b08135bc2ef9d024384c0727277c4def8c9c4a382ee01bb"
+  },
+  "mood-vampires": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/36647",
+    "selection": "Filmes",
+    "source": "/7NKfxJrQn053UJeLftlx4m4NTzo.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "8af446a20d0c3508787cb9f7b155c346b5524c04163d61efbe42dd0773ae4c71"
+  },
+  "mood-vigilantes-antiheroes": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/414906",
+    "selection": "Filmes",
+    "source": "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "d658ec167308b93a7f8746f52fdb9e0ddebf4e8da750727d3e8f22bf548172f0"
+  },
+  "mood-war": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1422041",
+    "selection": "Filmes populares",
+    "source": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "d17d3d81ed45c3222a1e2a2de653e590c3d11cbbdc632d609064138c350c704f"
+  },
+  "mood-zombies": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1272837",
+    "selection": "Filmes",
+    "source": "/hHDNOlATHhre4eZ7aYz5cdyJLik.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "d46416e29a408baa9e45d611d2a3c808469931240d01dbb80a01d3f38f561b40"
+  },
+  "moods-themes-adaptacoes-de-anime-e-manga": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/670",
+    "selection": "Filmes populares",
+    "source": "/rwf5SUTiEsmfkXAgy15R0UtJUtv.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "2a30d50e8bf241fc5fc7b2b08c1b20f9d46c5e2612f04d267b4537ab92ea2fbc"
+  },
+  "moods-themes-adaptacoes-de-jogos": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1226863",
+    "selection": "Filmes populares",
+    "source": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "218cee3de8bea2575dcd1b66aee36060af73219d0b6de41a7c147bc8bc5b079b"
+  },
+  "moods-themes-adaptacoes-de-quadrinhos": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1003596",
+    "selection": "Filmes populares",
+    "source": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "6642cd3f445abd407907eb1eb3a6be04b4135b353b0865fda36fcb6b52aa71f0"
+  },
+  "moods-themes-adaptacoes-literarias": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/438631",
+    "selection": "Filmes populares",
+    "source": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "c40696f8223a0a4691d97c8ca0dbea729901f951f55d0e7a04eceaae7362d6dc"
+  },
+  "moods-themes-amadurecimento": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1538497",
+    "selection": "Filmes populares",
+    "source": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0e42b14f4fd282d97f05dcb1145d0e64e2ef01ff1e3d1b1ac8dcee45c4f4f53c"
+  },
+  "moods-themes-assaltos-e-golpes": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/106646",
+    "selection": "Filmes populares",
+    "source": "/7Nwnmyzrtd0FkcRyPqmdzTPppQa.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "483a46353fc72d7e0415ed231fd25d488faafdd871d462e6fabf5eea7fa46553"
+  },
+  "moods-themes-assassinos-profissionais-ficcao": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/101",
+    "selection": "Filmes populares",
+    "source": "/fj0hwDJEOOHllRim2BMt5L7tbjf.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "dc37172acd9f1db3e77a07fe789b60da66b71a43e43f7715ace1d68941e4563b"
+  },
+  "moods-themes-baseados-em-historias-reais": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/466272",
+    "selection": "Filmes populares",
+    "source": "/er1S5nJyDSkmy7i2KkPMBjbwK8x.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "3e0503347d048467ff2ed40e9b8b55b4a29d492b9d7ec1321b3ae4f7b6bdd0a6"
+  },
+  "moods-themes-civilizacoes-antigas": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/335977",
+    "selection": "Filmes populares",
+    "source": "/57JocxmicOoAMhkUSmdKBlpZWMT.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "bb1f5d2fbf60e75c97f7e11e4d3dd0acbdad1c7cc9bf9010aab1b11ba0261888"
+  },
+  "moods-themes-comedia-de-terror": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1514026",
+    "selection": "Populares",
+    "source": "/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "2cc9059cc8238b3769fc96c4e028b73d6abf11c9b80edb2b0f29a4b1c1ca0f0a"
+  },
+  "moods-themes-contos-de-fadas": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1595124",
+    "selection": "Filmes populares",
+    "source": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "a96792f5087ca92de55de85854f959a0b638131cfa0fd2cd1e01a1be03ce1c9f"
+  },
+  "moods-themes-cyberpunk-e-distopias": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/438631",
+    "selection": "Filmes populares",
+    "source": "/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "7d63fa92bd1db12ab5145d7f3e42d176cdff68a433efd1eb62f771d26f6f0124"
+  },
+  "moods-themes-desertos-e-terras-aridas": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/11",
+    "selection": "Populares",
+    "source": "/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "298f5888adf0951fcdec787389b4a816f1532cdeb294d062eaa4a154d9c3482b"
+  },
+  "moods-themes-epicos-e-grandiosos": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/872585",
+    "selection": "Filmes populares",
+    "source": "/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "d0fb60a29f8b9792bfc1a14771d19c4f07dc3bd90c1abaaf954ca9b074fc17ba"
+  },
+  "moods-themes-espionagem-e-agentes-secretos": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/577922",
+    "selection": "Filmes populares",
+    "source": "/7BYtnXUfweV6EryNYDpZFeS31Ia.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "4a491a0118fe90885af90a5ec80ac974c77b6c70014223287ecd9d766fd6521c"
+  },
+  "moods-themes-found-footage": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/82507",
+    "selection": "Populares",
+    "source": "/jovIEk4cAxWmA2dBcPrfhn3jzYN.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "2eda8d7e0260b4917c6af63137f0ba08cb7d024a6ea9964d84ed933a08bccb2e"
+  },
+  "moods-themes-inteligencia-artificial-e-robos": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/335984",
+    "selection": "Filmes populares",
+    "source": "/mVr0UiqyltcfqxbAUcLl9zWL8ah.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "af46937d2b4caf3c95b90778efe3e825285c7c699964927d030bc7ce9e67be7c"
+  },
+  "moods-themes-intrigas-politicas-e-conspiracoes": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1288445",
+    "selection": "Filmes populares",
+    "source": "/qDa0fqDqIBCovRp975RvtGPcuN3.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "4472c42d702a65779a20d36d060c711843ad60880872acd0464331bb474dcbea"
+  },
+  "moods-themes-leves-e-aconchegantes": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1400336",
+    "selection": "Filmes populares",
+    "source": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0acb515962b6dfa7c06096222ff481f67a9ff2e5f726e39f111cff6c797ade2b"
+  },
+  "moods-themes-multiverso-e-mundos-paralelos": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/569094",
+    "selection": "Filmes populares",
+    "source": "/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "f017055e431a5c7ea3a628b9c701386ab5c64b106808939e0df591f821d34f56"
+  },
+  "moods-themes-neve-e-regioes-geladas": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1423191",
+    "selection": "Populares",
+    "source": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "874626d7cd1649d8d017359d72e31b2e5518a305aa43a2d4abe0257d212e889d"
+  },
+  "moods-themes-oceanos-e-profundezas": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/285",
+    "selection": "Filmes populares",
+    "source": "/1jHxkVXMI5s3vRiyiZooUy1shB5.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "ac010b7a29c13bd2e7780925d3450d84033449a866466de2f72051990e9d9ac0"
+  },
+  "moods-themes-para-se-emocionar": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/597",
+    "selection": "Filmes populares",
+    "source": "/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "d4291ea62f962f55bcc5a29fc3413e6b00553098c49c0bb44d1bde4ae5564529"
+  },
+  "moods-themes-pequenas-cidades": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/927",
+    "selection": "Filmes populares",
+    "source": "/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "af41f5dba9d1b1c6945d82992cf089ea074f98ba5df03f49fcadda1448f2324d"
+  },
+  "moods-themes-prisoes-e-confinamento": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/769",
+    "selection": "Filmes populares",
+    "source": "/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "6cc5f0f057c0d4271ee7f3b68fec43e424734eb08bb6d603c2f2471ef9e31023"
+  },
+  "moods-themes-quebra-cabecas-mentais": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/198663",
+    "selection": "Filmes populares",
+    "source": "/l5ILIrAcBzja7nkKduTcKUoAAvP.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "1bfae270f71499b9be9c4e654b6bf494f42470c956ad92983e859b12e636026e"
+  },
+  "moods-themes-quem-e-o-culpado": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/77",
+    "selection": "Filmes populares",
+    "source": "/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "8145ac7c865cb0dd83729c28130f1d5e9bff2fa047221ad7e15a8c197b791129"
+  },
+  "moods-themes-reinos-medievais": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/4935",
+    "selection": "Filmes populares",
+    "source": "/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "14339b3f8d521c51ab0fb1d708b7f7885adde046498d7d22350e9c732bbe1b74"
+  },
+  "moods-themes-selvas-e-ilhas": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/8358",
+    "selection": "Filmes populares",
+    "source": "/oCFVYPXI4IfhtF3GapU2jkDicDI.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "88fdce64e0758dce9534e5f084cf24dddb4a325ea398f095514ceff63de2b61f"
+  },
+  "moods-themes-sombrios-e-intensos": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/278",
+    "selection": "Filmes populares",
+    "source": "/pNjh59JSxChQktamG3LMp9ZoQzp.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "d0f7a82b1912e0816243022b8cd7def98690691b3c9ba2042f10cccb7c26ddb9"
+  },
+  "moods-themes-suspense-de-ritmo-lento": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/745",
+    "selection": "Filmes populares",
+    "source": "/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "4bf5c1f2d486a738527c74af28f638a017cab56bec65b7f5f6e913466fe5c4bf"
+  },
+  "moods-themes-terror-asiatico": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/396535",
+    "selection": "Populares",
+    "source": "/brnfCYyz8EMbBrHgmh8sCwBi5i1.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "5d7049c79a4734c0a2c700d6cddb23513e1771513e7546442fd8bee80f287583"
+  },
+  "moods-themes-terror-corporal": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1212763",
+    "selection": "Populares",
+    "source": "/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "da1843acf77455bae9a9b9ffe002dd88b2a092ec26a4f88f8a0e7c70bdcf2ae2"
+  },
+  "moods-themes-terror-cosmico-e-ficcao-cientifica": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1400940",
+    "selection": "Populares",
+    "source": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "1890a5b05bbc953ce647f8a670c96ec5aadaadde493b3790ec3d98ebec7a0962"
+  },
+  "moods-themes-terror-folclorico-e-seitas": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/466272",
+    "selection": "Filmes populares",
+    "source": "/kKTPv9LKKs5L3oO1y5FNObxAPWI.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "aba34a821fc8f95f45c4268265fbf9b0333d411d72be354db0fcf62beed9c039"
+  },
+  "moods-themes-terror-gotico-e-de-epoca": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1062722",
+    "selection": "Populares",
+    "source": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "99401ac11b04833de5e76ad81025a949acac12eb9572d6d6eca3f066d6fcff31"
+  },
+  "moods-themes-terror-psicologico": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1091",
+    "selection": "Filmes populares",
+    "source": "/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "c440b1f6f190a4bcdad580a3aec503367de49b622d51cbb54ad24118ba3e2aa4"
+  },
+  "moods-themes-terror-slasher": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1514026",
+    "selection": "Populares",
+    "source": "/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "28b81f09deb992b537800d882b9fc643e8e580eea78f5d08c7db5366ad970486"
+  },
+  "moods-themes-trens-e-avioes": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/49026",
+    "selection": "Filmes populares",
+    "source": "/c3OHQncTAnKFhdOTX7D3LTW6son.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "20586281d6aeaf2b29d4cf93fcfa60f31d3f96861ddd03384f2a61c5c6173e27"
+  },
+  "moods-themes-tribunais-e-dramas-juridicos": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/242",
+    "selection": "Filmes populares",
+    "source": "/zNnjHLDtV8Ti3aworltaeaLMov4.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "2098a64dc84f9b8c3129f147943cc756aa9cdb47e9c697aaafe2556716c249b2"
+  },
+  "moods-themes-viagens-de-estrada": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/263115",
+    "selection": "Filmes populares",
+    "source": "/4DZxWNSAyksN6N3JkvpJ53Yq6zU.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0181c95457d611349a253972f02fafe36a0c6cb557b5ccdd4b9bb8f43f210306"
+  },
+  "movies-big-hits": {
+    "hub": "hub-movies",
+    "tmdb": "movie/27205",
+    "selection": "Filmes mais votados",
+    "source": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "b0cb61d1613e4faf6b47cabc8d6130fc8089c96e06d7810ba19317c1f14e2ffa"
+  },
+  "movies-classics": {
+    "hub": "hub-movies",
+    "tmdb": "movie/603",
+    "selection": "Populares até 1999",
+    "source": "/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "d07d301e6387bc698c925ffe6acfbcd23f517951217defb0618495ef743b793a"
+  },
+  "movies-independent": {
+    "hub": "hub-discover",
+    "tmdb": "movie/1186532",
+    "selection": "Independentes avaliados",
+    "source": "/18X5mXS1SpQy5rygEcpbmzUdkVP.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "59cfeb4569d35a538904713973d11053c4dbf71dd4577d3dccb6d4a41c51bef7"
+  },
+  "movies-music": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/1340206",
+    "selection": "Populares",
+    "source": "/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "366bee299ce7e618e20827b7fbe6f904081136d61022d4521ee40e67ba47b413"
+  },
+  "movies-popular": {
+    "hub": "hub-movies",
+    "tmdb": "movie/1170608",
+    "selection": "Populares no TMDB",
+    "source": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "7e12846566cb63bdeee32dfdce8cbc0b930d578254408c06f97d384a59c79042"
+  },
+  "movies-recent": {
+    "hub": "hub-movies",
+    "tmdb": "movie/1623160",
+    "selection": "Populares · 90 dias",
+    "source": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "f8d296aa06dc8e578e24dcaaa344e7ca2a597a669ab292ce587d410fabf673f7"
+  },
+  "movies-streaming-recent": {
+    "hub": "hub-movies",
+    "tmdb": "movie/1620662",
+    "selection": "Disponíveis no Brasil",
+    "source": "/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "82f38e9bb0d9aac4dc83bee391e565fa86979073483f8c5ac514a8cd119d63af"
+  },
+  "movies-top-rated": {
+    "hub": "hub-movies",
+    "tmdb": "movie/240",
+    "selection": "Filmes aclamados",
+    "source": "/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "7435e44228e1303ab9206076e5c97f40a5cf567c61934498b58ed1138e225d51"
+  },
+  "movies-upcoming": {
+    "hub": "hub-movies",
+    "tmdb": "movie/1540936",
+    "selection": "Filmes anunciados",
+    "source": "/yjafshYi6PFbQ7DaEy733gNatjN.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "b77676ba6f0bfb33ca2a66c5ae52c2b108837174e5c6c751e0ac3d86a1e57fa1"
+  },
+  "movies-western": {
+    "hub": "hub-moods-themes",
+    "tmdb": "movie/938",
+    "selection": "Filmes populares",
+    "source": "/hs6OPto38fF589ScpGhl7uSU4MI.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "fa80399121504a453f91cd5e6a282846451d3655200e3e2e55b3d98428889502"
+  },
+  "series-airing": {
+    "hub": "hub-series",
+    "tmdb": "tv/296244",
+    "selection": "Últimos 120 dias",
+    "source": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "3b862a13f8fb9c8a0ed96b95acef61b6f18ff669c140504c4f8b0a84805c49da"
+  },
+  "series-completed": {
+    "hub": "hub-series",
+    "tmdb": "tv/1399",
+    "selection": "Populares",
+    "source": "/wXSnajAZ5ppTKa8Z5zzWGOK85YH.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "3854bc5d1f49e6c693d18addad13471080bb22362ecd41fda0afce41a06e0599"
+  },
+  "series-miniseries": {
+    "hub": "hub-series",
+    "tmdb": "tv/87108",
+    "selection": "Populares",
+    "source": "/900tHlUYUkp7Ol04XFSoAaEIXcT.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0cadbeb63e326fecc8dd09c5b06d1264588dcc77a3b2bb0aa4c70ecad68fc006"
+  },
+  "series-popular": {
+    "hub": "hub-series",
+    "tmdb": "tv/2734",
+    "selection": "Populares no TMDB",
+    "source": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "0137733be79497efefa423a9ce147934bc5c0944247347b74c9ab586a8180195"
+  },
+  "series-streaming-recent": {
+    "hub": "hub-series",
+    "tmdb": "tv/331822",
+    "selection": "Disponíveis no Brasil",
+    "source": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "6ee6edde3254d9853438a336609cde1f2d54e6c4817785148341a9772205990f"
+  },
+  "series-telenovelas": {
+    "hub": "hub-series",
+    "tmdb": "tv/14424",
+    "selection": "Brasil · Populares",
+    "source": "/7Vpk75SxS86Ai7o2iilJUz5rx4x.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "b8d17305a8c3ab1fb30b58f1cdb70e8077b88b8bb3d2126cc8d87020d814def6"
+  },
+  "series-top-rated": {
+    "hub": "hub-series",
+    "tmdb": "tv/273240",
+    "selection": "Séries aclamadas",
+    "source": "/cdD0InWMH4e6AxceQs93fQRYsfO.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "ca622158f47272e21c22decd7e474dac700c3f216b095a8572ae2842214ed32e"
+  },
+  "series-upcoming": {
+    "hub": "hub-series",
+    "tmdb": "tv/326902",
+    "selection": "Novas séries anunciadas",
+    "source": "/sLCC6r2zPcHZNFMfS0uQhWTSa2T.jpg",
+    "period": "daily",
+    "cycle": "2026-12-26",
+    "date": "2026-12-26",
+    "sha256": "bbff90b93cdf76e5d78153c4a7bd94245107aca0404b1a7df9f03f7dd3347b69"
+  },
+  "special-1980s": {
+    "hub": "hub-specials",
+    "tmdb": "movie/927",
+    "selection": "Filmes populares",
+    "source": "/snWVsaFeodcftpSpztwhcbpypXG.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "26e89a1dacae30df58c69f954ae8c67223345315d68c8e464e58232d70958746"
+  },
+  "special-1990s": {
+    "hub": "hub-specials",
+    "tmdb": "movie/772",
+    "selection": "Filmes populares",
+    "source": "/dGiPJO75b9GmXqxvusbKlcYrDcg.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "2af349439a9120a5f4256d2ec55f387843848ff72446ade29185352149551644"
+  },
+  "special-2000s": {
+    "hub": "hub-specials",
+    "tmdb": "movie/8871",
+    "selection": "Filmes populares",
+    "source": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "8e3b6dd5529cdc42ad997192e9dc96612e2fe657f4e00a0752376743d916ccaf"
+  },
+  "special-2010s": {
+    "hub": "hub-specials",
+    "tmdb": "movie/496243",
+    "selection": "Filmes populares",
+    "source": "/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "fb3267148f456543c8ba2cb82770d2d7035fe22063918b744357497c1c606156"
+  },
+  "special-2020s": {
+    "hub": "hub-specials",
+    "tmdb": "movie/1170608",
+    "selection": "Filmes populares",
+    "source": "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "375f0cb6fe3285ebc786f9fa55626dff137801d8db236e182349f7c890d524ae"
+  },
+  "special-actors": {
+    "hub": "hub-authors",
+    "tmdb": "movie/725201",
+    "selection": "Ana de Armas",
+    "source": "/2u1YBNBlSwvBReyvI7i5z5ykQXP.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "63d269f4e017673f1784c7d64c31d408d26542a74964288c562d4efd5af04920"
+  },
+  "special-awards": {
+    "hub": "hub-discover",
+    "tmdb": "movie/376867",
+    "selection": "editorial",
+    "source": "/jm1oD3eB08LImSwL1LrzF9AJQ5b.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0d30c571b902135a6e324a65f274fc6a5f9126f4e8446269b99da1bb5b59e13b"
+  },
+  "special-brazil": {
+    "hub": "hub-brazil",
+    "tmdb": "movie/1220564",
+    "selection": "Populares",
+    "source": "/eeGRpU64sIrRApjWXvTpK5Lep2K.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "1671d76b093fe27b13e87068a31b8c64ef981a9b227014e5104ae39535a10e55"
+  },
+  "special-directors": {
+    "hub": "hub-authors",
+    "tmdb": "movie/11423",
+    "selection": "Bong Joon-ho",
+    "source": "/6Kn6qW3an3DkPl3MahWemTzrjCt.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "98d5c140862d39c1cabe6b35fb99d293a5ef73cabbcb6226bceb7d588bbaf465"
+  },
+  "special-europe": {
+    "hub": "hub-countries",
+    "tmdb": "movie/49046",
+    "selection": "Alemanha",
+    "source": "/xBwtP27cx8WfjHJVFkpuV6F1RES.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "cfbfc702bf3bd366f0efce2ad6665dfc740bbbf2d747a730c337953b464f6336"
+  },
+  "special-latin-america": {
+    "hub": "hub-countries",
+    "tmdb": "movie/8338",
+    "selection": "Brasil",
+    "source": "/sN0czEtCT1jEFQVajWBsKwdFBKm.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "34d89b50b4d61021b9dd778fb5660388623b3439d1985dd065eb9f2c652751ce"
+  },
+  "specials-anos-1950": {
+    "hub": "hub-specials",
+    "tmdb": "movie/389",
+    "selection": "Filmes populares",
+    "source": "/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0fd8760aec9ab69e1943560a5491471afd6efe072c99acc378063b6f4c2ce42a"
+  },
+  "specials-anos-1960": {
+    "hub": "hub-specials",
+    "tmdb": "movie/391",
+    "selection": "Filmes populares",
+    "source": "/9gMkOYzk7P9QXwndhLRAC8cMZcJ.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "8338bfaa6779a47ce821e9020b1628f3830b05224d10df4a166660aed4146528"
+  },
+  "specials-anos-1970": {
+    "hub": "hub-specials",
+    "tmdb": "movie/240",
+    "selection": "Filmes populares",
+    "source": "/kGzFbGhp99zva6oZODW5atUtnqi.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "ba6e0e92600a74c1858ee8b60c09531cf73b0fc2e8d04d01efe7d9e8075b8150"
+  },
+  "specials-antes-de-1950": {
+    "hub": "hub-specials",
+    "tmdb": "movie/11881",
+    "selection": "Filmes populares",
+    "source": "/rSnMQ82mFlpBLRt2UvohO6sgemd.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "d35c7dcfc8636eefe8f228dca2e65a86ee0b8c0766328d9ac0f126115804ecd9"
+  },
+  "specials-atores-grandes-nomes": {
+    "hub": "hub-authors",
+    "tmdb": "movie/238",
+    "selection": "Al Pacino",
+    "source": "/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "b680de18d7b8631ae9d406d3b0da9e379debd6c412492cb79de8e062052e8ecf"
+  },
+  "specials-cinema-africano": {
+    "hub": "hub-countries",
+    "tmdb": "movie/1167307",
+    "selection": "Populares",
+    "source": "/mZ6J2g6HCV2gj3iuCdSxcyBXq9c.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "92e45bb20d476e9e724360da24e2edb05b03dc1cb05160f475a68caef791397f"
+  },
+  "specials-cinema-alemao": {
+    "hub": "hub-countries",
+    "tmdb": "movie/1495",
+    "selection": "Populares",
+    "source": "/kP8rK9dGS1pr0HrnmXfIi2heWjo.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "529fa17b963dbfb6cc7c01f403fd808f7ff9fc4d7f8e674b13767e0bda8ace83"
+  },
+  "specials-cinema-argentino": {
+    "hub": "hub-countries",
+    "tmdb": "movie/1653",
+    "selection": "Populares",
+    "source": "/o6Ln9kTC4ZrHZNUhWLOwBfUvqXU.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "4bab293a4b2fdf2833e1b7c8c908604698e33cd957877147d9472bfd9fe9e479"
+  },
+  "specials-cinema-australiano-e-neozelandes": {
+    "hub": "hub-countries",
+    "tmdb": "movie/122917",
+    "selection": "Populares",
+    "source": "/3UbaCMmqOd7mca4Y5DOzY2ZVTyX.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "8cd127a28a0685cc3ed7b8760aea690d664ecac5b5c43d4a95bab747c96349b8"
+  },
+  "specials-cinema-britanico": {
+    "hub": "hub-countries",
+    "tmdb": "movie/1567605",
+    "selection": "Populares",
+    "source": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "1289c11588b5de93aedfdc9d1c744102a467152f09ac994e8d60072166103618"
+  },
+  "specials-cinema-canadense": {
+    "hub": "hub-countries",
+    "tmdb": "movie/1538497",
+    "selection": "Populares",
+    "source": "/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "60b55e24d040258049173d887f709b83c2b915749c79785924337cc18c96612e"
+  },
+  "specials-cinema-do-leste-europeu": {
+    "hub": "hub-countries",
+    "tmdb": "movie/8814",
+    "selection": "Populares",
+    "source": "/9EpgaLS44zlXoTSAOhGiJmkIA4B.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "502878590c258b4f1d45777c68d8d91203341ecc6816e26802190acc87f5fae8"
+  },
+  "specials-cinema-do-oriente-medio": {
+    "hub": "hub-countries",
+    "tmdb": "movie/1561834",
+    "selection": "Populares",
+    "source": "/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "3898214d7eb483445e46396b2cf313bc3639895e3748bc722c4b6f414cc4e17f"
+  },
+  "specials-cinema-espanhol": {
+    "hub": "hub-countries",
+    "tmdb": "movie/1422041",
+    "selection": "Populares",
+    "source": "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0c770546ac0f2b0d858b810f9731d3a39f963ae1669a96c46c4c5b131d77291b"
+  },
+  "specials-cinema-frances": {
+    "hub": "hub-countries",
+    "tmdb": "movie/280",
+    "selection": "Populares",
+    "source": "/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "78ccc0fbf306a8126ff11bbaaac4a3c6811f3fe91605743ea60d0577ecab5d6d"
+  },
+  "specials-cinema-italiano": {
+    "hub": "hub-countries",
+    "tmdb": "movie/10867",
+    "selection": "Populares",
+    "source": "/vadUKKQixxOKWkcuZ1SUEoBQeVG.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "69c1ee0fc809d1572099ec737ecb1d3fd218666f994273d07bc6ebaf54968a62"
+  },
+  "specials-cinema-mexicano": {
+    "hub": "hub-countries",
+    "tmdb": "movie/1391",
+    "selection": "Populares",
+    "source": "/orIxqUMEcU3DT7qCs16Si8KWjBO.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "6607f5b1dedc091e383d83bc1550760a5c1fc979b66b13abecb3274c0837ffea"
+  },
+  "specials-cinema-nordico": {
+    "hub": "hub-countries",
+    "tmdb": "movie/1625106",
+    "selection": "Populares",
+    "source": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "dd91910fafffc3f7d6f1a7bf19634dd2ca94b3238e21c25abde4595e6b0a4cca"
+  },
+  "specials-cinema-portugues": {
+    "hub": "hub-countries",
+    "tmdb": "movie/1401211",
+    "selection": "Populares",
+    "source": "/1dY3cwLu6tg2DSLvTN1ojta0Xzo.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "138b86df5bc454e6676d61e12cd139092f84eab76555e424cb60d044b82b367a"
+  },
+  "specials-compositores-de-cinema": {
+    "hub": "hub-authors",
+    "tmdb": "movie/360920",
+    "selection": "Danny Elfman",
+    "source": "/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "472290497ed113f41e5374d07d671c0888b397970ccb888644b2b398a8a47cb9"
+  },
+  "specials-direcao-de-fotografia": {
+    "hub": "hub-authors",
+    "tmdb": "movie/18329",
+    "selection": "Christopher Doyle",
+    "source": "/2Xkd3WeAx11cHxb4Lr3wnSNDWcd.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "0a89894ebf57a67daff424be662429d7c0a8e1ff59d32f4f43596faee01b061d"
+  },
+  "specials-diretores-cinema-contemporaneo": {
+    "hub": "hub-authors",
+    "tmdb": "movie/673",
+    "selection": "Alfonso Cuarón",
+    "source": "/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "ac014aaa22839c9e1c507e55d3981aecc53e2414c9ce5173fac8abedd036fb15"
+  },
+  "specials-diretores-grandes-mestres": {
+    "hub": "hub-authors",
+    "tmdb": "movie/346",
+    "selection": "Akira Kurosawa",
+    "source": "/h4qelr0ZuCLoXZZSgaSa28z2fBO.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "070fcd290ea2e3e55f9ef6664d8969708411ef0bd33e80e0dec0403c43a0c521"
+  },
+  "specials-roteiristas": {
+    "hub": "hub-authors",
+    "tmdb": "movie/556984",
+    "selection": "Aaron Sorkin",
+    "source": "/v8Nf6Y1qL1Q3PWTBezXNPPaXqza.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "bf6bba3dad018bd6f656bb24a87490d1ea0939eecc8ce9b43856d893fe2d4406"
+  },
+  "spotlight-artista-em-destaque": {
+    "hub": "hub-spotlight",
+    "tmdb": "movie/550",
+    "selection": "Seleção editorial",
+    "source": "/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+    "period": "editorial",
+    "cycle": "ab69c841bd7f5e6ca1b8f603d6cec4e5102a16374a97ecea5ad643449184bc39:97caaeb5efa11f26",
+    "date": "2026-12-26",
+    "sha256": "16ef02ed3309c1a979b4c98feb5253afb8cb4b24a29724927f33c757fd13ad85"
+  },
+  "spotlight-cinema-de-prestigio": {
+    "hub": "hub-spotlight",
+    "tmdb": "movie/1573",
+    "selection": "Seleção editorial",
+    "source": "/d5cqEx87XRQhwKcjrmMVZ22tx5J.jpg",
+    "period": "editorial",
+    "cycle": "7a0c0efda873cfd1e830eacd478f0190561c7e351a78337c7b55557e8a47686b:18fd6d26842b755f",
+    "date": "2026-12-26",
+    "sha256": "0fb6368b5f33f1bc743504c090b02f0d9d9d9252a2c16ec550eb268f43320211"
+  },
+  "spotlight-diretor-em-destaque": {
+    "hub": "hub-spotlight",
+    "tmdb": "movie/3078",
+    "selection": "Seleção editorial",
+    "source": "/hmiC0MsI0PDd1TJXC62xyw0tX0s.jpg",
+    "period": "editorial",
+    "cycle": "37ba9d977911d162730a2f8c2b9c50588567ce9a7eaf7b8ceb4017ce58ec2d0f:add70befaa9d05b9",
+    "date": "2026-12-26",
+    "sha256": "cf64c7db62601ab085fce4c6ff3c4f96eb30231102e916e26b84a12b3b46d007"
+  },
+  "spotlight-em-destaque": {
+    "hub": "hub-spotlight",
+    "tmdb": "movie/63",
+    "selection": "Seleção editorial",
+    "source": "/mKIkGoyuR71qz6FdiEiOjxvBQcS.jpg",
+    "period": "editorial",
+    "cycle": "607ed13f2db3f27eda3dde2a0d816ff015cd1d5ade1db1719a9e363241499254:c5fbce5e74ee9c90",
+    "date": "2026-12-26",
+    "sha256": "7f7f17aaa44a98de0f1c73ccd73537ec3b03bf78683d83b98adc0b8c871a8e72"
+  },
+  "spotlight-lendas-do-cinema": {
+    "hub": "hub-spotlight",
+    "tmdb": "movie/25941",
+    "selection": "Seleção editorial",
+    "source": "/7pZtTbxn8d6Blgcf4EUysdEu3bO.jpg",
+    "period": "editorial",
+    "cycle": "92f0bfaf9380da880c0c4c6ca9dc17cd4d940168abc6b181306f4b4f398a20da:f13026be893923b2",
+    "date": "2026-12-26",
+    "sha256": "b1208b2a4ab21465e8b69a877ce3e1768dcb5e7938ce20d235208859cc8fccd4"
+  },
+  "spotlight-pulso-cultural": {
+    "hub": "hub-spotlight",
+    "tmdb": "movie/1573",
+    "selection": "Seleção editorial",
+    "source": "/ok5fcDwhkCKEKJtPwQt1zlmPFhk.jpg",
+    "period": "editorial",
+    "cycle": "7069f18dd6043a18bac75325524b3e541d722827fe12df7ae9a3cf8952f111f4:0f66c73597c1eb5f",
+    "date": "2026-12-26",
+    "sha256": "6f2ca330e426ca7a376876eb9a56f3205a5da7307f266c6b6ddcd45ccf67f57a"
+  },
+  "spotlight-saga-em-destaque": {
+    "hub": "hub-spotlight",
+    "tmdb": "movie/1573",
+    "selection": "Seleção editorial",
+    "source": "/fgkgab4Rel0nOI3B3scHeNB4Mn6.jpg",
+    "period": "editorial",
+    "cycle": "6b621a49099af918f04d680c6ca898d107e3ba6a02fe5f14010bc7027d6071b9:b7284823516fd260",
+    "date": "2026-12-26",
+    "sha256": "697a2650a9ed191b513dc4a08eca6d687fd6c8e733b1f7ab9a6968e95581f096"
+  },
+  "spotlight-sessao-nostalgia": {
+    "hub": "hub-spotlight",
+    "tmdb": "movie/13374",
+    "selection": "Seleção editorial",
+    "source": "/k7dNmXtZeJVpvdoljSFRwpcCYPZ.jpg",
+    "period": "editorial",
+    "cycle": "4b779004bc74aac70a281dd846f866c1d23ffd25a83d8bc5c3b1d9bc95a37a96:c77e9d53cb7d291f",
+    "date": "2026-12-26",
+    "sha256": "ff7a6246a44bf32f78b9b93d16f7e2ce955e225e06abdf0f1dfed479899ea2e8"
+  },
+  "streaming-abc": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/4607",
+    "selection": "Populares",
+    "source": "/yUOFocKDW7MCC5isx4FK8A68QFp.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "1155d7349bacc6172d4eea4cf695fd6cf0997e8d53e043316a3af3d5bab47000"
+  },
+  "streaming-amc": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/62286",
+    "selection": "Populares",
+    "source": "/dvDkq5Mcv27vpHRvF1ywFGroh03.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "7045ef0cba171d0d400a4633d9b0107cccd20a39dc20e7448910d69d7e3572e7"
+  },
+  "streaming-apple": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/1593",
+    "selection": "Filmes populares",
+    "source": "/1ZVlzOBYCggLzvVYHK7Im6LohjC.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "1741e5f0cb5689f4fa8643f895abf6e87260cfae1106b6936ba114d0ed93133a"
+  },
+  "streaming-bbc": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/1636",
+    "selection": "Populares",
+    "source": "/8t4TT2vIzmH58FAkAlgDAOBCiE7.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "ac835901b456b56b097bab0176a74566163781e3c6211ac6066c61d7e3161d8a"
+  },
+  "streaming-cbs": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/1431",
+    "selection": "Populares",
+    "source": "/cvlLBcQWpO9X21jDHhgPJnE2aVq.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "ab54158db5a11b92b32a9243db671edabfd8941684f96e0b249965ab312886d5"
+  },
+  "streaming-crunchyroll": {
+    "hub": "hub-animation-studios",
+    "tmdb": "movie/810693",
+    "selection": "Filmes populares",
+    "source": "/rcEDPOOOUTLFxLLQJggfLffbofe.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "689bfc3b2bf275ef548614069d509b0766daf0f5b5dd799c66ee97cfd7048247"
+  },
+  "streaming-curiosity-stream": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/17699",
+    "selection": "Filmes populares",
+    "source": "/yjxTSLKB86eEv9SJdLH4hM0iSeu.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "54c1a6377098f0e0fb0e56fbbf3544b453780fbe3b9397de22816597f063a1b3"
+  },
+  "streaming-discovery": {
+    "hub": "hub-streaming",
+    "tmdb": "tv/103742",
+    "selection": "Populares",
+    "source": "/lVES1BKt0J3GQV2CVqUet9mn0T6.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "d43383bed548e19fb274255ee61b2767aed1cddd2c800b91d4743296a8ec9002"
+  },
+  "streaming-discovery-rede": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/17937",
+    "selection": "Discovery Channel",
+    "source": "/u64huzTnF3jEYUXJ4BDlpHy2L3K.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "6b83fe88f42596f3b4291657c76a88f988cc0f491cf8604e3ef710105a2a0cca"
+  },
+  "streaming-disney": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/772",
+    "selection": "Filmes populares",
+    "source": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "3c01eee9c8ef7a003cadbcb17abdebe6d4a8d8f086a1a20336dac93cb057d820"
+  },
+  "streaming-food-network-rede": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/31783",
+    "selection": "Food Network",
+    "source": "/zPaCuvPr2OreS29xpUtWAoK2gQ4.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "ad4e5cfc633ff135c801525927e148960d056410b8b01fc54dcc4237c1b0fc3a"
+  },
+  "streaming-globoplay": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/269955",
+    "selection": "Filmes populares",
+    "source": "/aQzXICKh3oaJanWSsSRJ2epB9Z5.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "3d6bf98b9aff82377c045bcb231a84f33624936b15f954bd95bac431d19573cb"
+  },
+  "streaming-hbo-rede": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/81723",
+    "selection": "Populares",
+    "source": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "49414988c51760f391db7f9c2a25bd3a545a4c0e96d130b718c20bddffba589c"
+  },
+  "streaming-hgtv-rede": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/6480",
+    "selection": "HGTV",
+    "source": "/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "0137b58ab0f5f63ac73bc908da57ee6c3d379880976bc86146b469b05ffd7272"
+  },
+  "streaming-hulu-fx": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/1414",
+    "selection": "Populares",
+    "source": "/AuQGIa3ZarPdS0bhWjQWJR0mhJj.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "c818ced398defeb790d0164b422437491514313d41543c7fbad5621b9dc60a38"
+  },
+  "streaming-investigation-discovery": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/25181",
+    "selection": "Investigation Discovery",
+    "source": "/rtqAI6zRR8K6drC3pIMo6Z8OWnI.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "0dea2cbf66740deeca08c9eeb33a307cc99fd19943f0bc7c051399d33d9c7f75"
+  },
+  "streaming-jtbc": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/70672",
+    "selection": "Populares",
+    "source": "/a8a8z4aJr40zYgRMfmSESppX2eO.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "ea725fe5f699e7fdcef464fb5ecec98c6e054b9a4818737e21cd2d64968b1e8b"
+  },
+  "streaming-max": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/1423191",
+    "selection": "Filmes populares",
+    "source": "/1CIaRYKf3zg2Xyce1CSfCMg2Vfw.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "f718b498e9974eb984e75009ce4e40ccec3c75154f59df36b9ea37c0634b7d57"
+  },
+  "streaming-mubi": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/396535",
+    "selection": "Filmes populares",
+    "source": "/qFKb25O9ROiGYt3GwtuXG5Lb2J.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "3733311c6681409cdb5721ecb47c5f5a2f2dafa8e870b55d816bb65213ef8856"
+  },
+  "streaming-netflix": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/278",
+    "selection": "Filmes populares",
+    "source": "/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "5dae8c953c79be55304a118d08cbb5e8e14dfd961412a172d53a90e133314434"
+  },
+  "streaming-paramount": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/550",
+    "selection": "Filmes populares",
+    "source": "/5TiwfWEaPSwD20uwXjCTUqpQX70.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "80326c8329bc0704477bce0917a6fcca9cb1310986e4d62c45f6ea02a266363e"
+  },
+  "streaming-peacock-nbc": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/2261",
+    "selection": "Populares",
+    "source": "/qFfWFwfaEHzDLWLuttWiYq7Poy2.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "f8ab23ca27ac758fece0188e3ae03dc200df20e3d60633939406437ffcc4c9e3"
+  },
+  "streaming-pluto-tv": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/393",
+    "selection": "Filmes populares",
+    "source": "/pgG6tzJzC8mjGqhaT8IWwEk00xf.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "2255fe9719dae243454a5df90be873fe329c90c967e57991000cb5e31378a592"
+  },
+  "streaming-prime": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/755898",
+    "selection": "Filmes populares",
+    "source": "/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "9240fe8145052fd29d11602a3b566c0d969eed0ab009774a0cd004cfaeb71802"
+  },
+  "streaming-showtime": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/117488",
+    "selection": "Populares",
+    "source": "/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "d78ee51fa430f71947808581d643744c8188603da372960729d75e3397471142"
+  },
+  "streaming-syfy": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/31991",
+    "selection": "Populares",
+    "source": "/2ugy3IP3yvdRdEepHDOml82TKFT.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "b345202f2295979b37168fe6b9a382191173749ce7dc9d177b8763dd9dff1b24"
+  },
+  "streaming-telecine": {
+    "hub": "hub-streaming",
+    "tmdb": "movie/105",
+    "selection": "Populares",
+    "source": "/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "302a3ccde6de9e19314894ba10887af6510d761ce8f1fdbd9ddf39130d21d542"
+  },
+  "streaming-the-cw": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/18165",
+    "selection": "Populares",
+    "source": "/cJYLon9ejKJV7ua03ab8Tj9u067.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "76a87bc5d5455c3cf1001c9b7408a9f882e8e8aff9afcad1f9b4a4c4c790a21c"
+  },
+  "streaming-tlc-rede": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/34045",
+    "selection": "TLC",
+    "source": "/bpD0l55NTyHzIGX0QdTdogTk1ro.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "fc767a913203734334cf55e870f515c8b372e639a1753a467858470507c19a11"
+  },
+  "streaming-tokyo-mx": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/46195",
+    "selection": "Populares",
+    "source": "/cHII6sQ91q8H5EMONKCwCQMauCP.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "cff5114b429e9f2555e5e752a59c2528409bdeb582a8f0a4cec04951a1e67571"
+  },
+  "streaming-tv-tokyo": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/31910",
+    "selection": "Populares",
+    "source": "/z0YhJvomqedHF85bplUJEotkN5l.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "2e86afd4845aed9de06c670822b5c5ef5e7691d36e5d1075979abe82349da686"
+  },
+  "streaming-tvn": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/303745",
+    "selection": "Populares",
+    "source": "/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "d4c8f70936073450800d3ade3752d3566ead647a86be8f2dbcd46f20d1440810"
+  },
+  "tv-auctions-restoration": {
+    "hub": "hub-tv-programs",
+    "tmdb": "tv/45303",
+    "selection": "Antiguidades",
+    "source": "/hyQR0V7UGpkvjSQ5F4qmwtWW1sB.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "bad4347fccab72fc9533b6dc7d3812befa29bccf048aad6a6bbe52ec33b09d16"
+  },
+  "tv-cars-machines": {
+    "hub": "hub-tv-programs",
+    "tmdb": "tv/85837",
+    "selection": "Restauração de carros",
+    "source": "/62Cj60iM6GfcfDz9Kb63OeIivdr.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "9b8b401099e5b6e186774be81c44dafe0b472cb2ea39b4d994b37db2c3a2cdfe"
+  },
+  "tv-competitions-talents": {
+    "hub": "hub-tv-programs",
+    "tmdb": "tv/12409",
+    "selection": "Mais bem avaliados",
+    "source": "/ugcdRKcOyUMAr9hAsL058cAX2vj.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "3306da75951ddcf5e9d3d84a4f2d9bd71c7e3d1da3407e2f1c7d1ed5be153554"
+  },
+  "tv-food-network": {
+    "hub": "hub-tv-programs",
+    "tmdb": "tv/158646",
+    "selection": "Confeitaria",
+    "source": "/rQv6AG7JAEpAJBniuxNACXhBZg8.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "a909cbe4bddc8b289b473caa3e3384958b385e94bebb9f1aea0712f772995324"
+  },
+  "tv-game-shows": {
+    "hub": "hub-tv-programs",
+    "tmdb": "tv/2912",
+    "selection": "Populares",
+    "source": "/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "cedfd2a727d1bb4f7c3195737568a755c27a50016f8e9742bbe9717de3e285ac"
+  },
+  "tv-hgtv-homes": {
+    "hub": "hub-tv-programs",
+    "tmdb": "tv/76922",
+    "selection": "Reformas",
+    "source": "/7pCQzxyOOB4lyUuffvVzWOAqlYJ.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "ba22983c7876702cc8bab4f2fa18ad3ad14763be28897b2f8a5d16c7de3db7ba"
+  },
+  "tv-history-channel": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/21755",
+    "selection": "Programas populares",
+    "source": "/zzZzApaNDa2IxQUWo8x3Rbgs7iW.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "9b12fbfde25bce138c026ece444e72a939a0ea1d6a9edacf5cfb0226b7a3f30e"
+  },
+  "tv-national-geographic": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/54315",
+    "selection": "Programas populares",
+    "source": "/lfFsXzDxL7AKZat7LRKx6p9F1AQ.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "21aea387d2e002a94af48c154226d7d0f315dedd66746806ce5b5b1b6f835918"
+  },
+  "tv-programs-a-e": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/5146",
+    "selection": "Populares",
+    "source": "/esvu1XRoW7XbzDVkInUFbAYhLe4.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "19c61e17fc71f3940cca9b8bc02aa6d83f17b3d4098de621e10c9ef72dbad938"
+  },
+  "tv-programs-bravo": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/1685",
+    "selection": "Populares",
+    "source": "/p3KI6l6jhsJFO6DgJ3dwCo6pGt5.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "da5350e64522f58dc6471fcc39988f9586aa209d1c12ab41ff0127c9dd8b6e67"
+  },
+  "tv-programs-cooking-channel": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/113895",
+    "selection": "Populares",
+    "source": "/mnFYODBJzOpp6TMB8OXCPLT8UsA.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "ce1c84767b4410e3f2b0510d0e38409a9223cb5638403981424922ddd4c19107"
+  },
+  "tv-programs-game-show-network": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/6455",
+    "selection": "Populares",
+    "source": "/4dqq8nB8xmdam9UoCDGSJ1dElE9.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "a3c31c61b591861cc120f84f27858fcefcf00ce9b94ceacb0dd3b36c0662a1cf"
+  },
+  "tv-programs-motortrend": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/1754",
+    "selection": "Populares",
+    "source": "/k7IGvS0RrYDMU0AOtgpjUstTeg9.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "63543d18692212eb849f548d5c53b5091ae09a1a95ae7a8adef067cbe5d0ed95"
+  },
+  "tv-programs-mtv": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/2396",
+    "selection": "Populares",
+    "source": "/9ERhB2NEcwpOaWJeE4q64wPSBSV.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "7bd19446dbfc95f2faa1fade2b9e6a01694955616491f99138d981302c2723e9"
+  },
+  "tv-programs-oxygen": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/273939",
+    "selection": "Populares",
+    "source": "/TN0wYj1EXeL6lSOE6aNrTkrWBD.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "ad791f76daa05f116a3e02b3c314291a63e4d7f29f1b5ec6f633cb56a08473af"
+  },
+  "tv-programs-reality-shows": {
+    "hub": "hub-tv-programs",
+    "tmdb": "tv/1636",
+    "selection": "Populares",
+    "source": "/q8fmM50In8xGVW0iYoENPa71kAA.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "096f2e641afc9296f03da7cd2c1f67365f951c358c5d3df7502d6c8bd716c1ca"
+  },
+  "tv-programs-relacionamentos-e-encontros": {
+    "hub": "hub-tv-programs",
+    "tmdb": "tv/79792",
+    "selection": "Populares",
+    "source": "/e4HxxfDlSmlOzXaNoSuNZLX9IA7.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "2906a58f851480e78780daaa385096cfc319536dc072ae598734a12c3de56dce"
+  },
+  "tv-programs-science-channel": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/67080",
+    "selection": "Populares",
+    "source": "/pheUkBDAovW96bA38ZvvQNqYXVj.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "adb32c467d7e8054c2d828a667505388185c32d6baaa161b8eb3721306c632c4"
+  },
+  "tv-programs-smithsonian-channel": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/64807",
+    "selection": "Populares",
+    "source": "/4KoA7zY4MaF7sdGWCsnOjnHamcX.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "e945b88d79615fd233fea24f008fb818e712400e58354031cd522a8c578a817e"
+  },
+  "tv-programs-travel-channel": {
+    "hub": "hub-tv-networks",
+    "tmdb": "tv/61833",
+    "selection": "Populares",
+    "source": "/tllxDXLGOipn01rhuRmvGVHdP8o.jpg",
+    "period": "monthly",
+    "cycle": "2026-12",
+    "date": "2026-12-26",
+    "sha256": "e760f3f873c7ffc25e2ea4ff90113f3da20a187989e1884770847412cc6862fa"
+  },
+  "tv-standup-live-comedy": {
+    "hub": "hub-tv-programs",
+    "tmdb": "movie/637573",
+    "selection": "Mais bem avaliados",
+    "source": "/bXYPP0CUWz0vqLr91gT3ZIASxP2.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "7ace902e58684f941335431059058c3744e07027829ce49bfdf3fbe974c51294"
+  },
+  "tv-survival-adventure": {
+    "hub": "hub-tv-programs",
+    "tmdb": "tv/111052",
+    "selection": "Mais bem avaliados",
+    "source": "/1t4LUrNNWrSrTPt2BpTWyTn8qcn.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "800217e840cbec96d5ec9d918fec620bc0dee107eb55140d915677619e1339f0"
+  },
+  "tv-talk-late-night": {
+    "hub": "hub-tv-programs",
+    "tmdb": "tv/63770",
+    "selection": "Talk shows",
+    "source": "/gMMnf8VRg3Z98WaFmOLr9Jk8pIs.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "ca2b6f64df27ea4da872f1d58ebc6eb4b1f1150dc1ccbe5ea4571320097c0ae7"
+  },
+  "tv-travel-cultures": {
+    "hub": "hub-tv-programs",
+    "tmdb": "tv/258321",
+    "selection": "Mais bem avaliados",
+    "source": "/pz1pXAwnI3SUIHcL8YRCwjzncAE.jpg",
+    "period": "weekly",
+    "cycle": "2026-W52",
+    "date": "2026-12-26",
+    "sha256": "8ba56dd34385a57e61970b298ff76b230d4e4b72acfce4976349e786ed136317"
+  }
+}

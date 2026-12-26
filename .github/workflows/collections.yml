@@ -1,0 +1,46 @@
+name: Nuvio collections
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 10 * * *'
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: nuvio-publication
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0 opencv-python-headless==4.12.0.88
+      - run: python -m compileall -q scripts && python scripts/validate.py
+      - if: github.ref_name == 'main' && github.event_name != 'push'
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: |
+          python scripts/refresh.py
+          python scripts/render-spotlight-live.py
+          python scripts/render-folder-heroes.py
+          python scripts/streaming.py
+          python scripts/validate.py
+      - if: github.ref_name == 'main' && github.event_name != 'push'
+        run: |
+          git add collections.json covers docs
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh Nuvio collections, availability observations and live artwork"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+      - name: Remove only the six reviewed branches after successful verification
+        if: github.event_name == 'push' && github.ref_name == 'main'
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          git push --atomic --force-with-lease=refs/heads/climas-temas-v43:472741150d0755ff514027b64b6e08e7f6bee75b --force-with-lease=refs/heads/collections-v2-spotlight-covers:2153140bd2ffd751cb6905aa7623dd85014d84b3 --force-with-lease=refs/heads/feat/airing-anilist-catalog-integration:3cece0b3a3ed034c5290da632984cae39eaa7b30 --force-with-lease=refs/heads/feat/release-quality-anime-asia-consolidation:94bbabb3d5124e6456bd9bc29a7e2c5e08ce06da --force-with-lease=refs/heads/fix/catalog-manifest-validation-clean-titles:2c0333a1dd4d8caf7921e3e3cc9be2f3bbbe7028 --force-with-lease=refs/heads/publish-v2:0b7cd0400253791f835973bc7f89c2daaa98f55f origin :refs/heads/climas-temas-v43 :refs/heads/collections-v2-spotlight-covers :refs/heads/feat/airing-anilist-catalog-integration :refs/heads/feat/release-quality-anime-asia-consolidation :refs/heads/fix/catalog-manifest-validation-clean-titles :refs/heads/publish-v2
