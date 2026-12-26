@@ -33,5 +33,5 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Render V2 folder TV artwork and source manifest"
+          git commit -m "Publish validated V2 TV folder images and dated export"
           git push origin HEAD:collections-v2-spotlight-covers
