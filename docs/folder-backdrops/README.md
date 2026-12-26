@@ -1,6 +1,6 @@
 # Fundos por pasta no Nuvio TV
 
-Importe [o JSON da V2](../../exports/collections-v2.json) uma vez para receber as URLs fixas. A troca ao focar uma pasta depende do layout da TV. A atualização das imagens depende do cache do cliente. As URLs apontam para a branch collections-v2-spotlight-covers, que deve permanecer disponível.
+Importe [o JSON da V2](../../collections.json) uma vez para receber as URLs fixas. A troca ao focar uma pasta depende do layout da TV. A atualização das imagens depende do cache do cliente. As URLs apontam para a branch main, que é a branch de publicação.
 
 [Origem das imagens, ciclo e data da última geração](manifest.json) · [Fundos WebP](../../covers/folder-heroes)
 

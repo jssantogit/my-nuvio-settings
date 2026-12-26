@@ -3,8 +3,8 @@ import os, json, hashlib, runpy
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageEnhance
 root = Path(__file__).resolve().parents[1]
-api = runpy.run_path(str(root/'scripts/render-spotlight-tmdb.py'))['TMDB'](os.environ['TMDB_API_KEY'])
-cfg = root/'config/collections-v2.json'
+api = runpy.run_path(str(root/'scripts/tmdb.py'))['TMDB'](os.environ['TMDB_API_KEY'])
+cfg = root/'collections.json'
 hubs = json.loads(cfg.read_text())
 dest = root/'covers/category-heroes/v2'
 docs = root/'docs/tv-backdrops'
@@ -62,7 +62,7 @@ for i,h in enumerate(hubs):
     file = dest/(key+'.webp')
     bg.save(file,quality=88,method=6)
     digest = hashlib.sha256(file.read_bytes()).hexdigest()
-    url = 'https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'+file.relative_to(root).as_posix()+'?v='+digest[:16]
+    url = 'https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/main/'+file.relative_to(root).as_posix()+'?v='+digest[:16]
     records[h['id']] = dict(tmdb=ref,source=path,url=url,sha256=digest)
     h['backdropImageUrl'] = url
     for f in h['folders']:

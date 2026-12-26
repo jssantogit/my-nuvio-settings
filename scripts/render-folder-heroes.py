@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance, ImageOps
 root=Path(__file__).resolve().parents[1]
 os.chdir(root)
-client=runpy.run_path('scripts/render-spotlight-tmdb.py')['TMDB']
+client=runpy.run_path('scripts/tmdb.py')['TMDB']
 api=client(os.environ['TMDB_API_KEY'])
 dest=Path('covers/folder-heroes')
 docs=Path('docs/folder-backdrops')
@@ -13,7 +13,7 @@ for p in (dest,docs): p.mkdir(parents=True,exist_ok=True)
 def read(p): return json.loads(Path(p).read_text())
 def write(p,x): Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
 today=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).date()
-hubs=read('exports/collections-v2.json')
+hubs=read('collections.json')
 manifest=docs/'manifest.json'
 records=read(manifest) if manifest.exists() else {}
 spot={r['id']:r for r in read('docs/spotlight-live/artwork.json')}

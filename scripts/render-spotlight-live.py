@@ -6,11 +6,11 @@ from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont,ImageOps,ImageEnhance
 import cv2,numpy as np
 ROOT=Path(__file__).resolve().parents[1]
-spec=importlib.util.spec_from_file_location("spot",ROOT/"scripts/render-spotlight-tmdb.py");spot=importlib.util.module_from_spec(spec);spec.loader.exec_module(spot)
+spec=importlib.util.spec_from_file_location("spot",ROOT/"scripts/tmdb.py");spot=importlib.util.module_from_spec(spec);spec.loader.exec_module(spot)
 api=spot.TMDB(os.environ["TMDB_API_KEY"])
-CFG=ROOT/"config/collections-v2.json";STATUS=ROOT/"config/collections-v2-cover-status.json";DOC=ROOT/"docs/spotlight-live";DOC.mkdir(parents=True,exist_ok=True)
+CFG=ROOT/"collections.json";DOC=ROOT/"docs/spotlight-live";DOC.mkdir(parents=True,exist_ok=True)
 OUT=ROOT/"covers/destaques";OUT.mkdir(exist_ok=True)
-PREFIX="https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/"
+PREFIX="https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/main/"
 FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf";F=ImageFont.truetype(FONT,68)
 CASCADE=cv2.CascadeClassifier(cv2.data.haarcascades+"haarcascade_frontalface_default.xml")
 LINES={"Seleção editorial":["Seleção","editorial"],"Em destaque":["Em destaque"],"Diretor em destaque":["Diretor em","destaque"],"Artista em destaque":["Artista em","destaque"],"Saga em destaque":["Saga em","destaque"],"Pulso cultural":["Pulso","cultural"],"Cinema de prestígio":["Cinema de","prestígio"],"Lendas do cinema":["Lendas","do cinema"],"Sessão nostalgia":["Sessão","nostalgia"]}
@@ -99,7 +99,7 @@ def compose(folder,p,asset):
  ld.multiline_text((75-bounds[0],round((720-(bounds[3]-bounds[1]))/2-bounds[1])),text,font=F,spacing=gap,fill=(246,243,239))
  return base,centering,fade,b
 def main():
- cfg=read(CFG);status=read(STATUS);before={f["id"]:f["coverImageUrl"] for h in cfg for f in h["folders"]};folders=next(h for h in cfg if h["id"]=="hub-spotlight")["folders"]
+ cfg=read(CFG);before={f["id"]:f["coverImageUrl"] for h in cfg for f in h["folders"]};folders=next(h for h in cfg if h["id"]=="hub-spotlight")["folders"]
  assert len(folders)==8 and {f["id"] for f in folders}==set(spot.STYLES)
  old={r["id"]:r for r in read(DOC/"artwork.json")} if (DOC/"artwork.json").exists() else {}
  manifest=[];rendered=[];used=set()
@@ -121,10 +121,10 @@ def main():
   # Stage all eight before replacing actual live assets; never publish a partial batch.
   for src,dest in rendered:os.replace(src,dest)
  for f,r in zip(folders,manifest):
-  assert f["id"]==r["id"];f["coverImageUrl"]=PREFIX+r["path"]
-  sr=next(s for s in status if s["folder_id"]==f["id"]);sr["url"]=f["coverImageUrl"]
+  assert f["id"]==r["id"];f["coverImageUrl"]=PREFIX+r["path"]+"?v="+r["sha256"][:16]
+
  assert all(f["coverImageUrl"]==before[f["id"]] for h in cfg for f in h["folders"] if h["id"]!="hub-spotlight")
- write(CFG,cfg);write(STATUS,status);write(DOC/"artwork.json",manifest)
+ write(CFG,cfg);write(DOC/"artwork.json",manifest)
  grid=Image.new("RGB",(2*640+3*10,4*360+5*10),(9,10,12))
  for i,r in enumerate(manifest):
   with Image.open(ROOT/r["path"]) as p:grid.paste(p.resize((640,360),Image.Resampling.LANCZOS),(10+i%2*650,10+i//2*370))

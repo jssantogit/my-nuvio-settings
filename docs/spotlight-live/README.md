@@ -1,4 +1,0 @@
-# Exportação V2 dinâmica — candidata
-`exports/collections-v2.json` é o pacote datado para importação manual. O arquivo `config/collections-v2.json` conserva a configuração canônica e a auditoria de linhagem; a exportação atualiza as 45 janelas móveis, incluindo estreias, anime do trimestre, idade das séries consagradas e janelas relativas de nicho. As oito capas Spotlight são recompostas apenas quando a lista real muda. O novo URL vivo é estável; o export adiciona query token com hash da imagem para evitar cache antigo após reimportação.
-
-Importar/Replace no Nuvio só depois de teste isolado, sem alteração automática da conta. GitHub schedule só passa a executar nativamente quando o workflow está na branch padrão; enquanto a branch de trabalho for usada, disparos manuais ou monitor de refresh autorizado podem executar o mesmo fluxo. Manter a referência de capas viva até preparar a distribuição definitiva.
