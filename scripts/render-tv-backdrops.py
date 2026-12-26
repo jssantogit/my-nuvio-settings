@@ -15,7 +15,7 @@ choices = {
     'movies':'m693134 m157336', 'series':'t66732 t1396',
     'anime':'m129 m372058', 'asia':'t70683 t93405',
     'animation-family':'m354912 m150540', 'classic-cartoons':'m8587 m812',
-    'documentaries':'t68595 t83880', 'tv-programs':'t40293 t65495',
+    'documentaries':'t68595 t83880', 'tv-programs':'t14658 t22980 t4551 t40293 t62726 t2185 t1104 t2548 t62223 t3976',
     'moods-themes':'m335984 m419430', 'discover':'m545611 m493922',
     'spotlight':'m313369 m19404', 'franchises':'m120 m11',
     'brazil':'m598 m666', 'streaming':'t97546 t76479',
@@ -33,7 +33,11 @@ records = {}
 used = set()
 for i,h in enumerate(hubs):
     key = h['id'][4:]
-    for code in choices[key].split():
+    codes = choices[key].split()
+    if key=='tv-programs':
+        rows = api.get('discover/tv',with_genres='10764',with_original_language='en',include_adult='false',sort_by='vote_count.desc')['results']
+        codes += ['t'+str(row['id']) for row in rows if row.get('backdrop_path')]
+    for code in codes:
         ref = ('tv/' if code[0]=='t' else 'movie/')+code[1:]
         try:
             if key in ('classic-cartoons','anime','animation-family','animation-studios','tv-programs'):

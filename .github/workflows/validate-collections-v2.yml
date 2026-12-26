@@ -3,6 +3,8 @@ on:
   push:
     branches: [collections-v2-spotlight-covers]
     paths:
+      - docs/tv-backdrops/manifest.json
+      - covers/category-heroes/v2/**
       - config/collections-v2.json
       - config/collections-v2-original.json
       - config/collections-v2-cover-status.json
@@ -84,6 +86,13 @@ jobs:
           import json
           a=json.load(open('/tmp/brand-consolidated/content-filter.json'))
           b=json.load(open('config/collections-v2.json'))
+          tv=json.load(open('docs/tv-backdrops/manifest.json'))
+          for h in a:
+              url=tv[h['id']]['url']
+              h['backdropImageUrl']=url
+              for f in h['folders']:
+                  if '/category-heroes/' in (f.get('heroBackdropUrl') or ''):
+                      f['heroBackdropUrl']=url
           for data in (a,b):
               for h in data:
                   for f in h['folders']:
