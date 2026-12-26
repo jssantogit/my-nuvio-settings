@@ -11,6 +11,8 @@ sources=[s for f in folders.values() for s in f['sources']]
 assert len(data)==len({h['id'] for h in data})==19
 assert len(folders)==sum(len(h['folders']) for h in data)==347
 assert len(sources)==1267 and all(f['sources'] for f in folders.values())
+for folder in folders.values():
+    assert folder.get('hideTitle') is True and folder.get('titleLogoUrl') is None, folder['id']
 def sig(s): return json.dumps({k:v for k,v in s.items() if k!='title'},sort_keys=True)
 assert len(set(map(sig,sources)))==len(sources)
 assert all(s['filters']['withoutKeywords'] for s in sources if s.get('tmdbSourceType')=='DISCOVER')
