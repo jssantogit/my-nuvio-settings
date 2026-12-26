@@ -30,10 +30,10 @@
     "sha256": "bb09becae0ea377c40ca225ae09137ab590ec107b14f0a7ba0eceb86377c8cda"
   },
   "hub-classic-cartoons": {
-    "tmdb": "tv/953",
-    "source": "/o0X11m9s7rmiJULBaV6A11hwxe2.jpg",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/classic-cartoons.webp?v=516bb71ec5508fa1",
-    "sha256": "516bb71ec5508fa1e10db90b3df36b177f1b8fca0696e8e4ec8b53699581b970"
+    "tmdb": "movie/8587",
+    "source": "/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/classic-cartoons.webp?v=a96e3ad9c9b496ba",
+    "sha256": "a96e3ad9c9b496bae23dcb8d6167faaa6931f3fc46e8f0220c1a7de75d461459"
   },
   "hub-documentaries": {
     "tmdb": "tv/68595",
@@ -42,10 +42,10 @@
     "sha256": "f3eee5f7bf949efa69332af5e21356158b9f1b443f7765758ce3f64d08f2e979"
   },
   "hub-tv-programs": {
-    "tmdb": "tv/64553",
-    "source": "/h8PMlpTlO4sjk07t6tLL56sd0hB.jpg",
-    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=cab08eaf8a0a288b",
-    "sha256": "cab08eaf8a0a288bb1d70bc807d296f3782cc47ea6a266de76e551d12d776a07"
+    "tmdb": "tv/14658",
+    "source": "/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=5e8e4426c07d8231",
+    "sha256": "5e8e4426c07d82311b7c69fbdc93ef9b5abf767da84f81fb1d1c31510f1e8cfa"
   },
   "hub-moods-themes": {
     "tmdb": "movie/335984",
