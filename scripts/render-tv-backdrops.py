@@ -14,8 +14,8 @@ for folder in (dest, docs):
 choices = {
     'movies':'m693134 m157336', 'series':'t66732 t1396',
     'anime':'m129 m372058', 'asia':'t70683 t93405',
-    'animation-family':'m354912 m150540', 'classic-cartoons':'t953 t456',
-    'documentaries':'t68595 t83880', 'tv-programs':'t64553 t65495',
+    'animation-family':'m354912 m150540', 'classic-cartoons':'m8587 m812',
+    'documentaries':'t68595 t83880', 'tv-programs':'t40293 t65495',
     'moods-themes':'m335984 m419430', 'discover':'m545611 m493922',
     'spotlight':'m313369 m19404', 'franchises':'m120 m11',
     'brazil':'m598 m666', 'streaming':'t97546 t76479',
@@ -36,6 +36,10 @@ for i,h in enumerate(hubs):
     for code in choices[key].split():
         ref = ('tv/' if code[0]=='t' else 'movie/')+code[1:]
         try:
+            if key in ('classic-cartoons','anime','animation-family','animation-studios','tv-programs'):
+                genres = {g['id'] for g in api.get(ref)['genres']}
+                if not genres.intersection({10764,10767} if key=='tv-programs' else {16}):
+                    continue
             data = api.get(ref+'/images',include_image_language='null')
             options = [v for v in data['backdrops'] if not v.get('iso_639_1') and v['width']>=1280 and 1.70<v['aspect_ratio']<1.86 and v['file_path'] not in used]
             if not options:
