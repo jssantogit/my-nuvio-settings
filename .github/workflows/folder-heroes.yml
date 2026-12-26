@@ -25,8 +25,11 @@ jobs:
       - run: python scripts/render-folder-heroes.py
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - run: python scripts/apply-folder-heroes.py
+      - run: python tests/validate-collections-v2.py
+      - run: python scripts/export-collections-v2.py
       - run: |
-          git add covers/folder-heroes docs/folder-backdrops
+          git add covers/folder-heroes docs/folder-backdrops config/collections-v2.json exports/
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

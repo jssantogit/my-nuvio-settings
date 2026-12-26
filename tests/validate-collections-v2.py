@@ -79,7 +79,15 @@ if split_applied:
    assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==r['sha256']
    meta['backdropImageUrl']='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'+path+'?v='+r['sha256'][:16]
    assert meta['backdropImageUrl']==r['url']
-  assert all(not f.get('heroBackdropUrl') or f['heroBackdropUrl']==h['backdropImageUrl'] for h in new for f in h['folders'])
+  heroes=read('docs/folder-backdrops/manifest.json')
+  assert set(heroes)=={f['id'] for h in new for f in h['folders']}
+  assert len(heroes)==len({r['source'] for r in heroes.values()})==len({r['sha256'] for r in heroes.values()})
+  for hub in new:
+   for folder in hub['folders']:
+    k=folder['id']
+    assert heroes[k]['hub']==hub['id']
+    assert folder['heroBackdropUrl']=='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/folder-heroes/'+k+'.webp'
+    assert hashlib.sha256((ROOT/'covers/folder-heroes'/(k+'.webp')).read_bytes()).hexdigest()==heroes[k]['sha256']
  assert expected==[{k:v for k,v in h.items() if k!='folders'} for h in new]
  for parent,parts in groups.items():
   for g in parts:

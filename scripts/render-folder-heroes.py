@@ -17,7 +17,8 @@ hubs=read('exports/collections-v2.json')
 manifest=docs/'manifest.json'
 records=read(manifest) if manifest.exists() else {}
 spot={r['id']:r for r in read('docs/spotlight-live/artwork.json')}
-used={v['source'] for v in [*records.values(),*read('docs/tv-backdrops/manifest.json').values()]}
+excluded={'/A7DrlXyeD7wizHtjKWJLegQPElr.jpg'}
+used=excluded | {v['source'] for v in [*records.values(),*read('docs/tv-backdrops/manifest.json').values()]}
 lock=threading.Lock()
 def period(h,f):
     if h=='hub-spotlight': return 'editorial'
@@ -25,7 +26,19 @@ def period(h,f):
     if h in ('hub-franchises','hub-streaming','hub-tv-networks','hub-animation-studios'): return 'monthly'
     return 'weekly'
 def token(rule,k):
-    if rule=='editorial': return spot[k]['list_fingerprint']+':'+spot[k]['sha256'][:16]
+    if rule=='editorial':
+        r=spot[k]
+        try:
+            route='list/'+str(r['list_id'])
+            data=api.get(route,language='pt-BR',page=1)
+            items=list(data['items'])
+            for page in range(2,min(50,data.get('total_pages') or 1)+1):
+                items.extend(api.get(route,language='pt-BR',page=page)['items'])
+            ids=sorted({(x.get('media_type') or 'movie',x['id']) for x in items if x.get('id')})
+            fingerprint=hashlib.sha256(json.dumps(ids,separators=(',',':')).encode()).hexdigest()
+            return fingerprint+':'+r['sha256'][:16]
+        except (RuntimeError,KeyError,ValueError):
+            return records.get(k,{}).get('cycle','initial')
     if rule=='monthly': return today.strftime('%Y-%m')
     if rule=='weekly': return today.strftime('%G-W%V')
     return today.isoformat()
@@ -51,7 +64,9 @@ def query(s):
     return [x.get('media_type',typ)+'/'+str(x['id']) for x in rows if not x.get('adult') and x.get('backdrop_path') and x.get('media_type',typ) in ('movie','tv')]
 def candidates(f,seed):
     if f['id']=='special-awards':
-        for n in [376867,545611,872585,496243,581734,19404,589]: yield 'movie/'+str(n),'editorial'
+        pool=[376867,545611,872585,496243,581734,19404,589]
+        start=seed%len(pool)
+        for n in pool[start:]+pool[:start]: yield 'movie/'+str(n),'editorial'
         return
     for s in f['sources']:
         if s['provider']!='tmdb': continue
@@ -71,7 +86,7 @@ def render(pair):
     rule=period(h['id'],k)
     cycle=token(rule,k)
     old=records.get(k,{})
-    if old.get('cycle')==cycle and file.exists(): return
+    if old.get('source') not in excluded and old.get('cycle')==cycle and file.exists(): return
     seed=int(hashlib.sha256((k+cycle).encode()).hexdigest()[:8],16)
     seen=set()
     for ref,label in candidates(f,seed):

@@ -5,6 +5,8 @@ on:
     paths:
       - docs/tv-backdrops/manifest.json
       - covers/category-heroes/v2/**
+      - covers/folder-heroes/**
+      - docs/folder-backdrops/manifest.json
       - config/collections-v2.json
       - config/collections-v2-original.json
       - config/collections-v2-cover-status.json
@@ -91,8 +93,7 @@ jobs:
               url=tv[h['id']]['url']
               h['backdropImageUrl']=url
               for f in h['folders']:
-                  if '/category-heroes/' in (f.get('heroBackdropUrl') or ''):
-                      f['heroBackdropUrl']=url
+                  f['heroBackdropUrl']='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/folder-heroes/'+f['id']+'.webp'
           for data in (a,b):
               for h in data:
                   for f in h['folders']:
