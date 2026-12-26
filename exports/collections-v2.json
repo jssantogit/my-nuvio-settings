@@ -85,7 +85,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-recent-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-movies-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/movies.webp?v=618e484c929977be"
       },
       {
         "id": "movies-streaming-recent",
@@ -135,7 +135,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-streaming-recent-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-movies-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/movies.webp?v=618e484c929977be"
       },
       {
         "id": "movies-popular",
@@ -219,7 +219,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-popular-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-movies-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/movies.webp?v=618e484c929977be"
       },
       {
         "id": "movies-top-rated",
@@ -269,7 +269,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-top-rated-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-movies-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/movies.webp?v=618e484c929977be"
       },
       {
         "id": "movies-upcoming",
@@ -319,7 +319,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-upcoming-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-movies-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/movies.webp?v=618e484c929977be"
       },
       {
         "id": "movies-big-hits",
@@ -369,7 +369,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-big-hits-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-movies-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/movies.webp?v=618e484c929977be"
       },
       {
         "id": "movies-classics",
@@ -521,13 +521,13 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/filmes/movies-classics-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-movies-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/movies.webp?v=618e484c929977be"
       }
     ],
     "pinToTop": false,
     "viewMode": "TABBED_GRID",
     "showAllTab": true,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-movies-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/movies.webp?v=618e484c929977be",
     "focusGlowEnabled": true
   },
   {
@@ -718,7 +718,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-airing-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-series-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/series.webp?v=df85414752f88c8f"
       },
       {
         "id": "series-streaming-recent",
@@ -768,7 +768,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-streaming-recent-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-series-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/series.webp?v=df85414752f88c8f"
       },
       {
         "id": "series-popular",
@@ -833,7 +833,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-popular-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-series-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/series.webp?v=df85414752f88c8f"
       },
       {
         "id": "series-top-rated",
@@ -883,7 +883,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-top-rated-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-series-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/series.webp?v=df85414752f88c8f"
       },
       {
         "id": "series-upcoming",
@@ -933,7 +933,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-upcoming-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-series-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/series.webp?v=df85414752f88c8f"
       },
       {
         "id": "series-completed",
@@ -1085,7 +1085,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-completed-v3-transmission.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-series-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/series.webp?v=df85414752f88c8f"
       },
       {
         "id": "series-miniseries",
@@ -1203,7 +1203,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-miniseries-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-series-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/series.webp?v=df85414752f88c8f"
       },
       {
         "id": "series-telenovelas",
@@ -1423,13 +1423,13 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/series/series-telenovelas-v3-transmission.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-series-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/series.webp?v=df85414752f88c8f"
       }
     ],
     "pinToTop": false,
     "viewMode": "TABBED_GRID",
     "showAllTab": true,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-series-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/series.webp?v=df85414752f88c8f",
     "focusGlowEnabled": true
   },
   {
@@ -1552,7 +1552,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-current-season-v1.4-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-anime-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/anime.webp?v=dac09085dbbaaadd"
       },
       {
         "id": "anime-next-premieres",
@@ -1602,7 +1602,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-next-premieres-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-anime-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/anime.webp?v=dac09085dbbaaadd"
       },
       {
         "id": "anime-popular",
@@ -1652,7 +1652,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-popular-v1.4-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-anime-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/anime.webp?v=dac09085dbbaaadd"
       },
       {
         "id": "anime-top-rated",
@@ -1736,7 +1736,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-top-rated-v1.4-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-anime-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/anime.webp?v=dac09085dbbaaadd"
       },
       {
         "id": "anime-films",
@@ -1854,7 +1854,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-films-v1.4-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-anime-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/anime.webp?v=dac09085dbbaaadd"
       },
       {
         "id": "anime-classics",
@@ -2040,7 +2040,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/anime/anime-classics-v1.4-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-anime-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/anime.webp?v=dac09085dbbaaadd"
       },
       {
         "id": "anime-mecha-e-cyberpunk",
@@ -3788,7 +3788,7 @@
     "pinToTop": false,
     "viewMode": "TABBED_GRID",
     "showAllTab": true,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-anime-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/anime.webp?v=dac09085dbbaaadd",
     "focusGlowEnabled": true
   },
   {
@@ -3945,7 +3945,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-kdramas-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-asia-doramas-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/asia.webp?v=854ab0c0341c531c"
       },
       {
         "id": "asia-jdramas",
@@ -4097,7 +4097,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-jdramas-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-asia-doramas-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/asia.webp?v=854ab0c0341c531c"
       },
       {
         "id": "asia-cdramas",
@@ -4249,7 +4249,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-cdramas-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-asia-doramas-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/asia.webp?v=854ab0c0341c531c"
       },
       {
         "id": "asia-korean-films",
@@ -4401,7 +4401,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-korean-films-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-asia-doramas-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/asia.webp?v=854ab0c0341c531c"
       },
       {
         "id": "asia-cinema",
@@ -4655,7 +4655,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/asia-e-doramas/asia-cinema-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-asia-doramas-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/asia.webp?v=854ab0c0341c531c"
       },
       {
         "id": "asia-doramas-tailandeses",
@@ -5841,7 +5841,7 @@
     "pinToTop": false,
     "viewMode": "TABBED_GRID",
     "showAllTab": true,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-asia-doramas-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/asia.webp?v=854ab0c0341c531c",
     "focusGlowEnabled": true
   },
   {
@@ -5964,7 +5964,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-recent-v2-scene.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-animation-family-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-family.webp?v=bb09becae0ea377c"
       },
       {
         "id": "animation-upcoming",
@@ -6048,7 +6048,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-upcoming-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-animation-family-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-family.webp?v=bb09becae0ea377c"
       },
       {
         "id": "animation-great",
@@ -6234,7 +6234,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-great-v2-scene.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-animation-family-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-family.webp?v=bb09becae0ea377c"
       },
       {
         "id": "animation-family",
@@ -6522,7 +6522,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-family-v2-scene.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-animation-family-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-family.webp?v=bb09becae0ea377c"
       },
       {
         "id": "animation-kids",
@@ -6708,7 +6708,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-kids-v2-scene.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-animation-family-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-family.webp?v=bb09becae0ea377c"
       },
       {
         "id": "animation-adult",
@@ -6860,7 +6860,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-adult-v2-scene.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-animation-family-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-family.webp?v=bb09becae0ea377c"
       },
       {
         "id": "animation-family-animacao-musical",
@@ -6984,7 +6984,7 @@
     "pinToTop": false,
     "viewMode": "TABBED_GRID",
     "showAllTab": true,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-animation-family-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-family.webp?v=bb09becae0ea377c",
     "focusGlowEnabled": true
   },
   {
@@ -7073,7 +7073,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-action-1980s-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/classic-cartoons.webp?v=516bb71ec5508fa1"
       },
       {
         "id": "cartoons-classics-1990s",
@@ -7157,7 +7157,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-classics-1990s-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/classic-cartoons.webp?v=516bb71ec5508fa1"
       },
       {
         "id": "cartoons-classics-2000s",
@@ -7241,13 +7241,13 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-classics-2000s-v2-crt.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/classic-cartoons.webp?v=516bb71ec5508fa1"
       }
     ],
     "pinToTop": false,
     "viewMode": "TABBED_GRID",
     "showAllTab": true,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/classic-cartoons.webp?v=516bb71ec5508fa1",
     "focusGlowEnabled": true
   },
   {
@@ -7404,7 +7404,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-trending-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa"
       },
       {
         "id": "docs-recent",
@@ -7488,7 +7488,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-recent-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa"
       },
       {
         "id": "docs-nature",
@@ -7776,7 +7776,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-nature-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa"
       },
       {
         "id": "docs-science",
@@ -7928,7 +7928,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-science-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa"
       },
       {
         "id": "docs-history",
@@ -8080,7 +8080,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-history-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa"
       },
       {
         "id": "docs-true-crime",
@@ -8300,7 +8300,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-true-crime-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa"
       },
       {
         "id": "docs-music",
@@ -8452,7 +8452,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-music-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa"
       },
       {
         "id": "docs-sports",
@@ -8604,7 +8604,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-sports-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa"
       },
       {
         "id": "docs-biographies",
@@ -8824,7 +8824,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-biographies-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa"
       },
       {
         "id": "docs-society-politics",
@@ -8976,7 +8976,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-society-politics-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa"
       },
       {
         "id": "docs-war-conflicts",
@@ -9128,7 +9128,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-war-conflicts-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa"
       },
       {
         "id": "docs-culture-travel",
@@ -9280,7 +9280,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/documentarios/docs-culture-travel-v2-panorama.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa"
       },
       {
         "id": "documentaries-escandalos-e-investigacoes",
@@ -10352,7 +10352,7 @@
     "pinToTop": false,
     "viewMode": "TABBED_GRID",
     "showAllTab": true,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-documentaries-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa",
     "focusGlowEnabled": true
   },
   {
@@ -10441,7 +10441,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-food-network-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=cab08eaf8a0a288b"
       },
       {
         "id": "tv-hgtv-homes",
@@ -10559,7 +10559,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-hgtv-homes-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=cab08eaf8a0a288b"
       },
       {
         "id": "tv-travel-cultures",
@@ -10711,7 +10711,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-travel-cultures-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=cab08eaf8a0a288b"
       },
       {
         "id": "tv-survival-adventure",
@@ -10863,7 +10863,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-survival-adventure-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=cab08eaf8a0a288b"
       },
       {
         "id": "tv-cars-machines",
@@ -10981,7 +10981,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-cars-machines-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=cab08eaf8a0a288b"
       },
       {
         "id": "tv-auctions-restoration",
@@ -11133,7 +11133,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-auctions-restoration-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=cab08eaf8a0a288b"
       },
       {
         "id": "tv-competitions-talents",
@@ -11285,7 +11285,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-competitions-talents-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=cab08eaf8a0a288b"
       },
       {
         "id": "tv-game-shows",
@@ -11437,7 +11437,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-game-shows-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=cab08eaf8a0a288b"
       },
       {
         "id": "tv-talk-late-night",
@@ -11555,7 +11555,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-talk-late-night-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=cab08eaf8a0a288b"
       },
       {
         "id": "tv-standup-live-comedy",
@@ -11707,7 +11707,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/programas-tv/tv-standup-live-comedy-v2-graphic.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=cab08eaf8a0a288b"
       },
       {
         "id": "tv-programs-reality-shows",
@@ -11983,7 +11983,7 @@
     "pinToTop": false,
     "viewMode": "TABBED_GRID",
     "showAllTab": true,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=cab08eaf8a0a288b",
     "focusGlowEnabled": true
   },
   {
@@ -13376,7 +13376,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-teens-school-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "mood-aliens",
@@ -13528,7 +13528,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-aliens-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "moods-themes-amadurecimento",
@@ -13798,7 +13798,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-vigilantes-antiheroes-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "mood-apocalypse",
@@ -13882,7 +13882,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-apocalypse-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "moods-themes-assaltos-e-golpes",
@@ -14880,7 +14880,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-comedy-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "moods-themes-comedia-de-terror",
@@ -15946,7 +15946,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-demons-occult-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "mood-disasters",
@@ -16064,7 +16064,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-disasters-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "moods-themes-desertos-e-terras-aridas",
@@ -16266,7 +16266,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-gods-mythology-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "mood-drama",
@@ -16926,7 +16926,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-space-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "moods-themes-espionagem-e-agentes-secretos",
@@ -17756,7 +17756,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-fantasy-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "movies-western",
@@ -18534,7 +18534,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-war-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "mood-history",
@@ -19600,7 +19600,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-organized-crime-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "mood-magic-witchcraft",
@@ -19718,7 +19718,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-magic-witchcraft-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "mood-mystery-investigation",
@@ -20278,7 +20278,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-mystery-investigation-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "mood-monsters",
@@ -20430,7 +20430,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-monsters-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "moods-themes-multiverso-e-mundos-paralelos",
@@ -21460,7 +21460,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-post-apocalypse-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "moods-themes-prisoes-e-confinamento",
@@ -22594,7 +22594,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-romance-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "mood-school-romance",
@@ -22780,7 +22780,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-school-romance-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "moods-themes-selvas-e-ilhas",
@@ -23084,7 +23084,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-survival-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "moods-themes-sombrios-e-intensos",
@@ -24942,7 +24942,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-supernatural-horror-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "moods-themes-trens-e-avioes",
@@ -25364,7 +25364,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-vampires-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "mood-time-travel",
@@ -25482,7 +25482,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-time-travel-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "moods-themes-viagens-de-estrada",
@@ -25718,7 +25718,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-revenge-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       },
       {
         "id": "mood-zombies",
@@ -25802,13 +25802,13 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/climas-e-temas/mood-zombies-v3.2-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c"
       }
     ],
     "pinToTop": false,
     "viewMode": "TABBED_GRID",
     "showAllTab": true,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-moods-themes-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c",
     "focusGlowEnabled": true
   },
   {
@@ -25931,7 +25931,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-gems-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-discover-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/discover.webp?v=d84fa1607e38900f"
       },
       {
         "id": "movies-independent",
@@ -26117,7 +26117,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/movies-independent-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-discover-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/discover.webp?v=d84fa1607e38900f"
       },
       {
         "id": "discover-cult-favorites",
@@ -26201,7 +26201,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-cult-favorites-v1.1-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-discover-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/discover.webp?v=d84fa1607e38900f"
       },
       {
         "id": "discover-rediscovered",
@@ -26353,7 +26353,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-rediscovered-v1.1-type68.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-discover-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/discover.webp?v=d84fa1607e38900f"
       },
       {
         "id": "discover-cinema-mundial-em-alta",
@@ -26725,7 +26725,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/descobrir/discover-director-debuts-editorial-v1.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-discover-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/discover.webp?v=d84fa1607e38900f"
       },
       {
         "id": "special-awards",
@@ -26876,13 +26876,13 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-awards-v2-awards-laurel.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/discover.webp?v=d84fa1607e38900f"
       }
     ],
     "pinToTop": false,
     "viewMode": "ROWS",
     "showAllTab": false,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-discover-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/discover.webp?v=d84fa1607e38900f",
     "focusGlowEnabled": true
   },
   {
@@ -27293,7 +27293,7 @@
     "pinToTop": false,
     "viewMode": "ROWS",
     "showAllTab": false,
-    "backdropImageUrl": null,
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/spotlight.webp?v=8972bfdbcd6a6ac9",
     "focusGlowEnabled": true
   },
   {
@@ -27500,7 +27500,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-alien-predator-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/franchises.webp?v=98e47ba213067a29"
       },
       {
         "id": "franchises-as-cronicas-de-narnia",
@@ -27936,7 +27936,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-dc-v3-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/franchises.webp?v=98e47ba213067a29"
       },
       {
         "id": "franchises-de-volta-para-o-futuro",
@@ -28338,7 +28338,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-spy-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/franchises.webp?v=98e47ba213067a29"
       },
       {
         "id": "franchises-evangelion-filmes",
@@ -28642,7 +28642,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-monsterverse-v3-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/franchises.webp?v=98e47ba213067a29"
       },
       {
         "id": "franchises-halloween",
@@ -28742,7 +28742,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-indiana-jones-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/franchises.webp?v=98e47ba213067a29"
       },
       {
         "id": "franchises-invocacao-do-mal",
@@ -29042,7 +29042,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-jurassic-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/franchises.webp?v=98e47ba213067a29"
       },
       {
         "id": "franchises-kingsman",
@@ -29446,7 +29446,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-marvel-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/franchises.webp?v=98e47ba213067a29"
       },
       {
         "id": "franchises-matrix",
@@ -29714,7 +29714,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-wizarding-world-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/franchises.webp?v=98e47ba213067a29"
       },
       {
         "id": "franchises-my-hero-academia-filmes",
@@ -30686,7 +30686,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-star-trek-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/franchises.webp?v=98e47ba213067a29"
       },
       {
         "id": "franchise-star-wars",
@@ -30838,7 +30838,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-star-wars-v2-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/franchises.webp?v=98e47ba213067a29"
       },
       {
         "id": "franchise-middle-earth",
@@ -30922,7 +30922,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/franquias/franchise-middle-earth-v3-cinematic-logo.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/franchises.webp?v=98e47ba213067a29"
       },
       {
         "id": "franchises-toy-story",
@@ -31112,7 +31112,7 @@
     "pinToTop": false,
     "viewMode": "TABBED_GRID",
     "showAllTab": true,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-franchises-universes-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/franchises.webp?v=98e47ba213067a29",
     "focusGlowEnabled": true
   },
   {
@@ -31303,7 +31303,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/cinema-brasileiro/special-brazil-v2-brasil-em-cena.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/brazil.webp?v=d614335385d5b41c"
       },
       {
         "id": "brazil-cinema-contemporaneo",
@@ -32641,7 +32641,7 @@
     "pinToTop": false,
     "viewMode": "TABBED_GRID",
     "showAllTab": true,
-    "backdropImageUrl": null,
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/brazil.webp?v=d614335385d5b41c",
     "focusGlowEnabled": true
   },
   {
@@ -32966,7 +32966,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-apple-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/streaming.webp?v=7b0de07fa0747ed9"
       },
       {
         "id": "brand-blumhouse",
@@ -33710,7 +33710,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-disney-v2-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-animation-family-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/streaming.webp?v=7b0de07fa0747ed9"
       },
       {
         "id": "streaming-disney",
@@ -33930,7 +33930,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-disney-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/streaming.webp?v=7b0de07fa0747ed9"
       },
       {
         "id": "brand-focus",
@@ -34200,7 +34200,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-globoplay-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/streaming.webp?v=7b0de07fa0747ed9"
       },
       {
         "id": "streaming-max",
@@ -34420,7 +34420,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-max-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/streaming.webp?v=7b0de07fa0747ed9"
       },
       {
         "id": "cartoons-mgm-tex-avery",
@@ -34538,7 +34538,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-mgm-tex-avery-v2-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/streaming.webp?v=7b0de07fa0747ed9"
       },
       {
         "id": "streaming-mubi",
@@ -34978,7 +34978,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-netflix-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/streaming.webp?v=7b0de07fa0747ed9"
       },
       {
         "id": "brand-paramount-pictures",
@@ -35248,7 +35248,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-paramount-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/streaming.webp?v=7b0de07fa0747ed9"
       },
       {
         "id": "streaming-pluto-tv",
@@ -35688,7 +35688,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-prime-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/streaming.webp?v=7b0de07fa0747ed9"
       },
       {
         "id": "brand-searchlight",
@@ -36284,7 +36284,7 @@
     "pinToTop": false,
     "viewMode": "ROWS",
     "showAllTab": false,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/streaming.webp?v=7b0de07fa0747ed9",
     "focusGlowEnabled": true
   },
   {
@@ -36643,7 +36643,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-amc-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-networks.webp?v=abcbf2a980642291"
       },
       {
         "id": "streaming-bbc",
@@ -36761,7 +36761,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-bbc-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-networks.webp?v=abcbf2a980642291"
       },
       {
         "id": "tv-programs-bravo",
@@ -37401,7 +37401,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-hulu-fx-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-networks.webp?v=abcbf2a980642291"
       },
       {
         "id": "tv-programs-game-show-network",
@@ -37873,7 +37873,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-history-channel-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-networks.webp?v=abcbf2a980642291"
       },
       {
         "id": "streaming-investigation-discovery",
@@ -38429,7 +38429,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/tv-national-geographic-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-tv-programs-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-networks.webp?v=abcbf2a980642291"
       },
       {
         "id": "streaming-peacock-nbc",
@@ -38547,7 +38547,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-peacock-nbc-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-networks.webp?v=abcbf2a980642291"
       },
       {
         "id": "tv-programs-oxygen",
@@ -39851,7 +39851,7 @@
     "pinToTop": false,
     "viewMode": "ROWS",
     "showAllTab": false,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-networks.webp?v=abcbf2a980642291",
     "focusGlowEnabled": true
   },
   {
@@ -40142,7 +40142,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-cartoon-network-v2-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-studios.webp?v=e6eca593b86e14e1"
       },
       {
         "id": "streaming-crunchyroll",
@@ -40362,7 +40362,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/brands/streaming-crunchyroll-v1-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-studios.webp?v=e6eca593b86e14e1"
       },
       {
         "id": "brand-depatie-freleng",
@@ -40716,7 +40716,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-disney-tv-v2-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-studios.webp?v=e6eca593b86e14e1"
       },
       {
         "id": "animation-dreamworks",
@@ -40936,7 +40936,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-dreamworks-v2-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-animation-family-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-studios.webp?v=e6eca593b86e14e1"
       },
       {
         "id": "cartoons-fox-kids-jetix",
@@ -41054,7 +41054,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-fox-kids-jetix-v2-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-studios.webp?v=e6eca593b86e14e1"
       },
       {
         "id": "cartoons-hanna-barbera",
@@ -41172,7 +41172,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-hanna-barbera-v2-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-studios.webp?v=e6eca593b86e14e1"
       },
       {
         "id": "animation-family-illumination",
@@ -41626,7 +41626,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/desenhos/cartoons-nickelodeon-v2-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-cartoons-nostalgia-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-studios.webp?v=e6eca593b86e14e1"
       },
       {
         "id": "classic-cartoons-pbs-animacoes",
@@ -41896,7 +41896,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-pixar-v2-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-animation-family-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-studios.webp?v=e6eca593b86e14e1"
       },
       {
         "id": "brand-production-ig",
@@ -42098,7 +42098,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/animacao-familia/animation-ghibli-v2-logo-centered.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-animation-family-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-studios.webp?v=e6eca593b86e14e1"
       },
       {
         "id": "brand-trigger",
@@ -42338,7 +42338,7 @@
     "pinToTop": false,
     "viewMode": "ROWS",
     "showAllTab": false,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-streaming-networks-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-studios.webp?v=e6eca593b86e14e1",
     "focusGlowEnabled": true
   },
   {
@@ -42529,7 +42529,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-2020s-v2-central-decade-numerals.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/specials.webp?v=27ffe1300a5a6181"
       },
       {
         "id": "special-2010s",
@@ -42715,7 +42715,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-2010s-v2-central-decade-numerals.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/specials.webp?v=27ffe1300a5a6181"
       },
       {
         "id": "special-2000s",
@@ -42901,7 +42901,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-2000s-v2-central-decade-numerals.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/specials.webp?v=27ffe1300a5a6181"
       },
       {
         "id": "special-1990s",
@@ -43087,7 +43087,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-1990s-v2-central-decade-numerals.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/specials.webp?v=27ffe1300a5a6181"
       },
       {
         "id": "special-1980s",
@@ -43273,7 +43273,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-1980s-v2-central-decade-numerals.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/specials.webp?v=27ffe1300a5a6181"
       },
       {
         "id": "specials-anos-1970",
@@ -44159,7 +44159,7 @@
     "pinToTop": false,
     "viewMode": "ROWS",
     "showAllTab": false,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/specials.webp?v=27ffe1300a5a6181",
     "focusGlowEnabled": true
   },
   {
@@ -44316,7 +44316,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-latin-america-v2-regional-real-flags.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/countries.webp?v=16621e420a54c282"
       },
       {
         "id": "special-europe",
@@ -44570,7 +44570,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-europe-v2-regional-real-flags.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/countries.webp?v=16621e420a54c282"
       },
       {
         "id": "specials-cinema-argentino",
@@ -46228,7 +46228,7 @@
     "pinToTop": false,
     "viewMode": "ROWS",
     "showAllTab": false,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/countries.webp?v=16621e420a54c282",
     "focusGlowEnabled": true
   },
   {
@@ -46589,7 +46589,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-directors-v3-editorial-cutout-portraits.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/authors.webp?v=622a36aa58cb11ad"
       },
       {
         "id": "special-actors",
@@ -46877,7 +46877,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/v2/epocas-paises-autores/special-actors-v3-editorial-cutout-portraits.webp",
         "catalogSources": [],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/authors.webp?v=622a36aa58cb11ad"
       },
       {
         "id": "specials-diretores-grandes-mestres",
@@ -48543,7 +48543,7 @@
     "pinToTop": false,
     "viewMode": "ROWS",
     "showAllTab": false,
-    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/nuvio-covers/main/covers/category-heroes/hero-eras-countries-authors-v1.webp",
+    "backdropImageUrl": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/authors.webp?v=622a36aa58cb11ad",
     "focusGlowEnabled": true
   }
 ]

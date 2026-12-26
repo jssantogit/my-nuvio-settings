@@ -1,0 +1,116 @@
+{
+  "hub-movies": {
+    "tmdb": "movie/693134",
+    "source": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/movies.webp?v=618e484c929977be",
+    "sha256": "618e484c929977be63e8948244842621b956081a316cd996ea6b830f2e5fcd60"
+  },
+  "hub-series": {
+    "tmdb": "tv/66732",
+    "source": "/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/series.webp?v=df85414752f88c8f",
+    "sha256": "df85414752f88c8f89a32b5b854fd3686477cba26932e4af726872b809fb062e"
+  },
+  "hub-anime": {
+    "tmdb": "movie/129",
+    "source": "/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/anime.webp?v=dac09085dbbaaadd",
+    "sha256": "dac09085dbbaaadd491fee51cc7e7aa13bddd1e0058633449401b91cb1d49dc4"
+  },
+  "hub-asia": {
+    "tmdb": "tv/93405",
+    "source": "/2meX1nMdScFOoV4370rqHWKmXhY.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/asia.webp?v=854ab0c0341c531c",
+    "sha256": "854ab0c0341c531c36884949aa0413e1ec82901755290e9598d487f986686ef0"
+  },
+  "hub-animation-family": {
+    "tmdb": "movie/354912",
+    "source": "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-family.webp?v=bb09becae0ea377c",
+    "sha256": "bb09becae0ea377c40ca225ae09137ab590ec107b14f0a7ba0eceb86377c8cda"
+  },
+  "hub-classic-cartoons": {
+    "tmdb": "tv/953",
+    "source": "/o0X11m9s7rmiJULBaV6A11hwxe2.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/classic-cartoons.webp?v=516bb71ec5508fa1",
+    "sha256": "516bb71ec5508fa1e10db90b3df36b177f1b8fca0696e8e4ec8b53699581b970"
+  },
+  "hub-documentaries": {
+    "tmdb": "tv/68595",
+    "source": "/mGcfMh6BndPUdKVvC5nLGKyZMa9.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/documentaries.webp?v=f3eee5f7bf949efa",
+    "sha256": "f3eee5f7bf949efa69332af5e21356158b9f1b443f7765758ce3f64d08f2e979"
+  },
+  "hub-tv-programs": {
+    "tmdb": "tv/64553",
+    "source": "/h8PMlpTlO4sjk07t6tLL56sd0hB.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-programs.webp?v=cab08eaf8a0a288b",
+    "sha256": "cab08eaf8a0a288bb1d70bc807d296f3782cc47ea6a266de76e551d12d776a07"
+  },
+  "hub-moods-themes": {
+    "tmdb": "movie/335984",
+    "source": "/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/moods-themes.webp?v=71fed9728835be0c",
+    "sha256": "71fed9728835be0c1b5b4fbc904e87dc533b70969adbff57e644fef972d28696"
+  },
+  "hub-discover": {
+    "tmdb": "movie/545611",
+    "source": "/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/discover.webp?v=d84fa1607e38900f",
+    "sha256": "d84fa1607e38900f180f2f424264ed4897eea381a8cc27797fbfc38e2f77bfb8"
+  },
+  "hub-spotlight": {
+    "tmdb": "movie/313369",
+    "source": "/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/spotlight.webp?v=8972bfdbcd6a6ac9",
+    "sha256": "8972bfdbcd6a6ac9a125b48c356fee6fe1e4b0ebedd370c1a50a1f91361ebc3b"
+  },
+  "hub-franchises": {
+    "tmdb": "movie/120",
+    "source": "/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/franchises.webp?v=98e47ba213067a29",
+    "sha256": "98e47ba213067a299ed995f673a11e59c37723f9755db695c1605ba8ffc58a8a"
+  },
+  "hub-brazil": {
+    "tmdb": "movie/598",
+    "source": "/uvitbjFU4JqvMwIkMWHp69bmUzG.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/brazil.webp?v=d614335385d5b41c",
+    "sha256": "d614335385d5b41c13da1bb1d9bddf121bcfab8e4cbda5b9d06646a6f0d48ec6"
+  },
+  "hub-streaming": {
+    "tmdb": "tv/97546",
+    "source": "/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/streaming.webp?v=7b0de07fa0747ed9",
+    "sha256": "7b0de07fa0747ed92e3bd3e9fe842113141b810d81020c1acc0651b1636e8701"
+  },
+  "hub-tv-networks": {
+    "tmdb": "tv/1399",
+    "source": "/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/tv-networks.webp?v=abcbf2a980642291",
+    "sha256": "abcbf2a9806422913fd44c43327c07848cad44bccd0670c3f488d6982a010332"
+  },
+  "hub-animation-studios": {
+    "tmdb": "movie/324857",
+    "source": "/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/animation-studios.webp?v=e6eca593b86e14e1",
+    "sha256": "e6eca593b86e14e1218264585d62635c6489ffc7f84b3de7839a2eac7e159640"
+  },
+  "hub-specials": {
+    "tmdb": "movie/289",
+    "source": "/87wqeMeUeMRLjsE1IWNKJcPlpuC.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/specials.webp?v=27ffe1300a5a6181",
+    "sha256": "27ffe1300a5a6181de794b7042a0739aa18bed6a291cd2e4dd9dbf71f45812c9"
+  },
+  "hub-countries": {
+    "tmdb": "movie/194",
+    "source": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/countries.webp?v=16621e420a54c282",
+    "sha256": "16621e420a54c282fd55333de4ac6fb6911df838527c3625f9bb5f79e40dc19a"
+  },
+  "hub-authors": {
+    "tmdb": "movie/111",
+    "source": "/cCvp5Sni75agCtyJkNOMapORUQV.jpg",
+    "url": "https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/covers/category-heroes/v2/authors.webp?v=622a36aa58cb11ad",
+    "sha256": "622a36aa58cb11ad9af6e70438c032d5056c629b0a8a5938a369e54bc773dea7"
+  }
+}
