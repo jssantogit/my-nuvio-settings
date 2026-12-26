@@ -70,6 +70,16 @@ if split_applied:
   else:expected.append(meta)
  if editorial_applied:
   byid={h['id']:h for h in expected};expected=[byid[id] for id in editorial_plan['order']];byid['hub-spotlight']['pinToTop']=False
+ if (ROOT/'docs/tv-backdrops/manifest.json').exists():
+  tv=read('docs/tv-backdrops/manifest.json')
+  assert len(tv)==len(new)==len({r['sha256'] for r in tv.values()})==19
+  for meta in expected:
+   r=tv[meta['id']]
+   path='covers/category-heroes/v2/'+meta['id'][4:]+'.webp'
+   assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==r['sha256']
+   meta['backdropImageUrl']='https://raw.githubusercontent.com/jssantogit/my-nuvio-settings/collections-v2-spotlight-covers/'+path+'?v='+r['sha256'][:16]
+   assert meta['backdropImageUrl']==r['url']
+  assert all(not f.get('heroBackdropUrl') or f['heroBackdropUrl']==h['backdropImageUrl'] for h in new for f in h['folders'])
  assert expected==[{k:v for k,v in h.items() if k!='folders'} for h in new]
  for parent,parts in groups.items():
   for g in parts:
