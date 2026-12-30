@@ -111,23 +111,23 @@
   },
   "animation-recent": {
     "hub": "hub-animation-family",
-    "tmdb": "movie/940009",
+    "tmdb": "movie/1866031",
     "selection": "Filmes recentes",
-    "source": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+    "source": "/5tjugOHNlHX3JHew207GG044nsJ.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "baf80df930d0f66326eed52458db07b7edfe719ebde79ebd7a0e187c5b1a3287"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "23b8c8bc1b54ed7948f2d9c7d2efea5d823558db205e7f7333147a73ecc10c44"
   },
   "animation-upcoming": {
     "hub": "hub-animation-family",
-    "tmdb": "movie/1384758",
+    "tmdb": "movie/421892",
     "selection": "Filmes anunciados",
-    "source": "/pJfMliqzzVzTU634zpYDMfYNX6c.jpg",
+    "source": "/wHbZr627WHFPMpfskRwX6NBgjxv.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "198177494beea4cb0a59095bf7ea53e6b4be377079af1a092158acf9d9e1f632"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "797709c448767a1c31ebe121ef50ed70b67692e70a3de0b2e0a86b4498a575e5"
   },
   "anime-amadurecimento-e-juventude": {
     "hub": "hub-anime",
@@ -171,13 +171,13 @@
   },
   "anime-current-season": {
     "hub": "hub-anime",
-    "tmdb": "tv/283938",
+    "tmdb": "tv/320909",
     "selection": "Temporada atual",
-    "source": "/resxhSoQ0kJkZWyAKv2Cci4ux6a.jpg",
+    "source": "/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "5951eef9017f18b8e9765fcfc8ef40630b7b8e0e6e611874b64714a644879eff"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "e359867c29d60214a1b7e3a955c649df8bd0d4edc6d708fa65571e8ed9271f7e"
   },
   "anime-donghua": {
     "hub": "hub-anime",
@@ -231,23 +231,23 @@
   },
   "anime-next-premieres": {
     "hub": "hub-anime",
-    "tmdb": "tv/296551",
+    "tmdb": "tv/284751",
     "selection": "Séries de anime",
-    "source": "/c3AZsjinLr4U90bRnsqJSdFi0Fz.jpg",
+    "source": "/wJPoUDz3NWARCB9VPegwCaafFaa.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "75b2c2c3443de702a068a8582993e76cb0d28108aa3d99e10b8f80f0f10e0bb4"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "6d3e774cdd5d4ae83a77d201ebf73273d9df51c4bf7f661876149d926c2970e5"
   },
   "anime-popular": {
     "hub": "hub-anime",
-    "tmdb": "tv/60572",
+    "tmdb": "tv/34860",
     "selection": "Séries",
-    "source": "/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
+    "source": "/4fVwc77cov2q9i0szzYhlkAaqza.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "996e6dc496044fcbd45d098fce4c0dfed041594d2c823dcb4960ed443abbe097"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "5226ab3d7908ed051a62374479e6d3eee316415adf3c2bd5c91dc63fa6261520"
   },
   "anime-top-rated": {
     "hub": "hub-anime",
@@ -941,13 +941,13 @@
   },
   "docs-recent": {
     "hub": "hub-documentaries",
-    "tmdb": "movie/1831438",
+    "tmdb": "movie/1841173",
     "selection": "Filmes recentes",
-    "source": "/wYVu6AfTNlkDIwvioGMPxsR1RAM.jpg",
+    "source": "/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "4881478e63e8a50e8385cf4025d1617f05638d8c57fae845daaf57746fb827c4"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "66c26b0b02cc535fef0c246d22d0ef1a22a3a32f7e2c3f6550f6d33329f9f430"
   },
   "docs-science": {
     "hub": "hub-documentaries",
@@ -983,11 +983,11 @@
     "hub": "hub-documentaries",
     "tmdb": "movie/1765072",
     "selection": "Filmes populares",
-    "source": "/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
+    "source": "/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "77fbc82c7d1a8e571b882c2f83f9d76aab40f2bae969c5da27d5ef07445edc80"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "39ad67d9372e66ec0b7ead1fd555a378635c876ccf6dffb34b8b4159f24ec514"
   },
   "docs-true-crime": {
     "hub": "hub-documentaries",
@@ -2341,33 +2341,33 @@
   },
   "movies-popular": {
     "hub": "hub-movies",
-    "tmdb": "movie/969681",
+    "tmdb": "movie/1300968",
     "selection": "Populares no TMDB",
-    "source": "/2Es8HvjgIoNxYbsQnVa8OJVz2Wk.jpg",
+    "source": "/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "ca03c218df1e6cd9fa717c4ea8e0aa510ad8f5843de884dfbfa7e53864dea152"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "5c7102b92668c313f934ce93df69697d9f20675647488a6075090a6cbc71b625"
   },
   "movies-recent": {
     "hub": "hub-movies",
     "tmdb": "movie/1300968",
     "selection": "Populares · 90 dias",
-    "source": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "source": "/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "140cbb7b87bdf5c7ec1b3c87c21fd3dcc95ccab1d6817eeaf1ddc37446b0a454"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "6d8aefd2cbeedf0f6a9b567cfa8fe2713f58e902f6154e3742edf51960eb59d0"
   },
   "movies-streaming-recent": {
     "hub": "hub-movies",
-    "tmdb": "movie/1559982",
+    "tmdb": "movie/1620334",
     "selection": "Filmes recentes · Brasil",
-    "source": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+    "source": "/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "51aacd41930ad9bf7fe5c5e77e2f381d1ed888ac57267543169fcc98ab246a8a"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "914d9f341422e3ff43b17417106a35f462fd3a852ce9365559c79631a9f37d35"
   },
   "movies-top-rated": {
     "hub": "hub-movies",
@@ -2381,13 +2381,13 @@
   },
   "movies-upcoming": {
     "hub": "hub-movies",
-    "tmdb": "movie/1440769",
+    "tmdb": "movie/1600653",
     "selection": "Filmes anunciados",
-    "source": "/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
+    "source": "/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "b1200573caef97e337168afb0f03ddd0221faa7b6b72944f34d261f1df985218"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "661c6109da45cc0d67d6582165a23a48daba46071d53ecf8d4b2f315491296a3"
   },
   "movies-western": {
     "hub": "hub-moods-themes",
@@ -2401,13 +2401,13 @@
   },
   "series-airing": {
     "hub": "hub-series",
-    "tmdb": "tv/296244",
+    "tmdb": "tv/224377",
     "selection": "Últimos 120 dias",
-    "source": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+    "source": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "3b862a13f8fb9c8a0ed96b95acef61b6f18ff669c140504c4f8b0a84805c49da"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "72128b95719dd6bd8428f8153a2055a7ef223caada1b203e86e4c87a696fe8ba"
   },
   "series-completed": {
     "hub": "hub-series",
@@ -2431,23 +2431,23 @@
   },
   "series-popular": {
     "hub": "hub-series",
-    "tmdb": "tv/224377",
+    "tmdb": "tv/337372",
     "selection": "Populares no TMDB",
-    "source": "/d3f8x2dBuKu771enttzDMT5PyfE.jpg",
+    "source": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "e77dc7dd6e6bdbf21bc4daa412f265356f76b8f4a478a2a7abc5ec5bfff48847"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "9a7a59af869f27b4bfb6a12fa4b2d5fce6fe361e5caa4068a5b9c2c8745253a4"
   },
   "series-streaming-recent": {
     "hub": "hub-series",
-    "tmdb": "tv/346145",
+    "tmdb": "tv/283220",
     "selection": "Séries recentes · Brasil",
-    "source": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg",
+    "source": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "822da9fd9104f02f70dbc613071b8aa52d2289a8c1b29a442c02ebbd6d108006"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "0d052f600c8c950db175d9f954a9c47c411f49057dcf3294211847390433eea1"
   },
   "series-telenovelas": {
     "hub": "hub-series",
@@ -2471,13 +2471,13 @@
   },
   "series-upcoming": {
     "hub": "hub-series",
-    "tmdb": "tv/248172",
+    "tmdb": "tv/215528",
     "selection": "Novas séries anunciadas",
-    "source": "/eluOJSTid4jF0euYK9AErDw8kLY.jpg",
+    "source": "/spJlfBUUFHaaJCpTSYEpf8wx79p.jpg",
     "period": "daily",
-    "cycle": "2026-12-29",
-    "date": "2026-12-29",
-    "sha256": "f18e1629f6c6dec89c7c22a4df05f8a6b5edafd3e13a4edeaaed6d22530fcdcd"
+    "cycle": "2026-12-30",
+    "date": "2026-12-30",
+    "sha256": "e40fd422d8bfd552569291d3c206bac05cfbed6ce70754085aacff9bde7b29a3"
   },
   "special-1980s": {
     "hub": "hub-specials",
